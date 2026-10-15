@@ -1,0 +1,5 @@
+sparse transitions 7340278 shift transitions 1164138
+init nll -28.589 | 1-sparse: median dom 0.743 frac>0.9 0.332 frac>0.99 0.072
+3000 nll -28.660 | 1-sparse: median dom 0.756 frac>0.9 0.345 frac>0.99 0.087
+6000 nll -28.660 | 1-sparse: median dom 0.755 frac>0.9 0.345 frac>0.99 0.087
+9000 nll -28.660 | 1-sparse: median dom 0.756 frac>0.9 0.345 frac>0.99 0.089

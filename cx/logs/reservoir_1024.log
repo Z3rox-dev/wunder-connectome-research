@@ -1,0 +1,6 @@
+train rows (2488000, 1024) 217 s
+RESERVOIR F=1024 ntr=1000: valid 0.6336  V1 0.6364  V2 0.6309  (952 s)
+  GRU256 0.6884 + reservoir peso 0.1: valid 0.6879  V2 0.6839
+  GRU256 0.6884 + reservoir peso 0.2: valid 0.6864  V2 0.6826
+  GRU256 0.6884 + reservoir peso 0.3: valid 0.6839  V2 0.6802
+  GRU256 0.6884 + reservoir peso 0.5: valid 0.6753  V2 0.6719

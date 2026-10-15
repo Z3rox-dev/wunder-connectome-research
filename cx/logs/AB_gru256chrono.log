@@ -1,0 +1,10 @@
+chrono init rnn
+bin m1 [[-3.89 -2.29 -1.49 -0.7  -0.34 -0.08 -0.02  0.    0.02  0.08  0.33  0.81
+   1.63  2.58  3.96]
+ [-3.89 -2.3  -1.5  -0.71 -0.34 -0.08 -0.02  0.    0.02  0.07  0.33  0.81
+   1.65  2.55  3.96]] m0 [[1.97 1.5  1.22 0.83 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.27 1.59
+  1.99]
+ [1.97 1.51 1.22 0.84 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.28 1.58
+  1.99]]
+Namespace(name='AB_gru256chrono', hid=256, layers=1, cell='gru', proj=0, drop=0.0, epochs=14.0, bs=16, nb=15, fold='', sam=0.0, rw3=1.0, ema=0.0, stdz=0, yclip=0.0, odrop=0.0, innoise=0.0, chunk=1000, lr=0.001, wd=0.01, mse=0.1, maskw='data/train_pm.npy', maskfloor=0.1, nodiff=False, seed=104, teacher='data/train_tch8.npy', kd=30.0, addvalid='', ple=0, knots=16, evals=0, enc='', f32=-1, nseq=0, aux=0.0, ssl=0.0, dist=1.0, slow='', init='', regime=0.0, mirror='', td=0.0, validonly='', shift=0, aug='', swap=0.0, i1aux=0.0, swapw=1.0, flags=0, unmix=0, fdrop=0.0, taps=0, wpow=1.0, center='', zero='', cew=0.0, evt=0, joint=0, nolabel=False, headmlp=0, fut=0.0, hind2='', hid1=256, hw=1.0, feedh=1, laghack=0, hind=0.0, occ=0.0, b1=0.9, b2=0.999, pmirror=0.5, chrono=1000.0) 377886
+b 0/8931 loss 10.2153 lr 4.00e-05 t 2s

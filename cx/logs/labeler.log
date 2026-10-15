@@ -1,0 +1,10 @@
+0 637 1.175 1
+100 637 0.1364 140
+200 637 0.0507 272
+300 637 0.1004 403
+400 637 0.1955 534
+500 637 0.0938 662
+600 637 0.1633 793
+labeler on valid: WP scored 0.9776 | WP all rows 0.9670 | plain corr 0.9546
+interior rows WP scored 0.9889
+pseudo-labels for i1: std [0.914 0.933] mean [-0.191 -0.221] frac |p|>1 0.297 | for i0: std [0.785 0.78 ] frac |p|>1 0.192

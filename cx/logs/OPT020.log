@@ -1,0 +1,50 @@
+bin m1 [[-3.89 -2.29 -1.49 -0.7  -0.34 -0.08 -0.02  0.    0.02  0.08  0.33  0.81
+   1.63  2.58  3.96]
+ [-3.89 -2.3  -1.5  -0.71 -0.34 -0.08 -0.02  0.    0.02  0.07  0.33  0.81
+   1.65  2.55  3.96]] m0 [[1.97 1.5  1.22 0.83 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.27 1.59
+  1.99]
+ [1.97 1.51 1.22 0.84 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.28 1.58
+  1.99]]
+Namespace(name='OPT020', hid=128, layers=1, cell='gru', proj=0, drop=0.0, epochs=4.0, bs=32, nb=15, fold='', odrop=0.0, innoise=0.0, chunk=4000, lr=0.005316281134076236, wd=0.1173338302178936, mse=0.39209856853517405, maskw='data/train_pm.npy', maskfloor=0.3451143897846921, nodiff=False, seed=1, teacher='data/train_tch3.npy', kd=59.6605017190488, addvalid='', ple=0, knots=16, evals=0, enc='', f32=-1, nseq=0, aux=0.0, ssl=0.0, dist=0.45483522174788493, slow='', init='', regime=0.0, mirror='', td=0.0, validonly='', shift=0, aug='', swap=0.0, i1aux=0.0, swapw=1.0, flags=0, unmix=0, fdrop=0.0, taps=0, wpow=1.0, center='', zero='', cew=0.0, evt=0, joint=0, nolabel=False, headmlp=0, fut=0.0, hind2='', hid1=256, hw=1.0, feedh=1, laghack=0, hind=0.0, occ=0.0, b1=0.9, b2=0.999, pmirror=0.5) 139806
+b 0/1275 loss 18.9779 lr 2.16e-04 t 1s
+b 20/1275 loss 5.4689 lr 1.47e-03 t 9s
+b 40/1275 loss 4.1617 lr 3.89e-03 t 17s
+b 60/1275 loss 3.8039 lr 5.30e-03 t 25s
+b 80/1275 loss 3.7036 lr 5.31e-03 t 32s
+b 100/1275 loss 3.1587 lr 5.30e-03 t 39s
+b 120/1275 loss 3.0699 lr 5.29e-03 t 46s
+b 140/1275 loss 2.9751 lr 5.26e-03 t 52s
+[W1013 22:45:37.055432554 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1463812096 bytes (free: 742785024, total: 25250627584).
+[W1013 22:45:37.071888628 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1463812096 bytes (free: 1015414784, total: 25250627584).
+Traceback (most recent call last):
+  File "/workspace/cx/train.py", line 231, in <module>
+    e = evaluate(); e['b'] = b; e['t'] = time.time() - t0; hist.append(e); print('EVAL', json.dumps(e), flush=True)
+        ^^^^^^^^^^
+  File "/workspace/cx/train.py", line 102, in evaluate
+    idx = sp[k]; P = predict(model, VX, idx); y = np.asarray(VY[idx]); m = np.asarray(VM[idx])
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/common.py", line 395, in predict
+    o, st = model(x[:, t:t + chunk], st)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/common.py", line 293, in forward
+    o, h = self.rnn(f, h)
+           ^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/rnn.py", line 1440, in forward
+    result = _VF.gru(
+             ^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.36 GiB. GPU 0 has a total capacity of 23.52 GiB of which 968.38 MiB is free. Process 2836767 has 5.18 GiB memory in use. Process 2836768 has 5.18 GiB memory in use. Process 2836769 has 4.28 GiB memory in use. Process 2838087 has 5.18 GiB memory in use. Process 2845034 has 2.73 GiB memory in use. Of the allocated memory 1.55 GiB is allocated by PyTorch, and 725.56 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

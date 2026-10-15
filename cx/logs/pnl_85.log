@@ -1,0 +1,7 @@
+transitions 2290634
+init nll 4.1121 | median dominance 0.527  frac>0.9 0.038  frac>0.99 0.015
+2000 nll -24.5446 | median dominance 0.456  frac>0.9 0.153  frac>0.99 0.010
+4000 nll -26.5312 | median dominance 0.637  frac>0.9 0.208  frac>0.99 0.052
+6000 nll -27.4810 | median dominance 0.685  frac>0.9 0.319  frac>0.99 0.134
+8000 nll -27.5239 | median dominance 0.684  frac>0.9 0.319  frac>0.99 0.136
+which component dominates (share of rows): [0.085 0.048 0.031 0.286 0.048 0.061 0.051 0.225 0.05  0.049 0.066]

@@ -1,0 +1,35 @@
+BG2_tcn192   valid 0.6894  V2 0.6868
+BG3_tf       valid 0.6893  V2 0.6858
+BG5_tf384    valid 0.6892  V2 0.6858
+BG6_tcn256   valid 0.6898  V2 0.6874
+/venv/main/lib/python3.12/site-packages/torch/cuda/__init__.py:228: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /__w/pytorch/pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+Traceback (most recent call last):
+  File "/workspace/cx/ens_stack.py", line 16, in <module>
+    P[n] = get(n); print(f'{n:12s} valid {score(yv, np.asarray(P[n]).astype(np.float32), VM)[0]:.4f}  V2 {score(yv[sp["v2"]], np.asarray(P[n][sp["v2"]]).astype(np.float32), VM[sp["v2"]])[0]:.4f}', flush=True)
+           ^^^^^^
+  File "/workspace/cx/ens_stack.py", line 12, in get
+    ck = torch.load(f'runs/{n}.pt', weights_only=False); m = Net(ck['dscale'], **ck['cfg']).cuda(); m.load_state_dict(ck['sd']); v = predict(m, VX, np.arange(1873), bs=32).astype(np.float16); del m; torch.cuda.empty_cache()
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/serialization.py", line 1615, in load
+    return _load(
+           ^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/serialization.py", line 2241, in _load
+    result = unpickler.load()
+             ^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/serialization.py", line 2205, in persistent_load
+    typed_storage = load_tensor(
+                    ^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/serialization.py", line 2167, in load_tensor
+    wrap_storage = restore_location(storage, location)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/serialization.py", line 734, in default_restore_location
+    result = fn(storage, location)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/serialization.py", line 667, in _deserialize
+    device = _validate_device(location, backend_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/serialization.py", line 634, in _validate_device
+    raise RuntimeError(
+RuntimeError: Attempting to deserialize object on a CUDA device but torch.cuda.is_available() is False. If you are running on a CPU-only machine, please use torch.load with map_location=torch.device('cpu') to map your storages to the CPU.
+ROUND11_DONE

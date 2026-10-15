@@ -1,0 +1,89 @@
+bin m1 [[-3.89 -2.29 -1.49 -0.7  -0.34 -0.08 -0.02  0.    0.02  0.08  0.33  0.81
+   1.63  2.58  3.96]
+ [-3.89 -2.3  -1.5  -0.71 -0.34 -0.08 -0.02  0.    0.02  0.07  0.33  0.81
+   1.65  2.55  3.96]] m0 [[1.97 1.5  1.22 0.83 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.27 1.59
+  1.99]
+ [1.97 1.51 1.22 0.84 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.28 1.58
+  1.99]]
+Namespace(name='G5_tcn384', hid=384, layers=11, cell='tcn', proj=0, drop=0.0, epochs=10.0, bs=16, nb=15, fold='', yclip=0.0, odrop=0.0, innoise=0.0, chunk=2000, lr=0.0007, wd=0.01, mse=0.1, maskw='data/train_pm.npy', maskfloor=0.1, nodiff=False, seed=26, teacher='data/train_tch5.npy', kd=30.0, addvalid='', ple=0, knots=16, evals=0, enc='', f32=-1, nseq=0, aux=0.0, ssl=0.0, dist=1.0, slow='', init='', regime=0.0, mirror='', td=0.0, validonly='', shift=0, aug='', swap=0.0, i1aux=0.0, swapw=1.0, flags=0, unmix=0, fdrop=0.0, taps=0, wpow=1.0, center='', zero='', cew=0.0, evt=0, joint=0, nolabel=False, headmlp=0, fut=0.0, hind2='', hid1=256, hw=1.0, feedh=1, laghack=0, hind=0.0, occ=0.0, b1=0.9, b2=0.999, pmirror=0.5) 6594462
+b 0/6379 loss 8.8439 lr 2.80e-05 t 8s
+b 20/6379 loss 5.4892 lr 3.52e-05 t 58s
+b 40/6379 loss 4.9702 lr 5.50e-05 t 108s
+b 60/6379 loss 4.4627 lr 8.69e-05 t 159s
+b 80/6379 loss 4.7439 lr 1.29e-04 t 207s
+b 100/6379 loss 4.5708 lr 1.81e-04 t 243s
+b 120/6379 loss 4.4760 lr 2.40e-04 t 284s
+b 140/6379 loss 4.2457 lr 3.03e-04 t 333s
+b 160/6379 loss 4.4482 lr 3.69e-04 t 383s
+b 180/6379 loss 4.6781 lr 4.35e-04 t 432s
+b 200/6379 loss 4.0929 lr 4.98e-04 t 482s
+b 220/6379 loss 3.8402 lr 5.56e-04 t 532s
+b 240/6379 loss 4.2453 lr 6.06e-04 t 581s
+b 260/6379 loss 4.2416 lr 6.47e-04 t 631s
+b 280/6379 loss 3.8527 lr 6.77e-04 t 681s
+b 300/6379 loss 3.9847 lr 6.95e-04 t 731s
+[W1014 15:15:48.734299433 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 908066816 bytes (free: 588316672, total: 25250627584).
+[W1014 15:15:48.154552841 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 996147200 bytes (free: 512819200, total: 25250627584).
+[W1014 15:15:50.257855818 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 897581056 bytes (free: 500236288, total: 25250627584).
+[W1014 15:15:50.477200491 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 908066816 bytes (free: 456196096, total: 25250627584).
+[W1014 15:15:51.724115984 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 945815552 bytes (free: 875626496, total: 25250627584).
+EVAL {"v1": 0.6771181993504642, "v1_t": [0.673, 0.6813], "v1_all": 0.49677560125953746, "v2": 0.6722834530914202, "v2_t": [0.6662, 0.6784], "v2_all": 0.49064867804914103, "b": 317, "t": 854.200201511383}
+b 320/6379 loss 3.8421 lr 7.00e-04 t 862s
+b 340/6379 loss 4.0071 lr 7.00e-04 t 911s
+b 360/6379 loss 4.0444 lr 7.00e-04 t 961s
+b 380/6379 loss 3.8765 lr 7.00e-04 t 1010s
+b 400/6379 loss 4.1595 lr 7.00e-04 t 1060s
+b 420/6379 loss 3.9691 lr 7.00e-04 t 1109s
+b 440/6379 loss 3.7073 lr 6.99e-04 t 1159s
+b 460/6379 loss 4.0288 lr 6.99e-04 t 1209s
+b 480/6379 loss 4.2803 lr 6.99e-04 t 1257s
+b 500/6379 loss 3.9916 lr 6.98e-04 t 1306s
+b 520/6379 loss 3.7991 lr 6.98e-04 t 1356s
+b 540/6379 loss 3.8588 lr 6.98e-04 t 1405s
+b 560/6379 loss 3.6447 lr 6.97e-04 t 1455s
+b 580/6379 loss 4.1268 lr 6.97e-04 t 1504s
+b 600/6379 loss 4.1128 lr 6.96e-04 t 1554s
+b 620/6379 loss 3.8780 lr 6.96e-04 t 1603s
+EVAL {"v1": 0.6826769877189579, "v1_t": [0.6792, 0.6862], "v1_all": 0.5089359896542716, "v2": 0.6757115941939815, "v2_t": [0.6712, 0.6802], "v2_all": 0.5019182520889467, "b": 635, "t": 1712.685008764267}
+b 640/6379 loss 4.0448 lr 6.95e-04 t 1725s
+b 660/6379 loss 3.8224 lr 6.95e-04 t 1773s
+b 680/6379 loss 4.0340 lr 6.94e-04 t 1822s
+b 700/6379 loss 3.7069 lr 6.93e-04 t 1872s
+b 720/6379 loss 3.6139 lr 6.92e-04 t 1921s
+b 740/6379 loss 3.9683 lr 6.92e-04 t 1971s
+b 760/6379 loss 3.7140 lr 6.91e-04 t 2021s
+b 780/6379 loss 3.9678 lr 6.90e-04 t 2070s
+b 800/6379 loss 4.1053 lr 6.89e-04 t 2120s
+b 820/6379 loss 4.2589 lr 6.88e-04 t 2169s
+b 840/6379 loss 3.6508 lr 6.87e-04 t 2219s
+b 860/6379 loss 4.0823 lr 6.86e-04 t 2268s
+b 880/6379 loss 3.9195 lr 6.85e-04 t 2316s
+b 900/6379 loss 4.0804 lr 6.84e-04 t 2366s
+b 920/6379 loss 3.8951 lr 6.83e-04 t 2415s
+b 940/6379 loss 3.9877 lr 6.82e-04 t 2465s
+EVAL {"v1": 0.6853281747589989, "v1_t": [0.681, 0.6896], "v1_all": 0.5111066782189537, "v2": 0.6795189783652213, "v2_t": [0.6743, 0.6847], "v2_all": 0.506286413580271, "b": 953, "t": 2568.4106822013855}
+b 960/6379 loss 3.9363 lr 6.81e-04 t 2586s
+b 980/6379 loss 4.0207 lr 6.80e-04 t 2636s
+b 1000/6379 loss 3.8574 lr 6.78e-04 t 2686s
+b 1020/6379 loss 3.6896 lr 6.77e-04 t 2734s
+b 1040/6379 loss 4.1588 lr 6.76e-04 t 2783s
+b 1060/6379 loss 3.8669 lr 6.74e-04 t 2832s
+b 1080/6379 loss 4.2525 lr 6.73e-04 t 2882s
+b 1100/6379 loss 3.7296 lr 6.72e-04 t 2925s
+b 1120/6379 loss 3.9235 lr 6.70e-04 t 2960s
+b 1140/6379 loss 3.7511 lr 6.69e-04 t 2995s
+b 1160/6379 loss 3.5473 lr 6.67e-04 t 3042s
+b 1180/6379 loss 3.9956 lr 6.66e-04 t 3080s
+b 1200/6379 loss 3.9591 lr 6.64e-04 t 3115s
+b 1220/6379 loss 3.7678 lr 6.62e-04 t 3150s
+b 1240/6379 loss 3.7903 lr 6.61e-04 t 3183s
+b 1260/6379 loss 3.9065 lr 6.59e-04 t 3217s
+EVAL {"v1": 0.6867279495649414, "v1_t": [0.6823, 0.6911], "v1_all": 0.5167169435812926, "v2": 0.6810925293855434, "v2_t": [0.6752, 0.687], "v2_all": 0.5110061740524761, "b": 1271, "t": 3288.488381385803}
+b 1280/6379 loss 3.9412 lr 6.57e-04 t 3304s
+b 1300/6379 loss 3.7437 lr 6.56e-04 t 3339s
+b 1320/6379 loss 3.6468 lr 6.54e-04 t 3374s
+b 1340/6379 loss 3.7525 lr 6.52e-04 t 3410s
+b 1360/6379 loss 3.9792 lr 6.50e-04 t 3445s
+b 1380/6379 loss 3.7296 lr 6.48e-04 t 3480s
+b 1400/6379 loss 3.8222 lr 6.46e-04 t 3515s
+b 1420/6379 loss 3.7391 lr 6.44e-04 t 3547s

@@ -1,0 +1,16 @@
+G6_tcn256    valid 0.6910  V2 0.6888
+G6_gru256    valid 0.6881  V2 0.6841
+G5_tcn384r   valid 0.6904  V2 0.6878
+G5_tcn192    valid 0.6901  V2 0.6874
+G5_tcn256    valid 0.6899  V2 0.6877
+G5_tf        valid 0.6894  V2 0.6861
+BG6_tcn256   valid 0.6898  V2 0.6874
+BG2_tcn192   valid 0.6894  V2 0.6868
+BG5_tf384    valid 0.6892  V2 0.6858
+G5_gru256    valid 0.6884  V2 0.6843
+G5_gru320    valid 0.6881  V2 0.6836
+MEDIA UNIFORME di 11: valid 0.6908  V1 0.6938  V2 0.6878
+pesi t0: {'G6_tcn256': 0.22, 'G6_gru256': 0.14, 'G5_tcn384r': 0.24, 'G5_tcn192': 0.05, 'G5_tf': 0.06, 'BG5_tf384': 0.01, 'G5_gru256': 0.04, 'G5_gru320': 0.25}
+pesi t1: {'G6_tcn256': 0.32, 'G5_tcn384r': 0.01, 'G5_tf': 0.26, 'G5_gru256': 0.15, 'G5_gru320': 0.27}
+STACKING (pesi su V1) -> V2 0.6875   (media uniforme V2 0.6878)
+ROUND13_DONE

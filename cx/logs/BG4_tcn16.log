@@ -1,0 +1,33 @@
+bin m1 [[-3.89 -2.29 -1.49 -0.7  -0.34 -0.08 -0.02  0.    0.02  0.08  0.33  0.81
+   1.63  2.58  3.96]
+ [-3.89 -2.3  -1.5  -0.71 -0.34 -0.08 -0.02  0.    0.02  0.07  0.33  0.81
+   1.65  2.55  3.96]] m0 [[1.97 1.5  1.22 0.83 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.27 1.59
+  1.99]
+ [1.97 1.51 1.22 0.84 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.28 1.58
+  1.99]]
+Namespace(name='BG4_tcn16', hid=128, layers=9, cell='tcn', proj=0, drop=0.0, epochs=16.0, bs=32, nb=15, fold='', odrop=0.0, innoise=0.0, chunk=2000, lr=0.001, wd=0.01, mse=0.1, maskw='data/train_pm.npy', maskfloor=0.1, nodiff=False, seed=8, teacher='data/train_tch3.npy', kd=30.0, addvalid='', ple=0, knots=16, evals=0, enc='', f32=-1, nseq=0, aux=0.0, ssl=0.0, dist=1.0, slow='', init='', regime=0.0, mirror='', td=0.0, validonly='', shift=0, aug='', swap=0.0, i1aux=0.0, swapw=1.0, flags=0, unmix=0, fdrop=0.0, taps=0, wpow=1.0, center='', zero='', cew=0.0, evt=0, joint=0, nolabel=False, headmlp=0, fut=0.0, hind2='', hid1=256, hw=1.0, feedh=1, laghack=0, hind=0.0, occ=0.0, b1=0.9, b2=0.999, pmirror=0.5) 624798
+b 0/5103 loss 9.9637 lr 4.00e-05 t 7s
+[W1014 00:00:06.404550118 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 287309824 bytes (free: 177995776, total: 25250627584).
+b 20/5103 loss 6.1194 lr 5.60e-05 t 22s
+b 40/5103 loss 5.4843 lr 9.99e-05 t 37s
+b 60/5103 loss 4.7056 lr 1.69e-04 t 52s
+b 80/5103 loss 4.8465 lr 2.60e-04 t 66s
+b 100/5103 loss 4.5891 lr 3.66e-04 t 81s
+b 120/5103 loss 4.4852 lr 4.81e-04 t 96s
+b 140/5103 loss 4.1622 lr 5.99e-04 t 111s
+[W1014 00:02:10.738832258 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 574619648 bytes (free: 3932160, total: 25250627584).
+[W1014 00:02:10.757108039 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 574619648 bytes (free: 565968896, total: 25250627584).
+Traceback (most recent call last):
+  File "/workspace/cx/train.py", line 231, in <module>
+    e = evaluate(); e['b'] = b; e['t'] = time.time() - t0; hist.append(e); print('EVAL', json.dumps(e), flush=True)
+        ^^^^^^^^^^
+  File "/workspace/cx/train.py", line 102, in evaluate
+    idx = sp[k]; P = predict(model, VX, idx); y = np.asarray(VY[idx]); m = np.asarray(VM[idx])
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/common.py", line 389, in predict
+    x = torch.from_numpy(np.asarray(X[idx[i:i + bs]])).to(dev).float()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 548.00 MiB. GPU 0 has a total capacity of 23.52 GiB of which 539.75 MiB is free. Process 2936886 has 4.78 GiB memory in use. Process 2936887 has 12.73 GiB memory in use. Process 2936885 has 3.59 GiB memory in use. Process 2952485 has 1.87 GiB memory in use. Of the allocated memory 766.57 MiB is allocated by PyTorch, and 663.43 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

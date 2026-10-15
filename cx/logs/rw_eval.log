@@ -1,0 +1,4 @@
+G5_gru128                    valid 0.6875 | train-mix valid 0.6425 | train-holdout 0.6152 | regimes[0.801 0.773 0.730 0.436]
+RW15                         valid 0.6873 | train-mix valid 0.6424 | train-holdout 0.6151 | regimes[0.801 0.772 0.730 0.436]
+RW25                         valid 0.6876 | train-mix valid 0.6427 | train-holdout 0.6154 | regimes[0.802 0.772 0.730 0.437]
+ENSEMBLE of all              valid 0.6880 | train-mix valid 0.6431 | train-holdout 0.6159 | regimes[0.802 0.773 0.731 0.437]

@@ -1,0 +1,4 @@
+Q1                           valid 0.6868 | train-mix valid 0.6419 | train-holdout 0.6135 | regimes[0.800 0.771 0.731 0.436]
+Q5                           valid 0.6872 | train-mix valid 0.6422 | train-holdout 0.6145 | regimes[0.800 0.772 0.730 0.436]
+ENSEMBLE of all              valid 0.6875 | train-mix valid 0.6426 | train-holdout 0.6146 | regimes[0.801 0.772 0.731 0.437]
+ROUND3_DONE

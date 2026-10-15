@@ -1,0 +1,313 @@
+bin m1 [[-3.89 -2.29 -1.49 -0.7  -0.34 -0.08 -0.02  0.    0.02  0.08  0.33  0.81
+   1.63  2.58  3.96]
+ [-3.89 -2.3  -1.5  -0.71 -0.34 -0.08 -0.02  0.    0.02  0.07  0.33  0.81
+   1.65  2.55  3.96]] m0 [[1.97 1.5  1.22 0.83 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.27 1.59
+  1.99]
+ [1.97 1.51 1.22 0.84 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.28 1.58
+  1.99]]
+Namespace(name='LR5_lru256', hid=256, layers=3, cell='lru-N128', proj=0, drop=0.0, epochs=8.0, bs=16, nb=15, fold='', sam=0.0, rw3=1.0, ema=0.0, stdz=0, yclip=0.0, odrop=0.0, innoise=0.0, chunk=1000, lr=0.001, wd=0.01, mse=0.1, maskw='data/train_pm.npy', maskfloor=0.1, nodiff=False, seed=61, teacher='data/train_tch5.npy', kd=30.0, addvalid='', ple=0, knots=16, evals=0, enc='', f32=-1, nseq=0, aux=0.0, ssl=0.0, dist=1.0, slow='', init='', regime=0.0, mirror='', td=0.0, validonly='', shift=0, aug='', swap=0.0, i1aux=0.0, swapw=1.0, flags=0, unmix=0, fdrop=0.0, taps=0, wpow=1.0, center='', zero='', cew=0.0, evt=0, joint=0, nolabel=False, headmlp=0, fut=0.0, hind2='', hid1=256, hw=1.0, feedh=1, laghack=0, hind=0.0, occ=0.0, b1=0.9, b2=0.999, pmirror=0.5) 856350
+b 0/5103 loss 9.8152 lr 4.00e-05 t 5s
+b 20/5103 loss 5.2451 lr 5.60e-05 t 40s
+b 40/5103 loss 5.0452 lr 9.99e-05 t 79s
+b 60/5103 loss 4.4191 lr 1.69e-04 t 115s
+b 80/5103 loss 4.4195 lr 2.60e-04 t 152s
+b 100/5103 loss 4.4169 lr 3.66e-04 t 189s
+b 120/5103 loss 4.5607 lr 4.81e-04 t 225s
+b 140/5103 loss 4.1662 lr 5.99e-04 t 262s
+b 160/5103 loss 3.7084 lr 7.12e-04 t 299s
+b 180/5103 loss 4.1605 lr 8.14e-04 t 336s
+b 200/5103 loss 4.1974 lr 8.97e-04 t 372s
+b 220/5103 loss 4.2694 lr 9.58e-04 t 408s
+b 240/5103 loss 3.8269 lr 9.93e-04 t 444s
+b 260/5103 loss 4.3020 lr 1.00e-03 t 481s
+b 280/5103 loss 4.3293 lr 1.00e-03 t 518s
+b 300/5103 loss 4.5596 lr 1.00e-03 t 553s
+EVAL {"v1": 0.6767436305604807, "v1_t": [0.6717, 0.6818], "v1_all": 0.5018379315202395, "v2": 0.6703747323031704, "v2_t": [0.6622, 0.6785], "v2_all": 0.4950400481279161, "b": 317, "t": 623.5016369819641}
+b 320/5103 loss 3.9555 lr 1.00e-03 t 630s
+b 340/5103 loss 4.2271 lr 9.99e-04 t 666s
+b 360/5103 loss 3.7735 lr 9.99e-04 t 703s
+b 380/5103 loss 3.5695 lr 9.98e-04 t 740s
+b 400/5103 loss 4.0234 lr 9.98e-04 t 778s
+b 420/5103 loss 4.2650 lr 9.97e-04 t 815s
+b 440/5103 loss 3.8114 lr 9.96e-04 t 850s
+b 460/5103 loss 4.0229 lr 9.96e-04 t 887s
+b 480/5103 loss 4.0572 lr 9.95e-04 t 925s
+b 500/5103 loss 4.0626 lr 9.94e-04 t 962s
+b 520/5103 loss 4.2781 lr 9.93e-04 t 998s
+b 540/5103 loss 3.6568 lr 9.91e-04 t 1034s
+b 560/5103 loss 4.0611 lr 9.90e-04 t 1071s
+b 580/5103 loss 3.6804 lr 9.89e-04 t 1107s
+b 600/5103 loss 4.1142 lr 9.88e-04 t 1144s
+b 620/5103 loss 4.0071 lr 9.86e-04 t 1180s
+EVAL {"v1": 0.6808707981459895, "v1_t": [0.6754, 0.6863], "v1_all": 0.5053268869357551, "v2": 0.6767734506838554, "v2_t": [0.6706, 0.683], "v2_all": 0.49895441752307224, "b": 635, "t": 1234.4140014648438}
+b 640/5103 loss 3.8147 lr 9.84e-04 t 1241s
+b 660/5103 loss 4.2420 lr 9.83e-04 t 1271s
+b 680/5103 loss 4.1963 lr 9.81e-04 t 1310s
+b 700/5103 loss 3.9946 lr 9.79e-04 t 1348s
+b 720/5103 loss 4.2800 lr 9.77e-04 t 1387s
+b 740/5103 loss 4.0177 lr 9.75e-04 t 1426s
+b 760/5103 loss 4.0693 lr 9.73e-04 t 1465s
+b 780/5103 loss 3.6254 lr 9.71e-04 t 1503s
+b 800/5103 loss 3.9378 lr 9.69e-04 t 1543s
+b 820/5103 loss 3.9096 lr 9.67e-04 t 1583s
+b 840/5103 loss 3.5319 lr 9.64e-04 t 1618s
+b 860/5103 loss 3.5298 lr 9.62e-04 t 1651s
+b 880/5103 loss 3.8147 lr 9.59e-04 t 1692s
+b 900/5103 loss 3.7813 lr 9.57e-04 t 1731s
+b 920/5103 loss 3.4741 lr 9.54e-04 t 1770s
+b 940/5103 loss 4.0627 lr 9.51e-04 t 1811s
+EVAL {"v1": 0.6855773094014288, "v1_t": [0.6814, 0.6898], "v1_all": 0.5134390699952713, "v2": 0.6799527265619911, "v2_t": [0.6732, 0.6867], "v2_all": 0.5065511732528554, "b": 953, "t": 1874.7061693668365}
+b 960/5103 loss 3.9868 lr 9.49e-04 t 1888s
+b 980/5103 loss 4.0004 lr 9.46e-04 t 1926s
+b 1000/5103 loss 3.7059 lr 9.43e-04 t 1965s
+b 1020/5103 loss 3.7560 lr 9.40e-04 t 2001s
+b 1040/5103 loss 3.9015 lr 9.37e-04 t 2036s
+b 1060/5103 loss 3.9124 lr 9.33e-04 t 2075s
+b 1080/5103 loss 3.7092 lr 9.30e-04 t 2114s
+b 1100/5103 loss 3.8952 lr 9.27e-04 t 2155s
+b 1120/5103 loss 4.0624 lr 9.23e-04 t 2194s
+b 1140/5103 loss 3.7942 lr 9.20e-04 t 2232s
+b 1160/5103 loss 3.9223 lr 9.16e-04 t 2268s
+b 1180/5103 loss 3.6769 lr 9.13e-04 t 2306s
+b 1200/5103 loss 3.7753 lr 9.09e-04 t 2343s
+b 1220/5103 loss 3.3765 lr 9.05e-04 t 2375s
+b 1240/5103 loss 4.1477 lr 9.01e-04 t 2411s
+b 1260/5103 loss 4.0107 lr 8.98e-04 t 2446s
+[W1015 03:10:51.411616567 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 4587520, total: 25250627584).
+[W1015 03:11:12.401385968 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 12976128, total: 25250627584).
+EVAL {"v1": 0.6847137943633688, "v1_t": [0.681, 0.6885], "v1_all": 0.512448431606568, "v2": 0.6814076283562338, "v2_t": [0.6765, 0.6863], "v2_all": 0.5085471487847977, "b": 1271, "t": 2504.7152874469757}
+b 1280/5103 loss 3.7288 lr 8.94e-04 t 2522s
+b 1300/5103 loss 3.9866 lr 8.90e-04 t 2558s
+b 1320/5103 loss 3.8057 lr 8.85e-04 t 2596s
+b 1340/5103 loss 3.8505 lr 8.81e-04 t 2633s
+b 1360/5103 loss 3.7841 lr 8.77e-04 t 2669s
+b 1380/5103 loss 3.5461 lr 8.73e-04 t 2707s
+b 1400/5103 loss 3.7082 lr 8.68e-04 t 2740s
+b 1420/5103 loss 3.5911 lr 8.64e-04 t 2775s
+b 1440/5103 loss 3.7453 lr 8.60e-04 t 2813s
+b 1460/5103 loss 3.7209 lr 8.55e-04 t 2852s
+b 1480/5103 loss 3.7866 lr 8.50e-04 t 2890s
+b 1500/5103 loss 3.9321 lr 8.46e-04 t 2928s
+b 1520/5103 loss 3.7390 lr 8.41e-04 t 2966s
+b 1540/5103 loss 3.8239 lr 8.36e-04 t 3004s
+b 1560/5103 loss 3.9547 lr 8.32e-04 t 3043s
+b 1580/5103 loss 3.9232 lr 8.27e-04 t 3080s
+[W1015 03:21:34.798657343 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 4587520, total: 25250627584).
+[W1015 03:21:35.508641055 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 12976128, total: 25250627584).
+EVAL {"v1": 0.6853382271857533, "v1_t": [0.6815, 0.6892], "v1_all": 0.5155891095760714, "v2": 0.6811206021243978, "v2_t": [0.6751, 0.6871], "v2_all": 0.510081330970475, "b": 1589, "t": 3130.9124178886414}
+b 1600/5103 loss 3.7745 lr 8.22e-04 t 3152s
+b 1620/5103 loss 3.7154 lr 8.17e-04 t 3188s
+b 1640/5103 loss 3.8476 lr 8.12e-04 t 3225s
+b 1660/5103 loss 3.9274 lr 8.07e-04 t 3261s
+b 1680/5103 loss 3.6726 lr 8.01e-04 t 3299s
+b 1700/5103 loss 3.7747 lr 7.96e-04 t 3337s
+b 1720/5103 loss 3.7229 lr 7.91e-04 t 3375s
+b 1740/5103 loss 3.7774 lr 7.86e-04 t 3412s
+b 1760/5103 loss 3.7507 lr 7.80e-04 t 3450s
+b 1780/5103 loss 3.7587 lr 7.75e-04 t 3484s
+b 1800/5103 loss 4.0041 lr 7.70e-04 t 3522s
+b 1820/5103 loss 3.5835 lr 7.64e-04 t 3560s
+b 1840/5103 loss 3.9008 lr 7.59e-04 t 3598s
+b 1860/5103 loss 3.6508 lr 7.53e-04 t 3635s
+b 1880/5103 loss 3.8879 lr 7.47e-04 t 3673s
+b 1900/5103 loss 3.7497 lr 7.42e-04 t 3712s
+[W1015 03:31:45.800127735 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 4587520, total: 25250627584).
+[W1015 03:31:47.996405261 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 12976128, total: 25250627584).
+[W1015 03:32:13.597528293 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 12976128, total: 25250627584).
+EVAL {"v1": 0.6857950231103539, "v1_t": [0.6838, 0.6878], "v1_all": 0.5114463517095996, "v2": 0.682327307432422, "v2_t": [0.6787, 0.686], "v2_all": 0.5090496587146729, "b": 1907, "t": 3762.0074470043182}
+b 1920/5103 loss 3.9318 lr 7.36e-04 t 3787s
+b 1940/5103 loss 3.9145 lr 7.30e-04 t 3824s
+b 1960/5103 loss 3.7060 lr 7.25e-04 t 3860s
+b 1980/5103 loss 3.9570 lr 7.19e-04 t 3898s
+b 2000/5103 loss 4.0413 lr 7.13e-04 t 3936s
+b 2020/5103 loss 3.6916 lr 7.07e-04 t 3974s
+b 2040/5103 loss 3.8448 lr 7.01e-04 t 4010s
+b 2060/5103 loss 3.3012 lr 6.95e-04 t 4047s
+b 2080/5103 loss 3.4913 lr 6.89e-04 t 4084s
+b 2100/5103 loss 3.8158 lr 6.83e-04 t 4122s
+b 2120/5103 loss 3.5967 lr 6.77e-04 t 4159s
+b 2140/5103 loss 3.8163 lr 6.71e-04 t 4195s
+b 2160/5103 loss 4.0293 lr 6.65e-04 t 4230s
+b 2180/5103 loss 3.8880 lr 6.59e-04 t 4267s
+b 2200/5103 loss 3.8363 lr 6.53e-04 t 4306s
+b 2220/5103 loss 3.9670 lr 6.47e-04 t 4343s
+[W1015 03:42:21.799168303 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 4587520, total: 25250627584).
+[W1015 03:42:25.009646082 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 12976128, total: 25250627584).
+[W1015 03:42:33.596487774 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 12976128, total: 25250627584).
+[W1015 03:42:35.900235408 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 12976128, total: 25250627584).
+[W1015 03:42:41.796354765 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 12976128, total: 25250627584).
+EVAL {"v1": 0.6878583220216676, "v1_t": [0.6838, 0.6919], "v1_all": 0.5189271730196312, "v2": 0.6834224253055292, "v2_t": [0.6788, 0.688], "v2_all": 0.5132871447977541, "b": 2225, "t": 4391.708070516586}
+b 2240/5103 loss 3.9708 lr 6.40e-04 t 4420s
+b 2260/5103 loss 3.6397 lr 6.34e-04 t 4458s
+b 2280/5103 loss 3.9957 lr 6.28e-04 t 4495s
+b 2300/5103 loss 3.7600 lr 6.22e-04 t 4534s
+b 2320/5103 loss 3.8042 lr 6.15e-04 t 4569s
+b 2340/5103 loss 3.5810 lr 6.09e-04 t 4607s
+b 2360/5103 loss 3.8765 lr 6.03e-04 t 4644s
+b 2380/5103 loss 3.7104 lr 5.96e-04 t 4681s
+b 2400/5103 loss 3.7178 lr 5.90e-04 t 4719s
+b 2420/5103 loss 3.7652 lr 5.84e-04 t 4757s
+b 2440/5103 loss 3.2815 lr 5.77e-04 t 4794s
+b 2460/5103 loss 3.6035 lr 5.71e-04 t 4833s
+b 2480/5103 loss 3.7687 lr 5.64e-04 t 4870s
+b 2500/5103 loss 3.8591 lr 5.58e-04 t 4907s
+b 2520/5103 loss 3.8222 lr 5.51e-04 t 4941s
+b 2540/5103 loss 3.8469 lr 5.45e-04 t 4976s
+[W1015 03:52:40.508323617 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 4587520, total: 25250627584).
+EVAL {"v1": 0.6883969166260736, "v1_t": [0.6856, 0.6912], "v1_all": 0.519431561615911, "v2": 0.6834686799905567, "v2_t": [0.6785, 0.6884], "v2_all": 0.5154684589976579, "b": 2543, "t": 5019.4197697639465}
+b 2560/5103 loss 3.7577 lr 5.39e-04 t 5050s
+b 2580/5103 loss 4.0485 lr 5.32e-04 t 5087s
+b 2600/5103 loss 3.5413 lr 5.26e-04 t 5125s
+b 2620/5103 loss 3.6758 lr 5.19e-04 t 5162s
+b 2640/5103 loss 3.6661 lr 5.13e-04 t 5200s
+b 2660/5103 loss 3.6051 lr 5.06e-04 t 5238s
+b 2680/5103 loss 3.7671 lr 5.00e-04 t 5274s
+b 2700/5103 loss 4.0126 lr 4.93e-04 t 5307s
+b 2720/5103 loss 3.6300 lr 4.87e-04 t 5344s
+b 2740/5103 loss 3.5140 lr 4.80e-04 t 5382s
+b 2760/5103 loss 3.3722 lr 4.74e-04 t 5420s
+b 2780/5103 loss 3.7833 lr 4.67e-04 t 5457s
+b 2800/5103 loss 4.0239 lr 4.61e-04 t 5494s
+b 2820/5103 loss 3.7016 lr 4.54e-04 t 5532s
+b 2840/5103 loss 3.7523 lr 4.48e-04 t 5568s
+b 2860/5103 loss 3.7278 lr 4.42e-04 t 5605s
+[W1015 04:03:13.502462994 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 4587520, total: 25250627584).
+[W1015 04:03:19.395634531 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 17170432, total: 25250627584).
+[W1015 04:03:27.001120909 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 15073280, total: 25250627584).
+EVAL {"v1": 0.6906226759443371, "v1_t": [0.6866, 0.6946], "v1_all": 0.5207991547699287, "v2": 0.685112363670989, "v2_t": [0.6793, 0.6909], "v2_all": 0.5161164174140449, "b": 2861, "t": 5645.312754869461}
+b 2880/5103 loss 3.6792 lr 4.35e-04 t 5678s
+b 2900/5103 loss 3.4470 lr 4.29e-04 t 5714s
+b 2920/5103 loss 3.6309 lr 4.22e-04 t 5751s
+b 2940/5103 loss 3.7948 lr 4.16e-04 t 5789s
+b 2960/5103 loss 3.8092 lr 4.10e-04 t 5826s
+b 2980/5103 loss 3.8494 lr 4.03e-04 t 5864s
+b 3000/5103 loss 3.6501 lr 3.97e-04 t 5901s
+b 3020/5103 loss 3.8975 lr 3.91e-04 t 5938s
+b 3040/5103 loss 3.4836 lr 3.84e-04 t 5974s
+b 3060/5103 loss 3.5052 lr 3.78e-04 t 6010s
+b 3080/5103 loss 3.7773 lr 3.72e-04 t 6041s
+b 3100/5103 loss 3.9051 lr 3.65e-04 t 6079s
+b 3120/5103 loss 3.5153 lr 3.59e-04 t 6117s
+b 3140/5103 loss 4.3796 lr 3.53e-04 t 6154s
+b 3160/5103 loss 3.8955 lr 3.47e-04 t 6192s
+[W1015 04:13:27.805775182 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 4587520, total: 25250627584).
+[W1015 04:13:55.895480437 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 15073280, total: 25250627584).
+[W1015 04:13:58.101856625 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 15073280, total: 25250627584).
+EVAL {"v1": 0.689632647074047, "v1_t": [0.6864, 0.6928], "v1_all": 0.5219625725452064, "v2": 0.684288793878373, "v2_t": [0.6791, 0.6894], "v2_all": 0.5172797409572573, "b": 3179, "t": 6265.199903964996}
+b 3180/5103 loss 3.8524 lr 3.41e-04 t 6267s
+b 3200/5103 loss 3.5918 lr 3.35e-04 t 6305s
+b 3220/5103 loss 3.9362 lr 3.29e-04 t 6342s
+b 3240/5103 loss 3.7629 lr 3.22e-04 t 6380s
+b 3260/5103 loss 3.3666 lr 3.16e-04 t 6413s
+b 3280/5103 loss 3.3209 lr 3.10e-04 t 6451s
+b 3300/5103 loss 3.8026 lr 3.04e-04 t 6489s
+b 3320/5103 loss 3.7534 lr 2.98e-04 t 6526s
+b 3340/5103 loss 3.6195 lr 2.93e-04 t 6565s
+b 3360/5103 loss 3.7558 lr 2.87e-04 t 6602s
+b 3380/5103 loss 3.8552 lr 2.81e-04 t 6639s
+b 3400/5103 loss 3.6796 lr 2.75e-04 t 6677s
+b 3420/5103 loss 3.8090 lr 2.69e-04 t 6714s
+b 3440/5103 loss 3.8374 lr 2.64e-04 t 6750s
+b 3460/5103 loss 3.8073 lr 2.58e-04 t 6782s
+b 3480/5103 loss 3.9085 lr 2.52e-04 t 6819s
+[W1015 04:23:52.196903518 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 4587520, total: 25250627584).
+[W1015 04:23:54.403322310 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 12976128, total: 25250627584).
+EVAL {"v1": 0.6912079054345359, "v1_t": [0.6873, 0.6951], "v1_all": 0.5245221715234614, "v2": 0.6872580374367534, "v2_t": [0.6824, 0.6921], "v2_all": 0.5198078612647097, "b": 3497, "t": 6888.720256567001}
+b 3500/5103 loss 3.7593 lr 2.47e-04 t 6894s
+b 3520/5103 loss 3.9174 lr 2.41e-04 t 6931s
+b 3540/5103 loss 3.8478 lr 2.36e-04 t 6968s
+b 3560/5103 loss 3.4514 lr 2.30e-04 t 7006s
+b 3580/5103 loss 3.6839 lr 2.25e-04 t 7044s
+b 3600/5103 loss 3.6182 lr 2.19e-04 t 7080s
+b 3620/5103 loss 3.6609 lr 2.14e-04 t 7117s
+b 3640/5103 loss 3.4746 lr 2.09e-04 t 7153s
+b 3660/5103 loss 3.6336 lr 2.04e-04 t 7190s
+b 3680/5103 loss 3.4468 lr 1.98e-04 t 7227s
+b 3700/5103 loss 3.6481 lr 1.93e-04 t 7265s
+b 3720/5103 loss 3.4415 lr 1.88e-04 t 7302s
+b 3740/5103 loss 3.9838 lr 1.83e-04 t 7339s
+b 3760/5103 loss 3.6678 lr 1.78e-04 t 7376s
+b 3780/5103 loss 3.6864 lr 1.73e-04 t 7414s
+b 3800/5103 loss 3.3046 lr 1.68e-04 t 7451s
+[W1015 04:34:21.013176892 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 4587520, total: 25250627584).
+[W1015 04:34:31.203750361 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 17170432, total: 25250627584).
+[W1015 04:34:44.706505712 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 15073280, total: 25250627584).
+EVAL {"v1": 0.6907300009621841, "v1_t": [0.687, 0.6945], "v1_all": 0.5240991217789499, "v2": 0.6867881511583727, "v2_t": [0.6829, 0.6907], "v2_all": 0.5202503436588644, "b": 3815, "t": 7523.016167879105}
+b 3820/5103 loss 3.9814 lr 1.64e-04 t 7532s
+b 3840/5103 loss 3.8020 lr 1.59e-04 t 7570s
+b 3860/5103 loss 3.7776 lr 1.54e-04 t 7607s
+b 3880/5103 loss 3.8516 lr 1.49e-04 t 7645s
+b 3900/5103 loss 3.7717 lr 1.45e-04 t 7683s
+b 3920/5103 loss 3.5973 lr 1.40e-04 t 7719s
+b 3940/5103 loss 3.5288 lr 1.36e-04 t 7756s
+b 3960/5103 loss 3.8167 lr 1.31e-04 t 7793s
+b 3980/5103 loss 3.6944 lr 1.27e-04 t 7829s
+b 4000/5103 loss 3.6731 lr 1.23e-04 t 7868s
+b 4020/5103 loss 3.4301 lr 1.19e-04 t 7904s
+b 4040/5103 loss 3.7921 lr 1.15e-04 t 7940s
+b 4060/5103 loss 3.5626 lr 1.10e-04 t 7977s
+b 4080/5103 loss 3.6813 lr 1.06e-04 t 8011s
+b 4100/5103 loss 3.8451 lr 1.02e-04 t 8048s
+b 4120/5103 loss 3.5268 lr 9.86e-05 t 8085s
+[W1015 04:45:08.096378288 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 4587520, total: 25250627584).
+EVAL {"v1": 0.6915615497895068, "v1_t": [0.6878, 0.6954], "v1_all": 0.5240410049789458, "v2": 0.6869201640709006, "v2_t": [0.6819, 0.692], "v2_all": 0.5206103709559363, "b": 4133, "t": 8146.603630304337}
+b 4140/5103 loss 3.4864 lr 9.48e-05 t 8160s
+b 4160/5103 loss 3.9064 lr 9.10e-05 t 8197s
+b 4180/5103 loss 3.7222 lr 8.73e-05 t 8234s
+b 4200/5103 loss 3.8433 lr 8.37e-05 t 8268s
+b 4220/5103 loss 3.6574 lr 8.02e-05 t 8306s
+b 4240/5103 loss 3.7603 lr 7.67e-05 t 8345s
+b 4260/5103 loss 3.4634 lr 7.33e-05 t 8383s
+b 4280/5103 loss 3.8851 lr 7.00e-05 t 8421s
+b 4300/5103 loss 3.7437 lr 6.68e-05 t 8458s
+b 4320/5103 loss 3.3922 lr 6.36e-05 t 8494s
+b 4340/5103 loss 3.5023 lr 6.05e-05 t 8531s
+b 4360/5103 loss 3.8605 lr 5.74e-05 t 8568s
+b 4380/5103 loss 3.7147 lr 5.45e-05 t 8604s
+b 4400/5103 loss 3.7365 lr 5.16e-05 t 8639s
+b 4420/5103 loss 3.6918 lr 4.88e-05 t 8675s
+b 4440/5103 loss 3.7511 lr 4.61e-05 t 8713s
+[W1015 04:55:18.301733154 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 4587520, total: 25250627584).
+[W1015 04:55:35.811402589 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 15073280, total: 25250627584).
+EVAL {"v1": 0.691951577833954, "v1_t": [0.6881, 0.6958], "v1_all": 0.5252212671820516, "v2": 0.6875577455567622, "v2_t": [0.683, 0.6921], "v2_all": 0.521032576252753, "b": 4451, "t": 8773.69493484497}
+b 4460/5103 loss 3.6533 lr 4.34e-05 t 8790s
+b 4480/5103 loss 3.6361 lr 4.08e-05 t 8827s
+b 4500/5103 loss 3.9263 lr 3.83e-05 t 8864s
+b 4520/5103 loss 3.7866 lr 3.59e-05 t 8901s
+b 4540/5103 loss 3.6202 lr 3.36e-05 t 8938s
+b 4560/5103 loss 3.9490 lr 3.13e-05 t 8974s
+b 4580/5103 loss 3.6137 lr 2.91e-05 t 9010s
+b 4600/5103 loss 4.0016 lr 2.70e-05 t 9047s
+b 4620/5103 loss 3.6825 lr 2.50e-05 t 9085s
+b 4640/5103 loss 3.7830 lr 2.30e-05 t 9123s
+b 4660/5103 loss 3.6989 lr 2.12e-05 t 9159s
+b 4680/5103 loss 3.7093 lr 1.94e-05 t 9196s
+b 4700/5103 loss 3.7405 lr 1.77e-05 t 9233s
+b 4720/5103 loss 3.4193 lr 1.60e-05 t 9270s
+b 4740/5103 loss 3.9853 lr 1.45e-05 t 9307s
+b 4760/5103 loss 3.9248 lr 1.30e-05 t 9343s
+EVAL {"v1": 0.6919036806963348, "v1_t": [0.6879, 0.6959], "v1_all": 0.5252798580166372, "v2": 0.68799977185833, "v2_t": [0.6834, 0.6926], "v2_all": 0.5215334594200929, "b": 4769, "t": 9395.497096061707}
+b 4780/5103 loss 3.4533 lr 1.16e-05 t 9416s
+b 4800/5103 loss 3.4584 lr 1.03e-05 t 9453s
+b 4820/5103 loss 3.5339 lr 9.12e-06 t 9489s
+b 4840/5103 loss 3.5969 lr 7.98e-06 t 9526s
+b 4860/5103 loss 3.6261 lr 6.93e-06 t 9563s
+b 4880/5103 loss 3.8498 lr 5.96e-06 t 9599s
+b 4900/5103 loss 3.5118 lr 5.07e-06 t 9637s
+b 4920/5103 loss 3.5425 lr 4.27e-06 t 9673s
+b 4940/5103 loss 3.7054 lr 3.55e-06 t 9709s
+b 4960/5103 loss 3.3247 lr 2.91e-06 t 9745s
+b 4980/5103 loss 3.7115 lr 2.36e-06 t 9781s
+b 5000/5103 loss 4.1098 lr 1.89e-06 t 9820s
+b 5020/5103 loss 3.6995 lr 1.50e-06 t 9858s
+b 5040/5103 loss 3.7869 lr 1.20e-06 t 9897s
+b 5060/5103 loss 3.5107 lr 9.85e-07 t 9935s
+b 5080/5103 loss 3.7575 lr 8.51e-07 t 9973s
+[W1015 05:16:11.897828057 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 4587520, total: 25250627584).
+EVAL {"v1": 0.6919396307778678, "v1_t": [0.688, 0.6959], "v1_all": 0.5253767565607825, "v2": 0.6880119241553366, "v2_t": [0.6834, 0.6926], "v2_all": 0.5218538821513565, "b": 5087, "t": 10024.495321035385}
+b 5100/5103 loss 3.5466 lr 8.00e-07 t 10049s
+[W1015 05:17:12.302995460 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 4587520, total: 25250627584).
+[W1015 05:17:34.197689536 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 12976128, total: 25250627584).
+[W1015 05:17:38.725446093 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 12976128, total: 25250627584).
+EVAL {"v1": 0.6919298971722198, "v1_t": [0.688, 0.6959], "v1_all": 0.5253808803769014, "v2": 0.688013699828291, "v2_t": [0.6834, 0.6926], "v2_all": 0.5218525058188517, "b": 5102, "t": 10092.896028518677}
+DONE best v1 0.691951577833954

@@ -1,0 +1,1 @@
+- [Connectome challenge](connectome-challenge.md) — Wunder Fund competition: layout in /workspace/cx, constraints, findings

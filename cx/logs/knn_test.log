@@ -1,0 +1,3 @@
+train rows (279143, 48) 52 s
+kNN k=50: da solo 0.5357 | GRU 0.6777 | GRU+kNN 10% 0.6771 20% 0.6736  (319 s)
+kNN k=200: da solo 0.5355 | GRU 0.6777 | GRU+kNN 10% 0.6769 20% 0.6732  (569 s)

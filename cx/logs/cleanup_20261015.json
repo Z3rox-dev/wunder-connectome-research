@@ -1,0 +1,34 @@
+[
+  {
+    "path": "/workspace/cx/data/train_tch2.npy",
+    "bytes": 848560128
+  },
+  {
+    "path": "/workspace/cx/data/valid_tch2.npy",
+    "bytes": 149840128
+  },
+  {
+    "path": "/workspace/cx/data/train_tch3.npy",
+    "bytes": 848560128
+  },
+  {
+    "path": "/workspace/cx/data/valid_tch3.npy",
+    "bytes": 149840128
+  },
+  {
+    "path": "/workspace/cx/data/train_tch5.npy",
+    "bytes": 848560128
+  },
+  {
+    "path": "/workspace/cx/data/valid_tch5.npy",
+    "bytes": 149840128
+  },
+  {
+    "path": "/workspace/cx/data/train_tch6.npy",
+    "bytes": 848560128
+  },
+  {
+    "path": "/workspace/cx/data/valid_tch6.npy",
+    "bytes": 149840128
+  }
+]

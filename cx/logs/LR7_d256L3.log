@@ -1,0 +1,74 @@
+bin m1 [[-3.89 -2.29 -1.49 -0.7  -0.34 -0.08 -0.02  0.    0.02  0.08  0.33  0.81
+   1.63  2.58  3.96]
+ [-3.89 -2.3  -1.5  -0.71 -0.34 -0.08 -0.02  0.    0.02  0.07  0.33  0.81
+   1.65  2.55  3.96]] m0 [[1.97 1.5  1.22 0.83 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.27 1.59
+  1.99]
+ [1.97 1.51 1.22 0.84 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.28 1.58
+  1.99]]
+Namespace(name='LR7_d256L3', hid=256, layers=3, cell='lru-N128', proj=0, drop=0.0, epochs=8.0, bs=16, nb=15, fold='', sam=0.0, rw3=1.0, ema=0.0, stdz=0, yclip=0.0, odrop=0.0, innoise=0.0, chunk=1000, lr=0.001, wd=0.01, mse=0.1, maskw='data/train_pm.npy', maskfloor=0.1, nodiff=False, seed=72, teacher='data/train_tch7.npy', kd=30.0, addvalid='', ple=0, knots=16, evals=0, enc='', f32=-1, nseq=0, aux=0.0, ssl=0.0, dist=1.0, slow='', init='', regime=0.0, mirror='', td=0.0, validonly='', shift=0, aug='', swap=0.0, i1aux=0.0, swapw=1.0, flags=0, unmix=0, fdrop=0.0, taps=0, wpow=1.0, center='', zero='', cew=0.0, evt=0, joint=0, nolabel=False, headmlp=0, fut=0.0, hind2='', hid1=256, hw=1.0, feedh=1, laghack=0, hind=0.0, occ=0.0, b1=0.9, b2=0.999, pmirror=0.5) 856350
+b 0/5103 loss 9.6432 lr 4.00e-05 t 4s
+b 20/5103 loss 5.3841 lr 5.60e-05 t 47s
+b 40/5103 loss 4.9326 lr 9.99e-05 t 91s
+b 60/5103 loss 4.9534 lr 1.69e-04 t 138s
+b 80/5103 loss 4.5250 lr 2.60e-04 t 186s
+b 100/5103 loss 4.8083 lr 3.66e-04 t 233s
+b 120/5103 loss 3.9525 lr 4.81e-04 t 281s
+b 140/5103 loss 4.4626 lr 5.99e-04 t 329s
+b 160/5103 loss 4.6755 lr 7.12e-04 t 376s
+b 180/5103 loss 4.1771 lr 8.14e-04 t 424s
+b 200/5103 loss 4.3421 lr 8.97e-04 t 469s
+b 220/5103 loss 4.2104 lr 9.58e-04 t 516s
+b 240/5103 loss 4.0729 lr 9.93e-04 t 563s
+b 260/5103 loss 4.0067 lr 1.00e-03 t 610s
+b 280/5103 loss 4.3688 lr 1.00e-03 t 654s
+b 300/5103 loss 4.2911 lr 1.00e-03 t 701s
+[W1015 05:58:08.098294552 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 16515072, total: 25250627584).
+[W1015 05:58:08.294465384 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 6029312, total: 25250627584).
+[W1015 05:58:08.302234756 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 6029312, total: 25250627584).
+Traceback (most recent call last):
+  File "/workspace/cx/train.py", line 256, in <module>
+    e = evaluate(); e['b'] = b; e['t'] = time.time() - t0; hist.append(e); print('EVAL', json.dumps(e), flush=True)
+        ^^^^^^^^^^
+  File "/workspace/cx/train.py", line 111, in evaluate
+    idx = sp[k]; P = predict(mdl, VX, idx); y = np.asarray(VY[idx]); m = np.asarray(VM[idx])
+                     ^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/common.py", line 447, in predict
+    o, st = model(x[:, t:t + chunk], st)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/common.py", line 345, in forward
+    o, h = self.rnn(f, h)
+           ^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/common.py", line 226, in forward
+    y, hT = lr(nm(x), None if hist is None else hist[i]); x = x + ml(torch.nn.functional.gelu(y)); hs.append(hT.detach())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/common.py", line 204, in forward
+    Bc = torch.complex(self.B_re, self.B_im) * gam[:, None]; bu = torch.einsum('btd,nd->btn', u.float().to(torch.complex64), Bc)
+                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/functional.py", line 372, in einsum
+    return _VF.einsum(equation, operands)  # type: ignore[attr-defined]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_native/registry.py", line 958, in eager_router
+    return _fallback.call_boxed(keyset, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 314.00 MiB. GPU 0 has a total capacity of 23.52 GiB of which 265.75 MiB is free. Process 1662657 has 6.71 GiB memory in use. Process 1674629 has 3.49 GiB memory in use. Process 1704667 has 2.79 GiB memory in use. Process 1705429 has 10.23 GiB memory in use. Of the allocated memory 2.15 GiB is allocated by PyTorch, and 172.41 MiB is reserved by PyTorch but unallocated.
