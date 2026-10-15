@@ -247,8 +247,18 @@ class MinGRULayer(nn.Module):
 
 class GRUBlockLayer(nn.Module):
     """Standard (cuDNN) GRU cell used inside the minGRU block wrapper, for ablations: spec 'mingru-H192-g1'."""
-    def __init__(self, d, H):
+    def __init__(self, d, H, r=1, i=0, n=1):
         super().__init__(); self.gru = nn.GRU(d, H, 1, batch_first=True); self.out = nn.Linear(H, d); self.H = H
+        # component knock-outs (weights forced to fixed values, gradients masked): r=0 no reset gate (r==1), i=1 gates see only the
+        # input (no hidden->gate weights), n=0 candidate sees no hidden state
+        g = self.gru; mih, mhh, mbi, mbh = (torch.ones_like(p) for p in (g.weight_ih_l0, g.weight_hh_l0, g.bias_ih_l0, g.bias_hh_l0))
+        with torch.no_grad():
+            if not r:
+                g.weight_ih_l0[:H] = 0; g.weight_hh_l0[:H] = 0; g.bias_ih_l0[:H] = 20.0; g.bias_hh_l0[:H] = 0; mih[:H] = 0; mhh[:H] = 0; mbi[:H] = 0; mbh[:H] = 0
+            if i: g.weight_hh_l0[:2 * H] = 0; mhh[:2 * H] = 0; g.bias_hh_l0[:2 * H] = 0; mbh[:2 * H] = 0
+            if not n: g.weight_hh_l0[2 * H:] = 0; mhh[2 * H:] = 0; g.bias_hh_l0[2 * H:] = 0; mbh[2 * H:] = 0
+        if (not r) or i or (not n):
+            for p, mk in ((g.weight_ih_l0, mih), (g.weight_hh_l0, mhh), (g.bias_ih_l0, mbi), (g.bias_hh_l0, mbh)): p.register_hook(lambda gr, mk=mk: gr * mk.to(gr.device))
     def forward(self, u, h0=None):
         y, hn = self.gru(u.float(), None if h0 is None else h0[None].contiguous())
         return self.out(y).to(u.dtype), hn[0]
@@ -260,7 +270,12 @@ class MinGRUNet(nn.Module):
         o = {s[0]: int(s[1:]) for s in spec.split('-')[1:]}; H = o.get('H', d)
         self.inp = nn.Linear(inp, d); self.n1 = nn.ModuleList([nn.LayerNorm(d) for _ in range(layers)]); self.n2 = nn.ModuleList([nn.LayerNorm(d) for _ in range(layers)])
         Cell = GRUBlockLayer if o.get('g', 0) else MinGRULayer; self.use_mlp = o.get('m', 1)
-        self.cells = nn.ModuleList([Cell(d, H) for _ in range(layers)]); self.mlps = nn.ModuleList([nn.Sequential(nn.Linear(d, 2 * d), nn.GLU(-1)) for _ in range(layers)])
+        kw = dict(r=o.get('r', 1), i=o.get('i', 0), n=o.get('n', 1)) if Cell is GRUBlockLayer else {}
+        self.cells = nn.ModuleList([Cell(d, H, **kw) for _ in range(layers)])
+        if o.get('c', 0) and Cell is MinGRULayer:       # chrono-style init: update gate sigmoid(k) ~ 1/T, T log-uniform on (1, c) -> memories spread over 1..c rows
+            with torch.no_grad():
+                for c in self.cells: c.lin.bias[:H] = -torch.log(torch.exp(torch.empty(H).uniform_(0, float(np.log(o['c'])))) - 1 + 1e-3)
+        self.mlps = nn.ModuleList([nn.Sequential(nn.Linear(d, 2 * d), nn.GLU(-1)) for _ in range(layers)])
         self.hidden_size = d
     def forward(self, f, hist=None):
         x = self.inp(f); hs = []

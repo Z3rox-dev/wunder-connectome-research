@@ -5,139 +5,72 @@ bin m1 [[-3.89 -2.29 -1.49 -0.7  -0.34 -0.08 -0.02  0.    0.02  0.08  0.33  0.81
   1.99]
  [1.97 1.51 1.22 0.84 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.28 1.58
   1.99]]
-Namespace(name='AB_grublock', hid=192, layers=2, cell='mingru-H192-g1', proj=0, drop=0.0, epochs=14.0, bs=16, nb=15, fold='', sam=0.0, rw3=1.0, ema=0.0, stdz=0, yclip=0.0, odrop=0.0, innoise=0.0, chunk=1000, lr=0.001, wd=0.01, mse=0.1, maskw='data/train_pm.npy', maskfloor=0.1, nodiff=False, seed=101, teacher='data/train_tch8.npy', kd=30.0, addvalid='', ple=0, knots=16, evals=0, enc='', f32=-1, nseq=0, aux=0.0, ssl=0.0, dist=1.0, slow='', init='', regime=0.0, mirror='', td=0.0, validonly='', shift=0, aug='', swap=0.0, i1aux=0.0, swapw=1.0, flags=0, unmix=0, fdrop=0.0, taps=0, wpow=1.0, center='', zero='', cew=0.0, evt=0, joint=0, nolabel=False, headmlp=0, fut=0.0, hind2='', hid1=256, hw=1.0, feedh=1, laghack=0, hind=0.0, occ=0.0, b1=0.9, b2=0.999, pmirror=0.5) 717534
-b 0/8931 loss 10.2384 lr 4.00e-05 t 2s
-b 20/8931 loss 5.8733 lr 4.52e-05 t 40s
-b 40/8931 loss 4.9212 lr 5.98e-05 t 76s
-b 60/8931 loss 4.9606 lr 8.35e-05 t 115s
-b 80/8931 loss 4.6558 lr 1.16e-04 t 152s
-b 100/8931 loss 4.2694 lr 1.56e-04 t 185s
-b 120/8931 loss 4.1998 lr 2.04e-04 t 218s
-b 140/8931 loss 4.2407 lr 2.57e-04 t 251s
-b 160/8931 loss 4.2340 lr 3.16e-04 t 284s
-b 180/8931 loss 3.7628 lr 3.79e-04 t 317s
-b 200/8931 loss 4.2722 lr 4.45e-04 t 347s
-b 220/8931 loss 3.9245 lr 5.12e-04 t 379s
-b 240/8931 loss 3.9469 lr 5.80e-04 t 412s
-b 260/8931 loss 4.2311 lr 6.46e-04 t 449s
-b 280/8931 loss 4.7352 lr 7.10e-04 t 492s
-b 300/8931 loss 4.0338 lr 7.70e-04 t 534s
-EVAL {"v1": 0.6814320350069973, "v1_t": [0.6777, 0.6852], "v1_all": 0.5043495036523657, "v2": 0.6724204879033191, "v2_t": [0.6668, 0.6781], "v2_all": 0.4985459177911197, "b": 317, "t": 612.908661365509}
-b 320/8931 loss 4.1251 lr 8.25e-04 t 619s
-b 340/8931 loss 3.7748 lr 8.74e-04 t 662s
-b 360/8931 loss 4.0674 lr 9.16e-04 t 705s
-b 380/8931 loss 3.9970 lr 9.50e-04 t 741s
-b 400/8931 loss 3.9468 lr 9.76e-04 t 765s
-b 420/8931 loss 4.0394 lr 9.92e-04 t 800s
-b 440/8931 loss 3.8779 lr 1.00e-03 t 843s
-b 460/8931 loss 3.8565 lr 1.00e-03 t 885s
-b 480/8931 loss 4.1298 lr 1.00e-03 t 928s
-b 500/8931 loss 4.1739 lr 1.00e-03 t 969s
-b 520/8931 loss 4.0972 lr 1.00e-03 t 1012s
-b 540/8931 loss 3.8996 lr 1.00e-03 t 1055s
-b 560/8931 loss 3.8945 lr 1.00e-03 t 1098s
-b 580/8931 loss 3.4953 lr 9.99e-04 t 1139s
-b 600/8931 loss 4.0741 lr 9.99e-04 t 1181s
-b 620/8931 loss 3.7983 lr 9.99e-04 t 1215s
-EVAL {"v1": 0.6878541790638784, "v1_t": [0.6831, 0.6926], "v1_all": 0.515431755796312, "v2": 0.6794242984105268, "v2_t": [0.6723, 0.6865], "v2_all": 0.5094504250085152, "b": 635, "t": 1298.253235578537}
-b 640/8931 loss 3.9167 lr 9.99e-04 t 1308s
-b 660/8931 loss 3.7331 lr 9.98e-04 t 1351s
-b 680/8931 loss 3.8729 lr 9.98e-04 t 1393s
-b 700/8931 loss 3.7032 lr 9.98e-04 t 1436s
-b 720/8931 loss 3.8719 lr 9.97e-04 t 1478s
-b 740/8931 loss 4.0362 lr 9.97e-04 t 1520s
-b 760/8931 loss 3.6675 lr 9.97e-04 t 1563s
-b 780/8931 loss 3.9571 lr 9.96e-04 t 1602s
-b 800/8931 loss 3.6843 lr 9.96e-04 t 1629s
-b 820/8931 loss 4.2260 lr 9.95e-04 t 1665s
-b 840/8931 loss 4.0092 lr 9.95e-04 t 1708s
-b 860/8931 loss 4.0387 lr 9.94e-04 t 1751s
-b 880/8931 loss 3.8890 lr 9.94e-04 t 1794s
-b 900/8931 loss 3.6929 lr 9.93e-04 t 1831s
-b 920/8931 loss 4.0019 lr 9.92e-04 t 1874s
-b 940/8931 loss 3.5096 lr 9.92e-04 t 1917s
-EVAL {"v1": 0.6899415414061708, "v1_t": [0.6871, 0.6928], "v1_all": 0.5187382114748138, "v2": 0.6798731946460554, "v2_t": [0.6742, 0.6855], "v2_all": 0.5109778693388896, "b": 953, "t": 1986.8201026916504}
-b 960/8931 loss 3.6793 lr 9.91e-04 t 2001s
-b 980/8931 loss 3.6283 lr 9.90e-04 t 2037s
-b 1000/8931 loss 3.7087 lr 9.90e-04 t 2071s
-b 1020/8931 loss 3.7255 lr 9.89e-04 t 2114s
-b 1040/8931 loss 3.8394 lr 9.88e-04 t 2155s
-b 1060/8931 loss 3.9252 lr 9.87e-04 t 2196s
-b 1080/8931 loss 3.7392 lr 9.86e-04 t 2238s
-b 1100/8931 loss 3.5412 lr 9.85e-04 t 2281s
-b 1120/8931 loss 3.9825 lr 9.84e-04 t 2323s
-b 1140/8931 loss 4.0090 lr 9.84e-04 t 2361s
-b 1160/8931 loss 3.9424 lr 9.83e-04 t 2404s
-b 1180/8931 loss 3.9353 lr 9.82e-04 t 2447s
-b 1200/8931 loss 4.1178 lr 9.81e-04 t 2486s
-b 1220/8931 loss 3.9845 lr 9.80e-04 t 2522s
-b 1240/8931 loss 4.0336 lr 9.79e-04 t 2565s
-b 1260/8931 loss 3.9769 lr 9.77e-04 t 2608s
-EVAL {"v1": 0.6898351418882953, "v1_t": [0.6862, 0.6935], "v1_all": 0.5207575570834887, "v2": 0.682012898165702, "v2_t": [0.6759, 0.6882], "v2_all": 0.5138651408381225, "b": 1271, "t": 2663.6565392017365}
-b 1280/8931 loss 3.4808 lr 9.76e-04 t 2683s
-b 1300/8931 loss 3.6622 lr 9.75e-04 t 2725s
-b 1320/8931 loss 4.2369 lr 9.74e-04 t 2768s
-b 1340/8931 loss 3.6407 lr 9.73e-04 t 2811s
-b 1360/8931 loss 3.5700 lr 9.72e-04 t 2854s
-b 1380/8931 loss 3.9173 lr 9.70e-04 t 2896s
-b 1400/8931 loss 3.8667 lr 9.69e-04 t 2935s
-b 1420/8931 loss 3.7843 lr 9.68e-04 t 2977s
-b 1440/8931 loss 3.7942 lr 9.67e-04 t 3020s
-b 1460/8931 loss 3.6969 lr 9.65e-04 t 3063s
-b 1480/8931 loss 3.9436 lr 9.64e-04 t 3105s
-b 1500/8931 loss 3.7940 lr 9.62e-04 t 3148s
-b 1520/8931 loss 3.8581 lr 9.61e-04 t 3190s
-b 1540/8931 loss 3.6063 lr 9.60e-04 t 3233s
-b 1560/8931 loss 3.8192 lr 9.58e-04 t 3275s
-b 1580/8931 loss 3.8919 lr 9.57e-04 t 3319s
-EVAL {"v1": 0.6909817993566217, "v1_t": [0.6875, 0.6944], "v1_all": 0.5233345657962076, "v2": 0.6818037823095009, "v2_t": [0.6757, 0.6879], "v2_all": 0.5151480554761174, "b": 1589, "t": 3371.6149933338165}
-b 1600/8931 loss 3.3060 lr 9.55e-04 t 3393s
-b 1620/8931 loss 4.1044 lr 9.53e-04 t 3436s
-b 1640/8931 loss 3.7626 lr 9.52e-04 t 3479s
-b 1660/8931 loss 3.8442 lr 9.50e-04 t 3522s
-b 1680/8931 loss 3.7422 lr 9.49e-04 t 3565s
-b 1700/8931 loss 3.7969 lr 9.47e-04 t 3607s
-b 1720/8931 loss 3.7702 lr 9.45e-04 t 3650s
-b 1740/8931 loss 3.5675 lr 9.44e-04 t 3692s
-b 1760/8931 loss 4.0853 lr 9.42e-04 t 3735s
-b 1780/8931 loss 3.3828 lr 9.40e-04 t 3778s
-b 1800/8931 loss 3.7419 lr 9.38e-04 t 3810s
-b 1820/8931 loss 3.4481 lr 9.37e-04 t 3838s
-b 1840/8931 loss 3.6590 lr 9.35e-04 t 3881s
-b 1860/8931 loss 3.9644 lr 9.33e-04 t 3923s
-b 1880/8931 loss 3.8664 lr 9.31e-04 t 3966s
-b 1900/8931 loss 3.6629 lr 9.29e-04 t 4005s
-EVAL {"v1": 0.6912829334745876, "v1_t": [0.688, 0.6945], "v1_all": 0.5244786412837321, "v2": 0.6831324193807261, "v2_t": [0.6778, 0.6885], "v2_all": 0.5179329350442484, "b": 1907, "t": 4060.2712223529816}
-b 1920/8931 loss 3.8550 lr 9.27e-04 t 4088s
-b 1940/8931 loss 3.8585 lr 9.25e-04 t 4131s
-b 1960/8931 loss 3.9168 lr 9.23e-04 t 4170s
-b 1980/8931 loss 3.5819 lr 9.22e-04 t 4208s
-b 2000/8931 loss 3.8005 lr 9.19e-04 t 4245s
-b 2020/8931 loss 3.8397 lr 9.17e-04 t 4281s
-b 2040/8931 loss 3.8090 lr 9.15e-04 t 4324s
-b 2060/8931 loss 4.1141 lr 9.13e-04 t 4364s
-b 2080/8931 loss 3.4158 lr 9.11e-04 t 4405s
-b 2100/8931 loss 3.5040 lr 9.09e-04 t 4447s
-b 2120/8931 loss 3.8688 lr 9.07e-04 t 4490s
-b 2140/8931 loss 3.8926 lr 9.05e-04 t 4531s
-b 2160/8931 loss 3.6216 lr 9.03e-04 t 4571s
-b 2180/8931 loss 3.8077 lr 9.00e-04 t 4614s
-b 2200/8931 loss 3.8061 lr 8.98e-04 t 4655s
-b 2220/8931 loss 3.8158 lr 8.96e-04 t 4688s
-EVAL {"v1": 0.6916572050351242, "v1_t": [0.6881, 0.6952], "v1_all": 0.5225422472516839, "v2": 0.6837808928942566, "v2_t": [0.678, 0.6896], "v2_all": 0.5147946092991413, "b": 2225, "t": 4753.118536233902}
-b 2240/8931 loss 3.9733 lr 8.94e-04 t 4785s
-b 2260/8931 loss 3.8062 lr 8.91e-04 t 4828s
-b 2280/8931 loss 4.1617 lr 8.89e-04 t 4870s
-b 2300/8931 loss 3.7771 lr 8.87e-04 t 4910s
-b 2320/8931 loss 3.8920 lr 8.84e-04 t 4951s
-b 2340/8931 loss 4.0883 lr 8.82e-04 t 4993s
-b 2360/8931 loss 3.6995 lr 8.80e-04 t 5035s
-b 2380/8931 loss 3.9293 lr 8.77e-04 t 5077s
-b 2400/8931 loss 3.7432 lr 8.75e-04 t 5113s
-b 2420/8931 loss 3.9212 lr 8.72e-04 t 5149s
-b 2440/8931 loss 3.9981 lr 8.70e-04 t 5185s
-b 2460/8931 loss 3.8385 lr 8.67e-04 t 5228s
-b 2480/8931 loss 3.7791 lr 8.65e-04 t 5267s
-b 2500/8931 loss 3.8373 lr 8.62e-04 t 5307s
-b 2520/8931 loss 3.7678 lr 8.60e-04 t 5343s
-b 2540/8931 loss 3.7004 lr 8.57e-04 t 5381s
+Namespace(name='AB_grublock', hid=192, layers=2, cell='mingru-H192-g1', proj=0, drop=0.0, epochs=14.0, bs=16, nb=15, fold='', sam=0.0, rw3=1.0, ema=0.0, stdz=0, yclip=0.0, odrop=0.0, innoise=0.0, chunk=1000, lr=0.001, wd=0.01, mse=0.1, maskw='data/train_pm.npy', maskfloor=0.1, nodiff=False, seed=101, teacher='data/train_tch8.npy', kd=30.0, addvalid='', ple=0, knots=16, evals=0, enc='', f32=-1, nseq=0, aux=0.0, ssl=0.0, dist=1.0, slow='', init='', regime=0.0, mirror='', td=0.0, validonly='', shift=0, aug='', swap=0.0, i1aux=0.0, swapw=1.0, flags=0, unmix=0, fdrop=0.0, taps=0, wpow=1.0, center='', zero='', cew=0.0, evt=0, joint=0, nolabel=False, headmlp=0, fut=0.0, hind2='', hid1=256, hw=1.0, feedh=1, laghack=0, hind=0.0, occ=0.0, b1=0.9, b2=0.999, pmirror=0.5, chrono=0.0) 717534
+b 0/8931 loss 10.2384 lr 4.00e-05 t 4s
+b 20/8931 loss 5.8733 lr 4.52e-05 t 63s
+b 40/8931 loss 4.9212 lr 5.98e-05 t 121s
+b 60/8931 loss 4.9606 lr 8.35e-05 t 180s
+b 80/8931 loss 4.6558 lr 1.16e-04 t 231s
+b 100/8931 loss 4.2694 lr 1.56e-04 t 281s
+b 120/8931 loss 4.1998 lr 2.04e-04 t 335s
+b 140/8931 loss 4.2407 lr 2.57e-04 t 402s
+b 160/8931 loss 4.2340 lr 3.16e-04 t 472s
+b 180/8931 loss 3.7628 lr 3.79e-04 t 540s
+b 200/8931 loss 4.2722 lr 4.45e-04 t 608s
+b 220/8931 loss 3.9245 lr 5.12e-04 t 676s
+b 240/8931 loss 3.9469 lr 5.80e-04 t 745s
+b 260/8931 loss 4.2311 lr 6.46e-04 t 813s
+b 280/8931 loss 4.7352 lr 7.10e-04 t 881s
+b 300/8931 loss 4.0338 lr 7.70e-04 t 956s
+[W1015 18:11:54.520453643 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 3211264, total: 25250627584).
+[W1015 18:11:54.730569704 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 5308416, total: 25250627584).
+Traceback (most recent call last):
+  File "/workspace/cx/train.py", line 264, in <module>
+    e = evaluate(); e['b'] = b; e['t'] = time.time() - t0; hist.append(e); print('EVAL', json.dumps(e), flush=True)
+        ^^^^^^^^^^
+  File "/workspace/cx/train.py", line 119, in evaluate
+    idx = sp[k]; P = predict(mdl, VX, idx); y = np.asarray(VY[idx]); m = np.asarray(VM[idx])
+                     ^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/common.py", line 493, in predict
+    if LAGHACK[0]: x = laghack(x, torch.from_numpy(np.asarray(LAGHACK[1][idx[i:i + bs]])).to(dev).clamp(-2, 2), LAGHACK[0])
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/common.py", line 391, in forward
+    o1, h1 = self.rnn1(f, h1); hp = self.head1(o1); self.last_hind = hp
+           ^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/common.py", line 268, in forward
+    self.hidden_size = d
+                ^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/common.py", line 253, in forward
+    y, hn = self.gru(u.float(), None if h0 is None else h0[None].contiguous())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/rnn.py", line 1440, in forward
+    result = _VF.gru(
+             ^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.96 GiB. GPU 0 has a total capacity of 23.52 GiB of which 1.76 GiB is free. Process 33236 has 3.31 GiB memory in use. Process 41621 has 3.31 GiB memory in use. Process 48453 has 2.62 GiB memory in use. Process 53823 has 6.34 GiB memory in use. Process 56137 has 4.86 GiB memory in use. Process 71576 has 1.28 GiB memory in use. Of the allocated memory 2.07 GiB is allocated by PyTorch, and 76.06 MiB is reserved by PyTorch but unallocated.

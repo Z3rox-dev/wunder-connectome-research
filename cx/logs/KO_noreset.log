@@ -1,0 +1,20 @@
+bin m1 [[-3.89 -2.29 -1.49 -0.7  -0.34 -0.08 -0.02  0.    0.02  0.08  0.33  0.81
+   1.63  2.58  3.96]
+ [-3.89 -2.3  -1.5  -0.71 -0.34 -0.08 -0.02  0.    0.02  0.07  0.33  0.81
+   1.65  2.55  3.96]] m0 [[1.97 1.5  1.22 0.83 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.27 1.59
+  1.99]
+ [1.97 1.51 1.22 0.84 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.28 1.58
+  1.99]]
+Namespace(name='KO_noreset', hid=192, layers=2, cell='mingru-H192-g1-r0', proj=0, drop=0.0, epochs=14.0, bs=16, nb=15, fold='', sam=0.0, rw3=1.0, ema=0.0, stdz=0, yclip=0.0, odrop=0.0, innoise=0.0, chunk=1000, lr=0.001, wd=0.01, mse=0.1, maskw='data/train_pm.npy', maskfloor=0.1, nodiff=False, seed=111, teacher='data/train_tch8.npy', kd=30.0, addvalid='', ple=0, knots=16, evals=0, enc='', f32=-1, nseq=0, aux=0.0, ssl=0.0, dist=1.0, slow='', init='', regime=0.0, mirror='', td=0.0, validonly='', shift=0, aug='', swap=0.0, i1aux=0.0, swapw=1.0, flags=0, unmix=0, fdrop=0.0, taps=0, wpow=1.0, center='', zero='', cew=0.0, evt=0, joint=0, nolabel=False, headmlp=0, fut=0.0, hind2='', hid1=256, hw=1.0, feedh=1, laghack=0, hind=0.0, occ=0.0, b1=0.9, b2=0.999, pmirror=0.5, chrono=0.0) 717534
+b 0/8931 loss 8.7678 lr 4.00e-05 t 3s
+b 20/8931 loss 5.6356 lr 4.52e-05 t 52s
+b 40/8931 loss 4.9941 lr 5.98e-05 t 100s
+b 60/8931 loss 4.7500 lr 8.35e-05 t 148s
+b 80/8931 loss 4.4972 lr 1.16e-04 t 197s
+b 100/8931 loss 4.6315 lr 1.56e-04 t 246s
+b 120/8931 loss 4.2440 lr 2.04e-04 t 294s
+b 140/8931 loss 4.3638 lr 2.57e-04 t 343s
+b 160/8931 loss 4.2622 lr 3.16e-04 t 391s
+b 180/8931 loss 4.4520 lr 3.79e-04 t 439s
+b 200/8931 loss 4.0798 lr 4.45e-04 t 487s
+b 220/8931 loss 4.1267 lr 5.12e-04 t 536s
