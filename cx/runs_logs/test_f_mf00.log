@@ -1,0 +1,24 @@
+tick m1r r3 [[-1.75  0.   -0.78  0.   -0.19  0.    0.    0.    0.    0.    0.19  0.
+   0.78  0.    1.77  0.    0.    0.    0.    0.    0.    0.    0.    0.
+  -2.14 -0.95 -0.24  0.    0.24  0.95  2.17  0.    0.    0.    0.    0.
+   0.    0.    0.    0.  ]
+ [-1.75  0.   -0.78  0.   -0.19  0.    0.    0.    0.    0.    0.19  0.
+   0.78  0.    1.77  0.    0.    0.    0.    0.    0.    0.    0.    0.
+  -2.14 -0.95 -0.24  0.    0.24  0.95  2.17  0.    0.    0.    0.    0.
+   0.    0.    0.    0.  ]]
+Namespace(name='TEST_F_MF00_s197', hid=192, layers=2, cell='mingru-H192', proj=0, drop=0.0, epochs=3.0, bs=16, nb=40, fold='', sam=0.0, rw3=1.0, ema=0.0, stdz=0, yclip=0.0, odrop=0.0, innoise=0.0, chunk=1000, lr=0.0002, wd=0.01, mse=0.1, maskw='data/train_pm.npy', maskfloor=0.0, nodiff=False, seed=7, teacher='/dev/shm/train_tchG2A_oof.npy', kd=30.0, swap2=0.0, swap2reg='', swap2anneal=0, addvalid='', ple=0, knots=16, evals=1, enc='', f32=-1, nseq=0, aux=0.0, ssl=0.0, dist=1.0, slow='', init='runs/LE8FTK40_s197_last.pt', regime=0.0, mirror='', td=0.0, validonly='true', shift=0, aug='', swap=0.0, i1aux=0.0, swapw=1.0, flags=0, unmix=1, fdrop=0.0, taps=0, wpow=1.0, center='', zero='', cew=0.0, evt=0, joint=0, nolabel=False, headmlp=0, fut=0.0, hind2='', hid1=256, hw=1.0, feedh=1, laghack=0, hind=0.0, occ=0.0, b1=0.9, b2=0.999, pmirror=0.5, chrono=0.0, kdanneal=0, gdiag=0, kdext=0.0, seqw='', seqwpow=1.0, tsoft='', tsw=1.0, mh=1, wcw=1.0, plr=0, hawk=0, look='', rblab='', rba=1.0, vrep=1, qimb=0, hier=128, siam=0, sside=48, hskip=0, reset=0, gmom=0.0, hlg=0.0, kdcorr=0.0, qage=0, senc=0, kdyw=0.0, kdws='y', subset='', vkd=1.0, kdreg='0.5,0.5,0.5,2', sx='', jit=0.0, seqcorr=0.0, dclip=5.0, sxev=0, kdc1=1.0, aux4=0.0, auxfs=0.0, fast=1, graph=1, evd=0, swa=0.0, swalr=0.0, period=0, rcond=0, opt='adamw', amp=1, zdiff=0, curric=0.0, curmode='small', vfloor=-1.0, kdmf=-1.0, kdaux='', kdauxw=1.0, smear=0.0, mixup=0.0, trainp='', qdw=0.0, vgroup='', tw=0.0, twp=0.5, dro=0.0, tick=5, crps=0.0, vrepsl='', dann=0.0, lablarge=1.0, winset='', winmode='rand', compile=0, win=0, burn=300, wbs=64) 459040
+fast: fused AdamW, compiled losses, Triton minGRU scan, no per-chunk sync
+/venv/main/lib/python3.12/site-packages/torch/autograd/graph.py:1072: UserWarning: The AccumulateGrad node's stream does not match the stream of the node that produced the incoming gradient. This may incur unnecessary synchronization and break CUDA graph capture if the AccumulateGrad node's stream is the default stream. This mismatch is caused by an AccumulateGrad node created prior to the current iteration being kept alive. This can happen if the autograd graph is still being kept alive by tensors such as the loss, or if you are using DDP, which will stash a reference to the node. To resolve the mismatch, delete all references to the autograd graph or ensure that DDP initialization is performed under the same stream as subsequent forwards. If the mismatch is intentional, you can use torch.autograd.graph.set_warn_on_accumulate_grad_stream_mismatch(False) to suppress this warning. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/input_buffer.cpp:310.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+graph: captured first-chunk and continuing-chunk steps
+b 0/175 loss 3.2406 lr 1.42e-05 t 2s
+b 20/175 loss 3.6709 lr 1.97e-04 t 4s
+b 40/175 loss 3.6970 lr 1.82e-04 t 7s
+b 60/175 loss 3.4496 lr 1.55e-04 t 10s
+b 80/175 loss 3.1903 lr 1.20e-04 t 12s
+b 100/175 loss 3.3444 lr 8.28e-05 t 15s
+b 120/175 loss 3.0110 lr 4.77e-05 t 18s
+b 140/175 loss 3.1460 lr 2.00e-05 t 20s
+b 160/175 loss 3.1192 lr 3.61e-06 t 23s
+EVAL {"v1": 0.7230346689175827, "v1_t": [0.7223, 0.7238], "v1_all": 0.5605496282674647, "v2": 0.6940712118359449, "v2_t": [0.6895, 0.6986], "v2_all": 0.5300462113330182, "b": 174, "t": 49.46993827819824}
+DONE best v1 0.7230346689175827

@@ -1,0 +1,9 @@
+{
+  "mode": "frontend",
+  "train_amp": 1,
+  "eval_amp": true,
+  "eval_bs": 16,
+  "unmix_fp32": true,
+  "source_sha256": "edcc23aad48bee170cde99f2c4e261e467a64c57a046ebce09f28c7db475aba2",
+  "graph_respects_amp": true
+}

@@ -1,0 +1,10 @@
+{
+  "mode": "control",
+  "train_amp": 1,
+  "eval_amp": true,
+  "unmix_fp32": false,
+  "interleave_cohorts": 8,
+  "first_batch_original": true,
+  "smoke_batches": 16,
+  "source_sha256": "edcc23aad48bee170cde99f2c4e261e467a64c57a046ebce09f28c7db475aba2"
+}
