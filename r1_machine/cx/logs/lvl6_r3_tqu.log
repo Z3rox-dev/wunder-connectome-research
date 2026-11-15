@@ -1,0 +1,11 @@
+r3 TQU.npy split v2: scored rows 861995, seq 346
+--- target: direction (t0 > t1), rows with t0 != t1; base rate 0.5272
+belief             (4 feat, 7s): logloss 0.45544  AUC 0.86195   top gain: pd 0.550, ps 0.217, p1 0.203, p0 0.030
+belief+ctrl        (16 feat, 8s): logloss 0.45407  AUC 0.86347   top gain: pd 0.441, ps 0.196, p1 0.173, imb 0.080, lva 0.024, p0 0.017, net32 0.015, lvb 0.013, age 0.013, net8 0.012
+belief+ctrl+level  (46 feat, 13s): logloss 0.45723  AUC 0.86182   top gain: pd 0.383, ps 0.161, p1 0.146, imb 0.072, p0 0.025, lva 0.020, b_lastvol 0.018, a_maxvol 0.013, age 0.011, lastdur_q 0.010
+    logloss change: level over belief+ctrl +0.00325 +- 0.00172   | ctrl over belief -0.00133 +- 0.00117   (negative = better)
+--- target: run (a winner beyond the touch); base rate 0.2991
+belief             (4 feat, 7s): logloss 0.55238  AUC 0.67048   top gain: ps 0.406, p1 0.253, p0 0.197, pd 0.144
+belief+ctrl        (16 feat, 8s): logloss 0.55244  AUC 0.67799   top gain: age 0.387, ps 0.181, p1 0.090, p0 0.076, lvb 0.049, lva 0.049, net32 0.041, net8 0.033, imb 0.021, pd 0.019
+belief+ctrl+level  (46 feat, 14s): logloss 0.55519  AUC 0.67202   top gain: age 0.246, ps 0.120, p1 0.053, p0 0.052, a_maxvol 0.044, a_lastvol 0.033, lastdur_q 0.032, since_q 0.027, b_lastvol 0.026, b_maxvol 0.026
+    logloss change: level over belief+ctrl +0.00286 +- 0.00159   | ctrl over belief +0.00003 +- 0.00126   (negative = better)

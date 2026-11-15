@@ -1,0 +1,62 @@
+Wed Nov 11 03:31:05 UTC 2026
+Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.
+Have fun!
+START 02:36
+TEACHERS_DONE 02:36
+STUDENTS1_DONE 03:10
+F1_DONE 03:15
+STUDENTS2_DONE 03:25
+PROD_P_DONE 03:26
+-rw-r--r-- 1 root root 1818165 11-11_03:12 runs/MA15PF_s96.pt
+-rw-r--r-- 1 root root 1818459 11-11_03:12 runs/MA15PF_s96_last.pt
+-rw-r--r-- 1 root root 1818375 11-11_03:08 runs/MA15P_s96.pt
+-rw-r--r-- 1 root root 1818605 11-11_03:08 runs/MA15P_s96_last.pt
+-rw-r--r-- 1 root root 1834595 11-11_03:14 runs/MA25PF_s197.pt
+-rw-r--r-- 1 root root 1834889 11-11_03:14 runs/MA25PF_s197_last.pt
+-rw-r--r-- 1 root root 1834805 11-11_03:09 runs/MA25P_s197.pt
+-rw-r--r-- 1 root root 1835035 11-11_03:09 runs/MA25P_s197_last.pt
+-rw-r--r-- 1 root root 1897013 11-11_03:15 runs/MB15PF_s96.pt
+-rw-r--r-- 1 root root 1897437 11-11_03:15 runs/MB15PF_s96_last.pt
+-rw-r--r-- 1 root root 1897133 11-11_03:10 runs/MB15P_s96.pt
+-rw-r--r-- 1 root root 1897493 11-11_03:10 runs/MB15P_s96_last.pt
+-rw-r--r-- 1 root root 1913469 11-11_03:26 runs/MB25PF_s197.pt
+-rw-r--r-- 1 root root 1913829 11-11_03:26 runs/MB25PF_s197_last.pt
+-rw-r--r-- 1 root root 1913589 11-11_03:25 runs/MB25P_s197.pt
+-rw-r--r-- 1 root root 1913949 11-11_03:25 runs/MB25P_s197_last.pt
+MA15P_s96 0.7147/0.7078 0.7270/0.7206 
+MA25P_s197 0.7158/0.7084 0.7269/0.7208 
+MB15P_s96 0.7119/0.7063 0.7250/0.7196 
+MB25P_s197 0.7128/0.7061 0.7245/0.7194 
+MA15PF_s96 0.7275/0.7215 
+MA25PF_s197 0.7276/0.7217 
+MB15PF_s96 0.7268/0.7210 
+MB25PF_s197 0.7267/0.7215 
+Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.
+Have fun!
+11-11_03:12 runs/MA15PF_s96.pt
+11-11_03:14 runs/MA25PF_s197.pt
+11-11_03:15 runs/MB15PF_s96.pt
+11-11_03:26 runs/MB25PF_s197.pt
+A models ['runs/MA15PF_s96.pt', 'runs/MA25PF_s197.pt'] [[0.65, 0.5, 0.4], [0.35, 0.5, 0.6]] exact decode: [0, 1]
+a_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 0], [192, 192, 2, 25, 1, 0, 0, 48, 128, 0]] b_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 2], [192, 192, 2, 25, 1, 0, 0, 48, 128, 2], [192, 192, 2, 15, 1, 0, 0, 48, 128, 2]] selftest True
+4423394 /workspace/submission_RT88a_teachmirA_int8.zip
+{'t0': 0.7822739520910258, 't1': 0.7555859654705339, 'weighted_pearson': 0.7689299587807799, 'selected_rows': 73744}
+us/row incl. scorer overhead: 45.7  -> full test (39.4M rows) est. 30.0 min here
+A models ['runs/MA15PF_s96.pt', 'runs/MA25PF_s197.pt'] [[0.65, 0.5, 0.4], [0.35, 0.5, 0.6]] exact decode: [0, 1]
+B swap 0 runs/MB15PF_s96.pt
+B swap 1 runs/MB25PF_s197.pt
+a_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 0], [192, 192, 2, 25, 1, 0, 0, 48, 128, 0]] b_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 2], [192, 192, 2, 25, 1, 0, 0, 48, 128, 2], [192, 192, 2, 15, 1, 0, 0, 48, 128, 2]] selftest True
+4423539 /workspace/submission_RT88ab_teachmirAB_int8.zip
+{'t0': 0.7819314507117618, 't1': 0.7548943740970124, 'weighted_pearson': 0.7684129124043871, 'selected_rows': 73744}
+us/row incl. scorer overhead: 43.8  -> full test (39.4M rows) est. 28.8 min here
+A models ['runs/MA15QF_s96.pt', 'runs/MA25QF_s197.pt'] [[0.65, 0.5, 0.4], [0.35, 0.5, 0.6]] exact decode: [0, 1]
+B swap 0 runs/MB15PF_s96.pt
+B swap 1 runs/MB25PF_s197.pt
+a_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 0], [192, 192, 2, 25, 1, 0, 0, 48, 128, 0]] b_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 2], [192, 192, 2, 25, 1, 0, 0, 48, 128, 2], [192, 192, 2, 15, 1, 0, 0, 48, 128, 2]] selftest True
+4423616 /workspace/submission_RT88b_teachmirB_int8.zip
+{'t0': 0.7817404699622801, 't1': 0.7545180561347504, 'weighted_pearson': 0.7681292630485153, 'selected_rows': 73744}
+us/row incl. scorer overhead: 42.7  -> full test (39.4M rows) est. 28.0 min here
+-rw-rw-r-- 1 root root 4423394 Nov 11 03:31 /workspace/submission_RT88a_teachmirA_int8.zip
+-rw-rw-r-- 1 root root 4423539 Nov 11 03:32 /workspace/submission_RT88ab_teachmirAB_int8.zip
+-rw-rw-r-- 1 root root 4423616 Nov 11 03:33 /workspace/submission_RT88b_teachmirB_int8.zip
+Wed Nov 11 03:33:41 UTC 2026

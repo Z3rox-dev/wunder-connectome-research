@@ -1,0 +1,24 @@
+subset data/subset_all.npy 10607
+Namespace(name='WL5V2_s96', outdir='/workspace/cx/runs_p', hid=192, layers=3, cell='rglru-H192-k4-c1536-g40', s_hid=48, rk_hid=8, inst_hid=128, um_var=3, odrop=0.06, hz=5, hzt='4,16,64,256', hzg=1.0, hzm=0.5, tdb=1.0, ema=0.995, epochs=7.0, bs=16, chunk=1000, lr=0.001, wd=0.02, mse=0.1, wcw=1.0, dist=1.0, maskw='data/train_pm.npy', maskfloor=0.1, addvalid='v2', vrep=3, validonly='', subset='data/subset_all.npy', nseq=0, teacher='', kd=0.0, kdreg='', mirror='exact', pmirror=0.5, mirreg='1,2,3', init='', seed=96, evals=1, save_all_evals=0, amp=1, fast=1, graph=1, max_batches=0) params: 1628051 (decay=1607872, nodecay=20179) nb_steps: 5050
+graph: captured first-chunk and continuing-chunk steps
+b 0/5050 loss 11.7456 lr 4.00e-05 vram 2.70G t 2.7s
+b 25/5050 loss 6.4831 lr 6.49e-05 vram 3.66G t 33.8s
+b 50/5050 loss 6.6367 lr 1.33e-04 vram 3.66G t 67.6s
+b 75/5050 loss 6.6497 lr 2.39e-04 vram 3.78G t 108.9s
+b 100/5050 loss 6.2456 lr 3.72e-04 vram 3.78G t 150.8s
+b 125/5050 loss 6.7262 lr 5.19e-04 vram 3.78G t 192.5s
+b 150/5050 loss 6.6822 lr 6.66e-04 vram 3.78G t 232.6s
+b 175/5050 loss 7.0243 lr 7.99e-04 vram 3.78G t 272.5s
+b 200/5050 loss 6.4656 lr 9.05e-04 vram 3.78G t 313.0s
+b 225/5050 loss 6.3205 lr 9.74e-04 vram 3.78G t 353.7s
+b 250/5050 loss 6.6601 lr 1.00e-03 vram 3.78G t 389.9s
+b 275/5050 loss 6.6907 lr 1.00e-03 vram 3.78G t 419.5s
+b 300/5050 loss 7.1795 lr 1.00e-03 vram 3.78G t 445.9s
+b 325/5050 loss 6.6649 lr 9.99e-04 vram 3.78G t 468.4s
+b 350/5050 loss 7.2554 lr 9.99e-04 vram 3.78G t 500.1s
+b 375/5050 loss 6.4529 lr 9.98e-04 vram 3.78G t 531.9s
+b 400/5050 loss 6.2897 lr 9.98e-04 vram 3.78G t 563.6s
+b 425/5050 loss 6.4165 lr 9.97e-04 vram 3.78G t 596.2s
+b 450/5050 loss 6.4878 lr 9.96e-04 vram 3.78G t 628.5s
+b 475/5050 loss 6.0951 lr 9.95e-04 vram 3.78G t 660.9s
+b 500/5050 loss 6.6789 lr 9.93e-04 vram 3.78G t 692.8s

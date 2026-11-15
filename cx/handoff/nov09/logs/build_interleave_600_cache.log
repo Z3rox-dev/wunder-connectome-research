@@ -1,0 +1,47 @@
+CACHE_COMPLETE N9IL_s300 own
+CACHE_COMPLETE N9IL_s300 export
+CACHE_COMPLETE N9IL_s400 own
+CACHE_COMPLETE N9IL_s400 export
+CACHE_COMPLETE N9IL_s500 own
+CACHE_COMPLETE N9IL_s500 export
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "own", "done": 4, "total": 1873, "seconds": 1.5}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "own", "done": 104, "total": 1873, "seconds": 3.6}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "own", "done": 204, "total": 1873, "seconds": 5.6}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "own", "done": 304, "total": 1873, "seconds": 7.7}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "own", "done": 404, "total": 1873, "seconds": 9.7}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "own", "done": 504, "total": 1873, "seconds": 11.8}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "own", "done": 604, "total": 1873, "seconds": 13.8}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "own", "done": 704, "total": 1873, "seconds": 15.8}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "own", "done": 804, "total": 1873, "seconds": 17.9}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "own", "done": 904, "total": 1873, "seconds": 20.0}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "own", "done": 1004, "total": 1873, "seconds": 22.3}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "own", "done": 1104, "total": 1873, "seconds": 24.3}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "own", "done": 1204, "total": 1873, "seconds": 26.4}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "own", "done": 1304, "total": 1873, "seconds": 28.5}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "own", "done": 1404, "total": 1873, "seconds": 30.6}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "own", "done": 1504, "total": 1873, "seconds": 32.7}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "own", "done": 1604, "total": 1873, "seconds": 34.8}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "own", "done": 1704, "total": 1873, "seconds": 36.8}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "own", "done": 1804, "total": 1873, "seconds": 38.9}
+CACHE_COMPLETE N9IL_s600 own
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "export", "done": 4, "total": 1873, "seconds": 0.1}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "export", "done": 104, "total": 1873, "seconds": 1.8}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "export", "done": 204, "total": 1873, "seconds": 3.5}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "export", "done": 304, "total": 1873, "seconds": 5.3}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "export", "done": 404, "total": 1873, "seconds": 7.0}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "export", "done": 504, "total": 1873, "seconds": 8.7}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "export", "done": 604, "total": 1873, "seconds": 10.4}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "export", "done": 704, "total": 1873, "seconds": 12.2}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "export", "done": 804, "total": 1873, "seconds": 13.9}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "export", "done": 904, "total": 1873, "seconds": 15.6}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "export", "done": 1004, "total": 1873, "seconds": 17.3}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "export", "done": 1104, "total": 1873, "seconds": 19.0}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "export", "done": 1204, "total": 1873, "seconds": 20.8}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "export", "done": 1304, "total": 1873, "seconds": 22.5}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "export", "done": 1404, "total": 1873, "seconds": 24.2}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "export", "done": 1504, "total": 1873, "seconds": 25.9}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "export", "done": 1604, "total": 1873, "seconds": 27.7}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "export", "done": 1704, "total": 1873, "seconds": 29.4}
+{"event": "prediction_progress", "name": "N9IL_s600", "variant": "export", "done": 1804, "total": 1873, "seconds": 31.1}
+CACHE_COMPLETE N9IL_s600 export
+REPORT /workspace/cx/handoff/nov09/results/interleave_final_cache_build.json

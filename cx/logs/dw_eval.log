@@ -1,0 +1,4 @@
+DW1_s96                      valid 0.6918 | train-mix valid 0.6469 | train-holdout 0.6216 | regimes[0.807 0.778 0.735 0.442]
+DW05_s96                     valid 0.6924 | train-mix valid 0.6475 | train-holdout 0.6225 | regimes[0.807 0.778 0.735 0.443]
+UT10_s96                     valid 0.6926 | train-mix valid 0.6479 | train-holdout 0.6229 | regimes[0.807 0.779 0.737 0.443]
+ENSEMBLE of all              valid 0.6929 | train-mix valid 0.6481 | train-holdout 0.6231 | regimes[0.808 0.779 0.737 0.444]

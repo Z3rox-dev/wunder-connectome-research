@@ -1,0 +1,3 @@
+LNZ_s96                      valid 0.7240 | train-mix valid 0.6851 | train-holdout 0.6047 | regimes[0.825 0.798 0.754 0.518]
+LNZ_s197                     valid 0.7290 | train-mix valid 0.6916 | train-holdout 0.6015 | regimes[0.826 0.800 0.757 0.532]
+ENSEMBLE of all              valid 0.7344 | train-mix valid 0.6979 | train-holdout 0.6099 | regimes[0.829 0.802 0.760 0.544]

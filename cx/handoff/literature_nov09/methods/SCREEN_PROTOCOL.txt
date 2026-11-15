@@ -1,0 +1,63 @@
+LOCKED ADAPTATION SCREEN — 2026-11-09, ROOT APPROVED BEFORE ANY SCREEN SCORE
+
+Question: does gradient credit through256 preceding rows improve the existing
+LE8T model when all other replay/state refresh operations are matched?
+This is adaptation of trained models; a null does not rule out a benefit from
+initialization. Scientific motivation and fixed-weight results: RESEARCH.txt,
+TBPTT_RESULTS.txt, tbptt_boundary_results.json.
+
+Four paired parent checkpoints: runs/LE8T_s300.pt, s400, s500, s600.
+Each child starts from the identical parent weights in its seed pair. New AdamW
+optimizer and OneCycle schedule, peak lr0.0001, one epoch, batch16, chunk1000,
+KD0, CE15 + Pearson +0.1MSE, causal maskpm, maskfloor0.1, BF16, graph1/fast1.
+The LE8T addvalidv1/vrep0 convention preserves696batches/13920updates per member;
+the producer draws only Train rows. The final checkpoint is fixed in advance.
+One validation at the end; no early stopping or hyperparameter search.
+
+LITRP0_s*: replay256 at current weights, no gradient through that prefix.
+LITRP1_s*: identical replay, with gradient through the prefix.
+Both execute each new1000 in [744,256]. State at744 is detached/cloned and used
+to repeat the trailing256 at the next update. No prefix loss, no duplicated
+target exposure. First chunk has no replay. Resets at sequence boundaries.
+The modified MinGRUNet forward exists only inside each process; core files and
+checkpoint architecture remain unchanged. Inference runtime increase: zero.
+
+Selection data: only V1, canonical BF16 bs4/chunk1000 with warmup99. No V2 score
+is computed by this screen. Persist scored V1 predictions on disk, FP32 stored,
+with sequence order/precision/source/checkpoint provenance. Both arms use the
+same numeric shape. Parent comparison uses existing canonical BF16 caches,
+never historical chunk5000 q_* caches or FP32 export mixed with BF16.
+
+Gate approved by root before launch:
+1. At least3 of4 paired single-seed V1 deltas (gradient minus no-gradient)>0.
+2. Mean paired single-seed delta >=0.0003.
+3. Four-member gradient ensemble minus no-gradient ensemble V1 >=0.0003.
+4. Gradient four-member ensemble does not degrade versus the four parents.
+All conditions required to prioritize a full from-scratch confirmation. A gate
+pass is not a leaderboard gain claim; all V1 uses are selection. V1 and V2 have
+historical reuse. Report paired whole-sequence bootstrap descriptively; do not
+select variants or thresholds after viewing screen scores.
+
+Budget estimate: steady compute10.93ms/step for gradient,9.78ms for control;
+startup, actual batch IO and V1 evaluation add overhead. Conservative6–10min
+per child plus startup/V1; eight jobs around1–1.5h with one worker, to update
+from elapsed time only. Runner defaults one worker so two unrelated research
+workers can coexist. No campaign launch without root coordination.
+
+Robustness: source hashes frozen, parent SHA recorded and checked, no overwrite,
+flock against duplicate launcher, logstall20min and runtime4h limits, SIGTERM
+only to this runner's children, all14000-ish steps audited exactly. Checkpoints
+are normal Net state dicts. In the isolated source copy only, CUDA Graph
+first/continuing use separate private pools (no shared pool argument). This is
+operational hardening; no statistical arm or gate changes. The numerical QA
+must run the same private-pool path, assert different pool identifiers and
+verify40update eager/graph parity per arm before launch. The runner refuses
+launch without passed replay_check_private.json matching the source hashes.
+The isolated body also clears model.last_o after detached next-state extraction
+and before backward; no auxiliary head consumes that attribute. This removes
+an unnecessary autograd lifetime across streams. Its40update weights/gradient/
+state parity against retaining last_o was verified exactly in the private-pool
+QA. It does not change the model's forward, loss, or inference behavior.
+Previous shared-pool smoke/benchmark results remain documented separately.
+Root/data_audit are independently investigating a rare R-Drop illegal-address
+failure; private pools are not claimed to be its established fix.

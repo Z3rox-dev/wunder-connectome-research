@@ -1,0 +1,12 @@
+BUILT /workspace/out/submission_HP0base.zip (6.67 MB) tags=('a', 'b') selftest=True
+patched /workspace/out/HP0/solution.py |   r0-partner
+BUILT /workspace/out/submission_HP1base.zip (11.19 MB) tags=('a', 'b') selftest=True
+patched /workspace/out/HP1/solution.py |   r0-partner
+BUILT /workspace/out/submission_HP3base.zip (8.93 MB) tags=('a', 'b') selftest=True
+patched /workspace/out/HP3/solution.py |   r0-partner
+BUILT /workspace/out/submission_RT126base.zip (8.94 MB) tags=('a', 'b') selftest=True
+patched /workspace/out/RT126/solution.py |   r0-partner
+BUILT /workspace/out/submission_RT127base.zip (11.20 MB) tags=('a', 'b') selftest=True
+patched /workspace/out/RT127/solution.py |   r0-partner
+BUILT_ALL
+BUILD126_DONE

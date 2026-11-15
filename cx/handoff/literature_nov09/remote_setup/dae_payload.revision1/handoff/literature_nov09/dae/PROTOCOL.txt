@@ -1,0 +1,67 @@
+DAE — PROTOCOLLO PRIMA DEI TRAINING
+2026-11-09 UTC. Campagna NON avviata. Smoke CPU e CUDA completati; training coordinati da root.
+
+Ipotesi: ricostruire l'input corrente pulito da stato ricorrente rumoroso può ridurre
+overfitting del task supervisionato senza aggiungere inferenza. Non è replica letterale
+JS 20: niente classificatore ausiliario dal decoder, niente concatenazione extra nella
+testa, rumore dopo Feat anziché dopo BatchNorm. Dettagli ../js20_ae_audit.txt.
+
+Confronto primario: DAE con alpha 1 meno DAE con alpha 0, quattro semi 300/400/500/600 ciascuno.
+Entrambi: ricetta LE8T, KD 0, 8 ep, bs 16 / chunk 1000, AMP BF16, graph, unmix 1 / sside 48 / hier
+128,
+innoise .03527936123679956, niente odrop/fdrop/drop, stesso optimizer e scheduler.
+addvalid v1 / vrep 0 mantiene numero di step storico ma pool esclusivamente train.
+V1 sceglie checkpoint come prima; niente tuning su V2. Non aggiungere R-Drop o replay.
+
+Decoder separato Linear 192 -> 112 da model.last_o, senza skip dall’input, entrambi i bracci
+lo creano e lo includono nell'optimizer/graph/clipping. Alpha 0 moltiplica la stessa
+loss per 0, non salta il decoder. Init protetta da fork_rng CPU per preservare RNG del
+modello/rumore. Inferenza: Net identico, decoder escluso state_dict e cfg; sidecar ausiliario.
+
+L'adattatore DAE usa pool CUDA privati, distinti per primo chunk e chunk successivi;
+il trainer canonico resta invariato. È una misura di robustezza, non una diagnosi
+del crash R-Drop: il confronto fra pool condiviso e privati su 40 update R-Drop
+ha prodotto loss, pesi, gradienti, stato e RNG bit-identici. Anche lo smoke DAE sul
+percorso privato è ora PASS, con 40 update eager/graph bit-identici per ciascun braccio.
+
+Dopo che il decoder ha consumato last_o, l'adattatore azzera il riferimento Python
+prima del backward. Autograd mantiene i tensori necessari. Il confronto CUDA fra
+riferimento mantenuto e rilasciato ha dato 40 update bit-identici per entrambi i
+bracci; nessun warning AccumulateGrad/stream osservato con il rilascio. Nessuna
+modifica del core o del formato di inferenza.
+
+Target: raw x corrente pulito normalizzato con mean/std train64, std floor .001.
+IDs fissati seed 20261109 tra fit escluso hold400, righe 99::16. Non valid/test e non
+momenti futuri della sequenza. SHA256 train64_stats.json:
+31b0b7bca3734836b92cdda2f1685d1f64bc68b904f95bd59df0eecd727bded2
+std .0398–2.875 suggerisce normalizzazione per colonna. Nessun clipping del target;
+MSE media su 112 colonne e media ponderata delle righe (.1+pm), zero per warmup, come CE.
+Coefficiente di ricostruzione 1 riprende somma non pesata delle loss nell'originale, ma non
+equivale alla stessa scala dei gradienti. Non ritoccare alpha dopo aver visto V2.
+
+Il decoder può imparare una ricostruzione quasi identità tramite lo stato: non esiste
+garanzia che la sola ricostruzione preservi alpha. Il test è falsificabile con A/B;
+una buona loss di ricostruzione senza guadagno sul task non è successo.
+
+Costo teorico: 21.616 parametri training-only; 43.008 FLOP forward/riga per la trasformazione
+lineare,
+~688 MFLOP / chunk 16x1000 oltre alla rete; backward aggiuntivo. Runtime GPU da misurare.
+L'inferenza e il formato checkpoint non acquistano parametri o operatori.
+
+Controlli preregistrati, ora superati nello smoke prima degli 8 run:
+- Loss zero su reconstruction esatta; peso 0 zero grad; alpha 0 lascia gradienti
+  supervised identici; alpha 1 raggiunge stato e decoder.
+- Optimizer, s.params e clipping includono decoder; anche graph dei chunk successivi.
+- RNG preservato durante init; rumore cambia fra replay e resta resettabile.
+- Clean target non è il tensor già rumoroso e non dipende dalla label/futuro.
+- Checkpoint Net puro strict load e parità eval bitwise con/senza decoder.
+- Smoke GPU / graph con dati reali, 2 bracci e misura del costo. Nessun run lungo automatico.
+
+Valutazione finale: media di 4 predizioni, V2 paired bootstrap per séquenza, confronto omogeneo
+legacy 4 e 8, own BF16 e export FP32 separati bs 4 / chunk 1000 con provenance. clean737 solo
+diagnostico (non virgin); regimi/r3noc1 e singoli semi descrittivi. Attribuzione positiva
+richiede alpha 1 > alpha 0; utilità richiede > legacy, non soltanto recupero del danno da noise.
+Promozione forte >= .002 e successivo produzione / KD / Fstep con V2 escluso da tutti antenati.
+
+Comando esemplificativo DA NON AVVIARE prima review root:
+CX_DAE_ALPHA=1 CX_EVAL_BS=16 TORCH_NT=2 OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=2 CX_FASTSCAN=1 CX_NOPIN=1 /venv/main/bin/python handoff/literature_nov09/dae/train_dae.py --name LITDAE1_s300 --seed 300 --addvalid v1 --vrep 0 --cell mingru-H192 --layers 2 --hid 192 --bs 16 --chunk 1000 --epochs 8 --kd 0 --unmix 1 --sside 48 --hier 128 --lr 0.001 --dist 1 --fast 1 --graph 1 --maskw data/train_pm.npy --evals 4 --innoise 0.03527936123679956 --amp 1

@@ -1,0 +1,14 @@
+Namespace(name='STE8F_s96', hid=192, layers=2, cell='mingru-H192', proj=0, drop=0.0, epochs=3.0, bs=16, nb=15, fold='', sam=0.0, rw3=1.0, ema=0.0, stdz=0, yclip=0.0, odrop=0.0, innoise=0.0, chunk=1000, lr=0.0002, wd=0.01, mse=0.1, maskw='data/train_pm.npy', maskfloor=0.1, nodiff=False, seed=96, teacher='/dev/shm/train_tchE8.npy', kd=30.0, addvalid='', ple=0, knots=16, evals=2, enc='', f32=-1, nseq=0, aux=0.0, ssl=0.0, dist=1.0, slow='', init='runs/STE8_s96_last.pt', regime=0.0, mirror='', td=0.0, validonly='true', shift=0, aug='', swap=0.0, i1aux=0.0, swapw=1.0, flags=0, unmix=1, fdrop=0.0, taps=0, wpow=1.0, center='', zero='', cew=0.0, evt=0, joint=0, nolabel=False, headmlp=0, fut=0.0, hind2='', hid1=256, hw=1.0, feedh=1, laghack=0, hind=0.0, occ=0.0, b1=0.9, b2=0.999, pmirror=0.5, chrono=0.0, kdanneal=0, gdiag=0, kdext=0.0, seqw='', seqwpow=1.0, tsoft='', tsw=1.0, mh=1, wcw=1.0, plr=0, hawk=0, look='', rblab='', rba=1.0, vrep=1, qimb=0, hier=128, siam=0, sside=48, hskip=0, reset=0, gmom=0.0, hlg=0.0, kdcorr=0.0, qage=0, senc=0, kdyw=0.0, kdws='y', subset='', vkd=1.0, kdreg='0.5,0.5,0.5,2', sx='', jit=0.0, seqcorr=0.0, dclip=5.0, sxev=0, kdc1=1.0, aux4=0.0, auxfs=0.0, vgroup='', tw=0.0, twp=0.5, dann=0.0, lablarge=1.0, winset='', winmode='rand', compile=0, win=0, burn=300, wbs=64) 449390
+b 0/175 loss 3.5355 lr 1.42e-05 t 1s
+b 20/175 loss 3.5516 lr 1.97e-04 t 8s
+b 40/175 loss 3.3710 lr 1.82e-04 t 16s
+b 60/175 loss 3.0397 lr 1.55e-04 t 23s
+b 80/175 loss 3.2309 lr 1.20e-04 t 31s
+EVAL {"v1": 0.7364028142590627, "v1_t": [0.7356, 0.7372], "v1_all": 0.5836609837619877, "v2": 0.6914220723661082, "v2_t": [0.6872, 0.6957], "v2_all": 0.5313306145520582, "b": 86, "t": 50.82743239402771}
+b 100/175 loss 3.3596 lr 8.28e-05 t 56s
+b 120/175 loss 3.3077 lr 4.77e-05 t 63s
+b 140/175 loss 3.4186 lr 2.00e-05 t 71s
+b 160/175 loss 3.3390 lr 3.61e-06 t 78s
+EVAL {"v1": 0.7375736623911915, "v1_t": [0.7374, 0.7378], "v1_all": 0.5854926246865269, "v2": 0.6914150292874983, "v2_t": [0.6873, 0.6955], "v2_all": 0.5311040950013828, "b": 173, "t": 100.76513767242432}
+EVAL {"v1": 0.737574325852925, "v1_t": [0.7374, 0.7378], "v1_all": 0.5854914634662483, "v2": 0.691414829575328, "v2_t": [0.6873, 0.6955], "v2_all": 0.5311040582041239, "b": 174, "t": 119.45029544830322}
+DONE best v1 0.737574325852925

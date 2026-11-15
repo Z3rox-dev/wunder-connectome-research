@@ -1,0 +1,3 @@
+V2       QWh_s197             - HIER_s197           : diff -0.00001  95% CI [-0.00100, +0.00092]  P(diff>0) 0.50
+valid    QWh_s197             - HIER_s197           : diff +0.00008  95% CI [-0.00063, +0.00074]  P(diff>0) 0.57
+holdout  QWh_s197             - HIER_s197           : diff -0.00046  95% CI [-0.00141, +0.00045]  P(diff>0) 0.16

@@ -1,0 +1,6 @@
+valid done
+train done
+unit 0.125: train n  1305 rate q25/50/75 [0.17  0.227 0.303] share>0.15 0.826 | valid n  398 rate [0.178 0.231 0.282] share>0.15 0.837
+unit 0.241: train n  1257 rate q25/50/75 [0.136 0.167 0.207] share>0.15 0.638 | valid n  347 rate [0.116 0.142 0.168] share>0.15 0.406
+unit 0.469: train n  3488 rate q25/50/75 [0.042 0.063 0.088] share>0.15 0.048 | valid n  431 rate [0.049 0.061 0.075] share>0.15 0.000
+unit 0.657: train n  4557 rate q25/50/75 [0.056 0.092 0.157] share>0.15 0.264 | valid n  697 rate [0.163 0.226 0.284] share>0.15 0.799

@@ -1,0 +1,4 @@
+HP_ch2000_s96                valid 0.6912 | train-mix valid 0.6464 | train-holdout 0.6224 | regimes[0.805 0.777 0.736 0.442]
+HP_bs32_s96                  valid 0.6922 | train-mix valid 0.6475 | train-holdout 0.6228 | regimes[0.806 0.778 0.737 0.443]
+UT10_s96                     valid 0.6926 | train-mix valid 0.6479 | train-holdout 0.6229 | regimes[0.807 0.779 0.737 0.443]
+ENSEMBLE of all              valid 0.6925 | train-mix valid 0.6478 | train-holdout 0.6233 | regimes[0.807 0.778 0.737 0.443]

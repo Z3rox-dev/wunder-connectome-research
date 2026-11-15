@@ -1,0 +1,6 @@
+V2       AV1x1_s96_last       - UT10_s96_last       : diff -0.00017  95% CI [-0.00093, +0.00053]  P(diff>0) 0.33
+V2       AV1x3_s96_last       - UT10_s96_last       : diff -0.00012  95% CI [-0.00128, +0.00086]  P(diff>0) 0.42
+valid    AV1x1_s96_last       - UT10_s96_last       : diff +0.00334  95% CI [+0.00270, +0.00399]  P(diff>0) 1.00
+valid    AV1x3_s96_last       - UT10_s96_last       : diff +0.00822  95% CI [+0.00705, +0.00943]  P(diff>0) 1.00
+holdout  AV1x1_s96_last       - UT10_s96_last       : diff +0.00018  95% CI [-0.00082, +0.00113]  P(diff>0) 0.65
+holdout  AV1x3_s96_last       - UT10_s96_last       : diff +0.00019  95% CI [-0.00106, +0.00140]  P(diff>0) 0.60

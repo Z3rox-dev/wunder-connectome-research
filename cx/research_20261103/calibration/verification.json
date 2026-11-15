@@ -1,0 +1,15 @@
+{
+  "metric_vs_official_max_abs_error": 1.734723475976807e-17,
+  "causal_stream_vs_batch_max_abs_error": 0,
+  "reset_prefix_replay_exact": true,
+  "checked_sequences": [
+    0,
+    101,
+    1000
+  ],
+  "checked_rows_per_sequence": 500,
+  "ensembles": [
+    "label",
+    "student"
+  ]
+}

@@ -1,0 +1,98 @@
+loaded 3 s
+  round0 r0 body it0 tol 0.2: snapped 0.9424 of 1604753 body transitions | bins fitted 97
+  round0 r0 body it1 tol 0.15: snapped 0.9994 of 1604753 body transitions | bins fitted 97
+  round0 r0 body it2 tol 0.1: snapped 0.9977 of 1604753 body transitions | bins fitted 97
+  round0 r0 body it3 tol 0.07: snapped 0.9936 of 1604753 body transitions | bins fitted 97
+  round0 r0 body it4 tol 0.05: snapped 0.9866 of 1604753 body transitions | bins fitted 97
+  round0 r0 body it5 tol 0.03: snapped 0.9673 of 1604753 body transitions | bins fitted 97
+  round0 r0 body it6 tol 0.02: snapped 0.9490 of 1604753 body transitions | bins fitted 97
+  round0 r0 body it7 tol 0.02: snapped 0.9481 of 1604753 body transitions | bins fitted 97
+  r0 bin0: tail transitions 12071 | width old 1654948.04 (integer share 0.0273) -> new 142470.00 (share 0.0021; 2nd best coarse 0.0076)
+  r0 bin98: tail transitions 14293 | width old 1045564.18 (integer share 0.0417) -> new 198475.00 (share 0.0021; 2nd best coarse 0.0064)
+round0 r0: body integer share 0.7594 -> 0.9470; all transitions (incl. tails) 0.9116
+  round0 r1 body it0 tol 0.2: snapped 0.9991 of 1558062 body transitions | bins fitted 97
+  round0 r1 body it1 tol 0.15: snapped 1.0000 of 1558062 body transitions | bins fitted 97
+  round0 r1 body it2 tol 0.1: snapped 1.0000 of 1558062 body transitions | bins fitted 97
+  round0 r1 body it3 tol 0.07: snapped 1.0000 of 1558062 body transitions | bins fitted 97
+  round0 r1 body it4 tol 0.05: snapped 0.9999 of 1558062 body transitions | bins fitted 97
+  round0 r1 body it5 tol 0.03: snapped 0.9991 of 1558062 body transitions | bins fitted 97
+  round0 r1 body it6 tol 0.02: snapped 0.9965 of 1558062 body transitions | bins fitted 97
+  round0 r1 body it7 tol 0.02: snapped 0.9965 of 1558062 body transitions | bins fitted 97
+  r1 bin0: tail transitions 26900 | width old 3523.99 (integer share 0.0033) -> new 168965.00 (share 0.0041; 2nd best coarse 0.0110)
+  r1 bin98: tail transitions 27778 | width old 626783.09 (integer share 0.0562) -> new 193865.00 (share 0.0031; 2nd best coarse 0.0054)
+round0 r1: body integer share 0.7940 -> 0.9965; all transitions (incl. tails) 0.9241
+  round0 r2 body it0 tol 0.2: snapped 0.4057 of 1368041 body transitions | bins fitted 97
+  round0 r2 body it1 tol 0.15: snapped 0.3236 of 1368041 body transitions | bins fitted 97
+  round0 r2 body it2 tol 0.1: snapped 0.3234 of 1368041 body transitions | bins fitted 97
+  round0 r2 body it3 tol 0.07: snapped 0.3234 of 1368041 body transitions | bins fitted 97
+  round0 r2 body it4 tol 0.05: snapped 0.3234 of 1368041 body transitions | bins fitted 97
+  round0 r2 body it5 tol 0.03: snapped 0.3234 of 1368041 body transitions | bins fitted 97
+  round0 r2 body it6 tol 0.02: snapped 0.3234 of 1368041 body transitions | bins fitted 97
+  round0 r2 body it7 tol 0.02: snapped 0.3234 of 1368041 body transitions | bins fitted 97
+  r2 bin0: tail transitions 60000 | width old 44221.26 (integer share 0.0955) -> new 43993.36 (share 0.2786; 2nd best coarse 0.1668)
+  r2 bin98: tail transitions 60000 | width old 54012.54 (integer share 0.1924) -> new 53965.76 (share 0.2797; 2nd best coarse 0.1883)
+round0 r2: body integer share 0.2935 -> 0.3234; all transitions (incl. tails) 0.3115
+  round0 r3 body it0 tol 0.2: snapped 1.0000 of 881665 body transitions | bins fitted 97
+  round0 r3 body it1 tol 0.15: snapped 1.0000 of 881665 body transitions | bins fitted 97
+  round0 r3 body it2 tol 0.1: snapped 1.0000 of 881665 body transitions | bins fitted 97
+  round0 r3 body it3 tol 0.07: snapped 1.0000 of 881665 body transitions | bins fitted 97
+  round0 r3 body it4 tol 0.05: snapped 1.0000 of 881665 body transitions | bins fitted 97
+  round0 r3 body it5 tol 0.03: snapped 1.0000 of 881665 body transitions | bins fitted 97
+  round0 r3 body it6 tol 0.02: snapped 1.0000 of 881665 body transitions | bins fitted 97
+  round0 r3 body it7 tol 0.02: snapped 1.0000 of 881665 body transitions | bins fitted 97
+  r3 bin0: tail transitions 28719 | width old 21394.31 (integer share 0.5144) -> new 21359.17 (share 0.9999; 2nd best coarse 0.4172)
+  r3 bin98: tail transitions 55756 | width old 17916.18 (integer share 0.3155) -> new 17862.85 (share 1.0000; 2nd best coarse 0.2909)
+round0 r3: body integer share 0.9252 -> 1.0000; all transitions (incl. tails) 0.9999
+round0 side 0: Procrustes change of A 4.90e-06
+round0 side 1: Procrustes change of A 4.69e-06
+  round1 r0 body it0 tol 0.05: snapped 0.9977 of 1604753 body transitions | bins fitted 97
+  round1 r0 body it1 tol 0.03: snapped 1.0000 of 1604753 body transitions | bins fitted 97
+  round1 r0 body it2 tol 0.02: snapped 1.0000 of 1604753 body transitions | bins fitted 97
+  round1 r0 body it3 tol 0.02: snapped 1.0000 of 1604753 body transitions | bins fitted 97
+  r0 bin0: tail transitions 12071 | width old 1654948.04 (integer share 0.0304) -> new 142465.00 (share 0.0021; 2nd best coarse 0.0076)
+  r0 bin98: tail transitions 14293 | width old 1045564.18 (integer share 0.0453) -> new 198490.00 (share 0.0023; 2nd best coarse 0.0066)
+round1 r0: body integer share 0.9914 -> 1.0000; all transitions (incl. tails) 0.9626
+  round1 r1 body it0 tol 0.05: snapped 1.0000 of 1558062 body transitions | bins fitted 97
+  round1 r1 body it1 tol 0.03: snapped 1.0000 of 1558062 body transitions | bins fitted 97
+  round1 r1 body it2 tol 0.02: snapped 1.0000 of 1558062 body transitions | bins fitted 97
+  round1 r1 body it3 tol 0.02: snapped 1.0000 of 1558062 body transitions | bins fitted 97
+  r1 bin0: tail transitions 26900 | width old 168965.00 (integer share 0.0041) -> new 168905.00 (share 0.0041; 2nd best coarse 0.0110)
+  r1 bin98: tail transitions 27778 | width old 626783.09 (integer share 0.0570) -> new 193865.00 (share 0.0031; 2nd best coarse 0.0054)
+round1 r1: body integer share 1.0000 -> 1.0000; all transitions (incl. tails) 0.9273
+  round1 r2 body it0 tol 0.05: snapped 0.3234 of 1368041 body transitions | bins fitted 97
+  round1 r2 body it1 tol 0.03: snapped 0.3234 of 1368041 body transitions | bins fitted 97
+  round1 r2 body it2 tol 0.02: snapped 0.3234 of 1368041 body transitions | bins fitted 97
+  round1 r2 body it3 tol 0.02: snapped 0.3234 of 1368041 body transitions | bins fitted 97
+  r2 bin0: tail transitions 60000 | width old 43993.36 (integer share 0.2786) -> new 43993.10 (share 0.2787; 2nd best coarse 0.1669)
+  r2 bin98: tail transitions 60000 | width old 53965.76 (integer share 0.2801) -> new 53966.03 (share 0.2802; 2nd best coarse 0.1884)
+round1 r2: body integer share 0.3234 -> 0.3234; all transitions (incl. tails) 0.3116
+  round1 r3 body it0 tol 0.05: snapped 1.0000 of 881665 body transitions | bins fitted 97
+  round1 r3 body it1 tol 0.03: snapped 1.0000 of 881665 body transitions | bins fitted 97
+  round1 r3 body it2 tol 0.02: snapped 1.0000 of 881665 body transitions | bins fitted 97
+  round1 r3 body it3 tol 0.02: snapped 1.0000 of 881665 body transitions | bins fitted 97
+  r3 bin0: tail transitions 28719 | width old 21359.17 (integer share 1.0000) -> new 21358.81 (share 1.0000; 2nd best coarse 0.4169)
+  r3 bin98: tail transitions 55756 | width old 17862.85 (integer share 1.0000) -> new 17862.88 (share 1.0000; 2nd best coarse 0.2896)
+round1 r3: body integer share 1.0000 -> 1.0000; all transitions (incl. tails) 1.0000
+round1 side 0: Procrustes change of A 3.20e-07
+round1 side 1: Procrustes change of A 3.89e-07
+r0: c0 -3000.0000 | absolute levels integer (rows, |.|<=.02): 0.0000
+r1: c0 -3000.0000 | absolute levels integer (rows, |.|<=.02): 0.0000
+r2: c0 -3000.0000 | absolute levels integer (rows, |.|<=.02): 0.0000
+r3: c0 -3000.0000 | absolute levels integer (rows, |.|<=.02): 0.0000
+FRESH r0 block 0 (i0 bid): increments integer body 1.0000 | extreme None | levels integer body 0.0000 | extreme None | rows with extreme column 0.0000
+FRESH r0 block 1 (i0 ask): increments integer body 1.0000 | extreme None | levels integer body 0.0000 | extreme None | rows with extreme column 0.0000
+FRESH r0 block 2 (i1 bid): increments integer body 1.0000 | extreme 0.012942015693467849 | levels integer body 0.0000 | extreme 0.0 | rows with extreme column 0.0661
+FRESH r0 block 3 (i1 ask): increments integer body 1.0000 | extreme 0.00906445837063563 | levels integer body 0.0000 | extreme 0.0 | rows with extreme column 0.1024
+FRESH r1 block 0 (i0 bid): increments integer body 1.0000 | extreme 0.019999331126049295 | levels integer body 0.0000 | extreme 0.0 | rows with extreme column 0.1535
+FRESH r1 block 1 (i0 ask): increments integer body 1.0000 | extreme 0.004964031803457995 | levels integer body 0.0000 | extreme 0.0 | rows with extreme column 0.1192
+FRESH r1 block 2 (i1 bid): increments integer body 1.0000 | extreme 0.0 | levels integer body 0.0000 | extreme 0.0 | rows with extreme column 0.0000
+FRESH r1 block 3 (i1 ask): increments integer body 1.0000 | extreme None | levels integer body 0.0000 | extreme None | rows with extreme column 0.0000
+FRESH r2 block 0 (i0 bid): increments integer body 0.3892 | extreme 0.3620689655172414 | levels integer body 0.0000 | extreme 0.0 | rows with extreme column 0.0076
+FRESH r2 block 1 (i0 ask): increments integer body 0.3310 | extreme 0.31094219550998764 | levels integer body 0.0000 | extreme 0.0 | rows with extreme column 0.0341
+FRESH r2 block 2 (i1 bid): increments integer body 0.2440 | extreme 0.2653907496012759 | levels integer body 0.0000 | extreme 0.0 | rows with extreme column 0.3626
+FRESH r2 block 3 (i1 ask): increments integer body 0.2451 | extreme 0.23392837756099075 | levels integer body 0.0000 | extreme 0.0 | rows with extreme column 0.3421
+FRESH r3 block 0 (i0 bid): increments integer body 1.0000 | extreme 1.0 | levels integer body 0.0000 | extreme 0.0 | rows with extreme column 0.1467
+FRESH r3 block 1 (i0 ask): increments integer body 1.0000 | extreme 1.0 | levels integer body 0.0000 | extreme 0.0 | rows with extreme column 0.0317
+FRESH r3 block 2 (i1 bid): increments integer body 1.0000 | extreme 1.0 | levels integer body 0.0000 | extreme 0.0 | rows with extreme column 0.0001
+FRESH r3 block 3 (i1 ask): increments integer body 1.0000 | extreme 1.0 | levels integer body 0.0000 | extreme 0.0 | rows with extreme column 0.0133
+done 1727 s

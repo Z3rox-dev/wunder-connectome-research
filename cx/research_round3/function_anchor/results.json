@@ -1,0 +1,45 @@
+{
+  "created_utc": "2026-11-03T23:09:24Z",
+  "stage": "parent700 V1-tune312 fixedepoch3",
+  "runs": {
+    "mse30": {
+      "epoch": 3,
+      "source": "/workspace/cx/research_round3/function_anchor/s700_mse30/epoch3.pt",
+      "mean": 0.6990294707171245,
+      "fixed_before_training": true,
+      "peak_bytes": 350324224,
+      "parent_unchanged": true
+    },
+    "kl1": {
+      "epoch": 3,
+      "source": "/workspace/cx/research_round3/function_anchor/s700_kl1/epoch3.pt",
+      "mean": 0.6996275800271059,
+      "fixed_before_training": true,
+      "peak_bytes": 350324224,
+      "parent_unchanged": true
+    },
+    "kl10": {
+      "epoch": 3,
+      "source": "/workspace/cx/research_round3/function_anchor/s700_kl10/epoch3.pt",
+      "mean": 0.6992169452490162,
+      "fixed_before_training": true,
+      "peak_bytes": 350324224,
+      "parent_unchanged": true
+    }
+  },
+  "controls": {
+    "full_ft": 0.6987332571758885,
+    "head_only": 0.6989021529550505,
+    "l2sp_001": 0.6995382980829675,
+    "mse30": 0.6990294707171245
+  },
+  "best_kl": "kl1",
+  "best_control": "l2sp_001",
+  "delta_to_best_control": 8.92819441383752e-05,
+  "advance_threshold": 0.0002,
+  "advance": false,
+  "V2_read": false,
+  "parent800_training_started": false,
+  "protocol_sha256": "577fd813dc1f9f9003e051110ca3d4889534f1af76818ee4389909a81cfa065e",
+  "note": "No below-threshold promotion; KL/MSE weighting difference documented independently in REVIEW.md."
+}

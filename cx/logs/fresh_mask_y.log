@@ -1,0 +1,69 @@
+regime 3: rows 4975250, scored frac 0.125
+  P(scored | class) overall: [0.185, 0.088, 0.136, 0.216] (classes: <=-3, -1, 0, >0)
+  within P-bin x since-bin cells, P(scored|class) ratio max/min class, and mean y scored vs unscored:
+   Pbin0 since1 n  28102 scored 0.242 P(sc|cls) [0.279 0.257 0.179 0.198]  E[y|sc] -1.304 E[y|unsc] -1.121
+   Pbin0 since2 n  86460 scored 0.287 P(sc|cls) [0.33  0.321 0.192 0.244]  E[y|sc] -1.233 E[y|unsc] -0.980
+   Pbin0 since3 n 162785 scored 0.328 P(sc|cls) [0.374 0.364 0.23  0.235]  E[y|sc] -1.314 E[y|unsc] -0.999
+   Pbin0 since4 n 107540 scored 0.328 P(sc|cls) [0.361 0.365 0.251 0.252]  E[y|sc] -1.274 E[y|unsc] -1.000
+   Pbin0 since5 n  99690 scored 0.263 P(sc|cls) [0.234 0.305 0.267 0.196]  E[y|sc] -1.300 E[y|unsc] -1.305
+   Pbin1 since0 n  41788 scored 0.126 P(sc|cls) [0.134 0.136 0.091 0.119]  E[y|sc] -1.045 E[y|unsc] -1.044
+   Pbin1 since1 n 100196 scored 0.147 P(sc|cls) [0.136 0.173 0.086 0.106]  E[y|sc] -1.015 E[y|unsc] -0.923
+   Pbin1 since2 n 173128 scored 0.089 P(sc|cls) [0.1   0.109 0.059 0.065]  E[y|sc] -0.991 E[y|unsc] -0.766
+   Pbin1 since3 n 239366 scored 0.072 P(sc|cls) [0.089 0.078 0.058 0.061]  E[y|sc] -0.921 E[y|unsc] -0.710
+   Pbin1 since4 n 181667 scored 0.082 P(sc|cls) [0.085 0.081 0.078 0.087]  E[y|sc] -0.738 E[y|unsc] -0.713
+   Pbin1 since5 n 259120 scored 0.048 P(sc|cls) [0.049 0.054 0.041 0.048]  E[y|sc] -0.798 E[y|unsc] -0.748
+   Pbin2 since0 n 212409 scored 0.035 P(sc|cls) [0.089 0.034 0.055 0.054]  E[y|sc] -1.003 E[y|unsc] -0.994
+   Pbin2 since1 n 332047 scored 0.100 P(sc|cls) [0.126 0.102 0.057 0.069]  E[y|sc] -0.997 E[y|unsc] -0.957
+   Pbin2 since2 n  92371 scored 0.058 P(sc|cls) [0.061 0.055 0.06  0.062]  E[y|sc] -0.535 E[y|unsc] -0.557
+   Pbin2 since3 n 120260 scored 0.068 P(sc|cls) [0.069 0.064 0.068 0.078]  E[y|sc] -0.437 E[y|unsc] -0.471
+   Pbin2 since4 n  93764 scored 0.077 P(sc|cls) [0.094 0.076 0.075 0.068]  E[y|sc] -0.619 E[y|unsc] -0.484
+   Pbin2 since5 n 138424 scored 0.059 P(sc|cls) [0.071 0.059 0.06  0.046]  E[y|sc] -0.619 E[y|unsc] -0.433
+   Pbin3 since0 n 555587 scored 0.001 P(sc|cls) [0.045 0.    0.051 0.059]  E[y|sc] -0.454 E[y|unsc] -0.995
+   Pbin3 since1 n 306140 scored 0.004 P(sc|cls) [0.054 0.002 0.063 0.063]  E[y|sc] -0.453 E[y|unsc] -0.970
+   Pbin3 since2 n  28399 scored 0.096 P(sc|cls) [0.096 0.077 0.104 0.111]  E[y|sc] -0.317 E[y|unsc] -0.419
+   Pbin3 since3 n  40633 scored 0.122 P(sc|cls) [0.116 0.106 0.126 0.14 ]  E[y|sc] -0.219 E[y|unsc] -0.333
+   Pbin3 since4 n  29726 scored 0.129 P(sc|cls) [0.19  0.119 0.124 0.109]  E[y|sc] -0.590 E[y|unsc] -0.321
+   Pbin3 since5 n  40429 scored 0.098 P(sc|cls) [0.118 0.081 0.106 0.094]  E[y|sc] -0.427 E[y|unsc] -0.398
+   Pbin4 since0 n  98664 scored 0.148 P(sc|cls) [0.195 0.138 0.141 0.259]  E[y|sc] -0.021 E[y|unsc] -0.092
+   Pbin4 since1 n 351062 scored 0.137 P(sc|cls) [0.191 0.177 0.13  0.24 ]  E[y|sc] +0.001 E[y|unsc] -0.024
+   Pbin4 since2 n 130325 scored 0.285 P(sc|cls) [0.229 0.225 0.306 0.315]  E[y|sc] -0.023 E[y|unsc] -0.196
+   Pbin4 since3 n 181954 scored 0.360 P(sc|cls) [0.316 0.283 0.386 0.399]  E[y|sc] -0.013 E[y|unsc] -0.186
+   Pbin4 since4 n 121304 scored 0.387 P(sc|cls) [0.366 0.32  0.402 0.431]  E[y|sc] -0.009 E[y|unsc] -0.202
+   Pbin4 since5 n 111778 scored 0.351 P(sc|cls) [0.284 0.309 0.369 0.4  ]  E[y|sc] -0.039 E[y|unsc] -0.260
+   Pbin5 since0 n 185266 scored 0.027 P(sc|cls) [  nan   nan 0.025 0.363]  E[y|sc] +0.070 E[y|unsc] +0.003
+   Pbin5 since1 n 267514 scored 0.040 P(sc|cls) [  nan 0.525 0.036 0.501]  E[y|sc] +0.085 E[y|unsc] +0.003
+regime 0: rows 4975250, scored frac 0.125
+  P(scored | class) overall: [0.121, 0.096, 0.117, 0.163] 
+  within P-bin x since-bin cells, P(scored|class) ratio max/min class, and mean y scored vs unscored:
+   Pbin0 since0 n 172566 scored 0.226 P(sc|cls) [0.228 0.232 0.241 0.153]  E[y|sc] -6.505 E[y|unsc] -5.881
+   Pbin0 since1 n 190252 scored 0.295 P(sc|cls) [0.3   0.278 0.293 0.234]  E[y|sc] -6.505 E[y|unsc] -5.874
+   Pbin0 since2 n  71207 scored 0.401 P(sc|cls) [0.421 0.303 0.38  0.352]  E[y|sc] -6.642 E[y|unsc] -5.563
+   Pbin0 since3 n  38595 scored 0.428 P(sc|cls) [0.447 0.314 0.423 0.378]  E[y|sc] -6.600 E[y|unsc] -5.124
+   Pbin1 since0 n 299881 scored 0.078 P(sc|cls) [0.084 0.075 0.074 0.058]  E[y|sc] -3.475 E[y|unsc] -2.936
+   Pbin1 since1 n 371645 scored 0.097 P(sc|cls) [0.109 0.085 0.093 0.072]  E[y|sc] -3.525 E[y|unsc] -2.881
+   Pbin1 since2 n 180798 scored 0.121 P(sc|cls) [0.142 0.084 0.117 0.111]  E[y|sc] -3.369 E[y|unsc] -2.751
+   Pbin1 since3 n  92097 scored 0.157 P(sc|cls) [0.17  0.116 0.18  0.148]  E[y|sc] -3.073 E[y|unsc] -2.796
+   Pbin1 since4 n  32956 scored 0.154 P(sc|cls) [0.155 0.138 0.214 0.16 ]  E[y|sc] -2.241 E[y|unsc] -2.445
+   Pbin2 since0 n 247337 scored 0.031 P(sc|cls) [0.031 0.033 0.043 0.03 ]  E[y|sc] -1.460 E[y|unsc] -1.430
+   Pbin2 since1 n 351057 scored 0.034 P(sc|cls) [0.037 0.033 0.044 0.034]  E[y|sc] -1.438 E[y|unsc] -1.414
+   Pbin2 since2 n 228988 scored 0.035 P(sc|cls) [0.041 0.03  0.045 0.032]  E[y|sc] -1.671 E[y|unsc] -1.388
+   Pbin2 since3 n 114716 scored 0.048 P(sc|cls) [0.049 0.049 0.069 0.048]  E[y|sc] -1.054 E[y|unsc] -1.277
+   Pbin2 since4 n  37291 scored 0.082 P(sc|cls) [0.084 0.085 0.103 0.079]  E[y|sc] -1.034 E[y|unsc] -1.014
+   Pbin3 since0 n 213136 scored 0.056 P(sc|cls) [0.039 0.06  0.069 0.061]  E[y|sc] +0.098 E[y|unsc] -0.159
+   Pbin3 since1 n 319668 scored 0.053 P(sc|cls) [0.036 0.061 0.064 0.057]  E[y|sc] +0.083 E[y|unsc] -0.100
+   Pbin3 since2 n 243339 scored 0.028 P(sc|cls) [0.019 0.035 0.037 0.029]  E[y|sc] +0.025 E[y|unsc] -0.008
+   Pbin3 since3 n 146161 scored 0.020 P(sc|cls) [0.013 0.034 0.021 0.024]  E[y|sc] +1.035 E[y|unsc] +0.126
+   Pbin3 since4 n  49006 scored 0.027 P(sc|cls) [0.021 0.031 0.078 0.028]  E[y|sc] +0.053 E[y|unsc] +0.039
+   Pbin3 since5 n  23728 scored 0.033 P(sc|cls) [0.032 0.007 0.141 0.032]  E[y|sc] -0.023 E[y|unsc] +0.000
+   Pbin4 since0 n 153497 scored 0.161 P(sc|cls) [0.099 0.17  0.176 0.176]  E[y|sc] +1.906 E[y|unsc] +1.845
+   Pbin4 since1 n 260901 scored 0.156 P(sc|cls) [0.094 0.173 0.164 0.172]  E[y|sc] +2.091 E[y|unsc] +2.076
+   Pbin4 since2 n 256069 scored 0.093 P(sc|cls) [0.055 0.102 0.092 0.11 ]  E[y|sc] +2.647 E[y|unsc] +2.423
+   Pbin4 since3 n 207410 scored 0.067 P(sc|cls) [0.045 0.069 0.08  0.08 ]  E[y|sc] +3.061 E[y|unsc] +2.572
+   Pbin4 since4 n  80265 scored 0.058 P(sc|cls) [0.038 0.062 0.08  0.069]  E[y|sc] +2.581 E[y|unsc] +2.465
+   Pbin4 since5 n  36763 scored 0.041 P(sc|cls) [0.022 0.071 0.131 0.042]  E[y|sc] +1.504 E[y|unsc] +1.704
+   Pbin5 since0 n  72204 scored 0.509 P(sc|cls) [0.304 0.443 0.455 0.555]  E[y|sc] +6.897 E[y|unsc] +6.666
+   Pbin5 since1 n 121602 scored 0.488 P(sc|cls) [0.311 0.449 0.438 0.524]  E[y|sc] +6.933 E[y|unsc] +7.032
+   Pbin5 since2 n 116379 scored 0.346 P(sc|cls) [0.251 0.301 0.284 0.375]  E[y|sc] +7.176 E[y|unsc] +7.171
+   Pbin5 since3 n 110888 scored 0.265 P(sc|cls) [0.2   0.223 0.194 0.291]  E[y|sc] +6.864 E[y|unsc] +6.927
+   Pbin5 since4 n  54029 scored 0.220 P(sc|cls) [0.181 0.234 0.178 0.233]  E[y|sc] +6.717 E[y|unsc] +7.318
+   Pbin5 since5 n  22580 scored 0.160 P(sc|cls) [0.139 0.106 0.142 0.172]  E[y|sc] +5.735 E[y|unsc] +6.951

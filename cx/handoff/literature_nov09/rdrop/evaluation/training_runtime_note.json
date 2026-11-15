@@ -1,0 +1,74 @@
+{
+  "checked_utc": "2026-11-09T19:35:23.431821+00:00",
+  "training_complete": 8,
+  "continuation_state_observed": "EXITED",
+  "all_original_alpha1_s300_hashes_unchanged": true,
+  "all_failed_attempt_archive_hashes_unchanged": true,
+  "models": {
+    "LITRD0_s300": {
+      "checkpoint_sha256": "60540f5096e141be710f55631f7125213d6497298afbd9c6388fbea0b0ab76e2",
+      "status_sha256": "c972a5e0659f3d41fca438b850d14d03db8e8cfc5fed761af10836ab0781ee25",
+      "wrapper_sha256": "698ef92fd4cec2115ba49cfec52573d12d3565c803f6dbc50ec6e8a699794a66",
+      "private_cuda_pools": true,
+      "clear_last_o_after_forward": true,
+      "seconds": 830.012644438073
+    },
+    "LITRD0_s400": {
+      "checkpoint_sha256": "dec26f169c45a4fa4588443f3d88ad865cf308350c27a7d5bd9648154aaf3ac3",
+      "status_sha256": "218f6ee3dd4ced51f71234c5d2cb2002f0d0f579dd84353859a98a2a8c298d5e",
+      "wrapper_sha256": "698ef92fd4cec2115ba49cfec52573d12d3565c803f6dbc50ec6e8a699794a66",
+      "private_cuda_pools": true,
+      "clear_last_o_after_forward": true,
+      "seconds": 820.0129909089301
+    },
+    "LITRD0_s500": {
+      "checkpoint_sha256": "56e1a2784e223fc36711bb4e40b33af79c171884f8cabf5f0c2f9d9e2bfdd6bb",
+      "status_sha256": "33bc30805b94d1ddd48ec58dbe47a9848f18e34efdfa6374c9c2e5e1f0ac8f1c",
+      "wrapper_sha256": "698ef92fd4cec2115ba49cfec52573d12d3565c803f6dbc50ec6e8a699794a66",
+      "private_cuda_pools": true,
+      "clear_last_o_after_forward": true,
+      "seconds": 840.0211620980408
+    },
+    "LITRD0_s600": {
+      "checkpoint_sha256": "26af3029e92cc07b9995eb659eef7cae49321f67aacebb0bb05b50174fdeb464",
+      "status_sha256": "4b6cc570d43019211578bed4db0fa7006a55c69163f2c15493676a8f7e0d3e26",
+      "wrapper_sha256": "698ef92fd4cec2115ba49cfec52573d12d3565c803f6dbc50ec6e8a699794a66",
+      "private_cuda_pools": true,
+      "clear_last_o_after_forward": true,
+      "seconds": 820.014104021946
+    },
+    "LITRD1_s300": {
+      "checkpoint_sha256": "1795af85a8c0d3fc7e826509ba5f6b7993f3411b5d89144ab3cbc5ef2b91fe86",
+      "status_sha256": "bec4f0416dafb292f2d3fdf0e79b52a6fa2c65900990a2d1bed412e93ffe2e50",
+      "wrapper_sha256": "13caf4e78bddfbefd4ea5d32cddc12decb23ff3b2fb0440631d6b22b015aa68e",
+      "private_cuda_pools": false,
+      "clear_last_o_after_forward": false,
+      "seconds": 1490.0413673839066
+    },
+    "LITRD1_s400": {
+      "checkpoint_sha256": "bf9005a1d641e3633814a40d3c6bfa1af8c8ece2ebf1e879aa3ac242c56f4b6c",
+      "status_sha256": "fc608a84a2136eb67ce6064272bc5c7c4f7fd8677e6cd730140155ac6eecdef3",
+      "wrapper_sha256": "698ef92fd4cec2115ba49cfec52573d12d3565c803f6dbc50ec6e8a699794a66",
+      "private_cuda_pools": true,
+      "clear_last_o_after_forward": true,
+      "seconds": 820.013671672903
+    },
+    "LITRD1_s500": {
+      "checkpoint_sha256": "6159e49ae9c54c3dcaa58d945280a8b35ffe617ec6cf563c8ee319fc382ed34d",
+      "status_sha256": "08ab06bcfdb8914e2ba7afd60a21688e860890408053e4217937a7dc7417b336",
+      "wrapper_sha256": "698ef92fd4cec2115ba49cfec52573d12d3565c803f6dbc50ec6e8a699794a66",
+      "private_cuda_pools": true,
+      "clear_last_o_after_forward": true,
+      "seconds": 820.0141529999673
+    },
+    "LITRD1_s600": {
+      "checkpoint_sha256": "c5f6700d700e4ddf860c4e8c570da243ccf4656eb4448f69d158706594dc2f41",
+      "status_sha256": "03a54ccd163b23b9d38f249ad904d012edcb362220f713150842aa139c90cebf",
+      "wrapper_sha256": "698ef92fd4cec2115ba49cfec52573d12d3565c803f6dbc50ec6e8a699794a66",
+      "private_cuda_pools": true,
+      "clear_last_o_after_forward": true,
+      "seconds": 820.0206260830164
+    }
+  },
+  "note": "LITRD1_s300 is the preserved original shared-pool run. Seven other completed runs use isolated private pools and last_o clearing. All seeds, objectives, data and schedules unchanged. Pool change and lifetime clearing each passed exact40-update parity; private pools without clearing passed30000 asynchronous updates. The illegal-address cause remains unproven; no failed attempt is scored."
+}

@@ -1,0 +1,24 @@
+FP/UM final evaluation, 2026-11-09 UTC
+Four seeds 300/400/500/600. Canonical bs4/chunk1000/FASTSCAN1.
+Paired bootstrap: 1000 whole-sequence resamples; does not include training-seed uncertainty.
+
+Variant             ALL        V2         V2_clean737
+N9FP.export        0.693375285 0.690202158 0.692333185
+  vs_legacy8: delta ALL -0.0002043; V2 -0.0001365; clean +0.0003458, clean CI [-0.0005369,+0.0012570]
+  vs_legacy4_s300_s600: delta ALL +0.0001692; V2 +0.0001260; clean +0.0005982, clean CI [-0.0002484,+0.0014357]
+  vs_legacy4_s700_s1000: delta ALL +0.0001196; V2 +0.0002952; clean +0.0007828, clean CI [-0.0002789,+0.0018822]
+N9UM.own           0.692914869 0.689492296 0.691103535
+  vs_legacy8: delta ALL -0.0006647; V2 -0.0008464; clean -0.0008839, clean CI [-0.0020543,+0.0001313]
+  vs_legacy4_s300_s600: delta ALL -0.0002912; V2 -0.0005839; clean -0.0006315, clean CI [-0.0017710,+0.0004090]
+  vs_legacy4_s700_s1000: delta ALL -0.0003408; V2 -0.0004147; clean -0.0004468, clean CI [-0.0017301,+0.0007492]
+N9UM.export        0.692911200 0.689486859 0.691097212
+  vs_legacy8: delta ALL -0.0006683; V2 -0.0008518; clean -0.0008902, clean CI [-0.0020433,+0.0001259]
+  vs_legacy4_s300_s600: delta ALL -0.0002949; V2 -0.0005893; clean -0.0006378, clean CI [-0.0017755,+0.0004049]
+  vs_legacy4_s700_s1000: delta ALL -0.0003444; V2 -0.0004201; clean -0.0004531, clean CI [-0.0017221,+0.0007360]
+
+FP4 own/export are identical. Matched export comparison against LE8T4:
+  ALL -0.0000488; V2 +0.0000424; clean +0.0003866, CI [-0.0006023314566698246, 0.001377503092717333]
+Conclusion: neither FP4 nor UM4 establishes a gain over controls or supports +0.002.
+Uniformization bs8->bs4 changes clean FP -3.81e-7, UM own -1.15e-6, UM export -3.56e-8.
+Legacy q_* and checkpoints unchanged; pilot copies retained in results/pilot_bs8.
+Reports: results/fp32_final.json, unmix_final.json, fp32_homogeneous_comparison.json, bs4_normalization.json.

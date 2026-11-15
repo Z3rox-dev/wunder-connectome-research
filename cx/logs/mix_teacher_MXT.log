@@ -1,0 +1,24 @@
+valid 0
+valid 640
+valid 1280
+valid        ALL       r0       r1       r2       r3
+FAR       0.6932   0.8092   0.7793   0.7390   0.4431
+MIX       0.6947   0.8110   0.7816   0.7420   0.4460
+train 0
+train 640
+train 1280
+train 1920
+train 2560
+train 3200
+train 3840
+train 4480
+train 5120
+train 5760
+train 6400
+train 7040
+train 7680
+train 8320
+train 8960
+train 9600
+train 10240
+DONE

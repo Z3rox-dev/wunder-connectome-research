@@ -1,0 +1,8 @@
+subset data/fit_r3.npy 4366
+Namespace(name='SPV_kd1000_t8', outdir='/workspace/cx/runs_x', hid=192, layers=3, cell='rglru-H192-k4-c1536-g80', s_hid=48, rk_hid=8, inst_hid=128, um_var=3, odrop=0.03, hz=5, hzt='4,16,64,256', hzg=1.0, hzm=0.5, tdb=1.0, ema=0.98, epochs=4.0, bs=16, chunk=1000, lr=0.0004, wd=0.01, mse=0.1, wcw=1.0, dist=1.0, maskw='data/train_pm.npy', maskfloor=0.1, addvalid='', vrep=0, validonly='', subset='data/fit_r3.npy', nseq=0, teacher='/workspace/tch_oof/ct8/train_tchCT8.npy', kd=1000.0, kdreg='1.0,0.75,0.75,2.0', mirror='', pmirror=0.5, mirreg='', init='runs_x/STW5C6N_s96.pt', seed=96, evals=1, save_all_evals=0, amp=1, fast=1, graph=1, max_batches=0) params: 1628051 (decay=1607872, nodecay=20179) nb_steps: 1091
+graph: captured first-chunk and continuing-chunk steps
+b 0/1091 loss 5.9870 lr 1.63e-05 vram 2.15G t 3.3s
+b 25/1091 loss 7.5327 lr 1.94e-04 vram 2.40G t 41.3s
+b 50/1091 loss 6.8598 lr 3.96e-04 vram 2.40G t 81.1s
+b 75/1091 loss 6.3879 lr 4.00e-04 vram 2.40G t 119.1s
+b 100/1091 loss 6.9825 lr 3.98e-04 vram 2.40G t 156.7s

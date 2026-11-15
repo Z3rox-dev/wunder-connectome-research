@@ -1,0 +1,179 @@
+infer lambda_0_s81103 0 312 seconds 1.6
+infer lambda_0_s81103 128 312 seconds 3.6
+infer lambda_0_s81103 256 312 seconds 5.7
+infer lambda_0_s91103 0 312 seconds 0.1
+infer lambda_0_s91103 128 312 seconds 2.2
+infer lambda_0_s91103 256 312 seconds 4.2
+infer lambda_0.01_s81103 0 312 seconds 0.1
+infer lambda_0.01_s81103 128 312 seconds 2.1
+infer lambda_0.01_s81103 256 312 seconds 4.2
+infer lambda_0.01_s91103 0 312 seconds 0.1
+infer lambda_0.01_s91103 128 312 seconds 2.2
+infer lambda_0.01_s91103 256 312 seconds 4.3
+infer alpha_0.001_s81103 0 312 seconds 0.1
+infer alpha_0.001_s81103 128 312 seconds 2.2
+infer alpha_0.001_s81103 256 312 seconds 4.2
+infer alpha_0.001_anchor0_s91103_LE8TM_s800_last 0 312 seconds 0.1
+infer alpha_0.001_anchor0_s91103_LE8TM_s800_last 128 312 seconds 2.2
+infer alpha_0.001_anchor0_s91103_LE8TM_s800_last 256 312 seconds 4.2
+infer alpha_0.001_anchor0.01_s81103_LE8TM_s700_last 0 312 seconds 0.1
+infer alpha_0.001_anchor0.01_s81103_LE8TM_s700_last 128 312 seconds 2.2
+infer alpha_0.001_anchor0.01_s81103_LE8TM_s700_last 256 312 seconds 4.2
+infer alpha_0.001_anchor0.01_s91103_LE8TM_s800_last 0 312 seconds 0.1
+infer alpha_0.001_anchor0.01_s91103_LE8TM_s800_last 128 312 seconds 2.3
+infer alpha_0.001_anchor0.01_s91103_LE8TM_s800_last 256 312 seconds 4.4
+{
+  "selected_family": "combined",
+  "control_name": "head_only",
+  "pair_scores": {
+    "original": 0.6986043921948462,
+    "full_ft": 0.6989702522477561,
+    "head_only": 0.6992096920514361,
+    "l2sp": 0.6996874614253115,
+    "b2p": 0.6996905300936233,
+    "combined": 0.6999262249317333
+  },
+  "selection": {
+    "original": {
+      "alpha": 0.25,
+      "score": [
+        0.699112824615095,
+        0.7008330505625892
+      ],
+      "mean": 0.6999729375888422
+    },
+    "full_ft": {
+      "alpha": 0.5,
+      "score": [
+        0.6995080393434084,
+        0.7020562464988594
+      ],
+      "mean": 0.7007821429211339
+    },
+    "head_only": {
+      "alpha": 0.25,
+      "score": [
+        0.6991648483677058,
+        0.701280270610512
+      ],
+      "mean": 0.7002225594891089
+    },
+    "l2sp": {
+      "alpha": 0.5,
+      "score": [
+        0.6994802991326177,
+        0.7020352220620646
+      ],
+      "mean": 0.7007577605973412
+    },
+    "b2p": {
+      "alpha": 0.5,
+      "score": [
+        0.6996212107628191,
+        0.7021929406778633
+      ],
+      "mean": 0.7009070757203413
+    },
+    "combined": {
+      "alpha": 0.5,
+      "score": [
+        0.6994298922281654,
+        0.702035808163653
+      ],
+      "mean": 0.7007328501959091
+    }
+  },
+  "scores": {
+    "static": {
+      "targets": [
+        0.6990956745759361,
+        0.7006877096247082
+      ],
+      "mean": 0.6998916921003222
+    },
+    "original_pair": {
+      "targets": [
+        0.6975126351798163,
+        0.6996961492098759
+      ],
+      "mean": 0.6986043921948462
+    },
+    "original_blend": {
+      "targets": [
+        0.699112824615095,
+        0.7008330505625892
+      ],
+      "mean": 0.6999729375888422
+    },
+    "full_ft_pair": {
+      "targets": [
+        0.6969390349127372,
+        0.701001469582775
+      ],
+      "mean": 0.6989702522477561
+    },
+    "full_ft_blend": {
+      "targets": [
+        0.6995080393434084,
+        0.7020562464988594
+      ],
+      "mean": 0.7007821429211339
+    },
+    "head_only_pair": {
+      "targets": [
+        0.6972419662941137,
+        0.7011774178087585
+      ],
+      "mean": 0.6992096920514361
+    },
+    "head_only_blend": {
+      "targets": [
+        0.6991648483677058,
+        0.701280270610512
+      ],
+      "mean": 0.7002225594891089
+    },
+    "l2sp_pair": {
+      "targets": [
+        0.6977602950840216,
+        0.7016146277666012
+      ],
+      "mean": 0.6996874614253115
+    },
+    "l2sp_blend": {
+      "targets": [
+        0.6994802991326177,
+        0.7020352220620646
+      ],
+      "mean": 0.7007577605973412
+    },
+    "b2p_pair": {
+      "targets": [
+        0.6977552880984613,
+        0.7016257720887852
+      ],
+      "mean": 0.6996905300936233
+    },
+    "b2p_blend": {
+      "targets": [
+        0.6996212107628191,
+        0.7021929406778633
+      ],
+      "mean": 0.7009070757203413
+    },
+    "combined_pair": {
+      "targets": [
+        0.6980303493022547,
+        0.7018221005612117
+      ],
+      "mean": 0.6999262249317333
+    },
+    "combined_blend": {
+      "targets": [
+        0.6994298922281654,
+        0.702035808163653
+      ],
+      "mean": 0.7007328501959091
+    }
+  }
+}

@@ -1,0 +1,6 @@
+raw   trees [0, 0]  V2 large-tick wp 0.4329 (t0 0.4344 t1 0.4315) | c0 0.4565 c1 0.3803 c2 0.4510 | V1-es 0.4793
+M     trees [89, 112]  V2 large-tick wp 0.4260 (t0 0.4276 t1 0.4243) | c0 0.4479 c1 0.3743 c2 0.4449 | V1-es 0.4708
+MF    trees [82, 80]  V2 large-tick wp 0.4108 (t0 0.4077 t1 0.4139) | c0 0.4389 c1 0.3441 c2 0.4359 | V1-es 0.4571
+raw   GLOBAL V2 0.69008
+M     GLOBAL V2 0.68820
+MF    GLOBAL V2 0.68411

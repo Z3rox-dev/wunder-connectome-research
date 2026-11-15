@@ -1,0 +1,34 @@
+[     0s] mind-map sequences 160
+[     4s] batch 0 rows 1196
+[     8s] batch 8 rows 2396
+[    12s] batch 16 rows 3596
+[    15s] batch 24 rows 4796
+[    19s] batch 32 rows 5996
+[    23s] batch 40 rows 7196
+[    26s] batch 48 rows 8396
+[    30s] batch 56 rows 9596
+[    33s] batch 64 rows 10796
+[    37s] batch 72 rows 11996
+[    40s] batch 80 rows 13196
+[    44s] batch 88 rows 14396
+[    47s] batch 96 rows 15596
+[    51s] batch 104 rows 16796
+[    54s] batch 112 rows 17996
+[    58s] batch 120 rows 19196
+[    61s] batch 128 rows 20396
+[    65s] batch 136 rows 21596
+[    69s] batch 144 rows 22796
+[    73s] batch 152 rows 23996
+[    73s] scores {'tutti': 0.7466977712554812, 'r0': 0.8113636369261135, 'r1': 0.7784524079566385, 'r2': 0.7186051484516462, 'r3': 0.4692948840919375}
+[    78s] tsne on 9000
+[   120s] tsne done
+[   120s] mind map saved (23996, 14)
+[   124s] replay 0 seq 531 regime 0 start 2000 score 0.809
+[   124s] replay 1 seq 1673 regime 1 start 4450 score 0.839
+[   124s] replay 2 seq 213 regime 2 start 6250 score 0.806
+[   124s] replay 3 seq 1643 regime 3 start 17250 score 0.403
+[   140s] saliency regime 0
+[   153s] saliency regime 1
+[   168s] saliency regime 2
+[   183s] saliency regime 3
+[   183s] done

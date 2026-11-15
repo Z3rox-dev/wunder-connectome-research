@@ -1,0 +1,30 @@
+Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.
+Have fun!
+== RT113  md5 836e2bdd3c466f49a587af7ffb205dff  files: mgu16x.c mgu16x_avx2.so solution.py weights.npz wlob5_c.c 
+shipped .so has_vnni = 1 NO_VNNI env = None
+   side a: finite True  max err 0.00000  mean err 0.000000  rows>5e-3 0/300  ref rms 0.6292  first bad row -1
+   side b: finite True  max err 0.00000  mean err 0.000000  rows>5e-3 0/300  ref rms 0.8607  first bad row -1
+shipped .so has_vnni = 0 NO_VNNI env = 1
+   side a: finite True  max err 0.00000  mean err 0.000000  rows>5e-3 0/300  ref rms 0.6292  first bad row -1
+   side b: finite True  max err 0.00000  mean err 0.000000  rows>5e-3 0/300  ref rms 0.8607  first bad row -1
+   without the shipped .so (gcc 11 fallback): STARTS OK
+orig r0  32.0 r1  42.6 r2  42.3 r3  41.8 us/row | valid-mix average 40.0
+RT113 r0  61.9 r1  31.5 r2  31.2 r3  55.8 us/row | valid-mix average 46.9
+orig r0  31.8 r1  43.1 r2  43.8 r3  42.6 us/row | valid-mix average 40.7
+RT113 r0  61.6 r1  31.6 r2  31.5 r3  56.6 us/row | valid-mix average 47.2
+   predictions finite: True  max |p| 1.964
+ZCHECK_DONE RT113
+== RT112  md5 29eec579e4af10cd45c58a222a8fd78c  files: mgu16x.c mgu16x_avx2.so solution.py weights.npz wlob5_c.c 
+shipped .so has_vnni = 1 NO_VNNI env = None
+   side a: finite True  max err 0.00000  mean err 0.000000  rows>5e-3 0/300  ref rms 0.5757  first bad row -1
+   side b: finite True  max err 0.00000  mean err 0.000000  rows>5e-3 0/300  ref rms 0.8607  first bad row -1
+shipped .so has_vnni = 0 NO_VNNI env = 1
+   side a: finite True  max err 0.00000  mean err 0.000000  rows>5e-3 0/300  ref rms 0.5757  first bad row -1
+   side b: finite True  max err 0.00000  mean err 0.000000  rows>5e-3 0/300  ref rms 0.8607  first bad row -1
+   without the shipped .so (gcc 11 fallback): STARTS OK
+orig r0  30.9 r1  42.8 r2  42.6 r3  42.1 us/row | valid-mix average 40.0
+RT112 r0  62.5 r1  32.1 r2  31.5 r3  55.2 us/row | valid-mix average 47.0
+orig r0  30.9 r1  45.0 r2  43.4 r3  42.2 us/row | valid-mix average 40.6
+RT112 r0  61.7 r1  31.8 r2  31.3 r3  56.4 us/row | valid-mix average 47.2
+   predictions finite: True  max |p| 1.967
+ZCHECK_DONE RT112

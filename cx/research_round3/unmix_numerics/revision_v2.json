@@ -1,0 +1,8 @@
+{
+  "created_utc": "2026-11-03T23:02:49Z",
+  "v1_archive": "v1/archive_hashes.json",
+  "v2_change": "Canonicalize Python spline endpoints a,b through float32 before FP64 interpolation, matching serialized C header exactly. Generalize feature-weight offset to112+SX. No data/target/model selection or tolerance changes.",
+  "reason": "Independent review identified original Python endpoints versus serialized float32 endpoints mismatch.",
+  "probe_sha256": "020a3fcd95b925fb2484b8e72cf8293051f074995ee7a19c2fa942800a08ea32",
+  "production_files_changed": false
+}

@@ -1,0 +1,62 @@
+Wed Nov 11 07:34:10 UTC 2026
+Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.
+Have fun!
+START 06:37
+MIX_DONE LQ3P_s96,LQ3P_s197,LQ3P_s300,LQP_s96,LQP_s197 06:45
+STUDENTS1_DONE 07:20
+F1_DONE 07:24
+STUDENTS2_DONE 07:32
+PROD_T_DONE 07:33
+-rw-r--r-- 1 root root 1818165 11-11_07:24 runs/MA15TF_s96.pt
+-rw-r--r-- 1 root root 1818459 11-11_07:24 runs/MA15TF_s96_last.pt
+-rw-r--r-- 1 root root 1818375 11-11_07:18 runs/MA15T_s96.pt
+-rw-r--r-- 1 root root 1818605 11-11_07:18 runs/MA15T_s96_last.pt
+-rw-r--r-- 1 root root 1834595 11-11_07:33 runs/MA25TF_s197.pt
+-rw-r--r-- 1 root root 1834889 11-11_07:33 runs/MA25TF_s197_last.pt
+-rw-r--r-- 1 root root 1834805 11-11_07:32 runs/MA25T_s197.pt
+-rw-r--r-- 1 root root 1835035 11-11_07:32 runs/MA25T_s197_last.pt
+-rw-r--r-- 1 root root 1897013 11-11_07:22 runs/MB15TF_s96.pt
+-rw-r--r-- 1 root root 1897437 11-11_07:22 runs/MB15TF_s96_last.pt
+-rw-r--r-- 1 root root 1897133 11-11_07:19 runs/MB15T_s96.pt
+-rw-r--r-- 1 root root 1897493 11-11_07:19 runs/MB15T_s96_last.pt
+-rw-r--r-- 1 root root 1913469 11-11_07:23 runs/MB25TF_s197.pt
+-rw-r--r-- 1 root root 1913829 11-11_07:23 runs/MB25TF_s197_last.pt
+-rw-r--r-- 1 root root 1913589 11-11_07:20 runs/MB25T_s197.pt
+-rw-r--r-- 1 root root 1913949 11-11_07:20 runs/MB25T_s197_last.pt
+MA15T_s96 0.7167/0.7096 0.7295/0.7237 
+MA25T_s197 0.7169/0.7097 0.7293/0.7242 
+MB15T_s96 0.7137/0.7083 0.7274/0.7220 
+MB25T_s197 0.7146/0.7079 0.7274/0.7221 
+MA15TF_s96 0.7281/0.7222 
+MA25TF_s197 0.7283/0.7234 
+MB15TF_s96 0.7277/0.7222 
+MB25TF_s197 0.7277/0.7224 
+Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.
+Have fun!
+11-11_07:24 runs/MA15TF_s96.pt
+11-11_07:33 runs/MA25TF_s197.pt
+11-11_07:22 runs/MB15TF_s96.pt
+11-11_07:23 runs/MB25TF_s197.pt
+A models ['runs/MA15TF_s96.pt', 'runs/MA25TF_s197.pt'] [[0.65, 0.5, 0.4], [0.35, 0.5, 0.6]] exact decode: [0, 1]
+a_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 0], [192, 192, 2, 25, 1, 0, 0, 48, 128, 0]] b_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 2], [192, 192, 2, 25, 1, 0, 0, 48, 128, 2], [192, 192, 2, 15, 1, 0, 0, 48, 128, 2]] selftest True
+4423047 /workspace/submission_RT90a_teach16A_int8.zip
+{'t0': 0.7816623992298469, 't1': 0.7560300895909301, 'weighted_pearson': 0.7688462444103885, 'selected_rows': 73744}
+us/row incl. scorer overhead: 45.1  -> full test (39.4M rows) est. 29.6 min here
+A models ['runs/MA15TF_s96.pt', 'runs/MA25TF_s197.pt'] [[0.65, 0.5, 0.4], [0.35, 0.5, 0.6]] exact decode: [0, 1]
+B swap 0 runs/MB15TF_s96.pt
+B swap 1 runs/MB25TF_s197.pt
+a_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 0], [192, 192, 2, 25, 1, 0, 0, 48, 128, 0]] b_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 2], [192, 192, 2, 25, 1, 0, 0, 48, 128, 2], [192, 192, 2, 15, 1, 0, 0, 48, 128, 2]] selftest True
+4423059 /workspace/submission_RT90ab_teach16AB_int8.zip
+{'t0': 0.7813772760084345, 't1': 0.7554220232900508, 'weighted_pearson': 0.7683996496492427, 'selected_rows': 73744}
+us/row incl. scorer overhead: 42.5  -> full test (39.4M rows) est. 27.9 min here
+A models ['runs/MA15QF_s96.pt', 'runs/MA25QF_s197.pt'] [[0.65, 0.5, 0.4], [0.35, 0.5, 0.6]] exact decode: [0, 1]
+B swap 0 runs/MB15TF_s96.pt
+B swap 1 runs/MB25TF_s197.pt
+a_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 0], [192, 192, 2, 25, 1, 0, 0, 48, 128, 0]] b_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 2], [192, 192, 2, 25, 1, 0, 0, 48, 128, 2], [192, 192, 2, 15, 1, 0, 0, 48, 128, 2]] selftest True
+4423468 /workspace/submission_RT90b_teach16B_int8.zip
+{'t0': 0.7817987884146438, 't1': 0.7546003311397971, 'weighted_pearson': 0.7681995597772204, 'selected_rows': 73744}
+us/row incl. scorer overhead: 42.9  -> full test (39.4M rows) est. 28.2 min here
+-rw-rw-r-- 1 root root 4423047 Nov 11 07:34 /workspace/submission_RT90a_teach16A_int8.zip
+-rw-rw-r-- 1 root root 4423059 Nov 11 07:35 /workspace/submission_RT90ab_teach16AB_int8.zip
+-rw-rw-r-- 1 root root 4423468 Nov 11 07:36 /workspace/submission_RT90b_teach16B_int8.zip
+Wed Nov 11 07:36:45 UTC 2026

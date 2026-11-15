@@ -1,0 +1,8 @@
+zeroed rows 0.508; scored rows among them 0.0018 (overall 0.0944)
+valid mask                               base 0.7186  probe 0.7170  drop +0.0016
+all rows                                 base 0.5692  probe 0.4573  drop +0.1118
+unscored rows                            base 0.5427  probe 0.4062  drop +0.1365
+valid mask + 1% density on zeroed rows   base 0.7126  probe 0.7041  drop +0.0085
+valid mask + 2% density on zeroed rows   base 0.7069  probe 0.6920  drop +0.0149
+valid mask + 5% density on zeroed rows   base 0.6912  probe 0.6593  drop +0.0319
+valid mask + 10% density on zeroed rows  base 0.6693  probe 0.6143  drop +0.0550

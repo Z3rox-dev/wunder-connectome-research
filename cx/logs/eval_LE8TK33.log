@@ -1,0 +1,5 @@
+LE8TK33_s300                 valid 0.6912 | train-mix valid 0.6461 | train-holdout 0.6234 | regimes[0.807 0.778 0.739 0.440]
+LE8TK33_s400                 valid 0.6912 | train-mix valid 0.6461 | train-holdout 0.6239 | regimes[0.807 0.779 0.739 0.440]
+LE8TK33_s500                 valid 0.6905 | train-mix valid 0.6454 | train-holdout 0.6232 | regimes[0.806 0.778 0.739 0.438]
+LE8TK33_s600                 valid 0.6910 | train-mix valid 0.6461 | train-holdout 0.6218 | regimes[0.806 0.777 0.738 0.440]
+ENSEMBLE of all              valid 0.6931 | train-mix valid 0.6482 | train-holdout 0.6260 | regimes[0.809 0.780 0.741 0.443]

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/cx/infer_w5b.py", line 15, in <module>
+    X32 = np.load('/dev/shm/v2x32.npy', mmap_mode='r')
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/dev/shm/v2x32.npy'

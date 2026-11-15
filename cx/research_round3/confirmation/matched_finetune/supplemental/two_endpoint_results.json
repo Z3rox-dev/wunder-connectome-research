@@ -1,0 +1,40 @@
+{
+  "endpoints": {
+    "primary_pair": {
+      "candidate": "combined_pair",
+      "control": "head_only_pair",
+      "candidate_score": 0.6900294624080122,
+      "control_score": 0.6894852440910784,
+      "delta": 0.0005442183169338533,
+      "ci95": [
+        -0.00013843230461323407,
+        0.0011972253999161576
+      ],
+      "ci97_5_bonferroni_two_endpoints": [
+        -0.0002274956647485893,
+        0.001296441065437334
+      ]
+    },
+    "teacher_blend": {
+      "candidate": "b2p_blend",
+      "control": "full_ft_blend",
+      "candidate_score": 0.6912871703622395,
+      "control_score": 0.6913873391986951,
+      "delta": -0.00010016883645558305,
+      "ci95": [
+        -0.0003703835189776544,
+        0.00017406065693718892
+      ],
+      "ci97_5_bonferroni_two_endpoints": [
+        -0.0004120390813464922,
+        0.00021486036477960684
+      ]
+    }
+  },
+  "scored_rows": 1759996,
+  "sequences": 937,
+  "extension": "Endpointteacher selected on V1 only before any new V2, alongside unchanged primary endpoint; all fullV1 checkpoints and alphas fixed before V2.",
+  "multiplicity": "95% descriptive intervals plus97.5% per-endpoint intervals: nominal Bonferroni95% for the two newly specified endpoints only. Does not correct historical project search or include training variability.",
+  "selection_lock_sha256": "9f7352f83560fe3655fad32f52ddacd46e79afdce59e2f3657283a2a32d54398",
+  "supplemental_checkpoint_lock_sha256": "4071f05d32b0930fbbdbf86047dc5f01c186039c636df7570689fa125d894c6e"
+}

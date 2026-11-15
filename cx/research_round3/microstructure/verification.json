@@ -1,0 +1,19 @@
+{
+  "max_batch_stream_error": 3.552713678800501e-15,
+  "future_perturbation_prefix_error": 0.0,
+  "reset_error": 0.0,
+  "conditional_sum_recovers_ordinary_error": 1.1920928955078125e-07,
+  "official_metric_error": 4.5102810375396984e-17,
+  "real_sequences_tested": [
+    51,
+    95,
+    97
+  ],
+  "rows_each": 2200,
+  "v2_loaded": false,
+  "source_sha256": {
+    "marked_flow.py": "03713939d876990bfb07f1acbef4addbcfa36faa147fb16e51f81768925c9bd7",
+    "run.py": "b3aa6672df2e41f3e31e0ea728f5ce1033bbfdde5bc6d4d22981f681de3d082d",
+    "verify.py": "58d778c6549d2f7f0c1b6479f4d657c036db491383f11d5ebd7e2c01b3157b14"
+  }
+}

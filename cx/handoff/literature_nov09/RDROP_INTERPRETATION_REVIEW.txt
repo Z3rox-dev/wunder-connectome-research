@@ -1,0 +1,72 @@
+R-DROP — REVIEW INDIPENDENTE DEL REPORT FINALE, 9 NOVEMBRE 2026
+
+Conclusione: il gate di una leva robusta dell’ordine +.002 contro LE8T4 non è
+superato. Il confronto alpha1-alpha0 suggerisce un effetto piccolo e incerto;
+la qualità del candidato resta sostanzialmente uguale al baseline omogeneo.
+Nessun trasferimento, sweep, blend o esclusione di semi deriva da questa review.
+
+V2, media delle quattro predizioni prima della metrica:
+
+BF16 — bs4/chunk1000
+alpha1_vs_alpha0: +0.000410721; IC95 [-0.000362888, +0.001274134]
+alpha1_vs_homogeneous_LE8T4: +0.000053148; IC95 [-0.000797802, +0.000865484]
+alpha0_vs_homogeneous_LE8T4: -0.000357572; IC95 [-0.001284488, +0.000513740]
+alpha1_vs_legacy_LE8T8: -0.000092685; IC95 [-0.000911674, +0.000728417]
+alpha0_vs_legacy_LE8T8: -0.000503406; IC95 [-0.001381252, +0.000380884]
+Delte alpha1-alpha0 per seme: 300: -0.000045767, 400: +0.000717536, 500: -0.000321396, 600: +0.001754084
+
+FP32 senza TF32 — bs4/chunk1000
+alpha1_vs_alpha0: +0.000426136; IC95 [-0.000388300, +0.001316004]
+alpha1_vs_homogeneous_LE8T4: -0.000124887; IC95 [-0.000993033, +0.000744225]
+alpha0_vs_homogeneous_LE8T4: -0.000551023; IC95 [-0.001540092, +0.000367328]
+alpha1_vs_legacy_LE8T8: -0.000303791; IC95 [-0.001202860, +0.000637254]
+alpha0_vs_legacy_LE8T8: -0.000729927; IC95 [-0.001670470, +0.000214348]
+Delte alpha1-alpha0 per seme: 300: -0.000054034, 400: +0.000889185, 500: -0.000427124, 600: +0.001780599
+
+Interpretazione: alpha0 perde in stima puntuale contro LE8T4 in entrambe le
+precisioni; alpha1 recupera gran parte di quel divario. Il pattern è compatibile
+con recupero del costo del dropout, non prova separatamente che il dropout
+danneggi o che KL migliori: anche questi intervalli comprendono zero. Il seme
+600 ha la maggiore delta positiva; 300 e 500 sono negativi. Due coppie positive
+e due negative non danno un miglioramento uniformemente replicato. Tutti e
+quattro i semi restano nel confronto fissato; nessun leave-one-out o rerun scelto.
+
+Le stime candidate-LE8T4 sono +.000053 BF16 e -.000125 FP32. I rispettivi limiti
+superiori IC95 sono +.000865 e +.000744, sotto +.002 per questa incertezza
+condizionata ai modelli. Questo non è un limite universale sull’algoritmo o
+sulla variabilità di nuove repliche di training, ma non sostiene la leva cercata.
+ALL-valid e clean737 non riabilitano il candidato contro LE8T4; clean737 resta
+una diagnostica storica, non un nuovo test indipendente.
+
+Legacy8 ha otto membri e cache storiche BF16 con shape/storage differenti.
+Le delte negative rispetto a esso sono supplementari: il confronto pertinente
+a pari cardinalità e inferenza è LE8T4. FP32 export non equivale ancora al
+kernel C int8 di produzione. BF16/FP32 sono entrambe riportate, senza scegliere
+la precisione più favorevole.
+
+Nota runtime: soltanto alpha1_s300 conserva il wrapper iniziale con pool CUDA
+condivisi e last_o trattenuto. I sette altri run usano pool privati e rilascio
+del riferimento. Pesi/checkpoint originali e archivio del tentativo fallito
+sono immutati. I controlli di parità su 40 update supportano equivalenza delle
+modifiche, ma non costituiscono una replica delle otto epoche; lo stress da
+30.000 update prova robustezza del percorso verificato, non la causa del crash.
+La causa resta non identificata. Non si attribuisce l’esito statistico al crash,
+non si conta il tentativo fallito come risultato predittivo e non si elimina
+alpha1_s300. Il diverso tempo di parete non dimostra un diverso numero di epoche.
+
+Limiti: bootstrap appaiato su sequenze intere, 5000 repliche, condizionato ai
+modelli e alle scelte fissate; non include tutta la varianza fra training e non
+corregge il riuso storico di V2 o la ricerca multipla. Non è stato duplicato lo
+scorer: verificata soltanto la coerenza aritmetica delle dieci delte V2 con gli
+ensemble/baseline nel report, oltre a quattro membri, due precisioni e 16 cache.
+JSON e TXT finali erano entrambi presenti prima della lettura; l’autore del
+report ha confermato completamento del processo CPU con exit0. Nessuna GPU
+usata, nessun punteggio parziale letto e nessun report/protocollo modificato.
+
+Provenienza dei documenti recensiti:
+rdrop/evaluation/rdrop_final.json
+65cd682fbe6753b82355f356ef59aedc1cd38f56f491da189b2f45461edcef1b
+rdrop/evaluation/rdrop_final.txt
+fcf22c8bdb4d624ea2c5eadb6dd052cba9f831e37fd08502de1cd797558ce054
+rdrop/evaluation/training_runtime_note.json
+728807557d9e004062f0d334be9cdb9ea27b758a9cf9641b4e1f7f3a19eed6f5

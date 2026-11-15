@@ -1,0 +1,5 @@
+features (10607, 448) (1873, 448) 2s
+r0: train 1305 valid 398 | first 99 rows | AUC 0.9163 | train recognised 0.943 valid recognised 0.658
+r1: train 1257 valid 347 | first 99 rows | AUC 0.9593 | train recognised 0.945 valid recognised 0.816
+r2: train 3488 valid 431 | first 99 rows | AUC 0.9597 | train recognised 0.984 valid recognised 0.626
+r3: train 4557 valid 697 | first 99 rows | AUC 0.9525 | train recognised 0.959 valid recognised 0.707

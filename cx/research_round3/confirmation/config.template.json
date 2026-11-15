@@ -1,0 +1,8 @@
+{
+  "original": ["/absolute/path/Train_parent700_last.pt", "/absolute/path/Train_parent800_last.pt"],
+  "full_ft": ["/absolute/path/fullft_parent700_epoch3.pt", "/absolute/path/fullft_parent800_epoch3.pt"],
+  "head_only": ["/absolute/path/head_parent700_epoch3.pt", "/absolute/path/head_parent800_epoch3.pt"],
+  "l2sp": ["/absolute/path/l2sp_parent700_epoch3.pt", "/absolute/path/l2sp_parent800_epoch3.pt"],
+  "b2p": ["/absolute/path/b2p_parent700_epoch3.pt", "/absolute/path/b2p_parent800_epoch3.pt"],
+  "combined": ["/absolute/path/combo_parent700_epoch3.pt", "/absolute/path/combo_parent800_epoch3.pt"]
+}

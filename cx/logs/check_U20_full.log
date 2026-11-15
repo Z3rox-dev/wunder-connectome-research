@@ -1,0 +1,3 @@
+{'t0': 0.6894245003830446, 't1': 0.6971976666872064, 'weighted_pearson': 0.6933110835351255, 'selected_rows': 3528273}
+us/row incl. scorer overhead: 71.7  -> full test (39.4M rows) est. 47.1 min here
+CHECK_U20_DONE

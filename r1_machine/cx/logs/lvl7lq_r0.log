@@ -1,0 +1,13 @@
+r20 STQU_s96.npy split v2: scored rows 488653, seq 198; rows with age >= 150: 0.026, >= 300: 0.007
+    baselines for direction: LOGISTIC on (p0, p1) AUC 0.9028 logloss 0.38987 | GBM on (p0, p1, pd, ps) AUC 0.9038 logloss 0.38712
+--- direction: base rate 0.517; belief+ctrl logloss 0.37423 AUC 0.9118  | AUC by age all 0.9118 age<20 0.9240 20-150 0.8596 150-500 0.8098
+  + LQ4        (13 feat, 8s) AUC 0.9601 | logloss change (negative = information): all -0.11771+-0.00346  age<20 -0.10214+-0.00309  20-150 -0.17124+-0.00820  150-500 -0.20051+-0.03219  | top: pd 0.54, p0 0.08, lq4_b1 0.07, lq4_b0 0.06, net8 0.05, lq4_amp1 0.03
+  + LQ16       (13 feat, 8s) AUC 0.9195 | logloss change (negative = information): all -0.01487+-0.00128  age<20 -0.01154+-0.00090  20-150 -0.02636+-0.00329  150-500 -0.04020+-0.02190  | top: pd 0.71, p0 0.11, p1 0.04, lq16_b1 0.02, lq16_b0 0.02, age 0.01
+  + LQ64       (13 feat, 7s) AUC 0.9113 | logloss change (negative = information): all +0.00119+-0.00058  age<20 +0.00110+-0.00034  20-150 +0.00067+-0.00185  150-500 +0.00733+-0.00580  | top: pd 0.75, p0 0.12, p1 0.04, age 0.02, lvb 0.01, lva 0.01
+  + LQ256      (13 feat, 8s) AUC 0.9110 | logloss change (negative = information): all +0.00171+-0.00051  age<20 +0.00162+-0.00031  20-150 +0.00092+-0.00158  150-500 +0.00803+-0.00587  | top: pd 0.75, p0 0.11, p1 0.04, age 0.02, lvb 0.01, lva 0.01
+    baselines for run: LOGISTIC on (p0, p1) AUC 0.6783 logloss 0.54615 | GBM on (p0, p1, pd, ps) AUC 0.7497 logloss 0.49913
+--- run: base rate 0.728; belief+ctrl logloss 0.47978 AUC 0.7808  | AUC by age all 0.7808 age<20 0.7682 20-150 0.7018 150-500 0.6666
+  + LQ4        (13 feat, 8s) AUC 0.8601 | logloss change (negative = information): all -0.07597+-0.00200  age<20 -0.08733+-0.00211  20-150 -0.03125+-0.00357  150-500 -0.02730+-0.01176  | top: ps 0.14, age 0.12, lq4_mady 0.11, p0 0.09, p1 0.09, lq4_b0 0.06
+  + LQ16       (13 feat, 9s) AUC 0.7907 | logloss change (negative = information): all -0.00763+-0.00084  age<20 -0.00881+-0.00073  20-150 -0.00251+-0.00199  150-500 -0.00152+-0.00663  | top: ps 0.20, p0 0.16, p1 0.16, age 0.15, pd 0.08, spread 0.03
+  + LQ64       (13 feat, 8s) AUC 0.7804 | logloss change (negative = information): all +0.00030+-0.00061  age<20 +0.00012+-0.00046  20-150 +0.00198+-0.00189  150-500 +0.00100+-0.00651  | top: ps 0.22, p0 0.17, p1 0.17, age 0.16, pd 0.08, spread 0.04
+  + LQ256      (13 feat, 8s) AUC 0.7801 | logloss change (negative = information): all +0.00074+-0.00075  age<20 +0.00031+-0.00053  20-150 +0.00286+-0.00210  150-500 +0.00014+-0.00693  | top: ps 0.21, p0 0.17, p1 0.17, age 0.16, pd 0.09, spread 0.04

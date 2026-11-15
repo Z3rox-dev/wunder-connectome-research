@@ -1,0 +1,63 @@
+{
+  "status": "REMOTE_CAMPAIGN_COMPLETE",
+  "utc": "2026-11-09T19:56:03.255583+00:00",
+  "supervisor": {
+    "name": "cx_literature_dae",
+    "group": "cx_literature_dae",
+    "start": 1794249990,
+    "stop": 1794254104,
+    "now": 1794254163,
+    "state": 100,
+    "statename": "EXITED",
+    "spawnerr": "",
+    "exitstatus": 0,
+    "logfile": "/workspace/cx_lit_dae_nov09/handoff/literature_nov09/dae/runner.log",
+    "stdout_logfile": "/workspace/cx_lit_dae_nov09/handoff/literature_nov09/dae/runner.log",
+    "stderr_logfile": "",
+    "pid": 0,
+    "description": "Nov 09 07:55 PM"
+  },
+  "models": [
+    {
+      "name": "LITDAE0_s300",
+      "seconds": 542.6118640848435,
+      "end": "2026-11-09T18:55:33.140445+00:00"
+    },
+    {
+      "name": "LITDAE0_s400",
+      "seconds": 511.30568871693686,
+      "end": "2026-11-09T19:12:50.826459+00:00"
+    },
+    {
+      "name": "LITDAE0_s500",
+      "seconds": 521.3546193090733,
+      "end": "2026-11-09T19:30:18.624484+00:00"
+    },
+    {
+      "name": "LITDAE0_s600",
+      "seconds": 491.4465713200625,
+      "end": "2026-11-09T19:46:56.584715+00:00"
+    },
+    {
+      "name": "LITDAE1_s300",
+      "seconds": 526.3574073119089,
+      "end": "2026-11-09T19:04:19.509814+00:00"
+    },
+    {
+      "name": "LITDAE1_s400",
+      "seconds": 526.422504587099,
+      "end": "2026-11-09T19:21:37.259467+00:00"
+    },
+    {
+      "name": "LITDAE1_s500",
+      "seconds": 506.4921187190339,
+      "end": "2026-11-09T19:38:45.127653+00:00"
+    },
+    {
+      "name": "LITDAE1_s600",
+      "seconds": 486.4856615131721,
+      "end": "2026-11-09T19:55:03.080767+00:00"
+    }
+  ],
+  "gpu_processes": []
+}

@@ -1,0 +1,22 @@
+{
+  "lane": "mask",
+  "state": "complete",
+  "start": "2026-11-09T10:57:34.837669+00:00",
+  "upstream": {
+    "supervisor_program": "cx_nov09_mask",
+    "runner_pid": 1378854,
+    "runner_start_ticks": 144750939,
+    "model_prefix": "N9MASK",
+    "status_directory": "/workspace/cx/handoff/nov09_eval",
+    "seeds": [
+      500,
+      600
+    ]
+  },
+  "dependency_complete": "2026-11-09T11:38:15.452005+00:00",
+  "models": [
+    "N9IL_s500",
+    "N9IL_s600"
+  ],
+  "end": "2026-11-09T12:15:25.494220+00:00"
+}

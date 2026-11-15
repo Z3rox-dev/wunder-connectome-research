@@ -1,0 +1,27 @@
+{
+  "update_count": 40,
+  "new_sequences_after_updates": 20,
+  "alpha": 0,
+  "seed": 12345,
+  "max_loss_difference": 0.0,
+  "max_weight_difference": 0.0,
+  "max_gradient_difference": 0.0,
+  "final_state_difference": 0.0,
+  "final_rng_identical": true,
+  "arms": {
+    "shared": {
+      "elapsed_s": 5.153406266123056,
+      "peak_allocated_gb": 0.980685312,
+      "peak_reserved_gb": 1.281359872,
+      "source_sha256": "182ad1c1aecf5dd674fa4b71a922399a1a879aa502bfcd7c98d8ff5c12c88cac"
+    },
+    "private": {
+      "elapsed_s": 1.2207680349238217,
+      "peak_allocated_gb": 0.996000256,
+      "peak_reserved_gb": 2.111832064,
+      "source_sha256": "20e6fc06df852b30cb01b6cbb1f89e83db7347056cfce9f47696f509251fd4ae"
+    }
+  },
+  "note": "Equality would establish this bounded numerical check, not prove the cause of the original crash.",
+  "pass": true
+}

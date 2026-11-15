@@ -1,0 +1,35 @@
+{
+  "selection": {
+    "current": {
+      "epoch": 8,
+      "alpha": 0.25,
+      "score": 0.7026063776232774
+    },
+    "row": {
+      "epoch": 4,
+      "alpha": 0.25,
+      "score": 0.7023212928196239
+    },
+    "event": {
+      "epoch": 4,
+      "alpha": 0.25,
+      "score": 0.703238025463507
+    }
+  },
+  "sha256": {
+    "selected.pt": "83a24a26071d527c496537c8634a114702fcc2ea911eeacf866f2d16fbfe660d",
+    "projection.npz": "61557623a80b16c6da14c3cb456a692ad1e2de3f7844d0965822d79cb2255ecd",
+    "selection.json": "3af1b2dfe67a5691c35741c7c524a906ceb767abb821f2f1451f58024e53572d",
+    "train.py": "eec301a0f5b97af2b979ef4ea01cf33bf4b48cfd0588c0e95e67130ddfc6c7ab",
+    "evaluate.py": "ba263b746b99ceb8b04e3bfb40b84c3dc3ba59cd327cadc0735670651d7df701",
+    "protocol.json": "694d07e5d90b86d5883d9ea0faebc6b3a6721f9175b020917c79ae9cda73ea32"
+  },
+  "causal_regime_v1_mismatches": 0,
+  "decision": "Event beats both controls on V1; evaluate exactly these three fixed variants on fullV2 once.",
+  "pre_evaluation_fix": "Initial evaluator failed during import before loading any V2 data because root train.py shadowed local module; corrected module path order. Model selection and checkpoint unchanged.",
+  "post_evaluation_serialization_fix": {
+    "old_evaluator_sha256": "eecd2f5244f1db5fd0841df26c9357a8aa100eed6f77dec20be5083baf43cd2b",
+    "new_evaluator_sha256": "ba263b746b99ceb8b04e3bfb40b84c3dc3ba59cd327cadc0735670651d7df701",
+    "change": "Only prediction index key row -> row_index to avoid collision with row-memory prediction array. All V2 moments were saved before error; no model, selection, or numerical change."
+  }
+}

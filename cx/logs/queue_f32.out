@@ -1,0 +1,6 @@
+[32mActivated conda/uv virtual environment at [36m/venv/main[0m
+./queue_f32.sh: line 8: 139305 Killed                  python train.py --name F32_s96 $H --f32 1 > logs/F32_s96.log 2>&1
+F32_DONE
+F32_DONE
+F32_DONE
+F32_DONE

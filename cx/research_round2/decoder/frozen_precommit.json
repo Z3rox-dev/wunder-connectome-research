@@ -1,0 +1,26 @@
+{
+  "status": "EXPLORATORY FOLLOW-UP: first V2 results already seen",
+  "hypothesis": "freeze affine, learn symmetric shape only",
+  "grid": [
+    [
+      "regime",
+      0.01
+    ],
+    [
+      "regime",
+      0.1
+    ],
+    [
+      "spread",
+      0.01
+    ],
+    [
+      "spread",
+      0.1
+    ]
+  ],
+  "selection": "same inner V1 only, keep baseline if no improvement",
+  "steps": 300,
+  "batch": 8192,
+  "replication": "same chosen kind/lambda on seed300 without retuning if selected by innerV1 and positive V2"
+}

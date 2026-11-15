@@ -1,0 +1,6 @@
+d= 1 tutte        guadagno fuori campione -0.00113 | peso relativo della previsione passata r0t0:+0.02 r0t1:+0.05 r1t0:-0.03 r1t1:+0.01 r2t0:-0.05 r2t1:-0.11 r3t0:-0.02 r3t1:-0.05
+d= 1 righe evento guadagno fuori campione -0.00002 | peso relativo della previsione passata r0t0:+0.05 r0t1:+0.10 r1t0:-0.05 r1t1:-0.02 r2t0:-0.05 r2t1:-0.20 r3t0:-0.09 r3t1:-0.05
+d= 5 tutte        guadagno fuori campione -0.00114 | peso relativo della previsione passata r0t0:-0.02 r0t1:-0.00 r1t0:-0.03 r1t1:-0.01 r2t0:-0.05 r2t1:-0.07 r3t0:+0.01 r3t1:-0.05
+d= 5 righe evento guadagno fuori campione -0.00003 | peso relativo della previsione passata r0t0:+0.01 r0t1:+0.04 r1t0:-0.02 r1t1:+0.01 r2t0:-0.08 r2t1:-0.15 r3t0:-0.03 r3t1:+0.01
+d=20 tutte        guadagno fuori campione -0.00112 | peso relativo della previsione passata r0t0:-0.01 r0t1:-0.01 r1t0:-0.00 r1t1:+0.00 r2t0:-0.05 r2t1:-0.04 r3t0:-0.01 r3t1:-0.05
+d=20 righe evento guadagno fuori campione -0.00003 | peso relativo della previsione passata r0t0:-0.00 r0t1:+0.02 r1t0:-0.01 r1t1:+0.01 r2t0:-0.04 r2t1:-0.03 r3t0:-0.03 r3t1:-0.01

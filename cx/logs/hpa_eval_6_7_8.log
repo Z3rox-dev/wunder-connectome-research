@@ -1,0 +1,4 @@
+HA06_s96                     valid 0.6987 | train-mix valid 0.6542 | train-holdout 0.6247 | regimes[0.814 0.786 0.746 0.451]
+HA07_s96                     valid 0.7038 | train-mix valid 0.6600 | train-holdout 0.6250 | regimes[0.817 0.791 0.750 0.462]
+HA08_s96                     valid 0.7008 | train-mix valid 0.6565 | train-holdout 0.6253 | regimes[0.816 0.788 0.749 0.455]
+ENSEMBLE of all              valid 0.7018 | train-mix valid 0.6576 | train-holdout 0.6257 | regimes[0.817 0.789 0.750 0.457]

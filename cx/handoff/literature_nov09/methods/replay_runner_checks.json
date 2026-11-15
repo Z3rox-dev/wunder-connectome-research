@@ -1,0 +1,11 @@
+{
+  "duplicate_launcher_rejected": true,
+  "missing_private_pool_qa_rejected": true,
+  "startup_failure_recorded": true,
+  "explicit_complete_resume_skips": true,
+  "implicit_overwrite_rejected": true,
+  "source_drift_rejected": true,
+  "status": "passed",
+  "gpu_used": false,
+  "subprocess_started": false
+}

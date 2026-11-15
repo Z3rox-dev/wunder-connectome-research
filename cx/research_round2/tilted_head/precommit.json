@@ -1,0 +1,40 @@
+{
+  "backbone": "/workspace/cx/runs/LE8TM_s700_last.pt",
+  "backbone_sha256": "2265af09cf51e778c96de25c396e0903904a950b2dbb25789acee970c0d9c6f5",
+  "cache": "/workspace/cx/research_round2/joint_head",
+  "fit_train_sequences": 512,
+  "fit_v1_sequences": 624,
+  "tune_v1_sequences": 312,
+  "variants": [
+    "ordinary CE + weighted-ratio decoder",
+    "per-target abs(y) CE + plain mean of tilted q"
+  ],
+  "capacity": "identical residual4x192x30 +4x30=23160 parameters",
+  "epochs": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    12,
+    20
+  ],
+  "alphas": [
+    0.0,
+    0.1,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "seeds": [
+    701,
+    1701
+  ],
+  "optimizer": "AdamW lr.001 wd.1, batch4096, same per-seed permutations",
+  "objective": "1-WP+.1 weightedMSE+.35 sum(2 normalized CE)+.001 sum(W^2)/4",
+  "init_parity_max_abs": 7.152557373046875e-07,
+  "epsilon": "qinit softmax(oldlogits+log(m0+1e-4)); centers m1/(m0+1e-4); matches old ratio exactly. True abs(y) weights, zeros remain zero.",
+  "selection": "V1inner tune only. No V2 opened/scored until selected weights saved. Full V2 only if tilted selected positive.",
+  "note": "Exploratory research after older V2 experiments; V1inner disjoint from backbone train.",
+  "source_sha256": "641cdf847a295467520bd842332275a8bfdd9d0c89cb1b62339f4047097cf34b"
+}

@@ -1,0 +1,5 @@
+ALL: half-half corr 0.9980  score(8) 0.6936  noise-free ceiling 0.6939  (+0.0004)
+r0: half-half corr 0.9984  score(8) 0.8094  noise-free ceiling 0.8098  (+0.0003)
+r1: half-half corr 0.9981  score(8) 0.7797  noise-free ceiling 0.7800  (+0.0004)
+r2: half-half corr 0.9976  score(8) 0.7401  noise-free ceiling 0.7405  (+0.0004)
+r3: half-half corr 0.9947  score(8) 0.4437  noise-free ceiling 0.4443  (+0.0006)

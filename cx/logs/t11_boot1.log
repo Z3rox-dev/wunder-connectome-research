@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/cx/paired_boot.py", line 18, in <module>
+    names = sys.argv[1:]; Q = {n: load_q(n) for n in names}; rng = np.random.default_rng(0); B = 2000
+                                  ^^^^^^^^^
+  File "/workspace/cx/paired_boot.py", line 17, in load_q
+    z = np.load(f'/dev/shm/q_{n}.npz'); return z['v'].astype(np.float32), z['h'].astype(np.float32)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/dev/shm/q_UT11_s96.npz'

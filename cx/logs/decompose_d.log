@@ -1,0 +1,9 @@
+(A) base score on 240 valid seqs: all 0.6685 | large tick 0.4406 | other regimes 0.7926
+(B) share of the output sensitivity coming from inputs k rows back (|grad x input std|, 48 seqs x 3 anchor rows)
+(C) probes: 114994 fit rows (V1 half), 102591 test rows (V2 half); model output on test rows 0.7030
+(D) linear residual probes, test half: model output alone (refit) 0.7030
+   + raw current row (112)                 : 0.6911 (-0.0118)
+   + encoder output (current row)          : 0.6860 (-0.0170)
+   + state after layer 1                   : 0.6834 (-0.0196)
+   + final state                           : 0.6848 (-0.0182)
+   + final states 50/200/1000 rows back    : 0.6609 (-0.0420)

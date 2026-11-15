@@ -1,0 +1,61 @@
+REPLAY256 — SCREEN DI ADATTAMENTO CONCLUSO, 9 NOVEMBRE 2026
+
+Esito: GATE PREREGISTRATO NON SUPERATO. Tutte le quattro differenze individuali
+sono positive, ma l'effetto è inferiore alle soglie fissate prima degli score.
+Nessuna conferma da zero avviata da questo agente.
+
+Protocollo invariato: quattro coppie da LE8T_s300/400/500/600, una epoca Train
+only, AdamW nuovo, OneCycle picco lr0.0001, replay256 con gradiente contro replay
+identico no-grad,1000 nuove righe/update,13.920 update per membro. Checkpoint
+finale fisso. Unica valutazione V1, BF16, bs4/chunk1000. Zero valutazioni V2.
+
+V1 per seme:
+seme     parent          controllo        gradiente         grad−controllo
+300      .6935147724     .6933578097      .6934701241       +.0001123144
+400      .6942137440     .6935670220      .6937148170       +.0001477950
+500      .6949232180     .6949191238      .6949631187       +.0000439949
+600      .6939762968     .6939984292      .6941763671       +.0001779379
+Media delle quattro differenze: +.0001205106.
+
+Ensemble a quattro membri, stessa precisione e shape:
+parent       .6962927445
+controllo    .6961991946
+gradiente    .6962842331
+
+Gradiente−controllo: +.0000850385.
+Bootstrap appaiato per sequenza,2000 repliche, CI95:
+[-.0001362471,+.0003039845].
+Gradiente−parent: -.0000085115, CI95[-.0002548259,+.0002248079].
+
+Gate fissato:
+- almeno3/4 differenze positive: PASS,4/4;
+- media differenze >=.0003: FAIL;
+- differenza ensemble >=.0003: FAIL;
+- ensemble gradiente non inferiore ai parent: FAIL (differenza circa−.000009).
+Non si cambia il criterio dopo avere osservato i risultati.
+
+Interpretazione: la sonda a pesi fissi aveva trovato un gradiente diverso del
+20–21%, e il replay recupera parte di quel percorso. Il cambiamento del gradiente
+è reale, ma non implica un beneficio di generalizzazione grande: in questo
+adattamento il vantaggio sul controllo è piccolo e il risultato pareggia i parent.
+Un esito nullo dopo una sola epoca su modelli già allenati non dimostra che il
+training da inizializzazione sia equivalente. Non c'è però promozione secondo
+il protocollo scelto. V1 è selezione ed è stato riutilizzato storicamente;
+gli intervalli sono descrittivi e condizionati a questo screen.
+
+Integrità:
+-8job conclusi exit0,100–105s ciascuno; somma tempi820.05s;
+-13.920 step ciascuno, numero e schedule invariati fra i bracci;
+-una sola EVAL finale V1 perjob, nessun V2;
+-score dai cache e EVAL del trainer coincidono entro2.89e−15;
+-tutti gli hash delle sorgenti/protocollo congelati sono invariati;
+-inferenza del modello conserva architettura e costo; nessuna GPU aggiunta
+  dall'evaluatore CPU;
+-nessuna modifica a core o registri root durante lo screen.
+
+Artefatti:
+results/screen_summary.json — metriche, bootstrap, gate.
+results/screen_integrity.json — controlli perjob, numeri step, hash e parità score.
+results/*.v1.scored.npy e relative provenance — predizioni soloV1 scored su disco.
+results/*.status.json — stati e audit della coda.
+SCREEN_PROTOCOL.txt — criteri fissati prima del lancio.

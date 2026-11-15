@@ -1,0 +1,12 @@
+train r0 seqs  185 touch up-share 0.493  run up-share 0.504  per-seq balance mean -0.001 sd 0.197
+train r1 seqs  177 touch up-share 0.517  run up-share 0.499  per-seq balance mean +0.008 sd 0.128
+train r2 seqs  487 touch up-share 0.498  run up-share 0.484  per-seq balance mean -0.017 sd 0.209
+train r3 seqs  651 touch up-share 0.494  run up-share 0.498  per-seq balance mean -0.010 sd 0.146
+V1    r0 seqs  200 touch up-share 0.504  run up-share 0.490  per-seq balance mean -0.014 sd 0.133
+V1    r1 seqs  184 touch up-share 0.512  run up-share 0.502  per-seq balance mean +0.010 sd 0.101
+V1    r2 seqs  201 touch up-share 0.506  run up-share 0.508  per-seq balance mean +0.014 sd 0.131
+V1    r3 seqs  351 touch up-share 0.499  run up-share 0.496  per-seq balance mean -0.003 sd 0.114
+V2    r0 seqs  198 touch up-share 0.516  run up-share 0.497  per-seq balance mean -0.001 sd 0.118
+V2    r1 seqs  163 touch up-share 0.516  run up-share 0.500  per-seq balance mean +0.010 sd 0.081
+V2    r2 seqs  230 touch up-share 0.491  run up-share 0.509  per-seq balance mean -0.001 sd 0.140
+V2    r3 seqs  346 touch up-share 0.504  run up-share 0.486  per-seq balance mean +0.000 sd 0.119

@@ -1,0 +1,14 @@
+extra features /dev/shm/lvl/r3_bd.npz (1716179, 41)
+r3 HON5q_k.npy split v2: scored rows 861995, seq 346; rows with age >= 150: 0.203, >= 300: 0.097
+    baselines for direction: LOGISTIC on (p0, p1) AUC 0.8273 logloss 0.50570 | GBM on (p0, p1, pd, ps) AUC 0.8633 logloss 0.45336
+--- direction: base rate 0.527; belief+ctrl logloss 0.45294 AUC 0.8642  | AUC by age all 0.8642 age<20 0.9425 20-150 0.8149 150-500 0.7674 >=500 0.7137
+  + bd         (41 feat, 25s) AUC 0.8636 | logloss change (negative = information): all +0.00151+-0.00176  age<20 +0.00220+-0.00047  20-150 +0.00150+-0.00161  150-500 +0.00378+-0.00529  >=500 -0.01141+-0.01602  | top: pd 0.31, p1 0.21, ps 0.16, imb 0.08, p0 0.03, lva 0.02
+  + bdvol      (14 feat, 16s) AUC 0.8621 | logloss change (negative = information): all +0.00340+-0.00148  age<20 +0.00217+-0.00051  20-150 +0.00410+-0.00136  150-500 +0.00893+-0.00419  >=500 -0.01123+-0.01243  | top: pd 0.35, p1 0.20, ps 0.18, imb 0.07, p0 0.03, bd_vup0 0.02
+  + bdflow     (15 feat, 17s) AUC 0.8634 | logloss change (negative = information): all +0.00128+-0.00118  age<20 +0.00162+-0.00038  20-150 +0.00062+-0.00124  150-500 +0.00001+-0.00397  >=500 +0.00847+-0.01143  | top: pd 0.34, p1 0.22, ps 0.17, imb 0.08, p0 0.04, lva 0.02
+  + bdhist     (11 feat, 15s) AUC 0.8631 | logloss change (negative = information): all +0.00179+-0.00181  age<20 +0.00145+-0.00051  20-150 +0.00036+-0.00154  150-500 +0.00528+-0.00548  >=500 +0.00536+-0.01765  | top: pd 0.32, p1 0.21, ps 0.18, imb 0.09, p0 0.03, lva 0.02
+    baselines for run: LOGISTIC on (p0, p1) AUC 0.6093 logloss 0.58825 | GBM on (p0, p1, pd, ps) AUC 0.6712 logloss 0.55172
+--- run: base rate 0.299; belief+ctrl logloss 0.55159 AUC 0.6788  | AUC by age all 0.6788 age<20 0.7767 20-150 0.5832 150-500 0.5359 >=500 0.5743
+  + bd         (41 feat, 25s) AUC 0.6755 | logloss change (negative = information): all +0.00354+-0.00167  age<20 +0.00452+-0.00046  20-150 +0.00272+-0.00154  150-500 +0.00157+-0.00544  >=500 +0.00950+-0.01520  | top: age 0.16, bd_sinceflip 0.13, ps 0.10, p1 0.05, p0 0.04, bd_vlo0 0.03
+  + bdvol      (14 feat, 18s) AUC 0.6712 | logloss change (negative = information): all +0.00405+-0.00123  age<20 +0.00291+-0.00040  20-150 +0.00471+-0.00122  150-500 +0.00120+-0.00388  >=500 +0.01714+-0.01337  | top: age 0.29, ps 0.15, p1 0.07, p0 0.06, bd_vlo0 0.06, bd_vup0 0.05
+  + bdflow     (15 feat, 18s) AUC 0.6788 | logloss change (negative = information): all +0.00182+-0.00133  age<20 +0.00292+-0.00036  20-150 +0.00086+-0.00120  150-500 +0.00143+-0.00436  >=500 +0.00251+-0.01161  | top: age 0.29, ps 0.14, p1 0.07, p0 0.07, bd_trdlo 0.04, bd_trlo500 0.03
+  + bdhist     (11 feat, 16s) AUC 0.6745 | logloss change (negative = information): all +0.00228+-0.00138  age<20 +0.00291+-0.00045  20-150 +0.00178+-0.00145  150-500 +0.00147+-0.00382  >=500 +0.00426+-0.01114  | top: age 0.20, bd_sinceflip 0.16, ps 0.12, bd_alt 0.05, p1 0.05, p0 0.05

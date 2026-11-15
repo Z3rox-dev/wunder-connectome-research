@@ -1,0 +1,19 @@
+Namespace(name='WLOB4ST_s500', outdir='/workspace/cx/agy_exp/runs', hid=192, layers=3, cell='rglru-H192-k4-c1536-g40', s_hid=48, inst_hid=128, um_var=3, odrop=0.06, hz=5, hzt='4,16,64,256', hzg=0.25, hzm=0.5, tdb=1.0, ema=0.995, epochs=7.0, bs=16, chunk=1000, lr=0.001, wd=0.02, mse=0.1, wcw=1.0, dist=1.0, maskw='data/train_pm.npy', maskfloor=0.1, addvalid='', vrep=3, validonly='', subset='', nseq=0, teacher='', kd=0.0, kdreg='', mirror='exact', pmirror=0.5, mirreg='1,2,3', init='', seed=500, evals=2, save_all_evals=0, amp=1, fast=1, graph=1, max_batches=0) params: 1154131 (decay=1136032, nodecay=18099) nb_steps: 4465
+graph: captured first-chunk and continuing-chunk steps
+b 0/4465 loss 10.8775 lr 4.00e-05 vram 2.84G t 1.8s
+b 25/4465 loss 6.7473 lr 7.18e-05 vram 3.29G t 29.7s
+b 50/4465 loss 6.5303 lr 1.58e-04 vram 3.52G t 57.4s
+b 75/4465 loss 5.6192 lr 2.89e-04 vram 3.52G t 84.8s
+b 100/4465 loss 6.2976 lr 4.49e-04 vram 3.52G t 112.0s
+b 125/4465 loss 5.5508 lr 6.17e-04 vram 3.52G t 139.7s
+b 150/4465 loss 5.8234 lr 7.73e-04 vram 3.52G t 176.8s
+b 175/4465 loss 5.9941 lr 8.98e-04 vram 3.52G t 220.1s
+b 200/4465 loss 5.8287 lr 9.77e-04 vram 3.52G t 269.9s
+b 225/4465 loss 5.8438 lr 1.00e-03 vram 3.68G t 320.9s
+b 250/4465 loss 6.3238 lr 1.00e-03 vram 3.68G t 371.8s
+b 275/4465 loss 5.8776 lr 1.00e-03 vram 3.68G t 423.9s
+b 300/4465 loss 6.2317 lr 9.99e-04 vram 3.68G t 478.7s
+b 325/4465 loss 5.6674 lr 9.99e-04 vram 3.68G t 532.6s
+b 350/4465 loss 5.5714 lr 9.98e-04 vram 3.68G t 588.5s
+b 375/4465 loss 6.1065 lr 9.97e-04 vram 3.68G t 645.1s
+b 400/4465 loss 5.1853 lr 9.96e-04 vram 3.68G t 699.6s

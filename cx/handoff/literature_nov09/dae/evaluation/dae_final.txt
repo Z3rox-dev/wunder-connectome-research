@@ -1,0 +1,32 @@
+DAE — CONFRONTO FISSATO PRIMA DELLE PREDIZIONI
+Media delle previsioni dei quattro semi, poi metrica globale. Nessuna selezione di semi o blend.
+IC95%: bootstrap appaiato per sequenza, 5000 repliche; non corretto per ricerca multipla.
+
+OWN — BF16
+alpha0: ALL 0.692883186, V2 0.689920656, clean737 0.691548616
+alpha1: ALL 0.691878399, V2 0.688732310, clean737 0.690533930
+alpha1_vs_alpha0, V2: delta -0.001188346, IC95% [-0.002686407; +0.000397180]
+alpha1_vs_homogeneous_LE8T4, V2: delta -0.001460516, IC95% [-0.002964997; +0.000107274]
+alpha0_vs_homogeneous_LE8T4, V2: delta -0.000272170, IC95% [-0.001115556; +0.000556519]
+alpha1_vs_legacy_LE8T8, V2: delta -0.001606350, IC95% [-0.003065810; -0.000051655]
+alpha0_vs_legacy_LE8T8, V2: delta -0.000418004, IC95% [-0.001161963; +0.000322092]
+Delta per seme alpha1-alpha0 V2: 300: -0.0003305, 400: -0.0006736, 500: -0.0016012, 600: -0.0009074
+
+EXPORT — FP32, TF32 disabilitato
+alpha0: ALL 0.693065019, V2 0.689680855, clean737 0.691396513
+alpha1: ALL 0.691798001, V2 0.688703843, clean737 0.690585678
+alpha1_vs_alpha0, V2: delta -0.000977012, IC95% [-0.002340497; +0.000471495]
+alpha1_vs_homogeneous_LE8T4, V2: delta -0.001455913, IC95% [-0.002880673; +0.000077356]
+alpha0_vs_homogeneous_LE8T4, V2: delta -0.000478901, IC95% [-0.001309388; +0.000307773]
+alpha1_vs_legacy_LE8T8, V2: delta -0.001634817, IC95% [-0.003039164; -0.000145730]
+alpha0_vs_legacy_LE8T8, V2: delta -0.000657805, IC95% [-0.001492930; +0.000173251]
+Delta per seme alpha1-alpha0 V2: 300: -0.0004253, 400: -0.0003944, 500: -0.0014915, 600: -0.0004472
+
+LIMITI
+Historically reused V2; bootstrap is conditional on fitted models and fixed choices.
+Whole-sequence resampling does not measure training-seed uncertainty or correct all historical multiple testing.
+Legacy8 is BF16 with historical shape and float16 cache storage; export comparisons to it are mixed precision.
+V2_clean737 is descriptive, not a newly untouched holdout.
+No seed, precision, blend or slice is selected using these results.
+
+Report dettagliato: dae_final.json; include regimi, bootstrap per slice e provenienza completa.

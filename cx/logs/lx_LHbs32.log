@@ -1,0 +1,17 @@
+LHbs32_s300      V2 all 0.6861 | r0 0.8148 r1 0.7740 r2 0.7297 r3 0.4239
+LHbs32_s400      V2 all 0.6856 | r0 0.8146 r1 0.7743 r2 0.7297 r3 0.4219
+LE8F_s300        (no cache)
+LE8F_s400        (no cache)
+LHbs32_s300                              all 0.4239 | c0 0.4458 | c1 0.3620 | c2 0.4492 | no c1 0.4475
+LHbs32_s400                              all 0.4219 | c0 0.4430 | c1 0.3622 | c2 0.4472 | no c1 0.4448
+Traceback (most recent call last):
+  File "/workspace/cx/plots/r3_cluster.py", line 17, in <module>
+    ns = spec.split('+'); P = sum(np.load(f'/dev/shm/q_{n}.npz')['v'].astype(np.float32) for n in ns) / len(ns)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/plots/r3_cluster.py", line 17, in <genexpr>
+    ns = spec.split('+'); P = sum(np.load(f'/dev/shm/q_{n}.npz')['v'].astype(np.float32) for n in ns) / len(ns)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/dev/shm/q_LE8F_s300.npz'

@@ -1,0 +1,51 @@
+subset data/all_r3.npy 4557
+Namespace(name='PW5CT6_s96_r3z', outdir='/workspace/cx/runs_x', hid=192, layers=3, cell='rglru-H192-k4-c1536-g80', s_hid=48, rk_hid=8, inst_hid=128, um_var=3, odrop=0.03, hz=5, hzt='4,16,64,256', hzg=1.0, hzm=0.5, tdb=1.0, ema=0.98, epochs=4.0, bs=16, chunk=1000, lr=0.0004, wd=0.01, mse=0.1, wcw=1.0, dist=1.0, maskw='data/train_pm.npy', maskfloor=0.1, addvalid='', vrep=0, validonly='', subset='data/all_r3.npy', nseq=0, teacher='/workspace/tch_oof/sp6/train_tchSP6.npy', kd=1000.0, kdreg='1.0,0.75,0.75,2.0', mirror='', pmirror=0.5, mirreg='', init='runs_x/PW5CT6_s96.pt', seed=96, evals=1, save_all_evals=0, amp=1, fast=1, graph=1, max_batches=0) params: 1628051 (decay=1607872, nodecay=20179) nb_steps: 1139
+graph: captured first-chunk and continuing-chunk steps
+b 0/1139 loss 6.8321 lr 1.63e-05 vram 2.15G t 2.3s
+b 25/1139 loss 6.5434 lr 1.82e-04 vram 2.40G t 14.4s
+b 50/1139 loss 6.5643 lr 3.90e-04 vram 2.40G t 31.1s
+b 75/1139 loss 6.8037 lr 4.00e-04 vram 2.40G t 61.9s
+b 100/1139 loss 6.9769 lr 3.98e-04 vram 2.40G t 92.6s
+b 125/1139 loss 6.8305 lr 3.96e-04 vram 2.40G t 123.4s
+b 150/1139 loss 6.1080 lr 3.93e-04 vram 2.40G t 154.1s
+b 175/1139 loss 6.3628 lr 3.88e-04 vram 2.40G t 184.9s
+b 200/1139 loss 6.1740 lr 3.83e-04 vram 2.40G t 215.6s
+b 225/1139 loss 6.6297 lr 3.76e-04 vram 2.40G t 246.3s
+b 250/1139 loss 6.7010 lr 3.69e-04 vram 2.40G t 277.1s
+b 275/1139 loss 6.4564 lr 3.61e-04 vram 2.40G t 307.7s
+b 300/1139 loss 6.5159 lr 3.52e-04 vram 2.40G t 336.5s
+b 325/1139 loss 5.8367 lr 3.42e-04 vram 2.40G t 364.8s
+b 350/1139 loss 6.4980 lr 3.31e-04 vram 2.40G t 393.0s
+b 375/1139 loss 6.6909 lr 3.20e-04 vram 2.40G t 419.1s
+b 400/1139 loss 5.6447 lr 3.08e-04 vram 2.40G t 449.7s
+b 425/1139 loss 6.4246 lr 2.96e-04 vram 2.40G t 480.4s
+b 450/1139 loss 6.9371 lr 2.83e-04 vram 2.40G t 511.0s
+b 475/1139 loss 6.6103 lr 2.69e-04 vram 2.40G t 541.7s
+b 500/1139 loss 5.7141 lr 2.56e-04 vram 2.40G t 572.4s
+b 525/1139 loss 6.1452 lr 2.42e-04 vram 2.40G t 603.1s
+b 550/1139 loss 6.2583 lr 2.27e-04 vram 2.40G t 633.8s
+b 575/1139 loss 6.0540 lr 2.13e-04 vram 2.40G t 664.5s
+b 600/1139 loss 5.6852 lr 1.98e-04 vram 2.40G t 695.2s
+b 625/1139 loss 5.4030 lr 1.84e-04 vram 2.40G t 724.6s
+b 650/1139 loss 5.4308 lr 1.69e-04 vram 2.40G t 753.0s
+b 675/1139 loss 5.6735 lr 1.55e-04 vram 2.40G t 786.2s
+b 700/1139 loss 5.5421 lr 1.41e-04 vram 2.40G t 819.0s
+b 725/1139 loss 6.1235 lr 1.28e-04 vram 2.40G t 857.0s
+b 750/1139 loss 5.5054 lr 1.14e-04 vram 2.40G t 896.3s
+b 775/1139 loss 5.6166 lr 1.01e-04 vram 2.40G t 930.9s
+b 800/1139 loss 6.0403 lr 8.90e-05 vram 2.40G t 961.6s
+b 825/1139 loss 5.9550 lr 7.73e-05 vram 2.40G t 992.3s
+b 850/1139 loss 5.7916 lr 6.62e-05 vram 2.40G t 1023.0s
+b 875/1139 loss 6.5896 lr 5.58e-05 vram 2.40G t 1053.7s
+b 900/1139 loss 5.5931 lr 4.61e-05 vram 2.40G t 1084.5s
+b 925/1139 loss 5.9443 lr 3.73e-05 vram 2.40G t 1115.1s
+b 950/1139 loss 6.5490 lr 2.93e-05 vram 2.40G t 1144.2s
+b 975/1139 loss 5.6535 lr 2.23e-05 vram 2.40G t 1172.7s
+b 1000/1139 loss 5.5677 lr 1.61e-05 vram 2.40G t 1201.5s
+b 1025/1139 loss 5.9663 lr 1.10e-05 vram 2.40G t 1224.7s
+b 1050/1139 loss 5.8842 lr 6.80e-06 vram 2.40G t 1253.2s
+b 1075/1139 loss 5.6636 lr 3.65e-06 vram 2.40G t 1281.7s
+b 1100/1139 loss 5.8892 lr 1.53e-06 vram 2.40G t 1308.3s
+b 1125/1139 loss 6.1686 lr 4.61e-07 vram 2.40G t 1332.5s
+EVAL {"v1": 0.71492, "v1_t": [0.7139, 0.7159], "v1_all": 0.56137, "v2": 0.70802, "v2_t": [0.7055, 0.7106], "v2_all": 0.55677, "v2_r": [0.83264, 0.79041, 0.75154, 0.46875], "oop_all": 0.71144, "oop_r": [0.8256, 0.79446, 0.75696, 0.4783], "b": 1138, "t": 1424.5}
+DONE best v1 0.71492

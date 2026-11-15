@@ -1,0 +1,9 @@
+{
+  "formula": "q=softmax(z+log(m0+eps)); c=m1/(m0+eps); Net.m0=1, Net.m1=c*(1+eps)",
+  "epsilon": 0.0001,
+  "float64_identity_max_error": 8.881784197001252e-16,
+  "float32_network_max_error": 2.384185791015625e-07,
+  "fit_indices_match_control": true,
+  "v1_indices_match_control": true,
+  "schedule_match_control": true
+}

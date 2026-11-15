@@ -1,0 +1,9 @@
+{
+  "initial_parity_max_abs": 7.152557373046875e-07,
+  "zero_target_ce_gradient_exactly_zero": true,
+  "finite_gradients": true,
+  "ideal_tilt_plain_mean": 0.4545454545454546,
+  "ideal_weighted_bayes": 0.4545454545454545,
+  "incorrect_double_tilt": 0.5294117647058824,
+  "moment_official_parity_abs": 2.0816681711721685e-17
+}

@@ -1,0 +1,15 @@
+PC1 share of price-diff variance: i0 0.70  i1 0.53
+per-seq contemporaneous corr(i0 move, i1 move): mean +0.000  sd 0.008  q10/50/90 -0.008/+0.001/+0.009
+persistence: corr(c first half, c second half) across seqs = 0.074
+i1 leads i0 by 1 rows: mean corr -0.003 sd 0.009
+i1 leads i0 by 2 rows: mean corr -0.003 sd 0.008
+i1 leads i0 by 5 rows: mean corr -0.000 sd 0.007
+  regime unit 0.125: n  398  mean c +0.001  lag1 -0.004
+  regime unit 0.241: n  347  mean c +0.001  lag1 -0.001
+  regime unit 0.469: n  431  mean c -0.001  lag1 -0.010
+  regime unit 0.657: n  697  mean c +0.001  lag1 +0.000
+
+V2 base WP 0.68870
+(a) i1 moves, no corr knowledge       : V2 WP 0.68870  diff +0.00000
+(b) x ORACLE full-seq corr tercile    : V2 WP 0.68869  diff -0.00001
+(c) x CAUSAL running corr tercile     : V2 WP 0.68870  diff -0.00000

@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "/workspace/cx/plots/regime4_v2.py", line 16, in <module>
+    ref = sys.argv[1]; R = np.load(f'/dev/shm/q_{ref}.npz')['v'].astype(np.float32); r = [wp(g, R) for g in G]
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/dev/shm/q_VAlx_s197.npz'
+Traceback (most recent call last):
+  File "/workspace/cx/plots/regime4_v2.py", line 16, in <module>
+    ref = sys.argv[1]; R = np.load(f'/dev/shm/q_{ref}.npz')['v'].astype(np.float32); r = [wp(g, R) for g in G]
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/dev/shm/q_VAlx_s96.npz'
+Traceback (most recent call last):
+  File "/workspace/cx/plots/regime4_v2.py", line 16, in <module>
+    ref = sys.argv[1]; R = np.load(f'/dev/shm/q_{ref}.npz')['v'].astype(np.float32); r = [wp(g, R) for g in G]
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/dev/shm/q_VAlx_s197.npz'

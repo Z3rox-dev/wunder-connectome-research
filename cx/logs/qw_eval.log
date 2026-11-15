@@ -1,0 +1,4 @@
+QW_s96                       valid 0.6929 | train-mix valid 0.6479 | train-holdout 0.6239 | regimes[0.808 0.780 0.738 0.442]
+QWh_s96                      valid 0.6934 | train-mix valid 0.6483 | train-holdout 0.6243 | regimes[0.809 0.780 0.737 0.443]
+HIER_s96                     valid 0.6931 | train-mix valid 0.6481 | train-holdout 0.6243 | regimes[0.809 0.780 0.738 0.442]
+ENSEMBLE of all              valid 0.6936 | train-mix valid 0.6486 | train-holdout 0.6247 | regimes[0.809 0.780 0.738 0.443]

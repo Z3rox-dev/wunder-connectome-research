@@ -1,0 +1,12 @@
+Namespace(name='BASEG_s300', hid=128, layers=2, cell='gru', proj=0, drop=0.0, epochs=8.0, bs=16, nb=15, fold='', sam=0.0, rw3=1.0, ema=0.0, stdz=0, yclip=0.0, odrop=0.0, innoise=0.0, chunk=1000, lr=0.001, wd=0.01, mse=0.1, maskw='', maskfloor=0.1, nodiff=True, seed=300, teacher='', kd=0.0, swap2=0.0, swap2reg='', swap2anneal=0, addvalid='v1', ple=0, knots=16, evals=2, enc='', f32=-1, nseq=0, aux=0.0, ssl=0.0, dist=0.0, slow='', init='', regime=0.0, mirror='', td=0.0, validonly='', shift=0, aug='', swap=0.0, i1aux=0.0, swapw=1.0, flags=0, unmix=0, fdrop=0.0, taps=0, wpow=1.0, center='', zero='', cew=0.0, evt=0, joint=0, nolabel=False, headmlp=0, fut=0.0, hind2='', hid1=256, hw=1.0, feedh=1, laghack=0, hind=0.0, occ=0.0, b1=0.9, b2=0.999, pmirror=0.5, chrono=0.0, kdanneal=0, gdiag=0, kdext=0.0, seqw='', seqwpow=1.0, tsoft='', tsw=1.0, mh=1, wcw=1.0, plr=0, hawk=0, look='', rblab='', rba=1.0, vrep=0, qimb=0, hier=0, siam=0, sside=0, hskip=0, reset=0, gmom=0.0, hlg=0.0, kdcorr=0.0, qage=0, senc=0, kdyw=0.0, kdws='y', subset='', vkd=1.0, kdreg='', sx='', jit=0.0, seqcorr=0.0, dclip=5.0, sxev=0, kdc1=1.0, aux4=0.0, auxfs=0.0, fast=1, graph=0, evd=0, swa=0.0, swalr=0.0, period=0, rcond=0, opt='adamw', amp=1, zdiff=0, curric=0.0, curmode='small', vfloor=-1.0, kdmf=-1.0, kdaux='', kdauxw=1.0, smear=0.0, mixup=0.0, trainp='', qdw=0.0, vgroup='', tw=0.0, twp=0.5, dro=0.0, tick=0, crps=0.0, vrepsl='', dann=0.0, lablarge=1.0, winset='', winmode='rand', compile=1, win=0, burn=300, wbs=64) 192258
+fast: fused AdamW, compiled losses, Triton minGRU scan, no per-chunk sync
+Exception in thread Thread-1 (producer):
+Traceback (most recent call last):
+  File "/venv/main/lib/python3.12/threading.py", line 1075, in _bootstrap_inner
+    self.run()
+  File "/venv/main/lib/python3.12/threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+  File "/workspace/cx/train.py", line 272, in producer
+    if a.fast and not a.graph and os.environ.get('CX_NOPIN', '0') != '1': item = [v.pin_memory() for v in item]      # never in graph mode: a cudaHostAlloc from this thread can invalidate a capture      # --fast: page-locked batches -> asynchronous host-to-GPU copies
+                                                                                  ^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'pin_memory'

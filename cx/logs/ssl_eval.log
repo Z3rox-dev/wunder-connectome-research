@@ -1,0 +1,4 @@
+SSL01_s96                    valid 0.6922 | train-mix valid 0.6473 | train-holdout 0.6231 | regimes[0.807 0.779 0.736 0.442]
+SSL03_s96                    valid 0.6925 | train-mix valid 0.6477 | train-holdout 0.6229 | regimes[0.807 0.778 0.736 0.444]
+UT10_s96                     valid 0.6926 | train-mix valid 0.6479 | train-holdout 0.6229 | regimes[0.807 0.779 0.737 0.443]
+ENSEMBLE of all              valid 0.6928 | train-mix valid 0.6480 | train-holdout 0.6234 | regimes[0.807 0.779 0.737 0.444]

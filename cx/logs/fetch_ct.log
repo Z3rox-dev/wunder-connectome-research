@@ -1,0 +1,11 @@
+-rw-r--r-- 1 root root 848560128 Nov 12 16:13 ct/train_tchCT.npy
+-rw-r--r-- 1 root root 149840128 Nov 12 16:12 ct/valid_tchCT.npy
+-rw-r--r-- 1 root root 149840128 Nov 12 16:12 ct/valid_tchCTF.npy
+Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.
+Have fun!
+built /dev/shm/cl_r/train_tchCT.npy
+valid_tchCT ALL 0.7161 r0 0.8325 r1 0.7968 r2 0.7597 r3 0.4850
+valid_tchCTF ALL 0.6998 r0 0.8174 r1 0.7877 r2 0.7485 r3 0.4504
+valid_tchMQU0c ALL 0.7174 r0 0.8281 r1 0.7980 r2 0.7598 r3 0.4934
+valid_tchMQUAF ALL 0.6976 r0 0.8150 r1 0.7860 r2 0.7463 r3 0.4462
+CT_READY

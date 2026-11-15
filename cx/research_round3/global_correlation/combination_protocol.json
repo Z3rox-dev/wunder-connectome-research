@@ -1,0 +1,10 @@
+{
+  "hypothesis": "Combine the independently selected global-moment Pearson and source anchor before any new V2 evaluation",
+  "alpha": 0.001,
+  "anchor": 0.01,
+  "epochs": 3,
+  "source700_seed": 81103,
+  "source800_seed": 91103,
+  "selection": "V1 only, compare combined against individual mechanisms and strongest full/head-only control; no V2-directed choice",
+  "preregistered_before_combined_training": true
+}

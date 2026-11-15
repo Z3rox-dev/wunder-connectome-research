@@ -1,0 +1,274 @@
+AUDIT LOCALE DELLA NOVITÀ — 2026-11-09 UTC
+Autore: evaluation_audit. Solo lettura dei risultati esistenti; nessun nuovo training,
+inferenza GPU, invio, modifica core o registro. Questa fase non usa fonti web nuove.
+
+ESITO PRINCIPALE
+
+Il Libro Nero è necessario ma non basta per stabilire che una proposta sia nuova.
+research_round2/RISULTATI.md e research_round3/RISULTATI.md documentano campagne del
+3 novembre con checkpoint e protocolli, inclusi 35 training nella seconda. Coprono
+DeltaNet, ensemble adattivo, joint head, CE inclinata, correlazione davvero globale,
+L2-SP, LoRA ricorrente, KL del parent, memoria degli eventi e Unmix supervisionato.
+Non vanno riproposti come novità perché mancano dalla sintesi corrente del registro.
+
+Le prove del 9 novembre chiudono altre tre discrepanze concrete: vecchio amp=0 che
+eseguiva comunque BF16 nel GraphStep; maschera train_pm realmente causale, non BiGRU;
+inferenza BF16 sensibile alla forma dei batch/chunk. Nessuna delle quattro ricette
+nuove su quattro semi conferma +.002. Questo non dimostra un limite di Bayes:
+dimostra assenza di una leva grande nelle famiglie e nei giudici effettivamente provati.
+
+FONTI LOCALI LETTE
+
+LIBRO_NERO.md, PLAN.md (ricerche mirate), PROMPT_NUOVO_AGENTE_11-09.md;
+handoff/nov09/RESULTS.txt e report finali in handoff/nov09/results/;
+research_round2/RISULTATI.md;
+research_round3/RISULTATI.md, global_correlation/REPORT.md,
+function_anchor/REPORT.md e codice, finetune/unmix_screen/REPORT.md;
+research_20261103/RAPPORTO.md;
+scratch_lit/NOTES_scout_1101.md;
+train.py, common.py, plots/seq_head_adapt.py, ricerche mirate nei sorgenti;
+/workspace/wnn_connectome_starterpack/docs/{rules,data_overview}.md e METRIC.md.
+Una ricerca testuale senza corrispondenze è evidenza limitata, non prova assoluta
+che un esperimento non sia mai esistito in una cartella non indicizzata.
+
+COME LEGGERE LA FORZA DEL GIUDICE
+
+J0: proprietà algebrica, contratto o parità numerica verificata. Forte per quella
+    proprietà; non dice se il modello generalizza meglio.
+J1: singolo seed, fitting/post-hoc, AUC ausiliaria, V1 selezionata o pilota ridotto.
+J2: più semi con baseline comparabile, train-only KD0, V2 esclusa dal fitting.
+    V2 resta riutilizzata storicamente; il bootstrap condiziona sui modelli salvati.
+J3: refit Train+V1 e V2 esclusa anche da tutti gli antenati teacher; recipe e mix
+    fissati prima. Prova più vicina alla produzione, ma stesso periodo di validazione.
+J4: sito fuori periodo, con score/runtime reali. Non separa da solo causalmente le
+    componenti di una modifica; un upload selezionato non è replica statistica.
+
+V1/V2 sono separazioni casuali per sequenza dello stesso periodo valid, NON due
+periodi temporali. clean737 rimuove solo le 200 sequenze della sonda CYF del 9 novembre:
+non è un holdout mai visto prima. Hold400 appartiene al periodo train e usa maschere
+predette/uniformi: utile controllo, ma diversa popolazione di rischio e non nuovo futuro.
+Non confondere media degli score individuali con score delle previsioni mediate.
+
+MAPPA MECCANISMO → PROVE → GIUDICE → LACUNA RESIDUA
+
+1. Qualità del contratto, metrica, runtime, precisione
+   Eseguiti: confronto scorer ufficiale/locale su 8 seq (errore 2.22e-16), routing
+   2 errori/1873 seq, peso metrico coinvolto .0643%; reset A→B→A e ordine indipendente;
+   RT80 int8 stesso lignaggio/pesi con score sito .66853, 35m32 contro circa 50m RT70a.
+   9nov: 40 cache canoniche bs4/chunk1000 own/export, hash checkpoint e provenance;
+   differenza vecchie cache spiegata da BF16 g@W.T dipendente dalla forma, non mismatch
+   del checkpoint. FP4, UM4 e controlli omogenei sotto.
+   Giudice: J0 forte, J2 per training, J4 per pacchetto int8.
+   Lacuna: bug concreto nuovo riproducibile o runtime privato; nessuna giustificazione
+   per aspettarsi +.002 soltanto dalla precisione. In-sample 40seq certifica esecuzione,
+   non qualità. Il vecchio test amp=0 non chiudeva FP32; quello del 9nov ora lo testa.
+
+2. Inversione input, semantica, geometria del book
+   Eseguiti: Unmix/ICA e spline, encoder alternativi, rimozione diff, decoder lineari;
+   round3 W trainabile (484 parametri), W+spline (altri320), gradienti/variazioni ed
+   export verificati: V1 +.00000403/+ .00002756 contro controllo L2-SP, sotto soglia.
+   Round3 anche float64 e W(g(x)-g(prev)) prima dell'arrotondamento; forte miglioramento
+   numerico C/PT, nessuna prova di score; un controllo whole-block/stream supera soglia.
+   Giudice: J1 per fine-tuning Unmix, J0 per numerica. Non sono idee inesplorate.
+   Lacuna: trasformazione supervisionata qualitativamente diversa con ragione precisa;
+   non semplice sblocco W/spline o precisione maggiore. Indici anonimi non sono livelli.
+
+3. Architettura e memoria
+   Eseguiti: GRU/LSTM/minGRU/TCN/LRU/S6/GLA/Transformer, EMA e clock eventi, reset,
+   stati iniziali, feature di storia/percorsi, allungamento contesto, firma/rank causali.
+   Round2 Gated DeltaNet reale: pilot1024seq/3ep; conferma4096seq/4ep, V2 .68177528
+   contro minGRU H192 .68212965 e H256 .68278941 quasi isoparametrico. Blend +.00006432,
+   CI[-.00000470,.00013332], hold400 negativo. Non nuovo e non vittoria robusta.
+   Round3 attenzione ultimi8 eventi vs ritardi fissi/current MLP,2semi: V2 -.000730
+   contro ritardi fissi, CI[-.001559,+.000045].
+   Giudice: J1–J2; alcuni teacher/student e sito nulli. Delta non full10607seq e non
+   benchmark CPU: limita la chiusura universale ma non rende nuova la ricetta.
+   Lacuna: operatore matematicamente diverso con prova di informazione residua, non
+   sostituire un acronimo SSM né riproporre attenzione a eventi o DeltaNet.
+
+4. Struttura del target e loss probabilistica
+   Eseguiti: distribuzioni, joint225 su GRU, tick head25bin multiseed, CRPS/CE/MSE;
+   round2 sparse joint21 per r3,2semi frozen backbone: -.00022776 vs independent refit;
+   decoder simmetrico -.0001631. CE inclinata |y| + aspettativa ordinaria (senza doppio
+   peso): frozen -.00006683, end-to-end pilot1024/3ep V1 -.00044925.
+   L'identità t0/t1 e prossimo evento vale soprattutto nei tocchi; corse richiedono
+   molti cambi e la tripla barriera non ricostruisce esattamente la regola.
+   Giudice: J1–J2, non esclusione di ogni modello probabilistico.
+   Lacuna: modello esplicito dell'intero processo e integrazione del funzionale target
+   non identificato. Non proponibile come pronto: prima serve ricostruire quel target.
+
+5. Correlazione globale e regolarizzazione durante il refit
+   Eseguiti vecchi gmom/seqcorr; round3 B2P-inspired è diverso e realmente eseguito:
+   sei momenti grezzi per target [w,wy,wp,wy²,wp²,wyp], inizializzati su tutto il fitting,
+   EMA .001/.01 e refresh ogni epoca. Pseudo-gradiente con momenti esatti coincide
+   con weighted Pearson float64 a6.94e-17; durante SGD momenti/TBPTT approssimati.
+   Stessa CE15+MSE, floor .1+mask; nessun momento globale nell'inferenza.
+   Due parent train-only700/800, V1fit624/tune312,3ep; selezione alpha=.001; L2-SP .01.
+   Refit936V1 prima del V2: pair head .68948524, fullFT .68938111, B2P .68961824,
+   B2P+L2SP .69002946; combo-head +.00054422 CI[-.00013843,.00119723].
+   Blend static teacher .69077717 → head .69098206/fullFT .69138734/B2P .69128717/
+   combo .69118540. B2Pblend-fullFTblend -.00010017 CI[-.00037038,.00017406].
+   Giudice: J0 matematica + J3 parziale/riuso V2; controllo fullFT essenziale.
+   Lacuna: eventuale estensione di una famiglia già testata, non nuova global-corr.
+
+6. Distillazione, anchoring, coerenza
+   Eseguiti: KD uscite, ensemble e disgiunti, teacher privilegiato futuro/Rao-Blackwell,
+   varie ricette F, LoRA ricorrente sharedrank32/perregime4x8, L2-SP, WiSE-FT/SWA.
+   Round3 KL logits = LwF, NON R-Drop: parent frozen eval → student, KL(q||p)T²,
+   T2 coeff1/10, tre run singolo parent700, V1fit624/tune312, epoca3 fissa.
+   MSE30 .69902947; KL1 .69962758; KL10 .69921695; L2-SP .69953830.
+   KL migliore +.00008928 sul controllo più forte, sotto soglia prefissata .0002;
+   nessun V2 nuovo. KL usa (.1+mask), MSE usa |y|(.1+mask): non isola solo KL vs MSE.
+   Giudice: J1 per KL, J2/J3/J4 per molta KD storica. Piccoli guadagni sui membri non
+   garantiscono sopravvivenza in KD30 o nel successivo F-step di produzione.
+   Lacuna: coerenza simmetrica fra DUE forward stocastici dello STESSO modello non
+   trovata eseguita; neppure objective congiunta dei membri (schede sotto).
+
+7. Maschera di selezione e label-dependent selection
+   Correzione9nov: train_pm.npy è mask.pt GRU128x1 causale; nc_y/n BiGRU del13ott
+   generati/AUC valutata ma nessuno dei1340 Namespace storici li usa per training.
+   Ora CYF residual-logit su causalPM+target+futuro realmente usato per quattroLE8T8ep.
+   AUC +.00372/logloss -.00419 non implicano migliore optimum della regressione.
+   MASK4 export V2 .69072648 vs LE8T4 .69015976; clean737 +.0003680
+   CI[-.0007605,+.0013141]. Nessun +.002 né conferma finale. Floor e maschera vera
+   hanno test storici e sito; non presentarli come campo intatto.
+   Giudice: J0 provenance, J2 taskscore4semi. Lacuna: una diversa spiegazione causale
+   del bias da selezione, non ottimizzare ancora AUC/floor sul medesimo V2.
+
+8. Obiettivi ausiliari e pretraining
+   Eseguiti: next4quote directions+tempo/count5semi, forwardmeans, i1; futuro teacher
+   RB crossfit look5/25/50, training label-only4semi circa+.0016 ma transfer/student/site
+   RT37/RT67 nullo. Vecchie prove solo studenti non chiudono un'idea, quelle KD0 sì.
+   SSL effettiva: predire dense inputdelta a1/8/64 con SmoothL1,4ep pretrain poi
+   supervisionato4semi, nullo. Labeler BiGRU è già modello privilegiato noncausale.
+   Giudice: J2–J4 per quei task specifici.
+   Lacuna: SSL multivista/denoising causale senza regressione del futuro denso non
+   trovata implementata; resta da dimostrare una ragione per preservare alpha residua.
+
+9. Diversità e combinazione
+   Eseguiti: molte famiglie/semi, disgiunti, loss-diverse, BatchEnsemble rank1,
+   selector/regime/blending e residual GBM. Round2 gate confidence/disagreement:
+   +.00028362 V2 CI[-.00012155,+.00073225], hold400 -.00058857.
+   9nov nuovi16+vecchi8, V2 own +.00049977 CI[+.000068,+.000923], ma24vs8;
+   export mixedprecision +.0004529 CI include0. Non prova di diversità a costo uguale.
+   Giudice: J2/J4 per più membri, J1–J2 per gate.
+   Lacuna: training congiunto finalizzato all'errore della MEDIA, o boosting neurale
+   OOF, non trovato. Corr(.997–.998) osservata non esclude bias comune a tutte le reti.
+
+10. Domain shift, adattamento e augmentation
+   Eseguiti: GroupDRO5groups, DANN, recency, domainembedding, featuremasking, noUnmix,
+   ruoliswap16coppie+curriculum, noise/dropout/mixup, varianti periodo e mercato.
+   Adattamento online storico ricostruisceva y passato: seq_head_adapt usa VY con
+   ritardo200/1000, non label-free. Audit novembre ha falsificato ricostruibilità di
+   quelle label dai soli osservabili: non soluzione legale pronta.
+   RT56b/65/77 mostrano debole trasferimento giudiceB→sito, RT82 anche piccolo gainA
+   non trasferito. Giudice J2–J4, significativo contro extrapolazione lineare dei periodi.
+   Lacuna: adattamento label-free intra-seq con reset sarebbe distinto ma budgetCPU,
+   prima99righe e rischio collasso lo rendono priorità inferiore; non presentarlo come
+   libero trasferimento delle soluzioni Kaggle che aggiornano usando label giornaliere.
+
+11. Ottimizzazione e ordine SGD
+   Eseguiti:41config+4conferme, learningrate/WD/beta/batch/capacità, Lion/SFAdamW,
+   checkpoint averaging, randomwindows/burnin e interleaving8coorti9nov4semi.
+   IL4 export clean737 +.0001695 vsLE8T4 CI[-.0010671,+.0014041]; V2 -.0000204.
+   Giudice J2. Lacuna: proposta deve cambiare un meccanismo identificato; sweep di
+   batch o altra schedula non soddisfa il requisito di novità strutturale.
+
+QUATTRO CLASSI NON TROVATE SOSTANZIALMENTE ESEGUITE
+Sono piste da verificare nella letteratura, NON raccomandazioni di avviare training.
+Le prime tre sono separabili; la quarta ha prerequisiti mancanti e priorità bassa.
+
+A. Ensemble neurale ottimizzato CONGIUNTAMENTE sull'errore della media
+   Distinzione: membri indipendenti + blend/gate/diverse loss ≠ loss della media con
+   accoppiamento dei gradienti, oppure stadi neurali che apprendono residuali OOF.
+   Potenziale: rimuovere bias comune anziché inseguire ulteriore varianza dei semi.
+   Falsificatore della novità: trovare codice/training con gradienti che attraversano
+   più membri verso loss ensemble o training neurale sequenziale su residui OOF.
+   Primo giudice: confronto a uguale numero di membri, capacità/compute e decoder;
+   disaccordo maggiore da solo non è successo. Recipe fissata suV1, almeno4semi,
+   V2 pairedseqCI e r3noc1, poi teacher/student di produzione. Niente V2 per residualfit.
+   Stop: errore ensemble non migliora, gain solo a più modelli o perso nella KD.
+
+B. Pretraining multivista/denoising del prefisso causale
+   Distinzione: la SSL storica è regressione di112 delta futuri; non ho trovato
+   masked-context reconstruction, InfoNCE/VICReg/Barlow o viste causali concordanti.
+   Potenziale: separare nuisance della trasformazione anonima dalla dinamica utile,
+   senza pretendere che previsione densa aMSE sia una statistica sufficiente del target.
+   Falsificatore della novità: un training locale effettivo di quel tipo con checkpoint,
+   non la presenza di una classe/vendor. Un'altra loss sulla stessa previsione futura
+   senza cambiamento d'informazione non basta per rivendicare novità.
+   Primo giudice: controlli stesso encoder/compute, pretrain vs random-init e semplice
+   regolarizzazione; successivo KD0, almeno4semi. Maschere/viste solo nel prefisso,
+   niente permutazione i0/i1, segno o livelli senza simmetria verificata.
+   Stop: pretext migliore ma nessun taskscore OOS, memorizzazione seq o costo runtime.
+
+C. Coerenza fra due forward stocastici del medesimo modello
+   Distinzione: R-Drop-style KL simmetrica fra due dropout masks, stesso input e peso
+   condiviso, NON KL a parent congelato (round3), né semplice dropout, né KD delle2uscite.
+   Nessuna occorrenza rdrop/R-Drop o implementazione equivalente trovata nelle fonti
+   training consultate. Vicina a famiglie già chiuse: priorità prudente, non promessa.
+   Falsificatore della novità: training effettivo di due forward con KL bidirezionale
+   tra distribuzioni condivise; se emerge, declassare subito a variante già coperta.
+   Primo giudice: stessa loss supervisionata e pesi delle righe per TUTTI i bracci,
+   ordinary dropout vs2forward senzaKL vsKL. Stopgradient e stati ricorrenti ben definiti,
+   nessun forward che legga futuro. Quattrosemi KD0 e costo inferenza invariato.
+   Stop: gain spiegato da raddoppio batch/compute o solo da diversa ponderazione CE/KL.
+
+D. Modello generativo multistep dell'evento + integrazione esplicita del target
+   Distinzione richiesta: non next-eventaux/hazard/eventclock già falsificati, ma legge
+   di transizione causale verificata e calcolo del funzionale target lungo percorsi.
+   Potenziale: vincolo di coerenza temporale che una testa indipendente non impone.
+   ATTUALE PREREQUISITO MANCANTE: funzionale della label non completamente identificato.
+   Falsificatore della novità: vecchio competing-risk che già esegua rollout integrato
+   completo; la nota PLAN del27ott da sola non descrive abbastanza il suo algoritmo.
+   Test prima di training: oracle su futuri osservati deve ricostruire label/regioni
+   ambigue; se non può, fermarsi. Poi proper-score su next-event/path e taskscore OOS
+   contro aux identico; niente MonteCarlo costoso nelle39.4M righe di inferenza.
+   Non contare come classe separata una semplice testa hazard, nuovi bin o una nuova
+   soglia di barriera: sono già coperti o variazioni di iperparametri.
+
+CRITERI OBBLIGATORI PER TRASFERIRE UNA SOLUZIONE DA ALTRE CHALLENGE
+
+1. Osservabilità: ogni feature dell'autore deve essere costruibile da current/past
+   della STESSA sequenza. Nessuna altra azione/crypto/stock sincrona oltre i112osservati.
+   seq_ix è identificatore di reset, non identità finanziaria o tempo globale.
+2. Reset: modello/stato/statistiche adattive si azzerano al cambio seq. No collegamento
+   fra sequenze, nemmeno se un algoritmo ricostruisse una continuità plausibile.
+3. Label: nessun resp lag/supervised onlineupdate se il server non lo fornisce e non è
+   dimostrabile esattamente dal prefisso. Pseudolabel non equivale a true delayedlabel.
+4. Dati: solo dati permessi; pretrained pubblico richiede provenance e nessun external
+   marketdata vietato. Un paper open-source non rende automaticamente leciti i pesi.
+5. Metrica: clip y e p a[-2,2], w=abs(clipped y), weightedPearson globale per ciascuno
+   dei2target poi media. Né Sharpe/utility, néR², néRMSPE/MAE, némedia correlazioni per
+   sequenza. Identità Bayes/MSE vanno derivate con questi pesi, maschera e clipping.
+6. Disponibilità temporale: update anche warmup0..98, output2finite da99inpoi; non
+   vedere la maschera di score, non usare futuro di una riga perché appartiene a unbatch.
+7. CPU: offline Python3.11,1vCPU16GB,60min per circa39.4M righe =91.37us/riga TOTALI.
+   Puntare margine (~45min/68.5us totali) dato mismatch locale/sito. RT80 sito35m32.
+   Nessuna portabilità automatica da notebookGPU/9h o aggiornamenti minibatch diurni.
+8. Valutazione: verificare tipo di split originale, overlap, public/private, leaderboard
+   probing. Una ricetta vincente che ricostruisce time_id anonimi può essere illecita qui.
+9. Codice: separare resoconto dell'autore, repo davvero pubblico, rank ufficiale,
+   riproduzione nostra e score sito. Non dedurre che un repo chiamato1st sia vincitore.
+   Registrare URL/commit/licenza, senza eseguire codice remoto nella fase ricerca.
+10. Costo statistico: selezione suV1; V2 una volta per ricetta fissata. Pairedbootstrap
+    per sequenza e semi replicati, non milioni di righe pseudoreplicate. CI non corregge
+    decine di tentativi storici. Celle piccole non sono veto meccanico a ogni gain.
+11. Genealogia: all ancestors teacher devono escludere V2 se usata come giudice; cache
+    OOF per righe non basta quando il teacher ha appreso daV2. Hash, split e source.
+12. Scaletta: KD0 evidence → produzione Train+V1×3→V2 onesta → distillazione/F-step →
+    export numericamente controllato → runtime intero. Solo dopo un eventuale invio.
+
+SHORTLIST DI CHALLENGE PER LA PROSSIMA FASE (NOMI, NON VINCITORI VERIFICATI QUI)
+
+Alta analogia di informazioni: WunderFund Predictorium, corrente Connectome;
+G-Research Crypto Forecasting; Jane Street Real-Time Market Data Forecasting2024;
+Jane Street Market Prediction2020; DRW Crypto Market Prediction2025.
+Analogia parziale book/anonimizzazione: Optiver Realized Volatility Prediction2021,
+Optiver Trading at the Close2023, Ubiquant Market Prediction2022.
+Controlli storici di metrica/adattamento: Two Sigma Financial Modeling,
+Two Sigma Using News to Predict Stock Movements, Winton Stock Market Challenge.
+
+Il registro segnala già consultati repo Connectome sotto il nostro score e alcuni
+trucchi JaneStreet (betaAdam, auxmeans, onlineadapt). La fase web dovrà identificare
+meccanismi nuovi con fonti primarie, non rietichettare quelle stesse ricette.

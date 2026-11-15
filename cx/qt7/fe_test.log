@@ -1,0 +1,14 @@
+features (1759996, 82) in 60s; abs-best-bid changes without an i0 quote change (diag, should be ~0): 0.0000
+GLOBAL: base 0.69309  control 0.69022  full 0.68223
+  r0 eval half 1: base 0.82948 | control -0.00015 | full -0.00244 | full - control -0.00229
+  r0 eval half 0: base 0.81567 | control +0.00041 | full -0.00386 | full - control -0.00427
+  r1 eval half 1: base 0.78110 | control -0.00076 | full -0.00893 | full - control -0.00817
+  r1 eval half 0: base 0.78449 | control -0.00148 | full -0.00488 | full - control -0.00340
+  r2 eval half 1: base 0.73739 | control -0.00214 | full -0.00433 | full - control -0.00218
+  r2 eval half 0: base 0.73849 | control +0.00036 | full -0.00076 | full - control -0.00111
+  r3 eval half 1: base 0.41669 | control -0.00810 | full -0.02109 | full - control -0.01298
+  r3 eval half 0: base 0.44879 | control -0.00895 | full -0.03646 | full - control -0.02751
+  r3 cluster c0: base 0.46180 | full - control -0.02683 | full - base -0.03582
+  r3 cluster c1: base 0.37259 | full - control +0.00098 | full - base -0.01553
+  r3 cluster c2: base 0.45014 | full - control -0.02648 | full - base -0.03387
+feature gain share (top 30): [('i0_birth_b', np.float64(0.101)), ('i0_birth_a', np.float64(0.0789)), ('i0_imb10', np.float64(0.0507)), ('i0_buy512', np.float64(0.0349)), ('i0_nmid1024', np.float64(0.0344)), ('i0_rv1024', np.float64(0.0343)), ('i0_sell512', np.float64(0.0328)), ('a6', np.float64(0.0321)), ('i1_sell512', np.float64(0.0311)), ('i1_buy512', np.float64(0.0306)), ('i1_net512', np.float64(0.0297)), ('i1_nmid1024', np.float64(0.0275)), ('i0_frac_b', np.float64(0.0269)), ('i1_rv1024', np.float64(0.0268)), ('i0_net512', np.float64(0.0265)), ('i0_frac_a', np.float64(0.0258)), ('i0_lv1b', np.float64(0.0244)), ('i0_imb3', np.float64(0.0215)), ('i0_lv1a', np.float64(0.0208)), ('a3', np.float64(0.0195)), ('i0_cansh_a', np.float64(0.0177)), ('p1', np.float64(0.0169)), ('i0_cansh_b', np.float64(0.0154)), ('p0', np.float64(0.0147)), ('i0_age_b', np.float64(0.0118)), ('i1_cansh_a', np.float64(0.0111)), ('i1_imb10', np.float64(0.0109)), ('i0_depla64', np.float64(0.01)), ('i1_cansh_b', np.float64(0.0093)), ('i0_age_a', np.float64(0.0091))]

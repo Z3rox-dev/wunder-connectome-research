@@ -1,0 +1,18 @@
+{
+  "head": {
+    "checkpoint_sha256": "a15e4d35168ef1ae7a2030c6b18b0360d41c5f0a08f381c8bcb7fc5130289b2d",
+    "source_sha256": "98295bfd85a75fbc16a33683abff7d1387e920a252de0a4a814e6c4cc1130f33",
+    "body_and_decoder_bitwise_unchanged": true,
+    "all_tensors_finite": true,
+    "trainable_parameter_count": 5790
+  },
+  "shared": {
+    "checkpoint_sha256": "bc2d34057052de175c9708e1ff13983ea2b89b45e6a4e3d2ddcd4050d61857dd",
+    "source_sha256": "98295bfd85a75fbc16a33683abff7d1387e920a252de0a4a814e6c4cc1130f33",
+    "body_and_decoder_bitwise_unchanged": true,
+    "all_tensors_finite": true,
+    "trainable_parameter_count": 42654
+  },
+  "passed": true,
+  "V2_rows_read": 0
+}

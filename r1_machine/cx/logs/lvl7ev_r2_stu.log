@@ -1,0 +1,9 @@
+r2 STW4T_s96.npy split v2: scored rows 159142, seq 230; rows with age >= 150: 0.099, >= 300: 0.032
+--- direction: base rate 0.383; belief+ctrl logloss 0.35769 AUC 0.9059  | AUC by age all 0.9059 age<20 0.9227 20-150 0.8993 150-500 0.8474
+  + EV         (12 feat, 3s) AUC 0.9057 | logloss change (negative = information): all -0.00027+-0.00069  age<20 -0.00125+-0.00063  20-150 +0.00021+-0.00099  150-500 +0.00050+-0.00298  | top: p1 0.48, pd 0.34, p0 0.10, lvb 0.01, imb 0.01, age 0.01
+  + TR         ( 5 feat, 3s) AUC 0.9063 | logloss change (negative = information): all -0.00012+-0.00055  age<20 -0.00139+-0.00038  20-150 +0.00056+-0.00082  150-500 +0.00177+-0.00286  | top: pd 0.43, p1 0.41, p0 0.09, imb 0.01, lvb 0.01, lva 0.01
+  + EVTR       (17 feat, 3s) AUC 0.9060 | logloss change (negative = information): all -0.00010+-0.00075  age<20 -0.00170+-0.00062  20-150 +0.00037+-0.00117  150-500 +0.00381+-0.00375  | top: pd 0.43, p1 0.40, p0 0.09, imb 0.01, lvb 0.01, lva 0.01
+--- run: base rate 0.479; belief+ctrl logloss 0.64154 AUC 0.6731  | AUC by age all 0.6731 age<20 0.6798 20-150 0.6620 150-500 0.6417
+  + EV         (12 feat, 3s) AUC 0.6727 | logloss change (negative = information): all +0.00013+-0.00057  age<20 +0.00015+-0.00059  20-150 -0.00044+-0.00081  150-500 +0.00194+-0.00229  | top: ps 0.21, p0 0.18, pd 0.17, p1 0.13, spread 0.05, lvb 0.04
+  + TR         ( 5 feat, 3s) AUC 0.6740 | logloss change (negative = information): all -0.00036+-0.00065  age<20 -0.00010+-0.00044  20-150 +0.00022+-0.00092  150-500 -0.00381+-0.00381  | top: ps 0.23, p0 0.18, pd 0.17, p1 0.12, spread 0.05, ep_ltr0 0.04
+  + EVTR       (17 feat, 4s) AUC 0.6742 | logloss change (negative = information): all -0.00044+-0.00088  age<20 +0.00023+-0.00067  20-150 -0.00057+-0.00111  150-500 -0.00325+-0.00437  | top: ps 0.22, p0 0.16, pd 0.16, p1 0.11, spread 0.04, ep_ltr0 0.04

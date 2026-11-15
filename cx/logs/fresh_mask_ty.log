@@ -1,0 +1,12 @@
+regime 3: n_test 663400 base 0.1196 | x-only AUC 0.9336 LL 0.19640 | x+label AUC 0.9337 LL 0.19627
+   run-dn(<=-3)  share 0.095  mean P(sc|x) 0.1849  mean P(sc|x,y) 0.1835  actual 0.1666  ratio-std 0.231
+   touch-dn      share 0.344  mean P(sc|x) 0.1221  mean P(sc|x,y) 0.1215  actual 0.1142  ratio-std 0.273
+   touch-up      share 0.342  mean P(sc|x) 0.1410  mean P(sc|x,y) 0.1416  actual 0.1324  ratio-std 0.327
+   run-up(>0)    share 0.095  mean P(sc|x) 0.2131  mean P(sc|x,y) 0.2122  actual 0.1911  ratio-std 0.232
+   both<0        share 0.124  mean P(sc|x) 0.0095  mean P(sc|x,y) 0.0092  actual 0.0079  ratio-std 0.258
+regime 0: n_test 663400 base 0.1264 | x-only AUC 0.9096 LL 0.22576 | x+label AUC 0.9102 LL 0.22501
+   run-dn(<=-3)  share 0.424  mean P(sc|x) 0.1248  mean P(sc|x,y) 0.1228  actual 0.1234  ratio-std 0.250
+   touch-dn      share 0.031  mean P(sc|x) 0.0963  mean P(sc|x,y) 0.1067  actual 0.0972  ratio-std 0.265
+   touch-up      share 0.053  mean P(sc|x) 0.1035  mean P(sc|x,y) 0.1135  actual 0.1135  ratio-std 0.256
+   run-up(>0)    share 0.279  mean P(sc|x) 0.1695  mean P(sc|x,y) 0.1681  actual 0.1664  ratio-std 0.258
+   both<0        share 0.213  mean P(sc|x) 0.0893  mean P(sc|x,y) 0.0892  actual 0.0875  ratio-std 0.205

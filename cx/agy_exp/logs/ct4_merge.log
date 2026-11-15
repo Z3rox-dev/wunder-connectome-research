@@ -1,0 +1,24 @@
+=== MERGE VALID (1873) ===
+[merge] valid 256/1873 mean_abs=0.5547 t=6.8s
+[merge] valid 1873/1873 mean_abs=0.5647 t=50.0s
+SAVED /dev/shm/agy_ct4/valid_tchCT4.npy (1873 seqs) t=50.0s
+--- VALID TEACHER SCORES (masked VM; V1/V2/ALL + V2 per-regime) ---
+MODEL             ALL       V1       V2 |    V2_r0    V2_r1    V2_r2    V2_r3
+CT2           0.71927  0.72231  0.71629 |  0.84452  0.79465  0.75605  0.48082
+RG2V_RO       0.72804  0.73182  0.72433 |  0.85942  0.79691  0.75736  0.49081
+GLA2V_RO      0.72220  0.72559  0.71887 |  0.85194  0.79585  0.75601  0.48077
+W5_RGGLA      0.72580  0.72939  0.72228 |  0.85721  0.79678  0.75710  0.48629
+CT4           0.72350  0.72681  0.72025 |  0.85176  0.79658  0.75799  0.48520
+CHECK OK: CT4 V2 (0.72025) > CT2 V2 (0.71629) (+39.6 bps)
+Freed valid_w5rg2v_ro.npy and cks before train merge.
+=== MERGE TRAIN (10607) ===
+[merge] train 256/10607 mean_abs=0.6252 t=11.3s
+[merge] train 2304/10607 mean_abs=0.6152 t=77.6s
+[merge] train 4352/10607 mean_abs=0.6190 t=138.2s
+[merge] train 6400/10607 mean_abs=0.6164 t=284.2s
+[merge] train 8448/10607 mean_abs=0.6293 t=349.5s
+[merge] train 10496/10607 mean_abs=0.6304 t=406.7s
+[merge] train 10607/10607 mean_abs=0.6029 t=410.1s
+SAVED /dev/shm/agy_ct4/train_tchCT4.npy (10607 seqs) t=410.2s
+Freed train_w5rg2v_ro.npy.
+CT4_MERGE_DONE

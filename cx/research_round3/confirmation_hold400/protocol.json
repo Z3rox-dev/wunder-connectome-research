@@ -1,0 +1,215 @@
+{
+  "phase": "fixed hold400 diagnostic confirmation; no selection",
+  "alphas": {
+    "head_only": 0.25,
+    "combined": 0.5,
+    "full_ft": 0.5,
+    "b2p": 0.5
+  },
+  "groups": {
+    "head_only": [
+      "6039104068a78a92b5059bc9677735eb42cfee052b58e4f10b45dd29cfa479c2",
+      "e9a8309a0f69af1bf3bd3f94e37eefa7a119d46c2c05fc809e2fabc6d4980be9"
+    ],
+    "combined": [
+      "8a876c2731509cc20ab86fbb340204c63fb92c66db7075e61d4cf10502976b0c",
+      "58d8e9d7dfec22b393ee71a4fec7e0b360514353f2c5c72941f436eb5f0e1882"
+    ],
+    "full_ft": [
+      "1cc4037ccaeba0ae9398581a296b145f15913ec079af8df409ef1a2c64cc9cef",
+      "3f86b5bad3834ae3bea4d1c15f59928325367ffd0e33b874fb540b17e358a478"
+    ],
+    "b2p": [
+      "d1fcfbabe5a7f7d74708e77c2c06ec3f7295f13eb9b2f2db97a2b8281a125d16",
+      "bd0d0a699601cf8f7890950d6ec5d7aba0344cccd724e0bb38fc77267500a2d5"
+    ]
+  },
+  "names": [
+    "static",
+    "head_only_pair",
+    "head_only_blend",
+    "combined_pair",
+    "combined_blend",
+    "full_ft_pair",
+    "full_ft_blend",
+    "b2p_pair",
+    "b2p_blend"
+  ],
+  "comparisons": [
+    [
+      "head_only_pair",
+      "static"
+    ],
+    [
+      "head_only_blend",
+      "static"
+    ],
+    [
+      "combined_pair",
+      "static"
+    ],
+    [
+      "combined_blend",
+      "static"
+    ],
+    [
+      "full_ft_pair",
+      "static"
+    ],
+    [
+      "full_ft_blend",
+      "static"
+    ],
+    [
+      "b2p_pair",
+      "static"
+    ],
+    [
+      "b2p_blend",
+      "static"
+    ],
+    [
+      "combined_pair",
+      "head_only_pair"
+    ],
+    [
+      "combined_blend",
+      "head_only_blend"
+    ],
+    [
+      "b2p_pair",
+      "full_ft_pair"
+    ],
+    [
+      "b2p_blend",
+      "full_ft_blend"
+    ],
+    [
+      "combined_pair",
+      "full_ft_pair"
+    ],
+    [
+      "combined_blend",
+      "full_ft_blend"
+    ],
+    [
+      "b2p_pair",
+      "head_only_pair"
+    ],
+    [
+      "b2p_blend",
+      "head_only_blend"
+    ],
+    [
+      "full_ft_pair",
+      "head_only_pair"
+    ],
+    [
+      "full_ft_blend",
+      "head_only_blend"
+    ],
+    [
+      "combined_pair",
+      "b2p_pair"
+    ],
+    [
+      "combined_blend",
+      "b2p_blend"
+    ]
+  ],
+  "source_provenance": {
+    "/workspace/cx/runs/LE8TM_s700_last.pt": {
+      "log": "/workspace/cx/logs/LE8TM_s700.log",
+      "checked_arguments": {
+        "subset": "",
+        "init": "",
+        "kd": 0.0,
+        "vrep": 0,
+        "validonly": "",
+        "nseq": 0,
+        "trainp": "",
+        "fold": "",
+        "look": ""
+      },
+      "fit_rule": "train.py default common.splits.fit excludes common.splits.hold",
+      "refit_rule": "All 936 Valid V1 sequences; distinct namespace from Train hold400"
+    },
+    "/workspace/cx/runs/LE8TM_s800_last.pt": {
+      "log": "/workspace/cx/logs/LE8TM_s800.log",
+      "checked_arguments": {
+        "subset": "",
+        "init": "",
+        "kd": 0.0,
+        "vrep": 0,
+        "validonly": "",
+        "nseq": 0,
+        "trainp": "",
+        "fold": "",
+        "look": ""
+      },
+      "fit_rule": "train.py default common.splits.fit excludes common.splits.hold",
+      "refit_rule": "All 936 Valid V1 sequences; distinct namespace from Train hold400"
+    }
+  },
+  "primary_endpoint": [
+    "combined_blend",
+    "head_only_blend"
+  ],
+  "supplementary_endpoint": [
+    "b2p_blend",
+    "full_ft_blend"
+  ],
+  "bootstrap": "3000 paired whole-sequence resamples; seed82103; CI95 and CI97.5",
+  "gpu_cap_bytes": 3221225472,
+  "batch_size": 8,
+  "chunk_length": 1000,
+  "precision": "bfloat16 autocast",
+  "metric": "clip y,p +/-2; abs(clipped y); global per-target Pearson; mean two targets",
+  "masks": [
+    "uniform rows99:20000",
+    "train_pm rows99:20000"
+  ],
+  "caveats": [
+    "True Train scoring mask unavailable: both metrics diagnostic, not official challenge scores.",
+    "Hold400 has been reused historically; it is not an untouched final test.",
+    "No hold result can select model, alpha, gating or estimator.",
+    "The strong static control uses reused original-family caches; provenance has legacy limitations.",
+    "No STETT/student evaluated: those were trained on all Train sequences.",
+    "Original LE8TM pair has no hold cache; no extra inference beyond eight requested refits."
+  ],
+  "frozen_sha256": {
+    "/workspace/cx/research_round3/confirmation/matched_finetune/final_checkpoint_lock.json": "cf35951e9fc05f16ccacb3c684fcf801fed3f66695480348768ab0ca58d91f31",
+    "/workspace/cx/research_round3/confirmation/matched_finetune/supplemental_checkpoint_lock.json": "4071f05d32b0930fbbdbf86047dc5f01c186039c636df7570689fa125d894c6e",
+    "/workspace/cx/research_round3/confirmation/evaluate.py": "097358b7329a32ff44025f85952cf2f12da182d37959b6c20e91b121c0754a59",
+    "/workspace/cx/research_round3/confirmation_hold400/common_frozen.py": "59665459a0bc8c1a289f476410036e757d510465538a9f63d75089f46b1901f1",
+    "/workspace/cx/runs/regime_clf.npz": "d25c6e5ecfd977428f6aade96e7e8936f59b15af5f04f4684498960cf63ec638",
+    "/workspace/cx/research_round2/ensemble/static_control_v1.json": "46dec40dc776d6e6e9e26aae8fb6ab426e32765723345c6f7ad1409757d5e45b",
+    "/workspace/cx/research_round3/finetune/protocol.json": "53cb31f9d4d513188c32b99d36be3e50274b1f92e63d572eb9d74f59ed1a7a31",
+    "/workspace/cx/runs/pnl_22_33.pt": "efb7a87f656b8dd744083f86b283d993aa2f88ff296eca91912c45c81caad234",
+    "/workspace/cx/runs/pnl_33_44.pt": "ef1698354eab8d6989103e225393e7f305d95ff7211e99ab09836622fca39cd3",
+    "/workspace/cx/runs/pnl_74_85.pt": "f205fdd8068a4cf363762c6b0554b4064dd3290227f706fd18fa62736a8352a4",
+    "/workspace/cx/runs/pnl_85_96.pt": "8b22b8b95963bfdfb6f7cc095df0c6feb3e2c2590d1baa411d46a205cb8d4a42",
+    "/workspace/cx/research_round3/confirmation/supplemental.py": "71195eca4247f84a54cc9c01d16ab60bca7566651aa4aa5086e0388642841f5a",
+    "/workspace/cx/research_round3/confirmation/extension_protocol.json": "c69521ae805f7b422f019780b9544751e70adfe3a7b85bb07228303f6988285c",
+    "/workspace/cx/research_round3/confirmation/matched_finetune/final_checkpoints/head_only_0.pt": "6039104068a78a92b5059bc9677735eb42cfee052b58e4f10b45dd29cfa479c2",
+    "/workspace/cx/runs/LE8TM_s700_last.pt": "2265af09cf51e778c96de25c396e0903904a950b2dbb25789acee970c0d9c6f5",
+    "/workspace/cx/logs/LE8TM_s700.log": "e416e5c8f034b9edc79fcd4577b43439d52831c587b308595c0e8cf172532c16",
+    "/workspace/cx/research_round3/confirmation/matched_finetune/final_checkpoints/head_only_1.pt": "e9a8309a0f69af1bf3bd3f94e37eefa7a119d46c2c05fc809e2fabc6d4980be9",
+    "/workspace/cx/runs/LE8TM_s800_last.pt": "98295bfd85a75fbc16a33683abff7d1387e920a252de0a4a814e6c4cc1130f33",
+    "/workspace/cx/logs/LE8TM_s800.log": "e0914b9b5934dd78e33d5ab0195d6dd813cfd088bb4a1d638d366615962de702",
+    "/workspace/cx/research_round3/confirmation/matched_finetune/final_checkpoints/combined_0.pt": "8a876c2731509cc20ab86fbb340204c63fb92c66db7075e61d4cf10502976b0c",
+    "/workspace/cx/research_round3/confirmation/matched_finetune/final_checkpoints/combined_1.pt": "58d8e9d7dfec22b393ee71a4fec7e0b360514353f2c5c72941f436eb5f0e1882",
+    "/workspace/cx/research_round3/confirmation/matched_finetune/supplement_checkpoints/full_ft_0.pt": "1cc4037ccaeba0ae9398581a296b145f15913ec079af8df409ef1a2c64cc9cef",
+    "/workspace/cx/research_round3/confirmation/matched_finetune/supplement_checkpoints/full_ft_1.pt": "3f86b5bad3834ae3bea4d1c15f59928325367ffd0e33b874fb540b17e358a478",
+    "/workspace/cx/research_round3/confirmation/matched_finetune/supplement_checkpoints/b2p_0.pt": "d1fcfbabe5a7f7d74708e77c2c06ec3f7295f13eb9b2f2db97a2b8281a125d16",
+    "/workspace/cx/research_round3/confirmation/matched_finetune/supplement_checkpoints/b2p_1.pt": "bd0d0a699601cf8f7890950d6ec5d7aba0344cccd724e0bb38fc77267500a2d5",
+    "/workspace/cx/research_round3/confirmation_hold400/evaluate.py": "ada8ee578bf872cdadf60c5b2111f5685ae9d9257ed4de28c8a925d9964ef747",
+    "/workspace/cx/train.py": "edcc23aad48bee170cde99f2c4e261e467a64c57a046ebce09f28c7db475aba2",
+    "/workspace/cx/research_round2/ensemble/run_conditional_ensemble.py": "ec94efc24b77893363709f98e5108aeec31303e4e89ed36c00dd7407e31e6cbd",
+    "/workspace/cx/research_round2/ensemble/train_holdout_moments.npz": "9647af8ee06bf0e4d9cd0e480c0b05cdf3843293f96a67984f7db4cef217f4ed"
+  },
+  "runtime_asset_aliases": {
+    "/workspace/cx/common.py": "/workspace/cx/research_round3/confirmation_hold400/common_frozen.py"
+  },
+  "source_recovery": "common_frozen.py exactly matches upstream common.py lock hash; see common_frozen.recovery.json"
+}

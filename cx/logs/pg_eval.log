@@ -1,0 +1,3 @@
+VAkrG_s96                    valid 0.7030 | train-mix valid 0.6588 | train-holdout 0.6251 | regimes[0.818 0.790 0.749 0.459]
+VAkrG_s197                   valid 0.7027 | train-mix valid 0.6587 | train-holdout 0.6259 | regimes[0.818 0.790 0.751 0.459]
+ENSEMBLE of all              valid 0.7033 | train-mix valid 0.6592 | train-holdout 0.6261 | regimes[0.819 0.791 0.751 0.459]

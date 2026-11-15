@@ -1,0 +1,16 @@
+[1] dscale shape=(4, 112), min=0.3145, max=63.1981
+[2] rglru  params=1,637,507 (wfe=227 scan ch, side=157, p0=97, p1=72, glob=105, hz=16)
+[2] gdelta params=1,588,943 (wfe=227 scan ch, side=157, p0=97, p1=72, glob=105, hz=16)
+[2] gla    params=1,607,987 (wfe=227 scan ch, side=157, p0=97, p1=72, glob=105, hz=16)
+[3] rglru  causality/chunk parity: max|full-c25|=1.61e-06, max|full-c10(seq)|=1.79e-06, max|full-step1|=1.43e-06
+[3] gdelta causality/chunk parity: max|full-c25|=1.67e-06, max|full-c10(seq)|=1.55e-06, max|full-step1|=1.55e-06
+[3] gla    causality/chunk parity: max|full-c25|=1.67e-06, max|full-c10(seq)|=1.55e-06, max|full-step1|=1.37e-06
+[4] Mirror symmetry on r1..r3: col0_oh=0.0e+00, phys sb0<->sa0=1.55e-02/1.51e-02, rk=1.55e-02, hz_phys=1.75e-03, spr=0.00e+00
+[5] rglru  freeze5000 state_max=[5.286, 5.521, 4.393], pred_rms=[0.0771, 0.1833, 0.128, 0.2796]
+[5] gdelta freeze5000 state_max=[1.132, 1.311, 1.461], pred_rms=[0.1781, 0.2003, 0.3748, 0.2605]
+[5] gla    freeze5000 state_max=[1.126, 0.979, 0.933], pred_rms=[0.1375, 0.0764, 0.2301, 0.3248]
+[6] parquet float32 vs fp16 r0: end_m0_diff=0.600, pair0_diff_rms=0.02306
+[6] parquet float32 vs fp16 r1: end_m0_diff=1.000, pair0_diff_rms=0.18276
+[6] parquet float32 vs fp16 r2: end_m0_diff=0.350, pair0_diff_rms=0.08069
+[6] parquet float32 vs fp16 r3: end_m0_diff=0.000, pair0_diff_rms=0.02776
+ALL UNIT TESTS PASSED!

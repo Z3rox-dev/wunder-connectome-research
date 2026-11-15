@@ -1,0 +1,17 @@
+bin m1 [[-3.89 -2.29 -1.49 -0.7  -0.34 -0.08 -0.02  0.    0.02  0.08  0.33  0.81
+   1.63  2.58  3.96]
+ [-3.89 -2.3  -1.5  -0.71 -0.34 -0.08 -0.02  0.    0.02  0.07  0.33  0.81
+   1.65  2.55  3.96]] m0 [[1.97 1.5  1.22 0.83 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.27 1.59
+  1.99]
+ [1.97 1.51 1.22 0.84 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.28 1.58
+  1.99]]
+Namespace(name='SW2SMOKE', hid=192, layers=2, cell='mingru-H192', proj=0, drop=0.0, epochs=0.01, bs=16, nb=15, fold='', sam=0.0, rw3=1.0, ema=0.0, stdz=0, yclip=0.0, odrop=0.0, innoise=0.0, chunk=1000, lr=0.001, wd=0.01, mse=0.1, maskw='data/train_pm.npy', maskfloor=0.1, nodiff=False, seed=0, teacher='data/train_tch10.npy', kd=0.0, swap2=0.5, swap2reg='0,1,2', addvalid='v1', ple=0, knots=16, evals=0, enc='', f32=-1, nseq=0, aux=0.0, ssl=0.0, dist=1.0, slow='', init='', regime=0.0, mirror='', td=0.0, validonly='', shift=0, aug='', swap=0.0, i1aux=0.0, swapw=1.0, flags=0, unmix=1, fdrop=0.0, taps=0, wpow=1.0, center='', zero='', cew=0.0, evt=0, joint=0, nolabel=False, headmlp=0, fut=0.0, hind2='', hid1=256, hw=1.0, feedh=1, laghack=0, hind=0.0, occ=0.0, b1=0.9, b2=0.999, pmirror=0.5, chrono=0.0, kdanneal=0, gdiag=0, kdext=0.0, seqw='', seqwpow=1.0, tsoft='', tsw=1.0, mh=1, wcw=1.0, plr=0, hawk=0, look='', rblab='', rba=1.0, vrep=0, qimb=0, hier=128, siam=0, sside=48, hskip=0, reset=0, gmom=0.0, hlg=0.0, kdcorr=0.0, qage=0, senc=0, kdyw=0.0, kdws='y', subset='', vkd=1.0, kdreg='0.5,0.5,0.5,2', sx='', jit=0.0, seqcorr=0.0, dclip=5.0, sxev=0, kdc1=1.0, aux4=0.0, auxfs=0.0, fast=1, graph=0, evd=0, swa=0.0, swalr=0.0, period=0, opt='adamw', amp=1, zdiff=0, curric=0.0, curmode='small', vfloor=-1.0, kdmf=-1.0, kdaux='', kdauxw=1.0, smear=0.0, mixup=0.0, trainp='', qdw=0.0, vgroup='', tw=0.0, twp=0.5, dro=0.0, tick=0, vrepsl='', dann=0.0, lablarge=1.0, winset='', winmode='rand', compile=0, win=0, burn=300, wbs=64) 449390
+fast: fused AdamW, compiled losses, Triton minGRU scan, no per-chunk sync
+b 0/6 loss 6.2413 lr 9.58e-04 t 2s
+EVAL {"v1": 0.43841177054403346, "v1_t": [0.4813, 0.3955], "v1_all": 0.2572815345569688, "v2": 0.43548251489795653, "v2_t": [0.4756, 0.3954], "v2_all": 0.24732834487829464, "b": 0, "t": 35.46402072906494}
+EVAL {"v1": 0.5464741162199556, "v1_t": [0.5383, 0.5547], "v1_all": 0.3408116711959849, "v2": 0.5410921606231403, "v2_t": [0.5337, 0.5485], "v2_all": 0.3304735823654311, "b": 1, "t": 60.81056213378906}
+EVAL {"v1": 0.5643181872951657, "v1_t": [0.5419, 0.5868], "v1_all": 0.3366513616606408, "v2": 0.5602792261839104, "v2_t": [0.5384, 0.5821], "v2_all": 0.3227645524234365, "b": 2, "t": 84.53186798095703}
+EVAL {"v1": 0.5720509010626177, "v1_t": [0.5996, 0.5445], "v1_all": 0.3399955820289869, "v2": 0.5702148309092108, "v2_t": [0.5996, 0.5409], "v2_all": 0.33004304220238434, "b": 3, "t": 108.81802654266357}
+EVAL {"v1": 0.596270919392881, "v1_t": [0.6045, 0.5881], "v1_all": 0.36177145003284616, "v2": 0.5944982656954667, "v2_t": [0.6036, 0.5854], "v2_all": 0.3544945236655641, "b": 4, "t": 136.41259622573853}
+EVAL {"v1": 0.6032353981513143, "v1_t": [0.6054, 0.6011], "v1_all": 0.36928490365843475, "v2": 0.6014179498122483, "v2_t": [0.6045, 0.5984], "v2_all": 0.3622162425987866, "b": 5, "t": 169.77967429161072}
+DONE best v1 0.6032353981513143

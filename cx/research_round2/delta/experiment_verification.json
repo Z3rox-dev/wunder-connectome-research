@@ -1,0 +1,13 @@
+{
+  "official_metric_max_abs_error": 1.734723475976807e-17,
+  "same_training_sequences_all_3": true,
+  "same_v1_selection_all_3": true,
+  "train_hold400_excluded": true,
+  "v2_excluded_from_selection": true,
+  "parameter_counts": {
+    "delta": 525050,
+    "mingru": 449390,
+    "mingru256": 523374
+  },
+  "scope": "verifies new training/selection index sets; shared pre-existing unsupervised transforms retained"
+}

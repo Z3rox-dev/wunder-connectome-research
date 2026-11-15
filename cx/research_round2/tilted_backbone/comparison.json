@@ -1,0 +1,78 @@
+{
+  "experiment": "end-to-end per-target|y| tiltedCE+plainmean Bayes decoder; matched existing minGRU pilot",
+  "ntrain": 1024,
+  "nV1": 192,
+  "epochs": 3,
+  "seed": 61103,
+  "V2_evaluated": false,
+  "identical_train_and_selection_sequences": true,
+  "same_schedule": true,
+  "control_best": 0.6733453033425149,
+  "tilted_best": 0.6728960517198405,
+  "delta": -0.0004492516226743959,
+  "paired_sequence_bootstrap95": [
+    -0.0040869272965456645,
+    0.00278378119950832
+  ],
+  "per_epoch": [
+    {
+      "epoch": 1,
+      "ordinary": 0.6354122239458522,
+      "tilted": 0.6301941971777534,
+      "delta": -0.0052180267680987935
+    },
+    {
+      "epoch": 2,
+      "ordinary": 0.6693531797066645,
+      "tilted": 0.6687320977978657,
+      "delta": -0.0006210819087988373
+    },
+    {
+      "epoch": 3,
+      "ordinary": 0.6733453033425149,
+      "tilted": 0.6728960517198405,
+      "delta": -0.0004492516226743959
+    }
+  ],
+  "regimes": {
+    "0": {
+      "ordinary": 0.7721824980976939,
+      "tilted": 0.7717975602493419,
+      "delta": -0.0003849378483520294,
+      "nseq": 34
+    },
+    "1": {
+      "ordinary": 0.7773736831542046,
+      "tilted": 0.775971213341492,
+      "delta": -0.0014024698127126367,
+      "nseq": 39
+    },
+    "2": {
+      "ordinary": 0.7318962927256166,
+      "tilted": 0.7320812602445723,
+      "delta": 0.00018496751895569208,
+      "nseq": 45
+    },
+    "3": {
+      "ordinary": 0.4102084037115374,
+      "tilted": 0.4087878860381724,
+      "delta": -0.001420517673364985,
+      "nseq": 74
+    }
+  },
+  "initialization_check": {
+    "formula": "q=softmax(z+log(m0+eps)); c=m1/(m0+eps); Net.m0=1, Net.m1=c*(1+eps)",
+    "epsilon": 0.0001,
+    "float64_identity_max_error": 8.881784197001252e-16,
+    "float32_network_max_error": 2.384185791015625e-07,
+    "fit_indices_match_control": true,
+    "v1_indices_match_control": true,
+    "schedule_match_control": true
+  },
+  "tilted_seconds": 100.83060711796861,
+  "limitation": "Single-seed1024seq3epoch pilot; V1 used for checkpoint selection, so CI is descriptive not independent confirmation; AdamW applied in shifted-logit coordinates.",
+  "source_sha256": {
+    "train_tilted.py": "fcdd8cf4a136913141e8d8f7f015c6e099060e01402a260f87b5ddfeaf4868fd",
+    "compare.py": "a8ad67873d30e34d7cd844cbaa3824f955279b1a5d03474c7e0b9bc99af0a9d7"
+  }
+}

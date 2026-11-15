@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-09",
+  "hypotheses": [
+    {
+      "id": "H1",
+      "name": "Fixed-update-stride gradient replay across TBPTT boundaries",
+      "priority": "diagnostic first",
+      "sources": [
+        "P1",
+        "P2"
+      ],
+      "new_scope": "Same1000 new rows/step, same outputs/loss, restore128/256 prior-row gradient; not longer chunks with fewer updates or cohort reordering",
+      "prior_local_counterevidence": [
+        "chunk500/2000/4000 sweeps",
+        "chrono initialization negative",
+        "N9IL four-seed null"
+      ],
+      "probe": "probe_tbptt_boundary.py",
+      "probe_authorized_by_root": true,
+      "training_authorized": false,
+      "gate": {
+        "stop_if_median_relative_gradient_error_below": 0.01,
+        "stop_if_cosine_above": 0.999,
+        "consider_followup_if_replicated_relative_error_above": 0.05
+      },
+      "inference_cpu_increment": "none; training-only",
+      "training_control": "Identical prefix replay no-grad versus prefix replay with gradient; same update count and zero loss on replayed prefix",
+      "probe_status": "passed after correcting internal MinGRUNet detach in isolated copy",
+      "probe_results": "tbptt_boundary_results.json",
+      "qa_results": "replay_check.json",
+      "steady_benchmark": "replay_benchmark.json",
+      "trainer_prepared": true,
+      "training_status": "One-epoch four-pair adaptation screen approved and prepared. No campaign launched; waiting root coordination and independent R-Drop CUDA crash review.",
+      "screen_protocol": "SCREEN_PROTOCOL.txt",
+      "screen_preparation_approved": true,
+      "launch_authorized": false,
+      "private_pool_qa": "replay_check_private.json",
+      "private_pool_qa_status": "passed, exact weights/gradient/state graph-eager and clear-last_o parity40steps perarm"
+    },
+    {
+      "id": "H2",
+      "name": "Weighted two-hot categorical labels preserving exact target functional",
+      "priority": "low; diagnostic/head refit only after review",
+      "sources": [
+        "P4",
+        "P5"
+      ],
+      "new_scope": "Two-hot barycentric targets with exact mean under per-target|y|CE; round2 tilted CE still hard bucket",
+      "prior_local_counterevidence": [
+        "HL-Gauss negative four seeds",
+        "tilted hard CE negative matched head/full pilot",
+        "nb33 and tick-head evidence restrict possible gain"
+      ],
+      "probe_authorized_by_root": false,
+      "training_authorized": false,
+      "cheap_falsification": "Within-bin weighted residual followed by matched head-only refit using existing frozen features; both arms same support endpoints, normalization, seeds and selection",
+      "inference_cpu_increment": "none if same15 logits and existing regime routing"
+    }
+  ],
+  "withdrawn_as_novel": [
+    {
+      "name": "Full weighted global Pearson moments",
+      "reason": "Exact implementation and mathematical checks already in research_round3/global_correlation; V2 blend below ordinaryFT control"
+    },
+    {
+      "name": "Per-target tilted CE with mean decoder",
+      "reason": "Already tested correctly in research_round2/tilted_head and tilted_backbone"
+    },
+    {
+      "name": "Plain HL-Gauss, causal centering, ELR-like denoising",
+      "reason": "Local evidence already negative or assumptions mismatch stochastic future labels"
+    }
+  ],
+  "unmeasured_extension_not_recommended_now": "Global moments from initialization on KD0 train-only members would change stage/judge, but is not a new technique and current evidence does not prioritize it."
+}

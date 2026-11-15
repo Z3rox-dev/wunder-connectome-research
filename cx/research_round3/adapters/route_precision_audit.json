@@ -1,0 +1,8 @@
+{
+  "V1_sequences": 936,
+  "float32_vs_float64_route_mismatches": [],
+  "minimum_float32_route_margin": 0.147334551252019,
+  "classifier_sha256": "d25c6e5ecfd977428f6aade96e7e8936f59b15af5f04f4684498960cf63ec638",
+  "V2_rows_read": 0,
+  "passed": true
+}

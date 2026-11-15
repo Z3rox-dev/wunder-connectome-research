@@ -1,0 +1,5 @@
+[32mActivated conda/uv virtual environment at [36m/venv/main[0m
+scp: write local "runs/LXE16_s400_last.pt": No space left on device
+./queue_build_site3.sh: line 5: logs/rt23_build.log: No space left on device
+./queue_build_site3.sh: line 6: logs/check_RT23_300.log: No space left on device
+cp: cannot stat 'sub/RT23.zip': No such file or directory

@@ -1,0 +1,43 @@
+Initial root_free=556.8 MB
+
+=== Step 1a: Build /dev/shm/agy_day/tmp/tr_pair_v6.zip ===
+Packed PROD_SPC6_hz_r3_soup3.pt: mw=[0.0, 0.0, 0.0, 0.44999998807907104] w15=[0.3499999940395355, 0.0, 0.18000000715255737, 0.6800000071525574] dscale_diff=0.0
+Packed PROD_SPG6_hz_r3_soup3.pt: mw=[0.0, 0.0, 0.0, 0.550000011920929] w15=[0.3199999928474426, 0.0, 0.18000000715255737, 0.7200000286102295] dscale_diff=0.0
+--- Dumping baseline predictions from /dev/shm/agy_day/tmp/raw_trpair.zip ---
+K2_PACK: zeroed_nonzero=57600 raw_wh=18.13MB -> packed_wh=9.35MB
+--- Verifying parity & batch equivalence ---
+PARITY a_r0: vs_orig=1.869068e-02 batch300_vs_step=0.000000e+00 batch99_noop_cont=0.000000e+00
+PARITY a_r1: vs_orig=3.101959e-02 batch300_vs_step=0.000000e+00 batch99_noop_cont=0.000000e+00
+PARITY a_r2: vs_orig=8.581787e-03 batch300_vs_step=0.000000e+00 batch99_noop_cont=0.000000e+00
+PARITY b_r3: vs_orig=1.280731e-02 batch300_vs_step=0.000000e+00 batch99_noop_cont=0.000000e+00
+--- Self-testing native & WLOB_NO_VNNI=1 ---
+SELFTEST env_no_vnni=0 has_vnni=0 ok=True errs={'a': 0.0, 'b': 0.0}
+SELFTEST env_no_vnni=1 has_vnni=0 ok=True errs={'a': 0.0, 'b': 0.0}
+--- Testing PredictionModel & gcc fallback ---
+PM_E2E_OK len=201 y_last=[-0.7988139986991882, -0.7302068471908569] py_diff=0.0 nc_diff=0.0 f64_diff=0.0
+PM_E2E_OK len=201 y_last=[-0.7988139986991882, -0.7302068471908569] py_diff=0.0 nc_diff=0.0 f64_diff=0.0
+BUILT /dev/shm/agy_day/tmp/tr_pair_v6.zip (9.05 MB)
+Built /dev/shm/agy_day/tmp/tr_pair_v6.zip (9,491,229 B)
+
+=== Step 1b: Fit all-data balanced C=0.02 pr rule ===
+rule_all CV (n=4557 vs 697): [(99, 0.9061, 0.3881), (400, 0.9355, 0.3261), (1000, 0.9557, 0.2742), (3000, 0.9696, 0.2258)]
+rule_all b: [-1.821609, -2.246559, -2.612457, -3.114246]
+  t=  99: hold_r3 sel=1 0.1675 | V2_r3 sel=1 0.8902
+  t= 400: hold_r3 sel=1 0.1099 | V2_r3 sel=1 0.9191
+  t=1000: hold_r3 sel=1 0.1047 | V2_r3 sel=1 0.9364
+  t=3000: hold_r3 sel=1 0.0681 | V2_r3 sel=1 0.9653
+
+=== Step 1c: Splice into /dev/shm/agy_day/tmp/stage_125 & audit ===
+Recomputed ref_b (shape=(300, 2)), ref_a diff=0.0e+00
+--- Audit selftest (native VNNI) ---
+SELFTEST env_no_vnni=0 has_vnni=0 ok=True errs={'a': 0.0, 'b': 0.0}
+--- Audit selftest (WLOB_NO_VNNI=1 AVX2) ---
+SELFTEST env_no_vnni=1 has_vnni=0 ok=True errs={'a': 0.0, 'b': 0.0}
+--- Audit pm_e2e (with .so) ---
+PM_E2E_OK len=201 y_last=[-0.8102129697799683, -0.7285895347595215] py_diff=0.0 nc_diff=0.0 f64_diff=0.0
+--- Audit pm_e2e (gcc fallback without .so) ---
+PM_E2E_OK len=201 y_last=[-0.8102129697799683, -0.7285895347595215] py_diff=0.0 nc_diff=0.0 f64_diff=0.0
+
+BUILT /workspace/submission_RT125v6_ct7xf_r13tworoutes_soup3_fastkv6_int8.zip
+size=12,028,431 B (11.471 MiB) < 15,728,640 B
+md5=89dbc5fc29e824127ec42cf7803e0b42 | root_free=542.7 MB

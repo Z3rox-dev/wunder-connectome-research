@@ -1,0 +1,6 @@
+LC_quarter                   valid 0.6879 | train-mix valid 0.6431 | train-holdout 0.6155 | regimes[0.801 0.771 0.728 0.439]
+LC_half                      valid 0.6900 | train-mix valid 0.6452 | train-holdout 0.6188 | regimes[0.804 0.775 0.733 0.440]
+MG8_d192L2_e14               valid 0.6912 | train-mix valid 0.6464 | train-holdout 0.6210 | regimes[0.806 0.777 0.734 0.442]
+MG8_d192L2_e14s2             valid 0.6917 | train-mix valid 0.6468 | train-holdout 0.6203 | regimes[0.806 0.777 0.734 0.442]
+MG8_d192L2_e14s3             valid 0.6915 | train-mix valid 0.6466 | train-holdout 0.6214 | regimes[0.806 0.777 0.735 0.442]
+ENSEMBLE of all              valid 0.6917 | train-mix valid 0.6469 | train-holdout 0.6209 | regimes[0.806 0.777 0.734 0.443]

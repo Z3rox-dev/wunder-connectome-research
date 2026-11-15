@@ -1,0 +1,6 @@
+SSIDE_s300                   valid 0.6931 | train-mix valid 0.6482 | train-holdout 0.6226 | regimes[0.809 0.779 0.737 0.444]
+SS48_s96                     valid 0.6931 | train-mix valid 0.6481 | train-holdout 0.6237 | regimes[0.809 0.779 0.737 0.443]
+SSIDE_s96                    valid 0.6928 | train-mix valid 0.6479 | train-holdout 0.6237 | regimes[0.808 0.779 0.737 0.443]
+UT10_s300                    valid 0.6926 | train-mix valid 0.6479 | train-holdout 0.6234 | regimes[0.807 0.778 0.736 0.444]
+UT10_s96                     valid 0.6926 | train-mix valid 0.6479 | train-holdout 0.6229 | regimes[0.807 0.779 0.737 0.443]
+ENSEMBLE of all              valid 0.6936 | train-mix valid 0.6487 | train-holdout 0.6241 | regimes[0.809 0.780 0.738 0.444]

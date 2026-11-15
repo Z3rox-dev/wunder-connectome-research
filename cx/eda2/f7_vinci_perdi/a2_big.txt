@@ -1,0 +1,55 @@
+
+### tick grande: righe 1716179  quota peso con segno sbagliato 0.239 (righe 0.219)
+   tocchi: segno sbagliato su peso 0.202
+   corse: segno sbagliato su peso 0.258
+   oracolo SEGNO (scambia p0,p1 dove la direzione e sbagliata): globale +0.0833
+   oracolo PERFETTO su tutta la cella: +0.2159
+   oracolo PERFETTO solo righe segno giusto: +0.1065; solo segno sbagliato: +0.1274
+
+### t.125: righe 990483  quota peso con segno sbagliato 0.092 (righe 0.140)
+   tocchi: segno sbagliato su peso 0.197
+   corse: segno sbagliato su peso 0.090
+   oracolo SEGNO (scambia p0,p1 dove la direzione e sbagliata): globale +0.0258
+   oracolo PERFETTO su tutta la cella: +0.0606
+   oracolo PERFETTO solo righe segno giusto: +0.0321; solo segno sbagliato: +0.0302
+
+### t.241: righe 536650  quota peso con segno sbagliato 0.106 (righe 0.148)
+   tocchi: segno sbagliato su peso 0.213
+   corse: segno sbagliato su peso 0.101
+   oracolo SEGNO (scambia p0,p1 dove la direzione e sbagliata): globale +0.0183
+   oracolo PERFETTO su tutta la cella: +0.0374
+   oracolo PERFETTO solo righe segno giusto: +0.0171; solo segno sbagliato: +0.0210
+
+### t.469: righe 284961  quota peso con segno sbagliato 0.121 (righe 0.141)
+   tocchi: segno sbagliato su peso 0.154
+   corse: segno sbagliato su peso 0.114
+   oracolo SEGNO (scambia p0,p1 dove la direzione e sbagliata): globale +0.0111
+   oracolo PERFETTO su tutta la cella: +0.0217
+   oracolo PERFETTO solo righe segno giusto: +0.0088; solo segno sbagliato: +0.0131
+
+### tick grande: frequenze delle classi vere per fasce della previsione di direzione D=p0-p1 (unita)
+  fascia  D_medio |  tocco su | tocco giu |     fermo |  corsa su | corsa giu |  E[k|corsa su] E[k|corsa giu]
+   0   -2.017  |     0.095 |     0.483 |     0.008 |     0.049 |     0.366 |  1.60  1.72
+   1   -1.273  |     0.122 |     0.604 |     0.008 |     0.058 |     0.208 |  1.57  1.68
+   2   -0.981  |     0.122 |     0.665 |     0.005 |     0.056 |     0.152 |  1.59  1.64
+   3   -0.664  |     0.178 |     0.553 |     0.005 |     0.090 |     0.173 |  1.68  1.66
+   4   +0.016  |     0.350 |     0.283 |     0.036 |     0.165 |     0.166 |  1.66  1.79
+   5   +0.547  |     0.548 |     0.173 |     0.007 |     0.175 |     0.097 |  1.61  1.80
+   6   +0.801  |     0.634 |     0.129 |     0.004 |     0.164 |     0.069 |  1.63  1.74
+   7   +1.014  |     0.639 |     0.117 |     0.006 |     0.177 |     0.060 |  1.63  1.72
+   8   +1.296  |     0.543 |     0.130 |     0.010 |     0.246 |     0.071 |  1.65  1.74
+   9   +1.994  |     0.482 |     0.092 |     0.010 |     0.363 |     0.053 |  1.75  1.73
+
+### confusione V2 (righe; riga = vera, colonna = classe piu probabile data D, stimata su V1)
+              tocco su  tocco giu      fermo   corsa su  corsa giu
+  tocco su      277418      47783          0          0          0
+  tocco giu      79928     203408          0          0          0
+  fermo           6573       2373          0          0          0
+  corsa su      117417      23226          0          0          0
+  corsa giu      42919      76585          0          0          0
+
+### tick grande: AUC corsa-vs-tocco con A=p0+p1: 0.400; con |D|: 0.553; con max(p0,p1): 0.474
+### tick grande: AUC direzione (su vs giu) con D: tutte 0.819; tocchi 0.824; corse 0.807
+### reg 0: AUC direzione con D: tutte 0.908; corse 0.925
+### reg 1: AUC direzione con D: tutte 0.892; corse 0.922
+### reg 2: AUC direzione con D: tutte 0.897; corse 0.934

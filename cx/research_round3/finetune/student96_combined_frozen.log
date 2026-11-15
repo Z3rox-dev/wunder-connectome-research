@@ -1,0 +1,19 @@
+{"source_seed": 96, "mode": "combined", "epoch": 1, "batch": 0, "loss": 2.4499089896678923, "seconds": 82.6262755393982}
+{"source_seed": 96, "mode": "combined", "epoch": 1, "batch": 24, "loss": 2.6302999906539917, "seconds": 102.8326416015625}
+{"source_seed": 96, "mode": "combined", "epoch": 1, "batch": 48, "loss": 2.679322758499457, "seconds": 124.66043400764465}
+{"source_seed": 96, "mode": "combined", "epoch": 1, "batch": 72, "loss": 2.6923813902351954, "seconds": 145.3242723941803}
+{"source_seed": 96, "mode": "combined", "epoch": 1, "batch": 96, "loss": 2.66227054251838, "seconds": 165.30984115600586}
+{"completed": {"epoch": 1, "diagnostic_score": [0.7013969447978282, 0.7048289954957747], "mean": 0.7031129701468015, "seconds": 209.32657623291016, "score_is_in_sample": true}, "source_seed": 96, "mode": "combined"}
+{"source_seed": 96, "mode": "combined", "epoch": 2, "batch": 0, "loss": 2.8302117347717286, "seconds": 284.19861006736755}
+{"source_seed": 96, "mode": "combined", "epoch": 2, "batch": 24, "loss": 2.562500731945038, "seconds": 302.5491783618927}
+{"source_seed": 96, "mode": "combined", "epoch": 2, "batch": 48, "loss": 2.6434212680982085, "seconds": 326.5912115573883}
+{"source_seed": 96, "mode": "combined", "epoch": 2, "batch": 72, "loss": 2.665896943905582, "seconds": 346.5142517089844}
+{"source_seed": 96, "mode": "combined", "epoch": 2, "batch": 96, "loss": 2.6604903728077094, "seconds": 367.1117596626282}
+{"completed": {"epoch": 2, "diagnostic_score": [0.7039635313947151, 0.7055582860317686], "mean": 0.7047609087132418, "seconds": 412.1263086795807, "score_is_in_sample": true}, "source_seed": 96, "mode": "combined"}
+{"source_seed": 96, "mode": "combined", "epoch": 3, "batch": 0, "loss": 2.5064981341362, "seconds": 497.0493800640106}
+{"source_seed": 96, "mode": "combined", "epoch": 3, "batch": 24, "loss": 2.6855556745529174, "seconds": 521.759495973587}
+{"source_seed": 96, "mode": "combined", "epoch": 3, "batch": 48, "loss": 2.597893220794444, "seconds": 546.8069362640381}
+{"source_seed": 96, "mode": "combined", "epoch": 3, "batch": 72, "loss": 2.621469576636406, "seconds": 569.8358035087585}
+{"source_seed": 96, "mode": "combined", "epoch": 3, "batch": 96, "loss": 2.6279680335644593, "seconds": 591.1575939655304}
+{"completed": {"epoch": 3, "diagnostic_score": [0.7042845975613914, 0.70681018065948], "mean": 0.7055473891104357, "seconds": 640.7045724391937, "score_is_in_sample": true}, "source_seed": 96, "mode": "combined"}
+{"done": "combined", "source_seed": 96, "selected": {"epoch": 3, "source": "/workspace/cx/research_round3/finetune/student_transfer/STETT_s96/combined/epoch3.pt", "fixed_before_training": true, "source_sha256": "e2981dd6e8f627c8a5acddf7a676129ddc05c1be63a01633c1b14cb17d7397d9"}, "seconds": 640.7113497257233, "peak_bytes": 339495936}

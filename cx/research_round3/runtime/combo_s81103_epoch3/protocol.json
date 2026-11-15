@@ -1,0 +1,26 @@
+{
+  "paths": {
+    "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+    "candidate": "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0.01_s81103_LE8TM_s700_last/epoch3.pt"
+  },
+  "checkpoint_sha256": {
+    "source": "2265af09cf51e778c96de25c396e0903904a950b2dbb25789acee970c0d9c6f5",
+    "candidate": "06c3027e9c3be034075001fc2c314e18401934c4eb2112c0368879da9a6c5c1b"
+  },
+  "source_exporter": "/workspace/cx/cmg/pack.py",
+  "exporter_sha256": "4ca62b1766aafc369d6f4ee8581d19301f577fd6daec0a4e747661f1cabce5cc",
+  "kernel_source": "/workspace/cx/cmg/mgu16x.c",
+  "kernel_source_sha256": "91a24137994ccab0b8af08c032436bcfa74ebc0b8e4a3f3829ad15b1a4294d7b",
+  "inputs": "Train sequence0,1,2,3; first1000rows; no target or mask loaded",
+  "cpu_affinity": 31,
+  "threads": 1,
+  "same_cfg_and_tensor_shapes": true,
+  "tolerances_declared_before_run": {
+    "c_fp16_vs_torch_max_abs": 0.01,
+    "c_fp16_vs_torch_relative_l2": 0.005,
+    "torch_chunk_vs_stream_max_abs": 0.001,
+    "reset_abs": 0.0
+  },
+  "benchmark": "9 paired interleaved passes, reversing order everypass;4000rows/pass with reset eachsequence; Python ctypes wrapper included; no warmup routing or ensemble overhead",
+  "scope": "Research model export only, not submission or server60min certification."
+}

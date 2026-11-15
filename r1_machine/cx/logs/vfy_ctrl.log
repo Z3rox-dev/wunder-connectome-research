@@ -1,0 +1,13 @@
+=== RT99, package fed with FLOAT16-rounded rows
+   r0: all corr 0.999111 rmse 0.02655 | age>=300 corr 0.999271 (n=19156) | age>=1000 corr 0.999514 (n=9826) | per-seq corr 0.9980 0.9991 0.9986 0.9996 0.9995 0.9994 | score on these seqs (all rows): C 0.6849 torch 0.6831
+   r1: all corr 0.999970 rmse 0.00508 | age>=300 corr 0.999980 (n=12809) | age>=1000 corr 0.999982 (n=8765) | per-seq corr 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 | score on these seqs (all rows): C 0.6839 torch 0.6839
+   r2: all corr 0.999941 rmse 0.00498 | age>=300 corr 0.999910 (n=29250) | age>=1000 corr 0.999869 (n=12022) | per-seq corr 0.9999 0.9999 0.9999 1.0000 1.0000 0.9999 | score on these seqs (all rows): C 0.4841 torch 0.4837
+   r3: all corr 0.999964 rmse 0.00404 | age>=300 corr 0.999887 (n=36545) | age>=1000 corr 0.999888 (n=21054) | per-seq corr 0.9999 0.9999 0.9999 1.0000 1.0000 1.0000 | score on these seqs (all rows): C 0.4169 torch 0.4174
+   parity ok (quiet cells corr > .999): True
+=== CONTROL: RT98 (site .67162), package fed with float32 rows, its own students
+   r0: all corr 0.998121 rmse 0.03768 | age>=300 corr 0.995171 (n=19156) | age>=1000 corr 0.995919 (n=9826) | per-seq corr 0.9956 0.9982 0.9953 0.9993 0.9991 0.9993 | score on these seqs (all rows): C 0.6862 torch 0.6883
+   r1: all corr 0.995117 rmse 0.06246 | age>=300 corr 0.999221 (n=12809) | age>=1000 corr 0.999550 (n=8765) | per-seq corr 0.9981 0.9962 0.9968 0.9877 0.9963 0.9914 | score on these seqs (all rows): C 0.6822 torch 0.6805
+   r2: all corr 0.996117 rmse 0.04019 | age>=300 corr 0.996522 (n=29250) | age>=1000 corr 0.996626 (n=12022) | per-seq corr 0.9948 0.9954 0.9974 0.9968 0.9944 0.9985 | score on these seqs (all rows): C 0.4723 torch 0.4826
+   r3: all corr 0.999882 rmse 0.00718 | age>=300 corr 0.999791 (n=36545) | age>=1000 corr 0.999825 (n=21054) | per-seq corr 0.9999 0.9996 0.9998 0.9999 0.9999 1.0000 | score on these seqs (all rows): C 0.4191 torch 0.4197
+   parity ok (quiet cells corr > .999): False
+CONTROLS_DONE

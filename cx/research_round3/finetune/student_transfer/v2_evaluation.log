@@ -1,0 +1,164 @@
+{"v2_sequences_complete": 4, "seconds": 2.771512746810913}
+{"v2_sequences_complete": 132, "seconds": 29.272300481796265}
+{"v2_sequences_complete": 260, "seconds": 52.75002861022949}
+{"v2_sequences_complete": 388, "seconds": 78.43614292144775}
+{"v2_sequences_complete": 516, "seconds": 101.24828028678894}
+{"v2_sequences_complete": 644, "seconds": 124.22074317932129}
+{"v2_sequences_complete": 772, "seconds": 146.88965797424316}
+{"v2_sequences_complete": 900, "seconds": 168.08851099014282}
+{
+  "evaluation_lock_sha256": "39e53a825df57211e2337745614992c878d727b991d1a0da2f3eef02db9665a8",
+  "sequences": 937,
+  "scored_rows": 1759996,
+  "scores": {
+    "original_96": {
+      "targets": [
+        0.6854222661249065,
+        0.6943631582823226
+      ],
+      "mean": 0.6898927122036146
+    },
+    "fullft_96": {
+      "targets": [
+        0.6856922471269469,
+        0.6956306497540121
+      ],
+      "mean": 0.6906614484404795
+    },
+    "combined_96": {
+      "targets": [
+        0.6863517302136793,
+        0.6958561248666124
+      ],
+      "mean": 0.6911039275401458
+    },
+    "original_197": {
+      "targets": [
+        0.682165734428923,
+        0.6943443239820765
+      ],
+      "mean": 0.6882550292054997
+    },
+    "fullft_197": {
+      "targets": [
+        0.6823153404175394,
+        0.6954154368456719
+      ],
+      "mean": 0.6888653886316056
+    },
+    "combined_197": {
+      "targets": [
+        0.683035847149784,
+        0.6957964011452382
+      ],
+      "mean": 0.6894161241475112
+    },
+    "original_pair": {
+      "targets": [
+        0.684634754858593,
+        0.6948390264099297
+      ],
+      "mean": 0.6897368906342614
+    },
+    "fullft_pair": {
+      "targets": [
+        0.6851543455043404,
+        0.6962177224658608
+      ],
+      "mean": 0.6906860339851006
+    },
+    "combined_pair": {
+      "targets": [
+        0.6855845687523908,
+        0.6963379879000321
+      ],
+      "mean": 0.6909612783262115
+    }
+  },
+  "comparisons": {
+    "combined_pair__minus__fullft_pair": {
+      "delta": 0.0002752443411108141,
+      "paired_sequence_ci95": [
+        -0.0008006326992615193,
+        0.0013558405808972692
+      ]
+    },
+    "combined_pair__minus__original_pair": {
+      "delta": 0.0012243876919501018,
+      "paired_sequence_ci95": [
+        -4.277241231851466e-05,
+        0.0024751503153521764
+      ]
+    },
+    "fullft_pair__minus__original_pair": {
+      "delta": 0.0009491433508392877,
+      "paired_sequence_ci95": [
+        -0.0010695714105283193,
+        0.0029698000658299234
+      ]
+    }
+  },
+  "by_regime": {
+    "0": {
+      "sequences": 199,
+      "scores": {
+        "original_96": 0.8163838841152025,
+        "fullft_96": 0.8186356746602877,
+        "combined_96": 0.8178320935432226,
+        "original_197": 0.8101289498558499,
+        "fullft_197": 0.8120213327256728,
+        "combined_197": 0.8115281072164824,
+        "original_pair": 0.8146645750992147,
+        "fullft_pair": 0.8169038682267508,
+        "combined_pair": 0.8160147457922726
+      }
+    },
+    "1": {
+      "sequences": 162,
+      "scores": {
+        "original_96": 0.7773651361192008,
+        "fullft_96": 0.7801511776106134,
+        "combined_96": 0.7796673373523597,
+        "original_197": 0.7775847506621396,
+        "fullft_197": 0.7794290277632512,
+        "combined_197": 0.7794843153035619,
+        "original_pair": 0.7780566065893463,
+        "fullft_pair": 0.780567098815786,
+        "combined_pair": 0.7801822181317359
+      }
+    },
+    "2": {
+      "sequences": 229,
+      "scores": {
+        "original_96": 0.7333170838610571,
+        "fullft_96": 0.7386404684911454,
+        "combined_96": 0.7383011228984648,
+        "original_197": 0.7342421876797693,
+        "fullft_197": 0.7372538728684628,
+        "combined_197": 0.7379973183885722,
+        "original_pair": 0.7345429515539872,
+        "fullft_pair": 0.7390377105208812,
+        "combined_pair": 0.7390316975728601
+      }
+    },
+    "3": {
+      "sequences": 347,
+      "scores": {
+        "original_96": 0.4343210248084367,
+        "fullft_96": 0.43085509224127283,
+        "combined_96": 0.43388915320956867,
+        "original_197": 0.43508516409589365,
+        "fullft_197": 0.4324879260329757,
+        "combined_197": 0.43469287411914226,
+        "original_pair": 0.43503591182069556,
+        "fullft_pair": 0.4325624983240327,
+        "combined_pair": 0.43482779899420865
+      }
+    }
+  },
+  "metric": "Global clipped y/p\u00b12, abs(clipped y), true valid_m after99 warmup, mean2targets",
+  "conditioning": "Additional transfer endpoint, execution triggered by positive but inconclusive clean-parent V2; CIs descriptive, not pristine independent confirmation",
+  "comparison_scope": "Labels-only fullFT versus labels-only combined; no claim versus production KD30 F-step",
+  "runtime_seconds": 174.55170249938965,
+  "peak_bytes": 140377600
+}

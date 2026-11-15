@@ -1,0 +1,3 @@
+LE8V6_s96                    valid 0.7259 | train-mix valid 0.6875 | train-holdout 0.6162 | regimes[0.826 0.797 0.754 0.524]
+LE8V6_s197                   valid 0.7264 | train-mix valid 0.6881 | train-holdout 0.6101 | regimes[0.826 0.798 0.756 0.525]
+ENSEMBLE of all              valid 0.7320 | train-mix valid 0.6948 | train-holdout 0.6169 | regimes[0.829 0.800 0.758 0.539]

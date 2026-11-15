@@ -1,0 +1,164 @@
+[
+  {
+    "file": "611d93a5-0ac1-4c3f-993a-f2296d580fe8.jsonl",
+    "line": 384,
+    "time": "2026-10-13T00:20:04.516Z",
+    "excerpt": "{'command': 'source /venv/main/bin/activate 2>/dev/null; cat > maskmodel2.py <<\\'E\\'\\n\"\"\"NON-causal mask model: P(is_scored | whole sequence features, targets). Used only to build training weights for the\\ntrain set (which has no mask). Trained on valid V1, checked on V2. Never used at inference.\"\"\"\\nimport numpy as np, torch, torch.nn as nn, sys\\nfrom sklearn.metrics import roc_auc_score\\nfrom common import *\\ntorch.manual_seed(0); dev = \\'cuda\\'\\nuse_y = sys.argv[1] == \\'y\\'; tag = sys.argv[2]; fitset = sys.argv[3] if len(sys.argv) > 3 else \\'v1\\'\\nX, Y = load(\\'train\\'); VX, VY = load(\\'valid\\'); VM = np.load(D + \\'valid_m.npy\\', mmap_mode=\\'r\\'); sp = splits()\\ns = np.asarray(X[sp[\\'fit\\'][:64]]).astype(np.float32); dscale = torch.tensor(1.0 / np.maximum(np.diff(s, axis=1).reshape(-1, NF).std(0), 1e-3)).cuda()\\nclass BiNet(nn.Module):\\n    def __init__(self):\\n        super().__init__()\\n        self.rnn = nn.GRU(2 * NF + (4 if use_y else 0), 192, 2, batch_first=True, bidirectional=True); self.head = nn.Linear(384, 1)\\n    def forward(self, x, y):\\n        d = torch.zeros_like(x); d[:, 1:] = ((x[:, 1:] - x[:, :-1]) * dscale).clamp(-5, 5)\\n        f = [x, d]\\n        if use_y: f += [y.clamp(-3, 3), (y != 0).float()]\\n        return self.head(self.rnn(torch.cat(f, -1))[0])[..., 0]\\nmodel = BiNet().to(dev)\\ntr = sp[\\'v1\\'] if fitset == \\'v1\\' else (sp[\\'v2\\'] if fitset == \\'v2\\' else np.arange(1873)); te = sp[\\'v2\\'] if fitset == \\'v1\\' else sp[\\'v1\\']\\nbs = 16; ep = 14; nb = len(tr) // bs * ep\\nopt = torch.optim.AdamW(model.parameters(), 2e-3, weight_decay=0.05); sched = torch.optim.lr_scheduler.OneCycleLR(opt, 2e-3, total_steps=nb, pct_start=0.05)\\nr = np.random.RandomState(0)\\n@torch.no_grad()\\ndef pred(XX, YY, idx):\\n    model.eval(); out = np.zeros((len(idx), L), np.float32)\\n    for i in range(0, len(idx), 32):\\n        j = idx[i:i + 32]\\n        with torch.autocast(\\'cuda\\', dtype=torch.bfloat16):\\n            o = model(torch.from_numpy(np.asarray(XX[j])).to(dev).float(), torch.from_numpy(np.asarray(YY[j])).to(dev))\\n        out[i:i + 32] = torch.sigmoid(o.float()).cpu().numpy()\\n    return out\\nfor b in range(nb):\\n    idx = np.sort(r.choice(tr, bs, replace=False))\\n    x = torch.from_numpy(np.asarray(VX[idx])).to(dev).float(); y = torch.from_numpy(np.asarray(VY[idx])).to(dev); m = torch.from_numpy(np.asarray(VM[idx])).to(dev).float()\\n    model.train()\\n    with torch.autocast(\\'cuda\\', dtype=torch.bfloat16): o = model(x, y)\\n    loss = nn.functi..."
+  },
+  {
+    "file": "611d93a5-0ac1-4c3f-993a-f2296d580fe8.jsonl",
+    "line": 389,
+    "time": "2026-10-13T00:27:08.036Z",
+    "excerpt": "{'command': 'cd /workspace/cx; tail -n 5 logs/mask_nc_y.log; nvidia-smi --query-gpu=memory.used --format=csv,noheader', 'description': 'Inspect mask model failure'}"
+  },
+  {
+    "file": "611d93a5-0ac1-4c3f-993a-f2296d580fe8.jsonl",
+    "line": 392,
+    "time": "2026-10-13T00:27:12.072Z",
+    "excerpt": "{'command': 'source /venv/main/bin/activate 2>/dev/null; kill 5346 5348; sleep 3\\nnohup python maskmodel2.py y nc_y > logs/mask_nc_y.log 2>&1 &\\nsleep 1\\nnohup python maskmodel2.py n nc_n > logs/mask_nc_n.log 2>&1 &\\nsleep 5; echo started', 'description': 'Free GPU memory and relaunch mask models'}"
+  },
+  {
+    "file": "611d93a5-0ac1-4c3f-993a-f2296d580fe8.jsonl",
+    "line": 400,
+    "time": "2026-10-13T00:28:11.947Z",
+    "excerpt": "{'command': 'cd /workspace/cx; tail -n 4 logs/mask_nc_y.log; tail -n 4 logs/mask_nc_n.log; for f in S1_g256x1 S2_g384x1; do grep EVAL logs/$f.log | tail -1 | cut -c1-120; done', 'description': 'Check non-causal mask models and student runs'}"
+  },
+  {
+    "file": "611d93a5-0ac1-4c3f-993a-f2296d580fe8.jsonl",
+    "line": 405,
+    "time": "2026-10-13T00:28:17.313Z",
+    "excerpt": "{'command': 'source /venv/main/bin/activate 2>/dev/null; ps aux | grep \"[t]rain.py\\\\|[m]askmodel\" | awk \\'{print $2,$12,$13,$14,$15}\\'; nvidia-smi --query-gpu=memory.used --format=csv,noheader; tail -n1 logs/S1_g256x1.log | cut -c1-50;  tail -n1 logs/S2_g384x1.log | cut -c1-50\\nnohup python maskmodel2.py y nc_y > logs/mask_nc_y.log 2>&1 &\\nsleep 240; tail -n 3 logs/mask_nc_y.log', 'description': 'Relaunch target-aware mask model alone', 'timeout': 400000}"
+  },
+  {
+    "file": "611d93a5-0ac1-4c3f-993a-f2296d580fe8.jsonl",
+    "line": 409,
+    "time": "2026-10-13T00:32:21.828Z",
+    "excerpt": "{'command': 'cd /workspace/cx; until grep -q \"mean p train\" logs/mask_nc_n.log || ! pgrep -f \"maskmodel2.py n\" >/dev/null; do sleep 15; done; tail -n 8 logs/mask_nc_n.log | cut -c1-300; echo ---; tail -n 8 logs/mask_nc_y.log | cut -c1-300', 'description': 'Wait for the non-causal mask model without targets', 'timeout': 590000}"
+  },
+  {
+    "file": "611d93a5-0ac1-4c3f-993a-f2296d580fe8.jsonl",
+    "line": 411,
+    "time": "2026-10-13T00:42:50.888Z",
+    "excerpt": "{'command': 'cd /workspace/cx; tail -n 5 logs/mask_nc_n.log | cut -c1-200; echo ---; tail -n 5 logs/mask_nc_y.log | cut -c1-200; nvidia-smi --query-gpu=utilization.gpu,memory.used --format=csv,noheader', 'description': 'Peek at mask model logs'}"
+  },
+  {
+    "file": "611d93a5-0ac1-4c3f-993a-f2296d580fe8.jsonl",
+    "line": 414,
+    "time": "2026-10-13T00:43:03.589Z",
+    "excerpt": "{'command': 'source /venv/main/bin/activate 2>/dev/null; pgrep -f \"maskmodel2.py\" | xargs -r kill; sleep 2; python - <<\\'E\\'\\ns=open(\\'maskmodel2.py\\').read()\\ns=s.replace(\"\"\"        with torch.autocast(\\'cuda\\', dtype=torch.bfloat16):\\n            o = model(torch.from_numpy(np.asarray(XX[j])).to(dev).float(), torch.from_numpy(np.asarray(YY[j])).to(dev))\\n        out[i:i + 32] = torch.sigmoid(o.float()).cpu().numpy()\"\"\",\"\"\"        xx = torch.from_numpy(np.asarray(XX[j])).to(dev).float(); yy = torch.from_numpy(np.asarray(YY[j])).to(dev)\\n        with torch.autocast(\\'cuda\\', dtype=torch.bfloat16):\\n            o = torch.cat([model(xx[:, c:c + CH], yy[:, c:c + CH]) for c in range(0, L, CH)], 1)\\n        out[i:i + 32] = torch.sigmoid(o.float()).cpu().numpy()\"\"\")\\ns=s.replace(\"bs = 16; ep = 14; nb = len(tr) // bs * ep\",\"bs = 32; ep = 14; CH = 2500; nb = len(tr) // bs * ep\")\\ns=s.replace(\"total_steps=nb, pct_start=0.05)\",\"total_steps=nb * (L // CH), pct_start=0.05)\")\\ns=s.replace(\"\"\"    model.train()\\n    with torch.autocast(\\'cuda\\', dtype=torch.bfloat16): o = model(x, y)\\n    loss = nn.functional.binary_cross_entropy_with_logits(o.float()[:, WARM:], m[:, WARM:])\\n    opt.zero_grad(); loss.backward(); nn.utils.clip_grad_norm_(model.parameters(), 1.0); opt.step(); sched.step()\"\"\",\"\"\"    model.train()\\n    for c in range(0, L, CH):\\n        with torch.autocast(\\'cuda\\', dtype=torch.bfloat16): o = model(x[:, c:c + CH], y[:, c:c + CH])\\n        loss = nn.functional.binary_cross_entropy_with_logits(o.float(), m[:, c:c + CH])\\n        opt.zero_grad(); loss.backward(); nn.utils.clip_grad_norm_(model.parameters(), 1.0); opt.step(); sched.step()\"\"\")\\ns=s.replace(\"CH = 2500; nb\",\"nb\"); s=s.replace(\"torch.manual_seed(0); dev = \\'cuda\\'\",\"torch.manual_seed(0); dev = \\'cuda\\'; CH = 2500\")\\nopen(\\'maskmodel2.py\\',\\'w\\').write(s)\\nE\\nnohup python maskmodel2.py y nc_y > logs/mask_nc_y.log 2>&1 &\\nsleep 1; nohup python maskmodel2.py n nc_n > logs/mask_nc_n.log 2>&1 &\\nsleep 200; tail -n 2 logs/mask_nc_y.log | cut -c1-200; tail -n 2 logs/mask_nc_n.log | cut -c1-200; ps aux | grep \"[t]rain.py\" | wc -l', 'description': 'Switch mask models to chunked bidirectional training and relaunch', 'timeout': 400000}"
+  },
+  {
+    "file": "611d93a5-0ac1-4c3f-993a-f2296d580fe8.jsonl",
+    "line": 419,
+    "time": "2026-10-13T00:43:07.469Z",
+    "excerpt": "{'command': 'cd /workspace/cx; ps aux | grep \"[m]askmodel2\" | awk \\'{print $2}\\' | xargs -r kill; sleep 2; grep -c \"CH = 2500\" maskmodel2.py; ps aux | grep \"[t]rain.py\\\\|[m]askmodel\" | wc -l', 'description': 'Stop old mask model processes safely'}"
+  },
+  {
+    "file": "611d93a5-0ac1-4c3f-993a-f2296d580fe8.jsonl",
+    "line": 428,
+    "time": "2026-10-13T00:43:21.285Z",
+    "excerpt": "{'command': 'source /venv/main/bin/activate 2>/dev/null; python - <<\\'E\\'\\ns=open(\\'maskmodel2.py\\').read()\\nif \\'CH = 2500\\' not in s:\\n    s=s.replace(\"\"\"        with torch.autocast(\\'cuda\\', dtype=torch.bfloat16):\\n            o = model(torch.from_numpy(np.asarray(XX[j])).to(dev).float(), torch.from_numpy(np.asarray(YY[j])).to(dev))\\n        out[i:i + 32] = torch.sigmoid(o.float()).cpu().numpy()\"\"\",\"\"\"        xx = torch.from_numpy(np.asarray(XX[j])).to(dev).float(); yy = torch.from_numpy(np.asarray(YY[j])).to(dev)\\n        with torch.autocast(\\'cuda\\', dtype=torch.bfloat16):\\n            o = torch.cat([model(xx[:, c:c + CH], yy[:, c:c + CH]) for c in range(0, L, CH)], 1)\\n        out[i:i + 32] = torch.sigmoid(o.float()).cpu().numpy()\"\"\")\\n    s=s.replace(\"bs = 16; ep = 14; nb = len(tr) // bs * ep\",\"bs = 32; ep = 14; nb = len(tr) // bs * ep\")\\n    s=s.replace(\"total_steps=nb, pct_start=0.05)\",\"total_steps=nb * (L // CH), pct_start=0.05)\")\\n    s=s.replace(\"\"\"    model.train()\\n    with torch.autocast(\\'cuda\\', dtype=torch.bfloat16): o = model(x, y)\\n    loss = nn.functional.binary_cross_entropy_with_logits(o.float()[:, WARM:], m[:, WARM:])\\n    opt.zero_grad(); loss.backward(); nn.utils.clip_grad_norm_(model.parameters(), 1.0); opt.step(); sched.step()\"\"\",\"\"\"    model.train()\\n    for c in range(0, L, CH):\\n        with torch.autocast(\\'cuda\\', dtype=torch.bfloat16): o = model(x[:, c:c + CH], y[:, c:c + CH])\\n        loss = nn.functional.binary_cross_entropy_with_logits(o.float(), m[:, c:c + CH])\\n        opt.zero_grad(); loss.backward(); nn.utils.clip_grad_norm_(model.parameters(), 1.0); opt.step(); sched.step()\"\"\")\\n    s=s.replace(\"torch.manual_seed(0); dev = \\'cuda\\'\",\"torch.manual_seed(0); dev = \\'cuda\\'; CH = 2500\")\\n    open(\\'maskmodel2.py\\',\\'w\\').write(s)\\nprint(\\'patched\\', \\'CH = 2500\\' in s)\\nE\\nnohup python maskmodel2.py y nc_y > logs/mask_nc_y.log 2>&1 &\\nsleep 1; nohup python maskmodel2.py n nc_n > logs/mask_nc_n.log 2>&1 &\\nsleep 5; grep DONE logs/S1_g256x1.log logs/S2_g384x1.log', 'description': 'Patch mask model to chunked training and relaunch both variants'}"
+  },
+  {
+    "file": "611d93a5-0ac1-4c3f-993a-f2296d580fe8.jsonl",
+    "line": 436,
+    "time": "2026-10-13T00:44:30.363Z",
+    "excerpt": "{'command': 'source /venv/main/bin/activate 2>/dev/null; M=\"--maskw data/train_pm.npy\"\\nnohup python train.py --name S3_g160x1 --layers 1 --hid 160 --epochs 4 $M > logs/S3_g160x1.log 2>&1 &\\nnohup python train.py --name S4_g112x1 --layers 1 --hid 112 --epochs 4 $M > logs/S4_g112x1.log 2>&1 &\\nsleep 150; tail -n 3 logs/mask_nc_y.log | cut -c1-120; tail -n 3 logs/mask_nc_n.log | cut -c1-120', 'description': 'Launch smaller single-layer students and check mask models', 'timeout': 300000}"
+  },
+  {
+    "file": "611d93a5-0ac1-4c3f-993a-f2296d580fe8.jsonl",
+    "line": 442,
+    "time": "2026-10-13T00:47:04.719Z",
+    "excerpt": "{'command': 'cd /workspace/cx; until grep -q \"mean p train\" logs/mask_nc_y.log; do sleep 20; done; cat logs/mask_nc_y.log | grep -v Activated | cut -c1-120; echo; cat logs/mask_nc_n.log | grep -v Activated | cut -c1-120', 'description': 'Wait for non-causal mask models to finish', 'timeout': 590000}"
+  },
+  {
+    "file": "611d93a5-0ac1-4c3f-993a-f2296d580fe8.jsonl",
+    "line": 444,
+    "time": "2026-10-13T00:57:12.943Z",
+    "excerpt": "{'command': 'cd /workspace/cx; grep -v Activated logs/mask_nc_y.log | cut -c1-120; echo; grep -v Activated logs/mask_nc_n.log | cut -c1-120', 'description': 'Read mask model logs'}"
+  },
+  {
+    "file": "80f324e4-964b-4f96-9c62-5dab9afffa50.jsonl",
+    "line": 49358,
+    "time": "2026-10-29T10:17:00.678Z",
+    "excerpt": "{'command': 'ls -la --block-size=M /workspace/wnn_connectome_starterpack/datasets | awk \\'{print $5,$9}\\'; cd /workspace/cx; for f in train_pm_nc_y train_pm_nc_n train_aux4 valid_pm_fromv2 train_tch10; do echo \"$f: $(grep -l \"$f\" *.py *.sh plots/*.py 2>/dev/null | head -5 | tr \\'\\\\n\\' \\' \\')\"; done; grep -l \"starterpack\" *.py ref311/*.py check_submission.py 2>/dev/null | head; ls -la data/train_tchE8.npy | cut -c1-200', 'description': 'Check what the big files are and who uses them'}"
+  },
+  {
+    "file": "80f324e4-964b-4f96-9c62-5dab9afffa50.jsonl",
+    "line": 49411,
+    "time": "2026-10-29T10:18:23.397Z",
+    "excerpt": "{'command': 'cd /workspace/cx; S=/tmp/claude-0/-workspace/80f324e4-964b-4f96-9c62-5dab9afffa50/scratchpad; df -h / | tail -1\\ngrep -E \"/runs/[A-Z]\" $S/del_runs.txt > $S/del_runs2.txt; wc -l < $S/del_runs2.txt; xargs -a $S/del_runs2.txt rm -f\\nrm -rf $S/repos $S/kprof $S/ext_lopik $S/dl $S/dl_cdr $S/dl_dml $S/dl_js $S/papers $S/wc $S/pdfs $S/pdftxt $S/site $S/tg $S/gkx $S/timeinf $S/misc $S/dozken_c2 2>/dev/null\\nrm -f data/train_pm_nc_y.npy data/train_pm_nc_n.npy\\nrm -rf plots/png\\nrm -rf /tmp/tmp2ppj0tmc /tmp/tmp43bbtx2h /tmp/tmp_dul_7hi /tmp/tmpsuvt0g9k /tmp/tmp5id_l1l0 /tmp/sf_test\\ndf -h / | tail -1', 'description': 'Delete safe junk on main'}"
+  },
+  {
+    "file": "80f324e4-964b-4f96-9c62-5dab9afffa50.jsonl",
+    "line": 49427,
+    "time": "2026-10-29T10:19:06.083Z",
+    "excerpt": "| `data/train_pm_nc_y/n.npy` | 0,8 GB | Nessuno script li usa |"
+  },
+  {
+    "file": "80f324e4-964b-4f96-9c62-5dab9afffa50.jsonl",
+    "line": 49479,
+    "time": "2026-10-29T10:25:44.995Z",
+    "excerpt": "{'command': 'cd /workspace/cx; S=/tmp/claude-0/-workspace/80f324e4-964b-4f96-9c62-5dab9afffa50/scratchpad; df -h / | tail -1\\ngrep -E \"/runs/[A-Z]\" $S/del_runs.txt > $S/del_runs2.txt; echo \"checkpoints: $(wc -l < $S/del_runs2.txt)\"; xargs -a $S/del_runs2.txt rm -f\\nrm -rf $S/repos $S/kprof $S/ext_lopik $S/dl $S/dl_cdr $S/dl_dml $S/dl_js $S/papers $S/wc $S/pdfs $S/pdftxt $S/site $S/tg $S/gkx $S/timeinf $S/misc $S/dozken_c2\\nrm -f data/train_pm_nc_y.npy data/train_pm_nc_n.npy\\nrm -rf plots/png\\nrm -rf /tmp/tmp2ppj0tmc /tmp/tmp43bbtx2h /tmp/tmp_dul_7hi /tmp/tmpsuvt0g9k /tmp/tmp5id_l1l0 /tmp/sf_test\\nrm -f /workspace/wnn_connectome_starterpack/datasets/train.parquet /workspace/wnn_connectome_starterpack/datasets/._train.parquet\\ndf -h / | tail -1', 'description': 'Delete the approved junk files on main'}"
+  },
+  {
+    "file": "80f324e4-964b-4f96-9c62-5dab9afffa50.jsonl",
+    "line": 49482,
+    "time": "2026-10-29T10:26:03.929Z",
+    "excerpt": "{'command': 'cd /workspace/cx; echo \"$(date -u +\\'%Y-%m-%d %H:%M\\') | main | DISK CLEANUP (user OK \\'ok tutto\\'): deleted starterpack train.parquet (28 GB; duplicate of data/train_x.npy, only used by --f32 1 / pnlfit32.py), 190 old (<10-22) unreferenced checkpoints of closed tests (mask/unmix/labeler/pnl kept), research downloads in scratchpad, plots/png, data/train_pm_nc_y/n.npy, stray /tmp dirs. / 98% -> 69% (32 GB free). valid.parquet, packages, sub/, production runs, teachers kept.\" >> PLAN.md; ls /workspace/wnn_connectome_starterpack/datasets/; ls /workspace/submission_RT52_*.zip sub/RT52/weights.npz | head -3', 'description': 'Log the cleanup and verify kept files'}"
+  },
+  {
+    "file": "2873ed23-ad53-4fc5-ba56-4bb5d0505cc6.jsonl",
+    "line": 4717,
+    "time": "2026-11-08T23:12:58.614Z",
+    "excerpt": "{'command': 'cd /workspace/cx; head -50 maskmodel2.py; grep -n -i \"maskmodel\\\\|masch.*modello\\\\|AUC\" LIBRO_NERO.md | cut -c1-250 | head', 'description': 'Read the mask model script and related notes'}"
+  },
+  {
+    "file": "2873ed23-ad53-4fc5-ba56-4bb5d0505cc6.jsonl",
+    "line": 4802,
+    "time": "2026-11-08T23:14:06.550Z",
+    "excerpt": "{'command': 'cd /tmp/claude-0/-workspace/2873ed23-ad53-4fc5-ba56-4bb5d0505cc6/scratchpad/forensic; sed -i \\'s/num_threads=30/num_threads=8/g\\' p_select.py p_select2.py; grep -c \"num_threads=8\" p_select.py p_select2.py\\ncat >> /workspace/cx/LIBRO_NERO.md <<\\'EOF\\'\\n- (11-08 sera) **Attese lunghe r3 = LIMITE D\\'INFORMAZIONE, dimostrato** (agente precursori, scratchpad/precursor/): tetto con direzione del prossimo cambio nota +.13 globale (solo nelle attese); tipo/tempo senza direzione ≤ +.004. La direzione è decisa da una RAFFICA di trade negli ultimi 10–20 righe (lato mosso = coda più piccola: .96–.99 a 1–5 righe, .70 a 20, .54 all\\'inizio dell\\'attesa); nessun flusso persistente prima. Oracolo con le code 5–50 righe NEL FUTURO: AUC 100–499 .595–.601 contro .599 ora. Precursori causali (code, flussi add/cancel/trade, trade, i1, configurazione ultimo cambio, timer) come correttori: tutti negativi o ≤ +.0002 stabile. Scala per età: nulla. CHIUSO definitivamente.\\n- (11-08 sera) Agente forense costruzione dati: ora del giorno non ricostruibile (a0 trasformato per coppia di strumenti, a1 = Δ log Δt, nessun buco notturno); 27 feature lente/assolute come correttori −.0021…+.0003; stato al riga 0 già visto dal modello. Nuovo: la maschera dipende dal futuro (r0 AUC causale .8265 → +futuro .8366; r3 P(valutata) .56 a 1 riga dal cambio contro .16 a 20–50). NB: maskmodel2.py (train_pm) è già non causale (BiGRU con y): verifica in corso se pesi più fedeli alla maschera vera darebbero margine (scratchpad/forensic/p_select*.py).\\nEOF', 'description': 'Reduce LightGBM threads and record findings'}"
+  },
+  {
+    "file": "2873ed23-ad53-4fc5-ba56-4bb5d0505cc6.jsonl",
+    "line": 4906,
+    "time": "2026-11-08T23:25:07.473Z",
+    "excerpt": "{'command': \"cat >> /workspace/cx/LIBRO_NERO.md <<'EOF'\\n- (11-08 sera) **Pista 'maschera dipende dal futuro' CHIUSA** (scratchpad/forensic/p_select2.py; correttore LightGBM su ens8 addestrato su V1 con pesi |y|·w, punteggio sulle righe valutate di V2; ogni terzo seq): AUC maschera su V1: GBM causale .8656, GBM +futuro .8771, **BiGRU di produzione (valid_pm_fromv2, = train_pm) .9364**. Pesi pm produzione .67642 contro maschera VERA .67522 (−.0012): la pm morbida è già pari o migliore della maschera vera → nessun margine dalla pesatura. maskmodel2.py (non causale, con y) già sfrutta la dipendenza dal futuro.\\nEOF\", 'description': 'Record mask-lever closure in notes'}"
+  },
+  {
+    "file": "2873ed23-ad53-4fc5-ba56-4bb5d0505cc6.jsonl",
+    "line": 5080,
+    "time": "2026-11-09T00:53:21.827Z",
+    "excerpt": "   - **Mask weights:** train_pm comes from maskmodel2.py, a non-causal bidirectional GRU that also uses y (AUC .936). Weights are maskfloor + pm, with maskfloor .1."
+  },
+  {
+    "file": "2873ed23-ad53-4fc5-ba56-4bb5d0505cc6.jsonl",
+    "line": 5080,
+    "time": "2026-11-09T00:53:21.827Z",
+    "excerpt": "   - **/workspace/cx/maskmodel2.py** — the non-causal BiGRU mask model with y. It is used to build data/train_pm.npy and valid_pm_fromv2.npy."
+  },
+  {
+    "file": "2873ed23-ad53-4fc5-ba56-4bb5d0505cc6.jsonl",
+    "line": 5095,
+    "time": null,
+    "excerpt": "   - **Mask weights:** train_pm comes from maskmodel2.py, a non-causal bidirectional GRU that also uses y (AUC .936). Weights are maskfloor + pm, with maskfloor .1."
+  },
+  {
+    "file": "2873ed23-ad53-4fc5-ba56-4bb5d0505cc6.jsonl",
+    "line": 5095,
+    "time": null,
+    "excerpt": "   - **/workspace/cx/maskmodel2.py** — the non-causal BiGRU mask model with y. It is used to build data/train_pm.npy and valid_pm_fromv2.npy."
+  },
+  {
+    "file": "2873ed23-ad53-4fc5-ba56-4bb5d0505cc6.jsonl",
+    "line": 5305,
+    "time": "2026-11-09T09:48:51.739Z",
+    "excerpt": "{'file_path': '/workspace/PROMPT_NUOVO_AGENTE_11-09.md', 'content': '# Brief per un nuovo agente: Wunder Fund \"Alfa Connectome\", superare 0,67 sul sito\\n\\nSei un ricercatore ML quantitativo senior. Entri in un lavoro avviato da settimane sulla gara Wunder Fund \"Alfa Connectome\" (wundernn.io). Prima di proporre qualsiasi cosa, leggi tutto questo brief e poi **/workspace/cx/LIBRO_NERO.md** (circa 300 righe). Il libro registra tutte le scoperte verificate e tutte le piste chiuse.\\n\\n**Obiettivo:** superare **0,67** sul Public Leaderboard. Il nostro record è **0,66854**; il primo in classifica è a 0,6758. La gara chiude il **15-11-2026**.\\n\\n**Ruoli:** l\\'utente carica le submission sul sito e ti riferisce il punteggio. Tu fai ricerca, addestri e costruisci i pacchetti zip.\\n\\nFino a oggi ogni regime risulta **al limite dell\\'informazione causale misurabile**: le idee \"ovvie\" sono state provate tutte. Serve un\\'idea **nuova e strutturale**, oppure la scoperta di un errore nostro. Le idee vanno sempre falsificate con i giudici descritti più sotto, mai accettate per plausibilità.\\n\\n---\\n\\n## 0. Vincoli non negoziabili\\n\\n### Regole dell\\'utente\\n- Rispondi all\\'utente in **italiano**.\\n- Dai gli orari in **GMT+2**.\\n- **MAI** spegnimenti automatici della macchina Vast.\\n- **MAI** eseguire `/workspace/run_trial.sh`.\\n- Non toccare istanze Vast di altri.\\n- Non nominare né proporre merge di team.\\n- Niente versioni \"train+valid B\" di routine.\\n- Al massimo **3 job di addestramento** contemporanei sulla GPU da 24 GB.\\n- Niente chiavi API nei log.\\n- Non cancellare i cache `/dev/shm/q_*.npz` senza l\\'OK dell\\'utente.\\n- Dopo **ogni** risultato aggiorna `/workspace/cx/LIBRO_NERO.md` (scoperte verificate) e `/workspace/cx/PLAN.md` (diario).\\n- I processi di attesa (waiter) devono accorgersi di stalli e morti dei job. Non devono mai fare `pgrep`/`grep` di un pattern che compare nella loro stessa riga di comando: ancora i pattern.\\n\\n### Regole della gara (docs in /workspace/wnn_connectome_starterpack/docs/)\\n- Le sequenze sono indipendenti. È **vietato** unirle o portare lo stato da una all\\'altra.\\n- I `seq_ix` sono mescolati.\\n- Ne segue che l\\'adattamento \"online\" tra sequenze del test è **vietato** e comporta la squalifica.\\n- Ambiente di valutazione:\\n  - 1 vCPU, 16 GB di RAM, nessuna GPU;\\n  - **60 minuti** per l\\'intero test, circa 39,4 M righe;\\n  - Python 3.11; nessun dato esterno.\\n- Massimo 5 invii al giorno.\\n- Il tempo misurato sul sito oscilla di **±25%*..."
+  },
+  {
+    "file": "2873ed23-ad53-4fc5-ba56-4bb5d0505cc6.jsonl",
+    "line": 5315,
+    "time": "2026-11-09T09:48:57.459Z",
+    "excerpt": "{'command': 'cd /workspace/cx; ls runs/regime_clf.npz maskmodel2.py eval_hv.py eval_mix.py check_submission.py cmg eda2 plots -d 2>&1 | head; echo \"- (11-09) Brief completo per un nuovo agente: /workspace/PROMPT_NUOVO_AGENTE_11-09.md; strumenti copiati in cx/handoff/ (build_rt82.py, kernel int8, dec/scr, precursor, smalltick, forensic).\" >> PLAN.md', 'description': 'Verify referenced paths exist and log the handoff'}"
+  }
+]

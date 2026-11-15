@@ -1,0 +1,21 @@
+== reg 0
+base modello 0.6936; tabella su uscite del modello (D,A) 0.6928 (-0.0007)
+  + oracolo corsa/tocco                0.6981  guadagno globale +0.0053
+  + oracolo direzione                  0.7305  guadagno globale +0.0377
+  + oracolo corsa/tocco e direzione    0.7311  guadagno globale +0.0382
+  + oracolo k (0=tocco)                0.7140  guadagno globale +0.0211
+  + oracolo tutto (classe e k)         0.7438  guadagno globale +0.0509
+== reg 1
+base modello 0.6936; tabella su uscite del modello (D,A) 0.6930 (-0.0006)
+  + oracolo corsa/tocco                0.6956  guadagno globale +0.0027
+  + oracolo direzione                  0.7176  guadagno globale +0.0246
+  + oracolo corsa/tocco e direzione    0.7186  guadagno globale +0.0256
+  + oracolo k (0=tocco)                0.7057  guadagno globale +0.0127
+  + oracolo tutto (classe e k)         0.7270  guadagno globale +0.0341
+== reg 2
+base modello 0.6936; tabella su uscite del modello (D,A) 0.6936 (-0.0000)
+  + oracolo corsa/tocco                0.6966  guadagno globale +0.0030
+  + oracolo direzione                  0.7084  guadagno globale +0.0148
+  + oracolo corsa/tocco e direzione    0.7116  guadagno globale +0.0181
+  + oracolo k (0=tocco)                0.6993  guadagno globale +0.0057
+  + oracolo tutto (classe e k)         0.7131  guadagno globale +0.0195

@@ -1,0 +1,816 @@
+{
+  "created_utc": "2026-11-03T23:20:13Z",
+  "completed_runs": 35,
+  "pending_runs": [],
+  "note": "Completed fine-tuning executions including controls/replicas/refits; excludes six frozen temporal heads, CPU regressors, eval/export runs and failed-before-training launches.",
+  "counts_by_family": {
+    "adapters": 5,
+    "finetune": 18,
+    "function_anchor": 3,
+    "global_correlation": 9
+  },
+  "runs": [
+    {
+      "path": "finetune/headonly_LE8TM_s700/lambda_0_s81103",
+      "family": "finetune",
+      "fit_count": 624,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "training_seed": 81103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/finetune/headonly_LE8TM_s700/lambda_0_s81103/epoch3.pt",
+      "checkpoint_sha256": "39c7cddfb7e3bdb74ca1259976226eb6735a07a063eaa7904da0effd0c6008c2",
+      "manifest_sha256": "cca2cb2fba0853b4258ddbe6c17ac12d7ab114e22940fd28fca7f77e07f8efba",
+      "history_sha256": "c87e8552f7ee8cff1b436d219311c801d0fb4eac0edde047bc3a0ec94180382f",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.697020146262396,
+          0.700784159647705
+        ],
+        "mean": 0.6989021529550505,
+        "seconds": 63.2705762386322,
+        "anchor_squared": 0.0
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "finetune/headonly_LE8TM_s800/lambda_0_s91103",
+      "family": "finetune",
+      "fit_count": 624,
+      "source": "/workspace/cx/runs/LE8TM_s800_last.pt",
+      "training_seed": 91103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/finetune/headonly_LE8TM_s800/lambda_0_s91103/epoch3.pt",
+      "checkpoint_sha256": "e92b7340d3c9169727c88929c178794007d75992d47152b2aee34fd27d43c6e8",
+      "manifest_sha256": "959d3c84111e454e2bb14e734ac72cf1281ff894edd5905be247927e708dec23",
+      "history_sha256": "05c41080db83ce24cb9468c1bbd27c0ec40d6c37d5abb0c0bd7baebe512949b8",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.6948167234212353,
+          0.699019717210147
+        ],
+        "mean": 0.6969182203156912,
+        "seconds": 61.63847804069519,
+        "anchor_squared": 0.0
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "finetune/lambda_0.01_s81103",
+      "family": "finetune",
+      "fit_count": 624,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "training_seed": 81103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/finetune/lambda_0.01_s81103/epoch3.pt",
+      "checkpoint_sha256": "15206f955e489e6fc329db1e3e86802ae41b73cbc9867936a8b1d71e2292bee9",
+      "manifest_sha256": "fb238ab7dddac7981967e59b31e44ed6210f1d775e83002758409fe519257f19",
+      "history_sha256": "3e4ccb5a4db72aa4a02c063b0ed83b054734c6d95ded506b08443315a352cee2",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.6979828530209476,
+          0.7010937431449874
+        ],
+        "mean": 0.6995382980829675,
+        "seconds": 95.12026882171631,
+        "anchor_squared": 1.590929388999939
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "finetune/lambda_0.1_s81103",
+      "family": "finetune",
+      "fit_count": 624,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "training_seed": 81103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/finetune/lambda_0.1_s81103/epoch3.pt",
+      "checkpoint_sha256": "d8c0dd0736aff65752537bf161d32774c7b6f3f66c664c6b7061d1bf8a40ff48",
+      "manifest_sha256": "ee164107a9517fced0680ce8d94012c46cfb675c197d750abd8a4daec082dd74",
+      "history_sha256": "25cd43d5af0c973561a8cd9acd57c7a6a0227edfce6858012ee9d0cb98dd9a1b",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.6978800697153866,
+          0.7011573976349893
+        ],
+        "mean": 0.699518733675188,
+        "seconds": 134.42483186721802,
+        "anchor_squared": 0.09621074795722961
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "finetune/lambda_0_s81103",
+      "family": "finetune",
+      "fit_count": 624,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "training_seed": 81103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/finetune/lambda_0_s81103/epoch3.pt",
+      "checkpoint_sha256": "82347ec8882e7f1a0c02727f9f0b7ee53746a6cebaf5dbe55e5d3b384c7bc5ce",
+      "manifest_sha256": "b747374ce2d9c03bacccfa634d771857a1d544f888969b20d288cf949d9ac1a1",
+      "history_sha256": "7c70780f1383108cc61ca346113fa3091081f980c4dd1df89e5d90a55b4e402d",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.6969739037785703,
+          0.7004926105732068
+        ],
+        "mean": 0.6987332571758885,
+        "seconds": 88.12295722961426,
+        "anchor_squared": 30.845123291015625
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "finetune/lambda_1_s81103",
+      "family": "finetune",
+      "fit_count": 624,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "training_seed": 81103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/finetune/lambda_1_s81103/epoch3.pt",
+      "checkpoint_sha256": "6dd656a8b4d4dc718a13d1ad43f81dabb30daf3054814f98f8ef6d9dedf7452d",
+      "manifest_sha256": "1f8bec4c7b4afb8d00d46c896582e545829982d8c560c23b86ab4466b26b3411",
+      "history_sha256": "3c2fec8dc0256b15caa599225e5855f8a5557b4255bcab88cc8b8f0a9297f041",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.6972902572053592,
+          0.7009312216036099
+        ],
+        "mean": 0.6991107394044845,
+        "seconds": 146.5191261768341,
+        "anchor_squared": 0.002847094088792801
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "finetune/refit_LE8TM_s700/lambda_0_s81103",
+      "family": "finetune",
+      "fit_count": 936,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "training_seed": 81103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/finetune/refit_LE8TM_s700/lambda_0_s81103/epoch3.pt",
+      "checkpoint_sha256": "1cc4037ccaeba0ae9398581a296b145f15913ec079af8df409ef1a2c64cc9cef",
+      "manifest_sha256": "60bc9f7e34f597d4199f7cbcc24db1b72b045df0561d83de27dc6b8fb7b018db",
+      "history_sha256": "698b711cfd2c18b6a51143c82578b5122a62cb13f47f6c6de22ac3a3f8ef8e6c",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.7114311712303784,
+          0.7128122874510492
+        ],
+        "mean": 0.7121217293407138,
+        "seconds": 139.95544528961182,
+        "anchor_squared": 43.01809310913086
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "finetune/refit_LE8TM_s800/lambda_0_s91103",
+      "family": "finetune",
+      "fit_count": 936,
+      "source": "/workspace/cx/runs/LE8TM_s800_last.pt",
+      "training_seed": 91103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/finetune/refit_LE8TM_s800/lambda_0_s91103/epoch3.pt",
+      "checkpoint_sha256": "3f86b5bad3834ae3bea4d1c15f59928325367ffd0e33b874fb540b17e358a478",
+      "manifest_sha256": "c8e8291617c09e22c57b17ea690a37766a572125b3cedb963601a3e6c84339da",
+      "history_sha256": "b0db1519552065974bd628718e99522cae44ecf9777fa73e1b727090d971bca6",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.7091181096233682,
+          0.7116621864344369
+        ],
+        "mean": 0.7103901480289025,
+        "seconds": 141.2163507938385,
+        "anchor_squared": 43.905269622802734
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "finetune/refit_headonly_LE8TM_s700/lambda_0_s81103",
+      "family": "finetune",
+      "fit_count": 936,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "training_seed": 81103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/finetune/refit_headonly_LE8TM_s700/lambda_0_s81103/epoch3.pt",
+      "checkpoint_sha256": "6039104068a78a92b5059bc9677735eb42cfee052b58e4f10b45dd29cfa479c2",
+      "manifest_sha256": "06f7d11c6d5057514a8b2f12fe9a74338c83f87b7407f078f38c79a7ffc20869",
+      "history_sha256": "6fdac77315bd202fe3b5d478306b18034b4d872f9ded0391e962f3999bdec7b9",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.6987517150651371,
+          0.7026459312198013
+        ],
+        "mean": 0.7006988231424692,
+        "seconds": 88.66657972335815,
+        "anchor_squared": 0.0
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "finetune/refit_headonly_LE8TM_s800/lambda_0_s91103",
+      "family": "finetune",
+      "fit_count": 936,
+      "source": "/workspace/cx/runs/LE8TM_s800_last.pt",
+      "training_seed": 91103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/finetune/refit_headonly_LE8TM_s800/lambda_0_s91103/epoch3.pt",
+      "checkpoint_sha256": "e9a8309a0f69af1bf3bd3f94e37eefa7a119d46c2c05fc809e2fabc6d4980be9",
+      "manifest_sha256": "dd82a59ba8e1bbcff014d9aed15992754adf099445cb0afb41088c6b52e6a100",
+      "history_sha256": "6ba194b1f324a6a933c00c969d6f3c527e0033d3762c0b8aaf002ed2c14c3e3b",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.6972414343235945,
+          0.7012906660547017
+        ],
+        "mean": 0.6992660501891481,
+        "seconds": 87.7153673171997,
+        "anchor_squared": 0.0
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "finetune/replica_LE8TM_s800/lambda_0.01_s91103",
+      "family": "finetune",
+      "fit_count": 624,
+      "source": "/workspace/cx/runs/LE8TM_s800_last.pt",
+      "training_seed": 91103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/finetune/replica_LE8TM_s800/lambda_0.01_s91103/epoch3.pt",
+      "checkpoint_sha256": "24868d3b81ae72cd8ecb5c6408862f077cb0f5c5b57330964ab85718199370d2",
+      "manifest_sha256": "53beb5ee0546379392f73b09fb4191087248e49e0b084c534e591dd21efdbd7f",
+      "history_sha256": "7d04759271476745951c14076e72f0bc7d323741e8e5cf0243cc3858903d53b9",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.6950863410455068,
+          0.6998377618525412
+        ],
+        "mean": 0.697462051449024,
+        "seconds": 106.71782374382019,
+        "anchor_squared": 1.5754303932189941
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "finetune/replica_LE8TM_s800/lambda_0_s91103",
+      "family": "finetune",
+      "fit_count": 624,
+      "source": "/workspace/cx/runs/LE8TM_s800_last.pt",
+      "training_seed": 91103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/finetune/replica_LE8TM_s800/lambda_0_s91103/epoch3.pt",
+      "checkpoint_sha256": "3d185aa111a24db4240f2104a273af980ac5f512d4506f8c0ccb17fa765fd09a",
+      "manifest_sha256": "0a04806238e302dd90ce6296d211e3aed833432a4c6be290f98a96cf296ce1fc",
+      "history_sha256": "3cfb66a2ab6b91c110611f21095a9e1166c33d9023b82c348bafac6a29318c41",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.6940226714288718,
+          0.6989016759806593
+        ],
+        "mean": 0.6964621737047656,
+        "seconds": 149.24141716957092,
+        "anchor_squared": 30.220016479492188
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "finetune/student_transfer/STETT_s197/combined",
+      "family": "finetune",
+      "fit_count": 936,
+      "source": "/workspace/cx/runs/STETT_s197_last.pt",
+      "training_seed": 91103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/finetune/student_transfer/STETT_s197/combined/epoch3.pt",
+      "checkpoint_sha256": "5acf0c8ef9331eea4f608a2ce9ec176ef836dc895e9b23572132785b97422956",
+      "manifest_sha256": "b6c46e789c3f9e77ce820b46400c4d4142466d81afc6026552822457670f2bcf",
+      "history_sha256": "523d263e87341d7f15d2e842f9a4c8ae3c2ca524bb0c0c5d0aeb927a71e5e7c7",
+      "final_diagnostic": {
+        "epoch": 3,
+        "diagnostic_score": [
+          0.7050700069898872,
+          0.7076360746421606
+        ],
+        "mean": 0.7063530408160239,
+        "seconds": 627.6226637363434,
+        "score_is_in_sample": true
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "finetune/student_transfer/STETT_s197/fullft",
+      "family": "finetune",
+      "fit_count": 936,
+      "source": "/workspace/cx/runs/STETT_s197_last.pt",
+      "training_seed": 91103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/finetune/student_transfer/STETT_s197/fullft/epoch3.pt",
+      "checkpoint_sha256": "47b8fa2aac649019c86a86ac3233e9563afd26779ceff28179d1937c13f57e2a",
+      "manifest_sha256": "2830e21a7522c8d2a7828a8f1a02fcb192e30115766571682617be6bf13c53fc",
+      "history_sha256": "c3f986aaec1df4c7ed1fef0ea38b87cb0eb91a538a468a42425a58bca446ff0b",
+      "final_diagnostic": {
+        "epoch": 3,
+        "diagnostic_score": [
+          0.7126268737901733,
+          0.7140700998536894
+        ],
+        "mean": 0.7133484868219313,
+        "seconds": 124.00153589248657,
+        "score_is_in_sample": true
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "finetune/student_transfer/STETT_s96/combined",
+      "family": "finetune",
+      "fit_count": 936,
+      "source": "/workspace/cx/runs/STETT_s96_last.pt",
+      "training_seed": 81103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/finetune/student_transfer/STETT_s96/combined/epoch3.pt",
+      "checkpoint_sha256": "e2981dd6e8f627c8a5acddf7a676129ddc05c1be63a01633c1b14cb17d7397d9",
+      "manifest_sha256": "65cda99f8af0b36a03515809e2b18c409a5fb999a7a554fd29bbfa28898ea80f",
+      "history_sha256": "e9726f76b1a34324681061df1f23cd1b69f7df4e215b1fb681511371122217a2",
+      "final_diagnostic": {
+        "epoch": 3,
+        "diagnostic_score": [
+          0.7042845975613914,
+          0.70681018065948
+        ],
+        "mean": 0.7055473891104357,
+        "seconds": 640.7045724391937,
+        "score_is_in_sample": true
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "finetune/student_transfer/STETT_s96/fullft",
+      "family": "finetune",
+      "fit_count": 936,
+      "source": "/workspace/cx/runs/STETT_s96_last.pt",
+      "training_seed": 81103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/finetune/student_transfer/STETT_s96/fullft/epoch3.pt",
+      "checkpoint_sha256": "7b07d0baeaf5ff808520620ecf0fbd453f59f4968d7cc2b149154cfb5cdc1a3f",
+      "manifest_sha256": "7b8e6485e66027af5002963fc15db8b5231da00b768da9c30fe1bab0c213695b",
+      "history_sha256": "f2dff454fc7a7268ff7e25ba2ade4663cb43ea61e80a2519ebe66e1b3294b861",
+      "final_diagnostic": {
+        "epoch": 3,
+        "diagnostic_score": [
+          0.7120182326084054,
+          0.7136498542453708
+        ],
+        "mean": 0.712834043426888,
+        "seconds": 123.42560505867004,
+        "score_is_in_sample": true
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "finetune/unmix_screen/w",
+      "family": "finetune",
+      "fit_count": 624,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "training_seed": 81103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/finetune/unmix_screen/w/epoch3.pt",
+      "checkpoint_sha256": "64edafa51e5b12c61b04d3f0f1cb36c8fe5ff851d0bcf567130c03707c9145b4",
+      "manifest_sha256": "0c9d72f509becdeba927cfb8c3d5df41dd88d85df555ed87bddab6ff1ec1b433",
+      "history_sha256": "08351e1900fe4ebbbed1d9c4feea68f1bc4a652fb17999629234b295e5ab1792",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.6980056315737867,
+          0.7010790333526314
+        ],
+        "mean": 0.6995423324632091,
+        "seconds": 97.00248861312866,
+        "new_parameter_distance_squared": {
+          "feat.um.W0": 0.011377754621207714,
+          "feat.um.W1": 0.008206745609641075,
+          "feat.um.W2": 0.00586447399109602,
+          "feat.um.W3": 0.004300284665077925
+        }
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "finetune/unmix_screen/w_spline",
+      "family": "finetune",
+      "fit_count": 624,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "training_seed": 81103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/finetune/unmix_screen/w_spline/epoch3.pt",
+      "checkpoint_sha256": "c8aeb956373a1ae4c8f3097d3e1b38c280e9f1684121fadd07f977c6d018ee40",
+      "manifest_sha256": "0b26340e8bd012a7a210162297e4ca5665f7cdafef522d42c0416bb4e53bac6c",
+      "history_sha256": "cf0e4d710f51470ca08dd3eb0aafd1b4087d0505e1eae8e48b0b555793c33f78",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.6981775872067262,
+          0.7009541303365493
+        ],
+        "mean": 0.6995658587716378,
+        "seconds": 125.90106296539307,
+        "new_parameter_distance_squared": {
+          "feat.um.W0": 0.011337467469274998,
+          "feat.um.log_slope_delta0": 0.0032855060417205095,
+          "feat.um.W1": 0.008200330659747124,
+          "feat.um.log_slope_delta1": 0.00227817939594388,
+          "feat.um.W2": 0.005747648421674967,
+          "feat.um.log_slope_delta2": 0.0006323896814137697,
+          "feat.um.W3": 0.004326232708990574,
+          "feat.um.log_slope_delta3": 0.0001960700610652566
+        }
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "global_correlation/alpha_0.001_anchor0.01_s81103_LE8TM_s700_last",
+      "family": "global_correlation",
+      "fit_count": 624,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "training_seed": 81103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0.01_s81103_LE8TM_s700_last/epoch3.pt",
+      "checkpoint_sha256": "06c3027e9c3be034075001fc2c314e18401934c4eb2112c0368879da9a6c5c1b",
+      "manifest_sha256": "55366211e9c8cb245791fe931a3561edab4597e33a6daaf705b9d16bcb967107",
+      "history_sha256": "e3cffb0c46a9adbcebceae881a6f3068809212a97e0c9987397990a02838368d",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.6981936565598073,
+          0.7012667596491637
+        ],
+        "mean": 0.6997302081044855,
+        "seconds": 127.96889472007751
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "global_correlation/alpha_0.001_anchor0.01_s81103_LE8TM_s700_last_allv1",
+      "family": "global_correlation",
+      "fit_count": 936,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "training_seed": 81103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0.01_s81103_LE8TM_s700_last_allv1/epoch3.pt",
+      "checkpoint_sha256": "8a876c2731509cc20ab86fbb340204c63fb92c66db7075e61d4cf10502976b0c",
+      "manifest_sha256": "0a81554f566216f238b30d2084d2c825db0c5391ca04c3d6fe95c5ab59b5816c",
+      "history_sha256": "7b755aa0b96262ac24ec51a546f989b483fca1b6d43dc83696a69446f162a4a0",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.7047092509535551,
+          0.7065366900969687
+        ],
+        "mean": 0.7056229705252619,
+        "seconds": 174.29908895492554
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "global_correlation/alpha_0.001_anchor0.01_s91103_LE8TM_s800_last",
+      "family": "global_correlation",
+      "fit_count": 624,
+      "source": "/workspace/cx/runs/LE8TM_s800_last.pt",
+      "training_seed": 91103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0.01_s91103_LE8TM_s800_last/epoch3.pt",
+      "checkpoint_sha256": "08540b231c96b7ad57c12c86c9ac71d361c2640acb778972f497d629ce2649c8",
+      "manifest_sha256": "30caff4981d09ac3501f961148385149e62671cc5937ad4765ea9dff0671fd71",
+      "history_sha256": "5289a2990de06d27523bd9972fcfff81ef7548f65e09d303cdd66b76b6731ded",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.6955508538274706,
+          0.7001599989765411
+        ],
+        "mean": 0.6978554264020058,
+        "seconds": 119.74808168411255
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "global_correlation/alpha_0.001_anchor0.01_s91103_LE8TM_s800_last_allv1",
+      "family": "global_correlation",
+      "fit_count": 936,
+      "source": "/workspace/cx/runs/LE8TM_s800_last.pt",
+      "training_seed": 91103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0.01_s91103_LE8TM_s800_last_allv1/epoch3.pt",
+      "checkpoint_sha256": "58d8e9d7dfec22b393ee71a4fec7e0b360514353f2c5c72941f436eb5f0e1882",
+      "manifest_sha256": "d08365320ffae51302672b157837e300fae3e19340c38005739df8bfcc7d8c97",
+      "history_sha256": "6e89fe9b376f582ff81fedfe2b6542936e5abcc1491679e657c3c112cc06faf7",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.7020936110813654,
+          0.7058018832588043
+        ],
+        "mean": 0.7039477471700848,
+        "seconds": 174.86632370948792
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "global_correlation/alpha_0.001_anchor0_s81103_LE8TM_s700_last_allv1",
+      "family": "global_correlation",
+      "fit_count": 936,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "training_seed": 81103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0_s81103_LE8TM_s700_last_allv1/epoch3.pt",
+      "checkpoint_sha256": "d1fcfbabe5a7f7d74708e77c2c06ec3f7295f13eb9b2f2db97a2b8281a125d16",
+      "manifest_sha256": "c6e529286ebf72594bd49f7db1c6025447f27236f7fc500c697c7d9a2136e64a",
+      "history_sha256": "670c7e5bd657a29d6c12bc5bbddedeab2ff8fc09be0ddb12396f231ed4b3178e",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.7118326725885794,
+          0.712865207576271
+        ],
+        "mean": 0.7123489400824252,
+        "seconds": 209.72815346717834
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "global_correlation/alpha_0.001_anchor0_s91103_LE8TM_s800_last",
+      "family": "global_correlation",
+      "fit_count": 624,
+      "source": "/workspace/cx/runs/LE8TM_s800_last.pt",
+      "training_seed": 91103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0_s91103_LE8TM_s800_last/epoch3.pt",
+      "checkpoint_sha256": "9699587a7c43c318930e70839f1639ab7daeca472d59b32d5160d7af46d00366",
+      "manifest_sha256": "50b282578a41e2744fd80293113d79beb47896bc2517744f8700a0199af1f330",
+      "history_sha256": "490c956306f317a16ab9aee41d8f6bf09e2e39246051cf546d1f305b437bc998",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.6949964799395084,
+          0.6996287858093337
+        ],
+        "mean": 0.697312632874421,
+        "seconds": 198.58383440971375
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "global_correlation/alpha_0.001_anchor0_s91103_LE8TM_s800_last_allv1",
+      "family": "global_correlation",
+      "fit_count": 936,
+      "source": "/workspace/cx/runs/LE8TM_s800_last.pt",
+      "training_seed": 91103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0_s91103_LE8TM_s800_last_allv1/epoch3.pt",
+      "checkpoint_sha256": "bd0d0a699601cf8f7890950d6ec5d7aba0344cccd724e0bb38fc77267500a2d5",
+      "manifest_sha256": "782192665683a28082d1976e497d42c7d97a029d8f7e453f29d3285894178565",
+      "history_sha256": "80af2163a29978ff038b4de4b42dbc4f03e2fa34e6b6963fe810f1407a38f8eb",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.7093326345945276,
+          0.711664153410244
+        ],
+        "mean": 0.7104983940023858,
+        "seconds": 210.95664381980896
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "global_correlation/alpha_0.001_s81103",
+      "family": "global_correlation",
+      "fit_count": 624,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "training_seed": 81103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/global_correlation/alpha_0.001_s81103/epoch3.pt",
+      "checkpoint_sha256": "cfe387736ce5a97928d8e3fb51b8b1581b44266739040484a9b33237fd24e7e2",
+      "manifest_sha256": "067f090de9326e69e14c954275fd721123cb82c4820525532fc50a6fbd621bb5",
+      "history_sha256": "596e04328381a72629b8cd0c6843003beec1784d0a20e4ce91e7174aea341704",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.6978398257420275,
+          0.7011493896674581
+        ],
+        "mean": 0.6994946077047428,
+        "seconds": 119.22321271896362
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "global_correlation/alpha_0.01_s81103",
+      "family": "global_correlation",
+      "fit_count": 624,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "training_seed": 81103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/global_correlation/alpha_0.01_s81103/epoch3.pt",
+      "checkpoint_sha256": "12c3489eb2fbfa874f38ee5006b2add14d18bf0bf23e160ec9159090f299b325",
+      "manifest_sha256": "118fd1222ccb29f8d6589f207de9a722adc321448db6fca75ed2a580425ccec6",
+      "history_sha256": "726d8b1a7385f0ffb943d31fccd8a7c95a48215fe47ee41ea52772798995b6a2",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.6977853772317911,
+          0.701177173205812
+        ],
+        "mean": 0.6994812752188015,
+        "seconds": 124.99013495445251
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "adapters/head",
+      "family": "adapters",
+      "fit_count": 624,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "training_seed": 81103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/adapters/head/epoch3.pt",
+      "checkpoint_sha256": "061a668f7233012cd57719a009df01a28901c1e89ee543b56da331b69661688d",
+      "manifest_sha256": "88e251661e7c82a3cbd4a5a8e6cf4a98ac5900517b44a9cacfa86aeb66f4586e",
+      "history_sha256": "f4f8fa9cab8f93db0f0d03e61d71ea19b6b82e6c54912697d266968ed6e784c8",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.6970189469727198,
+          0.7007859635448366
+        ],
+        "mean": 0.6989024552587781,
+        "seconds": 239.57684230804443
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "adapters/regime",
+      "family": "adapters",
+      "fit_count": 624,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "training_seed": 81103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/adapters/regime/epoch3.pt",
+      "checkpoint_sha256": "aff02a326a42489bc4d7fd5cc54431e7657e2d270c246f6265bca733491e772f",
+      "manifest_sha256": "44739431e2124ee342c867f8a8a1209fb4daec8b23ee57c3ef191b1f8862dcc0",
+      "history_sha256": "3805f022c2de1e8d588311a0ee93d67c4483b1a4767966e8c7f7afb0155fda01",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.6970675487845279,
+          0.7006318086337878
+        ],
+        "mean": 0.6988496787091578,
+        "seconds": 125.65736103057861
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "adapters/replica800/head",
+      "family": "adapters",
+      "fit_count": 624,
+      "source": "/workspace/cx/runs/LE8TM_s800_last.pt",
+      "training_seed": 91103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/adapters/replica800/head/epoch3.pt",
+      "checkpoint_sha256": "a15e4d35168ef1ae7a2030c6b18b0360d41c5f0a08f381c8bcb7fc5130289b2d",
+      "manifest_sha256": "2c73a14fe651861ecf7d908d9dc954aadf6f77322822939773fb5ecbf33dd9b7",
+      "history_sha256": "01dfb6691d1c1c7d4555dde19532556b8f918ff13ad72d729b8738b9bb3e6bce",
+      "final_diagnostic": {
+        "epoch": 3,
+        "targets": [
+          0.6948159942647203,
+          0.699019027551858
+        ],
+        "mean": 0.6969175109082891,
+        "seconds": 56.47124218940735
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "adapters/replica800/shared",
+      "family": "adapters",
+      "fit_count": 624,
+      "source": "/workspace/cx/runs/LE8TM_s800_last.pt",
+      "training_seed": 91103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/adapters/replica800/shared/epoch3.pt",
+      "checkpoint_sha256": "bc2d34057052de175c9708e1ff13983ea2b89b45e6a4e3d2ddcd4050d61857dd",
+      "manifest_sha256": "494be2f9eb7cd987b0fe0f2de9d3df407a58f96cef7d9c0c5ebc917e30740958",
+      "history_sha256": "fbeee37d01ce9ad2fff61e36cf3376988c9bb60bd1f03dafb63f405e40b5f740",
+      "final_diagnostic": {
+        "epoch": 3,
+        "targets": [
+          0.6944061230787862,
+          0.6992699811489794
+        ],
+        "mean": 0.6968380521138828,
+        "seconds": 70.95148491859436
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "adapters/shared",
+      "family": "adapters",
+      "fit_count": 624,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "training_seed": 81103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/adapters/shared/epoch3.pt",
+      "checkpoint_sha256": "0cbb6a64f94ccf16b417b958ab58c1352c156bdbdfa32f32d974a38066f45263",
+      "manifest_sha256": "69ff268bf9dd5d2edfd8385d21c953cdb8f316634f1f948a0ef384e91fff9430",
+      "history_sha256": "161fa87219a7ae7c44ee2a237ecbaf9020a4a1336ee2e66cdd204d36ef57c3aa",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.6973774750256487,
+          0.7008372467470392
+        ],
+        "mean": 0.699107360886344,
+        "seconds": 274.06199645996094
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "function_anchor/s700_kl1",
+      "family": "function_anchor",
+      "fit_count": 624,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "training_seed": 81103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/function_anchor/s700_kl1/epoch3.pt",
+      "checkpoint_sha256": "fb3dcda7f1b85eec9b788ef2d9e542860b1e0a98fa229d6ee38ad58929e40c2c",
+      "manifest_sha256": "43989167b837398cf2483fcdabe100d4200658b8fcacbff1073a67064d1e34e1",
+      "history_sha256": "fb1204550960fbfc713205745244b425a640039115e7267625a9c2964876dc73",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.6980357902855944,
+          0.7012193697686175
+        ],
+        "mean": 0.6996275800271059,
+        "seconds": 107.2686669069808
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "function_anchor/s700_kl10",
+      "family": "function_anchor",
+      "fit_count": 624,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "training_seed": 81103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/function_anchor/s700_kl10/epoch3.pt",
+      "checkpoint_sha256": "644d2776d2682a64de9f9b9701a2c0dbaa22ad9a4a395930a860561c7c6e27a1",
+      "manifest_sha256": "3a97d2ddba09918a02a805b37def0f34dc3f7f2980d50c6676a5008897b5c382",
+      "history_sha256": "89e2891fcd83167b7ac0813bcbee7ad990a271c969cea23f6feed3bfbe3cbb62",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.6979775724276551,
+          0.7004563180703772
+        ],
+        "mean": 0.6992169452490162,
+        "seconds": 92.05321844201535
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    },
+    {
+      "path": "function_anchor/s700_mse30",
+      "family": "function_anchor",
+      "fit_count": 624,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "training_seed": 81103,
+      "last_epoch": 3,
+      "checkpoint": "/workspace/cx/research_round3/function_anchor/s700_mse30/epoch3.pt",
+      "checkpoint_sha256": "813d7bca37884347cd9e43515004c404f0914cbf745dfb07769d4004f7afe758",
+      "manifest_sha256": "bf2b3f837c52eb8d676e82dcb30bd1bde3e8d9116eb64792a6572232a5bc6621",
+      "history_sha256": "7be4f00762f5b817e5a5e4e7fb88a13bce5d9c74c0c33299e537c3cb851a5d87",
+      "final_diagnostic": {
+        "epoch": 3,
+        "score": [
+          0.6980455781995251,
+          0.7000133632347241
+        ],
+        "mean": 0.6990294707171245,
+        "seconds": 245.79464614891913
+      },
+      "score_caveat": "Interpret using local protocol: some full-V1 refit diagnostics are in-sample."
+    }
+  ]
+}

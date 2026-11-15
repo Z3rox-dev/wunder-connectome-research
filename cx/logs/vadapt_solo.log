@@ -1,0 +1,19 @@
+r0: train ref log2 depth i0 6.85 (sd 0.41) i1 14.82 (sd 0.45) | valid - ref: i0 mean +0.71 sd 0.41, i1 mean -0.37 sd 0.30 | corr(full, first100) i0 0.56 i1 0.33
+r1: train ref log2 depth i0 13.22 (sd 0.29) i1 8.47 (sd 0.63) | valid - ref: i0 mean +0.06 sd 0.23, i1 mean +1.91 sd 0.28 | corr(full, first100) i0 0.51 i1 0.40
+r2: train ref log2 depth i0 13.83 (sd 0.55) i1 14.35 (sd 0.54) | valid - ref: i0 mean +0.27 sd 0.27, i1 mean +0.47 sd 0.41 | corr(full, first100) i0 0.63 i1 0.81
+r3: train ref log2 depth i0 12.29 (sd 0.41) i1 10.96 (sd 0.59) | valid - ref: i0 mean +0.09 sd 0.23, i1 mean +0.00 sd 0.23 | corr(full, first100) i0 0.94 i1 0.77
+ensemble of ['QD_s300', 'QD_s400', 'QD_s500'] on 400 valid sequences (all)
+                           ALL       r0       r1       r2       r3
+base                    0.7400   0.8169   0.7830   0.7585   0.4570   | diff +0.0000 +0.0000 +0.0000 +0.0000 +0.0000
+full a1.0               0.7400   0.8170   0.7828   0.7595   0.4562   | diff -0.0001 +0.0001 -0.0003 +0.0010 -0.0008
+global x0.7             0.7404   0.8172   0.7832   0.7600   0.4578   | diff +0.0004 +0.0002 +0.0002 +0.0015 +0.0008
+first100 a1.0           0.7394   0.8163   0.7819   0.7596   0.4557   | diff -0.0006 -0.0006 -0.0012 +0.0011 -0.0013
+full a0.5               0.7400   0.8170   0.7832   0.7592   0.4562   | diff -0.0000 +0.0001 +0.0002 +0.0006 -0.0008
+first1000 a1.0          0.7396   0.8167   0.7823   0.7594   0.4553   | diff -0.0005 -0.0002 -0.0007 +0.0008 -0.0017
+full a1.0 i0 only       0.7400   0.8170   0.7830   0.7595   0.4562   | diff -0.0000 +0.0001 -0.0000 +0.0010 -0.0008
+full a1.0 i1 only       0.7400   0.8169   0.7828   0.7586   0.4570   | diff -0.0000 +0.0000 -0.0002 +0.0001 -0.0000
+OOD check (base predictions): per regime, sequences by tercile of |z| of the i0 depth (z = (stat - train ref)/train sd): score, uncentered slope of y on p
+r0: |z| tercile 1 (mean 0.75): score 0.8228 slope 0.983   |z| tercile 2 (mean 1.63): score 0.7843 slope 0.951   |z| tercile 3 (mean 2.92): score 0.8356 slope 0.972   
+r1: |z| tercile 1 (mean 0.19): score 0.7607 slope 0.925   |z| tercile 2 (mean 0.55): score 0.8077 slope 0.966   |z| tercile 3 (mean 1.22): score 0.7809 slope 0.972   
+r2: |z| tercile 1 (mean 0.18): score 0.7683 slope 0.925   |z| tercile 2 (mean 0.60): score 0.7813 slope 0.927   |z| tercile 3 (mean 1.02): score 0.7192 slope 0.878   
+r3: |z| tercile 1 (mean 0.11): score 0.4625 slope 0.972   |z| tercile 2 (mean 0.28): score 0.4769 slope 1.028   |z| tercile 3 (mean 0.87): score 0.4293 slope 0.941   

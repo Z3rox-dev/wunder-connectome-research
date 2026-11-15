@@ -1,0 +1,13 @@
+#!/bin/bash
+# LABEL-LEVEL scale augmentation (wnn-lob "varnorm"/market idea; earlier test only on KD students = blind): LE8F recipe + --jit J (no graph: jit unsupported), seeds 96/197 vs LE8F same seeds on V2.
+# Usage: job_lj.sh NAME WAITMARK J
+cd /workspace/cx; source /venv/main/bin/activate 2>/dev/null; export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True CX_FASTSCAN=1
+N=$1; W=$2; J=$3
+until grep -qx "$W" logs/queue_lab.out; do sleep 30; done
+L="--addvalid v1 --vrep 3 --cell mingru-H192 --layers 2 --hid 192 --bs 16 --chunk 1000 --epochs 8 --maskw data/train_pm.npy --teacher data/train_tch10.npy --kd 0 --unmix 1 --sside 48 --lr 0.001 --kdreg 0.5,0.5,0.5,2 --hier 128 --dist 1.0 --compile 1 --evals 4 --nseq 0 --fast 1 --jit $J"
+python train.py --name ${N}_s96 $L --seed 96 > logs/${N}_s96.log 2>&1 & sleep 60
+python train.py --name ${N}_s197 $L --seed 197 > logs/${N}_s197.log 2>&1 & wait
+for s in 96 197; do [ -f runs/${N}_s${s}_last.pt ] || { echo LJ_FAIL_$N >> logs/queue_lab.out; exit 1; }; done
+python eval_mix.py ${N}_s96 ${N}_s197 > /dev/null 2>&1
+{ python plots/v2abs.py ${N}_s96 ${N}_s197 LE8F_s96 LE8F_s197; python plots/r3_cluster.py ${N}_s96 ${N}_s197 LE8F_s96 LE8F_s197; } > logs/lj_$N.log 2>&1
+echo LJ_DONE_$N >> logs/queue_lab.out

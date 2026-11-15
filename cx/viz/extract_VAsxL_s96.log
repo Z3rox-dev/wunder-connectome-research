@@ -1,0 +1,35 @@
+[     0s] mind-map sequences 160
+[     3s] batch 0 rows 1196
+[     6s] batch 8 rows 2396
+[     8s] batch 16 rows 3596
+[    11s] batch 24 rows 4796
+[    14s] batch 32 rows 5996
+[    17s] batch 40 rows 7196
+[    19s] batch 48 rows 8396
+[    22s] batch 56 rows 9596
+[    24s] batch 64 rows 10796
+[    27s] batch 72 rows 11996
+[    30s] batch 80 rows 13196
+[    32s] batch 88 rows 14396
+[    35s] batch 96 rows 15596
+[    38s] batch 104 rows 16796
+[    40s] batch 112 rows 17996
+[    43s] batch 120 rows 19196
+[    45s] batch 128 rows 20396
+[    48s] batch 136 rows 21596
+[    51s] batch 144 rows 22796
+[    53s] batch 152 rows 23996
+[    54s] scores {'tutti': 0.7474677179680943, 'r0': 0.8112022385453976, 'r1': 0.7814557135666158, 'r2': 0.7174082375362154, 'r3': 0.4714654982064672}
+[    57s] tsne on 9000
+[    82s] tsne done
+[    82s] mind map saved (23996, 14)
+[    83s] replay 0 seq 531 regime 0 start 2000 score 0.802
+[    83s] replay 1 seq 1673 regime 1 start 4450 score 0.842
+[    84s] replay 2 seq 213 regime 2 start 6250 score 0.808
+[    84s] replay 3 seq 1643 regime 3 start 17250 score 0.387
+[    93s] saliency regime 0
+[   102s] saliency regime 1
+[   112s] saliency regime 2
+[   122s] saliency regime 3
+[   122s] done
+frames 17 runs ['VA_s96', 'VAsx_s96', 'VAlx_s96', 'VAsxL_s96']

@@ -1,0 +1,7 @@
+{
+  "shared": 0.0,
+  "regime": 0.0,
+  "passed": true,
+  "description": "Nonzero adapters are disabled on warm99 even after stale preceding route; CPU FP32 check while training proceeds.",
+  "experiment_sha256": "638c54090e164019104aaced127c77bb514527e13b64a3ce9b1106a2c60fa0a5"
+}

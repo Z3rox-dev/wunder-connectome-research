@@ -1,0 +1,19 @@
+{
+  "scope": "Additional interval reporting for prespecified matched control; no predictions recomputed or choices changed.",
+  "differences": {
+    "matched_gbm__minus__original": {
+      "delta": 0.0004870235121029465,
+      "paired_sequence_ci95": [
+        -1.8533401275191983e-05,
+        0.0010973500482543475
+      ]
+    },
+    "strong_matched_gbm__minus__strong_static": {
+      "delta": 0.00042674565365996564,
+      "paired_sequence_ci95": [
+        -7.851704579618922e-05,
+        0.0010204069944787458
+      ]
+    }
+  }
+}

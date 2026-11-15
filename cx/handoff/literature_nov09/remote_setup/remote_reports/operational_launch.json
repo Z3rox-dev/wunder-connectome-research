@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-11-09T18:46:30.156027+00:00",
+  "state": "running",
+  "origin": "remote_existing_vast_instance",
+  "scientific_source_lock_sha256": "79cf6af23228ecbe8e43413be8707529ac16cc3bd3d1f740aa4a67af7ba38490",
+  "logistics_manifest_sha256": "b6ef341244d3817c89bae52324670a4456b593b8676f224125ec9fd3c572822f",
+  "remote_local_smoke_comparison_sha256": "a5c61f85608272cfec1589e81d51c4f8ae9e7959da53b40b2c5583750a5d0594",
+  "cpu_review_sha256": "0bb72f253c907ab9aa4b4ea78d0f9f33dcaede806dc3a173263645c079575d73",
+  "supervisor_config_sha256": "53c43c85b91933604bf136402db7c7c00a39f186b1a7db4a1e97af2eff1d09be",
+  "review_authority": "Root reviewed full relocation diff; pipeline_audit independent CPU review PASS preliminary; root authorized immediate serial launch after exact golden PASS.",
+  "workers": 1,
+  "local_dae_state": "STOPPED verified before launch",
+  "import_gate": "pipeline_audit review must pass before local artifact publication",
+  "source_revision": "revision2: extra logistic/environment asserts and complete helper diff; no mathematical change; revision1 local-only never transferred",
+  "supervisor_pid": 448619,
+  "started_utc": "2026-11-09T18:46:31.551099+00:00"
+}

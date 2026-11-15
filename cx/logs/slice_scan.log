@@ -1,0 +1,292 @@
+rows 3528273 V1 1768277 V2 1759996 descriptors 95
+fit V1 -> eval V2:  raw all 0.6903 r0 0.8177 r1 0.7767 r2 0.7344 r3 0.4328 r3noc1 0.4537
+                     regaff d all +0.00038 r0 +0.00000 r1 +0.00000 r2 -0.00000 r3 +0.00000 r3noc1 +0.00000
+fit V2 -> eval V1:  raw all 0.6969 r0 0.8005 r1 0.7822 r2 0.7471 r3 0.4548 r3noc1 0.4602
+                     regaff d all +0.00027 r0 +0.00000 r1 +0.00000 r2 +0.00000 r3 +0.00000 r3noc1 +0.00000
+  regime affine V1 t0: a [-0.0112  0.0183 -0.0533 -0.0434] b [0.98  0.973 0.899 0.97 ]
+  regime affine V1 t1: a [-0.0421 -0.0577 -0.145  -0.0488] b [0.97  0.96  0.885 0.937]
+  regime affine V2 t0: a [-0.0125  0.0179 -0.0284 -0.0569] b [0.997 0.945 0.908 0.929]
+  regime affine V2 t1: a [-0.0505 -0.0735 -0.1425 -0.0554] b [0.976 0.942 0.891 0.93 ]
+p0             affine V1->V2 +0.00020 V2->V1 +0.00039 | per-regime(V1->V2) r0 +0.0002 r1 +0.0008 r2 +0.0022 r3 -0.0005 r3noc1 -0.0001 | sign-split mean +0.00027
+p1             affine V1->V2 +0.00009 V2->V1 -0.00002 | per-regime(V1->V2) r0 +0.0003 r1 +0.0002 r2 +0.0014 r3 -0.0006 r3noc1 -0.0005 | sign-split mean +0.00005
+ap0            affine V1->V2 +0.00014 V2->V1 +0.00041 | per-regime(V1->V2) r0 +0.0001 r1 +0.0006 r2 +0.0019 r3 -0.0005 r3noc1 -0.0002 | sign-split mean +0.00026
+ap1            affine V1->V2 +0.00013 V2->V1 -0.00005 | per-regime(V1->V2) r0 +0.0002 r1 +0.0000 r2 +0.0017 r3 -0.0003 r3noc1 -0.0004 | sign-split mean +0.00007
+psum           affine V1->V2 -0.00051 V2->V1 -0.00048 | per-regime(V1->V2) r0 +0.0001 r1 +0.0003 r2 +0.0012 r3 -0.0024 r3noc1 -0.0022 | sign-split mean -0.00034
+pdiff          affine V1->V2 +0.00006 V2->V1 +0.00005 | per-regime(V1->V2) r0 +0.0003 r1 +0.0004 r2 +0.0018 r3 -0.0008 r3noc1 -0.0006 | sign-split mean +0.00007
+std0           affine V1->V2 -0.00011 V2->V1 +0.00000 | per-regime(V1->V2) r0 +0.0002 r1 -0.0004 r2 +0.0009 r3 -0.0007 r3noc1 -0.0004 | sign-split mean -0.00005
+std1           affine V1->V2 -0.00006 V2->V1 -0.00002 | per-regime(V1->V2) r0 +0.0001 r1 -0.0006 r2 +0.0010 r3 -0.0004 r3noc1 -0.0005 | sign-split mean -0.00007
+rstd0          affine V1->V2 -0.00006 V2->V1 +0.00005 | per-regime(V1->V2) r0 +0.0003 r1 +0.0000 r2 +0.0013 r3 -0.0010 r3noc1 -0.0008 | sign-split mean +0.00000
+rstd1          affine V1->V2 +0.00005 V2->V1 -0.00007 | per-regime(V1->V2) r0 +0.0002 r1 -0.0003 r2 +0.0017 r3 -0.0004 r3noc1 -0.0003 | sign-split mean -0.00001
+dp1_0          affine V1->V2 +0.00002 V2->V1 +0.00002 | per-regime(V1->V2) r0 +0.0000 r1 +0.0000 r2 +0.0002 r3 -0.0000 r3noc1 -0.0001 | sign-split mean +0.00006
+dp1_1          affine V1->V2 -0.00001 V2->V1 -0.00001 | per-regime(V1->V2) r0 +0.0000 r1 -0.0000 r2 +0.0003 r3 -0.0001 r3noc1 -0.0001 | sign-split mean +0.00004
+adp1           affine V1->V2 -0.00002 V2->V1 -0.00002 | per-regime(V1->V2) r0 -0.0000 r1 +0.0000 r2 +0.0001 r3 -0.0001 r3noc1 -0.0001 | sign-split mean +0.00002
+pmEma64_0      affine V1->V2 -0.00002 V2->V1 +0.00010 | per-regime(V1->V2) r0 -0.0001 r1 +0.0002 r2 +0.0013 r3 -0.0004 r3noc1 -0.0001 | sign-split mean -0.00003
+pmEma64_1      affine V1->V2 -0.00006 V2->V1 -0.00014 | per-regime(V1->V2) r0 -0.0002 r1 +0.0002 r2 +0.0013 r3 -0.0005 r3noc1 -0.0002 | sign-split mean -0.00016
+pmEma8_0       affine V1->V2 +0.00005 V2->V1 +0.00005 | per-regime(V1->V2) r0 +0.0000 r1 +0.0001 r2 +0.0006 r3 -0.0000 r3noc1 -0.0001 | sign-split mean +0.00008
+pmEma8_1       affine V1->V2 +0.00003 V2->V1 -0.00002 | per-regime(V1->V2) r0 +0.0000 r1 +0.0000 r2 +0.0009 r3 -0.0002 r3noc1 -0.0001 | sign-split mean +0.00001
+pAtEv0         affine V1->V2 -0.00128 V2->V1 -0.00149 | per-regime(V1->V2) r0 -0.0001 r1 +0.0002 r2 -0.0005 r3 -0.0043 r3noc1 -0.0029 | sign-split mean -0.00123
+pAtEv1         affine V1->V2 -0.00038 V2->V1 -0.00071 | per-regime(V1->V2) r0 -0.0000 r1 -0.0004 r2 -0.0004 r3 -0.0009 r3noc1 -0.0016 | sign-split mean -0.00048
+pDriftEv0      affine V1->V2 -0.00034 V2->V1 -0.00039 | per-regime(V1->V2) r0 +0.0001 r1 +0.0001 r2 +0.0010 r3 -0.0016 r3noc1 -0.0008 | sign-split mean -0.00038
+pDriftEv1      affine V1->V2 -0.00007 V2->V1 -0.00016 | per-regime(V1->V2) r0 +0.0002 r1 +0.0000 r2 +0.0013 r3 -0.0008 r3noc1 -0.0004 | sign-split mean -0.00015
+pabsEma512     affine V1->V2 -0.00145 V2->V1 -0.00084 | per-regime(V1->V2) r0 -0.0004 r1 -0.0003 r2 -0.0000 r3 -0.0045 r3noc1 -0.0017 | sign-split mean -0.00109
+pRel0          affine V1->V2 +0.00005 V2->V1 +0.00026 | per-regime(V1->V2) r0 -0.0000 r1 +0.0002 r2 +0.0008 r3 -0.0001 r3noc1 +0.0000 | sign-split mean +0.00013
+pRel1          affine V1->V2 -0.00008 V2->V1 -0.00016 | per-regime(V1->V2) r0 -0.0000 r1 +0.0001 r2 +0.0017 r3 -0.0008 r3noc1 -0.0007 | sign-split mean -0.00014
+a0             affine V1->V2 +0.00019 V2->V1 +0.00017 | per-regime(V1->V2) r0 +0.0003 r1 +0.0003 r2 +0.0004 r3 +0.0001 r3noc1 +0.0000 | sign-split mean +0.00021
+a1             affine V1->V2 -0.00001 V2->V1 -0.00001 | per-regime(V1->V2) r0 +0.0000 r1 -0.0000 r2 +0.0001 r3 -0.0001 r3noc1 -0.0001 | sign-split mean +0.00003
+a2             affine V1->V2 -0.00009 V2->V1 -0.00010 | per-regime(V1->V2) r0 -0.0000 r1 +0.0003 r2 -0.0002 r3 -0.0004 r3noc1 -0.0005 | sign-split mean -0.00006
+a3             affine V1->V2 -0.00025 V2->V1 -0.00025 | per-regime(V1->V2) r0 -0.0002 r1 +0.0001 r2 -0.0007 r3 -0.0004 r3noc1 -0.0007 | sign-split mean -0.00025
+a4             affine V1->V2 +0.00009 V2->V1 +0.00011 | per-regime(V1->V2) r0 +0.0002 r1 +0.0001 r2 -0.0001 r3 +0.0001 r3noc1 +0.0000 | sign-split mean +0.00014
+a5             affine V1->V2 +0.00006 V2->V1 +0.00009 | per-regime(V1->V2) r0 +0.0003 r1 +0.0001 r2 +0.0003 r3 -0.0003 r3noc1 -0.0007 | sign-split mean +0.00013
+a6             affine V1->V2 -0.00001 V2->V1 +0.00006 | per-regime(V1->V2) r0 +0.0002 r1 +0.0000 r2 -0.0004 r3 -0.0001 r3noc1 -0.0005 | sign-split mean +0.00003
+a7             affine V1->V2 +0.00016 V2->V1 +0.00016 | per-regime(V1->V2) r0 +0.0003 r1 +0.0001 r2 +0.0003 r3 +0.0001 r3noc1 +0.0000 | sign-split mean +0.00020
+rsEv           affine V1->V2 +0.00021 V2->V1 +0.00011 | per-regime(V1->V2) r0 +0.0002 r1 -0.0000 r2 +0.0002 r3 +0.0006 r3noc1 +0.0001 | sign-split mean +0.00003
+lrsEv          affine V1->V2 +0.00021 V2->V1 +0.00011 | per-regime(V1->V2) r0 +0.0002 r1 -0.0000 r2 +0.0002 r3 +0.0006 r3noc1 +0.0001 | sign-split mean +0.00003
+rsT0           affine V1->V2 +0.00005 V2->V1 +0.00004 | per-regime(V1->V2) r0 +0.0001 r1 -0.0001 r2 +0.0002 r3 +0.0000 r3noc1 +0.0000 | sign-split mean +0.00009
+rsT1           affine V1->V2 +0.00002 V2->V1 -0.00002 | per-regime(V1->V2) r0 +0.0001 r1 -0.0001 r2 +0.0001 r3 -0.0000 r3noc1 -0.0000 | sign-split mean +0.00005
+rsI1           affine V1->V2 +0.00005 V2->V1 +0.00005 | per-regime(V1->V2) r0 +0.0001 r1 +0.0000 r2 +0.0000 r3 +0.0001 r3noc1 -0.0002 | sign-split mean +0.00015
+rsEv1          affine V1->V2 +0.00015 V2->V1 +0.00015 | per-regime(V1->V2) r0 +0.0003 r1 +0.0001 r2 +0.0001 r3 +0.0001 r3noc1 +0.0001 | sign-split mean +0.00020
+rsI0v          affine V1->V2 -0.00000 V2->V1 +0.00004 | per-regime(V1->V2) r0 +0.0000 r1 +0.0000 r2 +0.0001 r3 -0.0000 r3noc1 +0.0002 | sign-split mean +0.00008
+prevGap        affine V1->V2 -0.00063 V2->V1 -0.00068 | per-regime(V1->V2) r0 -0.0001 r1 -0.0007 r2 +0.0001 r3 -0.0019 r3noc1 -0.0007 | sign-split mean -0.00055
+rsEvOverPrev   affine V1->V2 -0.00025 V2->V1 -0.00018 | per-regime(V1->V2) r0 +0.0002 r1 -0.0012 r2 +0.0004 r3 -0.0006 r3noc1 -0.0007 | sign-split mean -0.00038
+ev50           affine V1->V2 -0.00004 V2->V1 +0.00006 | per-regime(V1->V2) r0 +0.0000 r1 +0.0001 r2 +0.0000 r3 -0.0002 r3noc1 -0.0003 | sign-split mean +0.00009
+ev200          affine V1->V2 +0.00019 V2->V1 +0.00002 | per-regime(V1->V2) r0 -0.0005 r1 +0.0007 r2 -0.0006 r3 +0.0011 r3noc1 +0.0006 | sign-split mean -0.00004
+ev1000         affine V1->V2 -0.00039 V2->V1 +0.00023 | per-regime(V1->V2) r0 -0.0004 r1 -0.0005 r2 -0.0009 r3 -0.0004 r3noc1 -0.0017 | sign-split mean -0.00004
+ev5000         affine V1->V2 -0.00213 V2->V1 -0.00203 | per-regime(V1->V2) r0 -0.0007 r1 -0.0006 r2 -0.0005 r3 -0.0063 r3noc1 -0.0017 | sign-split mean -0.00187
+tr20           affine V1->V2 -0.00006 V2->V1 -0.00003 | per-regime(V1->V2) r0 +0.0001 r1 -0.0000 r2 -0.0005 r3 -0.0001 r3noc1 -0.0002 | sign-split mean -0.00001
+tr100          affine V1->V2 -0.00032 V2->V1 -0.00036 | per-regime(V1->V2) r0 -0.0002 r1 -0.0002 r2 -0.0006 r3 -0.0007 r3noc1 -0.0008 | sign-split mean -0.00028
+trA100         affine V1->V2 -0.00029 V2->V1 -0.00026 | per-regime(V1->V2) r0 -0.0002 r1 -0.0001 r2 -0.0004 r3 -0.0007 r3noc1 -0.0009 | sign-split mean -0.00022
+trB100         affine V1->V2 -0.00043 V2->V1 -0.00053 | per-regime(V1->V2) r0 -0.0002 r1 -0.0001 r2 -0.0005 r3 -0.0011 r3noc1 -0.0010 | sign-split mean -0.00040
+i1c20          affine V1->V2 -0.00001 V2->V1 -0.00008 | per-regime(V1->V2) r0 +0.0001 r1 -0.0000 r2 -0.0003 r3 -0.0000 r3noc1 -0.0002 | sign-split mean -0.00003
+i1c200         affine V1->V2 -0.00030 V2->V1 -0.00061 | per-regime(V1->V2) r0 -0.0001 r1 -0.0003 r2 -0.0014 r3 -0.0005 r3noc1 -0.0006 | sign-split mean -0.00038
+ev1_200        affine V1->V2 -0.00023 V2->V1 -0.00067 | per-regime(V1->V2) r0 -0.0001 r1 +0.0004 r2 -0.0002 r3 -0.0009 r3noc1 -0.0009 | sign-split mean -0.00040
+i1t200         affine V1->V2 -0.00034 V2->V1 -0.00038 | per-regime(V1->V2) r0 -0.0001 r1 +0.0000 r2 -0.0015 r3 -0.0007 r3noc1 -0.0006 | sign-split mean -0.00033
+i0v20          affine V1->V2 -0.00014 V2->V1 -0.00013 | per-regime(V1->V2) r0 -0.0000 r1 -0.0000 r2 -0.0004 r3 -0.0004 r3noc1 +0.0001 | sign-split mean -0.00011
+i0v200         affine V1->V2 -0.00068 V2->V1 -0.00055 | per-regime(V1->V2) r0 -0.0004 r1 -0.0003 r2 -0.0008 r3 -0.0016 r3noc1 -0.0008 | sign-split mean -0.00065
+segTr          affine V1->V2 +0.00012 V2->V1 -0.00006 | per-regime(V1->V2) r0 +0.0001 r1 +0.0002 r2 +0.0001 r3 +0.0003 r3noc1 +0.0001 | sign-split mean +0.00004
+segV           affine V1->V2 +0.00023 V2->V1 +0.00020 | per-regime(V1->V2) r0 +0.0002 r1 -0.0000 r2 +0.0004 r3 +0.0005 r3noc1 -0.0001 | sign-split mean +0.00016
+row            affine V1->V2 -0.00128 V2->V1 -0.00273 | per-regime(V1->V2) r0 -0.0006 r1 -0.0002 r2 -0.0014 r3 -0.0034 r3noc1 -0.0017 | sign-split mean -0.00178
+nseg           affine V1->V2 -0.00133 V2->V1 -0.00144 | per-regime(V1->V2) r0 -0.0005 r1 -0.0003 r2 -0.0007 r3 -0.0039 r3noc1 -0.0004 | sign-split mean -0.00140
+spread         affine V1->V2 +0.00030 V2->V1 +0.00027 | per-regime(V1->V2) r0 +0.0003 r1 +0.0002 r2 +0.0021 r3 +0.0000 r3noc1 +0.0000 | sign-split mean +0.00040
+bb             affine V1->V2 -0.00030 V2->V1 -0.00074 | per-regime(V1->V2) r0 +0.0003 r1 +0.0000 r2 -0.0003 r3 -0.0012 r3noc1 -0.0009 | sign-split mean -0.00038
+ba             affine V1->V2 -0.00022 V2->V1 -0.00054 | per-regime(V1->V2) r0 -0.0002 r1 -0.0001 r2 +0.0003 r3 -0.0006 r3noc1 -0.0009 | sign-split mean -0.00021
+b2             affine V1->V2 -0.00059 V2->V1 -0.00024 | per-regime(V1->V2) r0 +0.0002 r1 -0.0003 r2 -0.0003 r3 -0.0021 r3noc1 -0.0011 | sign-split mean -0.00055
+b3             affine V1->V2 -0.00138 V2->V1 -0.00143 | per-regime(V1->V2) r0 +0.0001 r1 +0.0001 r2 -0.0002 r3 -0.0050 r3noc1 -0.0052 | sign-split mean -0.00132
+imb            affine V1->V2 -0.00030 V2->V1 -0.00073 | per-regime(V1->V2) r0 -0.0002 r1 -0.0001 r2 +0.0002 r3 -0.0008 r3noc1 -0.0004 | sign-split mean -0.00034
+dimb           affine V1->V2 -0.00036 V2->V1 -0.00074 | per-regime(V1->V2) r0 -0.0001 r1 +0.0000 r2 +0.0002 r3 -0.0012 r3noc1 -0.0007 | sign-split mean -0.00036
+bbDep          affine V1->V2 -0.00051 V2->V1 -0.00083 | per-regime(V1->V2) r0 -0.0000 r1 -0.0001 r2 -0.0002 r3 -0.0016 r3noc1 -0.0016 | sign-split mean -0.00049
+baDep          affine V1->V2 -0.00030 V2->V1 -0.00008 | per-regime(V1->V2) r0 +0.0000 r1 +0.0001 r2 +0.0000 r3 -0.0011 r3noc1 -0.0007 | sign-split mean -0.00015
+bbFromMax      affine V1->V2 -0.00008 V2->V1 -0.00060 | per-regime(V1->V2) r0 +0.0001 r1 -0.0000 r2 +0.0001 r3 -0.0004 r3noc1 -0.0003 | sign-split mean -0.00023
+baFromMax      affine V1->V2 +0.00029 V2->V1 +0.00033 | per-regime(V1->V2) r0 -0.0000 r1 +0.0001 r2 +0.0002 r3 +0.0010 r3noc1 +0.0009 | sign-split mean +0.00039
+minQ           affine V1->V2 -0.00057 V2->V1 -0.00120 | per-regime(V1->V2) r0 -0.0001 r1 -0.0003 r2 -0.0004 r3 -0.0016 r3noc1 -0.0010 | sign-split mean -0.00069
+i1imb          affine V1->V2 -0.00014 V2->V1 -0.00014 | per-regime(V1->V2) r0 -0.0001 r1 -0.0002 r2 -0.0003 r3 -0.0002 r3noc1 -0.0001 | sign-split mean -0.00017
+i1min          affine V1->V2 -0.00029 V2->V1 -0.00032 | per-regime(V1->V2) r0 -0.0001 r1 -0.0002 r2 -0.0004 r3 -0.0007 r3noc1 -0.0006 | sign-split mean -0.00030
+imbEma64       affine V1->V2 -0.00035 V2->V1 -0.00042 | per-regime(V1->V2) r0 -0.0004 r1 +0.0000 r2 -0.0007 r3 -0.0006 r3noc1 +0.0002 | sign-split mean -0.00035
+i1imbEma64     affine V1->V2 -0.00037 V2->V1 -0.00043 | per-regime(V1->V2) r0 -0.0002 r1 -0.0002 r2 -0.0006 r3 -0.0009 r3noc1 -0.0005 | sign-split mean -0.00045
+s0_0           affine V1->V2 -0.00141 V2->V1 -0.00128 | per-regime(V1->V2) r0 +0.0000 r1 -0.0002 r2 -0.0008 r3 -0.0047 r3noc1 -0.0061 | sign-split mean -0.00114
+s0_1           affine V1->V2 -0.00084 V2->V1 -0.00083 | per-regime(V1->V2) r0 -0.0002 r1 -0.0003 r2 -0.0000 r3 -0.0026 r3noc1 -0.0025 | sign-split mean -0.00079
+s0_2           affine V1->V2 -0.00086 V2->V1 -0.00037 | per-regime(V1->V2) r0 +0.0000 r1 -0.0001 r2 -0.0006 r3 -0.0028 r3noc1 -0.0022 | sign-split mean -0.00071
+s0_3           affine V1->V2 -0.00034 V2->V1 -0.00092 | per-regime(V1->V2) r0 +0.0003 r1 -0.0001 r2 -0.0004 r3 -0.0014 r3noc1 -0.0022 | sign-split mean -0.00045
+s0_5           affine V1->V2 -0.00033 V2->V1 -0.00049 | per-regime(V1->V2) r0 +0.0001 r1 -0.0006 r2 -0.0004 r3 -0.0008 r3noc1 -0.0019 | sign-split mean -0.00042
+s0_6           affine V1->V2 -0.00012 V2->V1 -0.00022 | per-regime(V1->V2) r0 +0.0001 r1 -0.0003 r2 -0.0010 r3 -0.0001 r3noc1 -0.0004 | sign-split mean -0.00019
+s0_8           affine V1->V2 -0.00067 V2->V1 -0.00048 | per-regime(V1->V2) r0 +0.0002 r1 -0.0006 r2 -0.0007 r3 -0.0021 r3noc1 -0.0034 | sign-split mean -0.00051
+s0_10          affine V1->V2 -0.00030 V2->V1 -0.00055 | per-regime(V1->V2) r0 +0.0004 r1 +0.0000 r2 -0.0006 r3 -0.0013 r3noc1 -0.0015 | sign-split mean -0.00045
+s1_0           affine V1->V2 -0.00126 V2->V1 -0.00142 | per-regime(V1->V2) r0 -0.0003 r1 -0.0005 r2 +0.0002 r3 -0.0040 r3noc1 -0.0035 | sign-split mean -0.00111
+s1_1           affine V1->V2 -0.00116 V2->V1 -0.00112 | per-regime(V1->V2) r0 -0.0004 r1 -0.0002 r2 -0.0003 r3 -0.0035 r3noc1 -0.0030 | sign-split mean -0.00099
+s1_2           affine V1->V2 -0.00046 V2->V1 -0.00052 | per-regime(V1->V2) r0 -0.0002 r1 -0.0001 r2 -0.0001 r3 -0.0013 r3noc1 -0.0008 | sign-split mean -0.00044
+s1_3           affine V1->V2 -0.00046 V2->V1 -0.00052 | per-regime(V1->V2) r0 -0.0001 r1 -0.0002 r2 -0.0006 r3 -0.0012 r3noc1 -0.0013 | sign-split mean -0.00044
+s1_4           affine V1->V2 -0.00021 V2->V1 -0.00073 | per-regime(V1->V2) r0 +0.0000 r1 -0.0002 r2 -0.0010 r3 -0.0004 r3noc1 +0.0015 | sign-split mean -0.00035
+s1_5           affine V1->V2 -0.00110 V2->V1 -0.00141 | per-regime(V1->V2) r0 -0.0001 r1 -0.0001 r2 +0.0001 r3 -0.0038 r3noc1 -0.0035 | sign-split mean -0.00119
+s1_6           affine V1->V2 -0.00070 V2->V1 -0.00083 | per-regime(V1->V2) r0 -0.0001 r1 -0.0004 r2 -0.0001 r3 -0.0021 r3noc1 -0.0012 | sign-split mean -0.00071
+s1_7           affine V1->V2 -0.00069 V2->V1 -0.00067 | per-regime(V1->V2) r0 -0.0001 r1 -0.0002 r2 -0.0004 r3 -0.0022 r3noc1 -0.0029 | sign-split mean -0.00064
+s1_8           affine V1->V2 -0.00029 V2->V1 -0.00090 | per-regime(V1->V2) r0 -0.0002 r1 -0.0002 r2 -0.0001 r3 -0.0007 r3noc1 -0.0017 | sign-split mean -0.00059
+s1_9           affine V1->V2 +0.00004 V2->V1 -0.00045 | per-regime(V1->V2) r0 +0.0000 r1 -0.0001 r2 -0.0009 r3 +0.0005 r3noc1 +0.0002 | sign-split mean -0.00002
+a0ema64        affine V1->V2 -0.00053 V2->V1 -0.00066 | per-regime(V1->V2) r0 -0.0001 r1 +0.0004 r2 -0.0006 r3 -0.0017 r3noc1 -0.0009 | sign-split mean -0.00045
+a0ema512       affine V1->V2 -0.00151 V2->V1 -0.00152 | per-regime(V1->V2) r0 -0.0001 r1 +0.0004 r2 +0.0001 r3 -0.0054 r3noc1 -0.0021 | sign-split mean -0.00135
+NULLseq0       affine V1->V2 -0.00115 V2->V1 -0.00124 | per-regime(V1->V2) r0 -0.0004 r1 -0.0003 r2 -0.0022 r3 -0.0027 r3noc1 -0.0024 | sign-split mean -0.00127
+NULLseq1       affine V1->V2 -0.00099 V2->V1 -0.00178 | per-regime(V1->V2) r0 -0.0004 r1 -0.0001 r2 -0.0010 r3 -0.0027 r3noc1 -0.0038 | sign-split mean -0.00118
+NULLseq2       affine V1->V2 -0.00283 V2->V1 -0.00235 | per-regime(V1->V2) r0 -0.0004 r1 -0.0005 r2 -0.0013 r3 -0.0090 r3noc1 -0.0119 | sign-split mean -0.00240
+NULLseq3       affine V1->V2 -0.00057 V2->V1 -0.00121 | per-regime(V1->V2) r0 -0.0007 r1 -0.0009 r2 -0.0009 r3 -0.0006 r3noc1 -0.0010 | sign-split mean -0.00077
+NULLseq4       affine V1->V2 -0.00387 V2->V1 -0.00446 | per-regime(V1->V2) r0 -0.0006 r1 -0.0007 r2 -0.0014 r3 -0.0125 r3noc1 -0.0114 | sign-split mean -0.00393
+NULLblk0       affine V1->V2 -0.00118 V2->V1 -0.00199 | per-regime(V1->V2) r0 -0.0005 r1 -0.0001 r2 -0.0004 r3 -0.0036 r3noc1 -0.0026 | sign-split mean -0.00141
+NULLblk1       affine V1->V2 -0.00081 V2->V1 -0.00080 | per-regime(V1->V2) r0 -0.0005 r1 -0.0004 r2 -0.0007 r3 -0.0019 r3noc1 -0.0014 | sign-split mean -0.00060
+NULLblk2       affine V1->V2 -0.00113 V2->V1 -0.00193 | per-regime(V1->V2) r0 -0.0003 r1 -0.0008 r2 -0.0012 r3 -0.0029 r3noc1 -0.0038 | sign-split mean -0.00135
+
+=== ranking by mean cross-fit gain (affine per regime x bin), vs per-regime affine ===
+  baFromMax      mean +0.00031  V1->V2 +0.00029  V2->V1 +0.00033  signsplit +0.00039
+  p0             mean +0.00030  V1->V2 +0.00020  V2->V1 +0.00039  signsplit +0.00027
+  spread         mean +0.00028  V1->V2 +0.00030  V2->V1 +0.00027  signsplit +0.00040
+  ap0            mean +0.00028  V1->V2 +0.00014  V2->V1 +0.00041  signsplit +0.00026
+  segV           mean +0.00021  V1->V2 +0.00023  V2->V1 +0.00020  signsplit +0.00016
+  a0             mean +0.00018  V1->V2 +0.00019  V2->V1 +0.00017  signsplit +0.00021
+  rsEv           mean +0.00016  V1->V2 +0.00021  V2->V1 +0.00011  signsplit +0.00003
+  lrsEv          mean +0.00016  V1->V2 +0.00021  V2->V1 +0.00011  signsplit +0.00003
+  a7             mean +0.00016  V1->V2 +0.00016  V2->V1 +0.00016  signsplit +0.00020
+  pRel0          mean +0.00016  V1->V2 +0.00005  V2->V1 +0.00026  signsplit +0.00013
+  rsEv1          mean +0.00015  V1->V2 +0.00015  V2->V1 +0.00015  signsplit +0.00020
+  ev200          mean +0.00011  V1->V2 +0.00019  V2->V1 +0.00002  signsplit -0.00004
+  a4             mean +0.00010  V1->V2 +0.00009  V2->V1 +0.00011  signsplit +0.00014
+  a5             mean +0.00008  V1->V2 +0.00006  V2->V1 +0.00009  signsplit +0.00013
+  pdiff          mean +0.00005  V1->V2 +0.00006  V2->V1 +0.00005  signsplit +0.00007
+  rsI1           mean +0.00005  V1->V2 +0.00005  V2->V1 +0.00005  signsplit +0.00015
+  pmEma8_0       mean +0.00005  V1->V2 +0.00005  V2->V1 +0.00005  signsplit +0.00008
+  rsT0           mean +0.00005  V1->V2 +0.00005  V2->V1 +0.00004  signsplit +0.00009
+  pmEma64_0      mean +0.00004  V1->V2 -0.00002  V2->V1 +0.00010  signsplit -0.00003
+  ap1            mean +0.00004  V1->V2 +0.00013  V2->V1 -0.00005  signsplit +0.00007
+  p1             mean +0.00004  V1->V2 +0.00009  V2->V1 -0.00002  signsplit +0.00005
+  segTr          mean +0.00003  V1->V2 +0.00012  V2->V1 -0.00006  signsplit +0.00004
+  a6             mean +0.00003  V1->V2 -0.00001  V2->V1 +0.00006  signsplit +0.00003
+  dp1_0          mean +0.00002  V1->V2 +0.00002  V2->V1 +0.00002  signsplit +0.00006
+  rsI0v          mean +0.00002  V1->V2 -0.00000  V2->V1 +0.00004  signsplit +0.00008
+  NULL controls: NULLblk1 -0.00081 NULLseq3 -0.00089 NULLseq0 -0.00120 NULLseq1 -0.00138 NULLblk2 -0.00153 NULLblk0 -0.00158 NULLseq2 -0.00259 NULLseq4 -0.00416
+
+=== slice bias tables (bias = E_w[y - regaff_V1(p)], z clustered by sequence; slope ratio b_bin/b_regime) ===
+  -- p0
+    t0 r1 bin 6 [-0.185,0.718] wshare 0.0114  bias V1 +0.1286 (z +3.2) V2 +0.0912 (z +2.1)  slope ratio V1 0.87 V2 1.10
+    t0 r2 bin 0 [-1.92,-1.34] wshare 0.0135  bias V1 -0.0795 (z -6.3) V2 -0.0821 (z -6.9)  slope ratio V1 1.16 V2 1.18
+    t0 r2 bin 3 [-1.12,-1.03] wshare 0.0086  bias V1 +0.0410 (z +1.8) V2 +0.0613 (z +3.0)  slope ratio V1 0.47 V2 0.32
+    t0 r2 bin 9 [1.15,1.85] wshare 0.0081  bias V1 +0.0389 (z +1.5) V2 +0.0330 (z +1.3)  slope ratio V1 1.40 V2 1.29
+    t0 r3 bin 7 [-0.13,0.0684] wshare 0.0303  bias V1 -0.0342 (z -0.6) V2 -0.0404 (z -0.7)  slope ratio V1 0.22 V2 0.45
+  -- p0
+    t1 r0 bin 4 [-0.264,0.293] wshare 0.0199  bias V1 -0.1367 (z -4.2) V2 -0.1084 (z -3.2)  slope ratio V1 0.87 V2 0.96
+    t1 r1 bin 4 [-0.65,-0.508] wshare 0.0126  bias V1 -0.0458 (z -1.6) V2 -0.1274 (z -4.2)  slope ratio V1 0.74 V2 0.73
+    t1 r2 bin 0 [-1.92,-1.34] wshare 0.0075  bias V1 +0.1054 (z +3.6) V2 +0.1716 (z +6.4)  slope ratio V1 1.59 V2 1.47
+    t1 r2 bin 5 [-0.915,-0.754] wshare 0.0042  bias V1 -0.1860 (z -3.3) V2 -0.1313 (z -2.5)  slope ratio V1 0.52 V2 0.76
+    t1 r2 bin 8 [0.848,1.14] wshare 0.0099  bias V1 +0.0414 (z +3.1) V2 +0.0424 (z +3.9)  slope ratio V1 1.42 V2 1.11
+    t1 r2 bin 9 [1.15,1.85] wshare 0.0127  bias V1 +0.0017 (z +0.2) V2 +0.0070 (z +0.9)  slope ratio V1 1.48 V2 1.26
+  -- spread
+    t0 r2 bin 2 [2,8] wshare 0.0133  bias V1 -0.1592 (z -9.8) V2 -0.1420 (z -9.8)  slope ratio V1 1.07 V2 1.06
+  -- spread
+    t1 r2 bin 2 [2,8] wshare 0.0114  bias V1 -0.1233 (z -6.3) V2 -0.1288 (z -8.1)  slope ratio V1 1.09 V2 1.05
+  -- ap0
+    t0 r1 bin 0 [6.91e-05,0.412] wshare 0.0122  bias V1 +0.0911 (z +1.9) V2 +0.0355 (z +0.9)  slope ratio V1 1.28 V2 1.29
+    t0 r2 bin 9 [1.39,1.92] wshare 0.0132  bias V1 -0.0519 (z -3.8) V2 -0.0686 (z -5.6)  slope ratio V1 1.07 V2 1.05
+  -- ap0
+    t1 r0 bin 0 [2.43e-05,0.276] wshare 0.0201  bias V1 -0.1386 (z -4.3) V2 -0.1062 (z -3.1)  slope ratio V1 0.87 V2 0.96
+    t1 r0 bin 1 [0.277,0.468] wshare 0.0216  bias V1 -0.0923 (z -4.1) V2 -0.0549 (z -2.4)  slope ratio V1 0.92 V2 0.96
+  -- segV
+    t0 r2 bin 0 [1,1] wshare 0.0065  bias V1 -0.0891 (z -6.0) V2 -0.0615 (z -5.1)  slope ratio V1 1.04 V2 1.04
+    t0 r2 bin 1 [2,3] wshare 0.0087  bias V1 -0.0760 (z -5.1) V2 -0.0383 (z -2.7)  slope ratio V1 1.06 V2 1.04
+  -- segV
+    t1 r0 bin 0 [0,0] wshare 0.0001  bias V1 -0.2290 (z -3.2) V2 -0.0860 (z -12.1)  slope ratio V1 0.97 V2 1.00
+    t1 r3 bin 0 [1,1] wshare 0.0210  bias V1 -0.0317 (z -3.1) V2 -0.0498 (z -3.6)  slope ratio V1 1.09 V2 1.03
+    t1 r3 bin 1 [2,3] wshare 0.0421  bias V1 -0.0317 (z -3.0) V2 -0.0377 (z -3.0)  slope ratio V1 1.09 V2 1.10
+  -- a0
+    t0 r0 bin 1 [-1.59,-1.14] wshare 0.0301  bias V1 +0.0282 (z +3.6) V2 +0.0176 (z +2.2)  slope ratio V1 1.02 V2 1.02
+  -- a0
+    t1 r0 bin 1 [-1.59,-1.14] wshare 0.0299  bias V1 +0.0331 (z +4.2) V2 +0.0317 (z +3.9)  slope ratio V1 1.03 V2 1.02
+  -- rsEv
+    t0 r2 bin 0 [0,0] wshare 0.0065  bias V1 -0.0893 (z -6.0) V2 -0.0615 (z -5.1)  slope ratio V1 1.04 V2 1.04
+    t0 r2 bin 1 [1,2] wshare 0.0076  bias V1 -0.0751 (z -4.8) V2 -0.0396 (z -2.8)  slope ratio V1 1.03 V2 1.01
+  -- rsEv
+    t1 r3 bin 0 [0,0] wshare 0.0210  bias V1 -0.0317 (z -3.1) V2 -0.0498 (z -3.6)  slope ratio V1 1.09 V2 1.03
+    t1 r3 bin 1 [1,2] wshare 0.0405  bias V1 -0.0356 (z -3.5) V2 -0.0464 (z -4.0)  slope ratio V1 1.07 V2 1.03
+  -- lrsEv
+    t0 r2 bin 0 [0,0] wshare 0.0065  bias V1 -0.0893 (z -6.0) V2 -0.0615 (z -5.1)  slope ratio V1 1.04 V2 1.04
+    t0 r2 bin 1 [0.693,1.1] wshare 0.0076  bias V1 -0.0751 (z -4.8) V2 -0.0396 (z -2.8)  slope ratio V1 1.03 V2 1.01
+  -- lrsEv
+    t1 r3 bin 0 [0,0] wshare 0.0210  bias V1 -0.0317 (z -3.1) V2 -0.0498 (z -3.6)  slope ratio V1 1.09 V2 1.03
+    t1 r3 bin 1 [0.693,1.1] wshare 0.0405  bias V1 -0.0356 (z -3.5) V2 -0.0464 (z -4.0)  slope ratio V1 1.07 V2 1.03
+  -- a7
+    t0 r0 bin 5 [1.47,2.51] wshare 0.0386  bias V1 +0.0405 (z +4.2) V2 +0.0415 (z +4.3)  slope ratio V1 1.02 V2 1.02
+  -- a7
+    t1 r0 bin 5 [1.47,2.51] wshare 0.0382  bias V1 +0.0405 (z +4.1) V2 +0.0417 (z +4.3)  slope ratio V1 1.02 V2 1.03
+  -- pRel0
+    t1 r0 bin 0 [4.91e-05,0.609] wshare 0.0206  bias V1 -0.1293 (z -4.2) V2 -0.0983 (z -3.2)  slope ratio V1 0.89 V2 0.98
+    t1 r0 bin 1 [0.609,0.99] wshare 0.0234  bias V1 -0.0744 (z -3.2) V2 -0.0444 (z -2.1)  slope ratio V1 0.94 V2 0.98
+  -- rsEv1
+    t1 r0 bin 5 [1.79,2.2] wshare 0.0295  bias V1 +0.0315 (z +3.4) V2 +0.0342 (z +4.4)  slope ratio V1 1.02 V2 1.01
+    t1 r0 bin 6 [2.3,5.5] wshare 0.0363  bias V1 +0.0403 (z +3.8) V2 +0.0405 (z +3.8)  slope ratio V1 1.02 V2 1.03
+
+=== calibration: per regime, bins of p_t (V1 quantiles); E_w[y]/E_w[regaff(p)] and sign-error rate, V1 | V2 ===
+  t0 r0:
+     b 0 w 0.021 Ey -1.634 Efit -1.586 signerr 0.01 | w 0.028 Ey -1.667 Efit -1.593 signerr 0.01
+     b 1 w 0.065 Ey -1.256 Efit -1.259 signerr 0.02 | w 0.075 Ey -1.301 Efit -1.265 signerr 0.02
+     b 2 w 0.065 Ey -1.045 Efit -1.039 signerr 0.03 | w 0.069 Ey -1.051 Efit -1.039 signerr 0.04
+     b 3 w 0.154 Ey -0.796 Efit -0.801 signerr 0.04 | w 0.156 Ey -0.804 Efit -0.803 signerr 0.05
+     b 4 w 0.179 Ey -0.332 Efit -0.337 signerr 0.22 | w 0.158 Ey -0.351 Efit -0.350 signerr 0.21
+     b 5 w 0.185 Ey +0.753 Efit +0.753 signerr 0.26 | w 0.164 Ey +0.788 Efit +0.763 signerr 0.24
+     b 6 w 0.171 Ey +1.153 Efit +1.159 signerr 0.10 | w 0.171 Ey +1.154 Efit +1.161 signerr 0.10
+     b 7 w 0.071 Ey +1.357 Efit +1.352 signerr 0.06 | w 0.078 Ey +1.359 Efit +1.353 signerr 0.05
+     b 8 w 0.068 Ey +1.500 Efit +1.496 signerr 0.04 | w 0.079 Ey +1.541 Efit +1.495 signerr 0.03
+     b 9 w 0.020 Ey +1.687 Efit +1.687 signerr 0.02 | w 0.022 Ey +1.738 Efit +1.686 signerr 0.03
+  t0 r1:
+     b 0 w 0.020 Ey -1.623 Efit -1.613 signerr 0.02 | w 0.021 Ey -1.630 Efit -1.634 signerr 0.01
+     b 1 w 0.062 Ey -1.286 Efit -1.256 signerr 0.02 | w 0.065 Ey -1.212 Efit -1.257 signerr 0.04
+     b 2 w 0.065 Ey -1.075 Efit -1.052 signerr 0.03 | w 0.065 Ey -1.064 Efit -1.051 signerr 0.03
+     b 3 w 0.160 Ey -0.888 Efit -0.873 signerr 0.04 | w 0.165 Ey -0.876 Efit -0.875 signerr 0.05
+     b 4 w 0.223 Ey -0.631 Efit -0.643 signerr 0.12 | w 0.227 Ey -0.595 Efit -0.642 signerr 0.13
+     b 5 w 0.178 Ey +0.203 Efit +0.154 signerr 0.26 | w 0.175 Ey +0.205 Efit +0.167 signerr 0.26
+     b 6 w 0.145 Ey +1.056 Efit +1.085 signerr 0.11 | w 0.142 Ey +1.000 Efit +1.080 signerr 0.13
+     b 7 w 0.063 Ey +1.317 Efit +1.324 signerr 0.04 | w 0.060 Ey +1.245 Efit +1.324 signerr 0.06
+     b 8 w 0.063 Ey +1.487 Efit +1.497 signerr 0.03 | w 0.061 Ey +1.480 Efit +1.492 signerr 0.03
+     b 9 w 0.021 Ey +1.687 Efit +1.691 signerr 0.03 | w 0.018 Ey +1.701 Efit +1.696 signerr 0.03
+  t0 r2:
+     b 0 w 0.021 Ey -1.734 Efit -1.640 signerr 0.00 | w 0.016 Ey -1.714 Efit -1.632 signerr 0.00
+     b 1 w 0.071 Ey -1.493 Efit -1.388 signerr 0.00 | w 0.065 Ey -1.516 Efit -1.389 signerr 0.00
+     b 2 w 0.075 Ey -1.344 Efit -1.294 signerr 0.02 | w 0.071 Ey -1.333 Efit -1.293 signerr 0.01
+     b 3 w 0.189 Ey -1.179 Efit -1.181 signerr 0.03 | w 0.190 Ey -1.164 Efit -1.180 signerr 0.04
+     b 4 w 0.258 Ey -0.958 Efit -1.002 signerr 0.07 | w 0.266 Ey -0.948 Efit -1.002 signerr 0.07
+     b 5 w 0.191 Ey -0.473 Efit -0.489 signerr 0.23 | w 0.210 Ey -0.419 Efit -0.481 signerr 0.22
+     b 6 w 0.095 Ey +0.723 Efit +0.780 signerr 0.20 | w 0.097 Ey +0.766 Efit +0.777 signerr 0.20
+     b 7 w 0.041 Ey +1.066 Efit +1.046 signerr 0.07 | w 0.036 Ey +1.068 Efit +1.047 signerr 0.07
+     b 8 w 0.041 Ey +1.205 Efit +1.215 signerr 0.04 | w 0.036 Ey +1.217 Efit +1.216 signerr 0.04
+     b 9 w 0.018 Ey +1.636 Efit +1.440 signerr 0.01 | w 0.012 Ey +1.623 Efit +1.460 signerr 0.01
+  t0 r3:
+     b 0 w 0.022 Ey -1.687 Efit -1.725 signerr 0.02 | w 0.019 Ey -1.657 Efit -1.718 signerr 0.03
+     b 1 w 0.069 Ey -1.499 Efit -1.525 signerr 0.03 | w 0.075 Ey -1.493 Efit -1.526 signerr 0.04
+     b 2 w 0.076 Ey -1.344 Efit -1.375 signerr 0.07 | w 0.080 Ey -1.353 Efit -1.376 signerr 0.07
+     b 3 w 0.206 Ey -1.204 Efit -1.208 signerr 0.09 | w 0.205 Ey -1.176 Efit -1.209 signerr 0.10
+     b 4 w 0.282 Ey -0.877 Efit -0.844 signerr 0.12 | w 0.284 Ey -0.825 Efit -0.850 signerr 0.15
+     b 5 w 0.195 Ey -0.322 Efit -0.332 signerr 0.42 | w 0.203 Ey -0.300 Efit -0.338 signerr 0.42
+     b 6 w 0.087 Ey +0.063 Efit +0.074 signerr 0.44 | w 0.078 Ey +0.005 Efit +0.074 signerr 0.46
+     b 7 w 0.025 Ey +0.359 Efit +0.353 signerr 0.34 | w 0.023 Ey +0.220 Efit +0.353 signerr 0.38
+     b 8 w 0.028 Ey +0.729 Efit +0.682 signerr 0.22 | w 0.025 Ey +0.659 Efit +0.684 signerr 0.23
+     b 9 w 0.009 Ey +1.252 Efit +1.122 signerr 0.05 | w 0.008 Ey +1.100 Efit +1.126 signerr 0.07
+  t1 r0:
+     b 0 w 0.020 Ey -1.632 Efit -1.569 signerr 0.00 | w 0.029 Ey -1.684 Efit -1.614 signerr 0.01
+     b 1 w 0.065 Ey -1.273 Efit -1.262 signerr 0.02 | w 0.072 Ey -1.286 Efit -1.264 signerr 0.02
+     b 2 w 0.066 Ey -1.052 Efit -1.052 signerr 0.03 | w 0.068 Ey -1.038 Efit -1.053 signerr 0.04
+     b 3 w 0.153 Ey -0.805 Efit -0.819 signerr 0.06 | w 0.151 Ey -0.808 Efit -0.821 signerr 0.06
+     b 4 w 0.191 Ey -0.446 Efit -0.452 signerr 0.16 | w 0.172 Ey -0.484 Efit -0.459 signerr 0.14
+     b 5 w 0.178 Ey +0.641 Efit +0.645 signerr 0.30 | w 0.152 Ey +0.641 Efit +0.674 signerr 0.30
+     b 6 w 0.165 Ey +1.154 Efit +1.187 signerr 0.09 | w 0.173 Ey +1.175 Efit +1.193 signerr 0.09
+     b 7 w 0.071 Ey +1.387 Efit +1.381 signerr 0.05 | w 0.085 Ey +1.390 Efit +1.382 signerr 0.05
+     b 8 w 0.070 Ey +1.573 Efit +1.520 signerr 0.04 | w 0.077 Ey +1.570 Efit +1.517 signerr 0.03
+     b 9 w 0.020 Ey +1.717 Efit +1.674 signerr 0.04 | w 0.021 Ey +1.751 Efit +1.674 signerr 0.02
+  t1 r1:
+     b 0 w 0.022 Ey -1.610 Efit -1.644 signerr 0.03 | w 0.023 Ey -1.695 Efit -1.653 signerr 0.01
+     b 1 w 0.067 Ey -1.324 Efit -1.303 signerr 0.02 | w 0.062 Ey -1.316 Efit -1.305 signerr 0.01
+     b 2 w 0.068 Ey -1.095 Efit -1.093 signerr 0.02 | w 0.068 Ey -1.087 Efit -1.093 signerr 0.03
+     b 3 w 0.160 Ey -0.859 Efit -0.872 signerr 0.05 | w 0.159 Ey -0.832 Efit -0.871 signerr 0.05
+     b 4 w 0.185 Ey -0.225 Efit -0.223 signerr 0.26 | w 0.181 Ey -0.265 Efit -0.233 signerr 0.26
+     b 5 w 0.201 Ey +0.742 Efit +0.758 signerr 0.23 | w 0.198 Ey +0.716 Efit +0.759 signerr 0.23
+     b 6 w 0.154 Ey +1.072 Efit +1.068 signerr 0.11 | w 0.160 Ey +1.024 Efit +1.070 signerr 0.12
+     b 7 w 0.063 Ey +1.277 Efit +1.263 signerr 0.06 | w 0.064 Ey +1.224 Efit +1.262 signerr 0.06
+     b 8 w 0.061 Ey +1.423 Efit +1.416 signerr 0.04 | w 0.059 Ey +1.391 Efit +1.419 signerr 0.06
+     b 9 w 0.020 Ey +1.626 Efit +1.613 signerr 0.05 | w 0.026 Ey +1.651 Efit +1.622 signerr 0.05
+  t1 r2:
+     b 0 w 0.026 Ey -1.780 Efit -1.690 signerr 0.00 | w 0.021 Ey -1.689 Efit -1.676 signerr 0.00
+     b 1 w 0.083 Ey -1.481 Efit -1.450 signerr 0.00 | w 0.071 Ey -1.467 Efit -1.449 signerr 0.00
+     b 2 w 0.087 Ey -1.338 Efit -1.359 signerr 0.01 | w 0.083 Ey -1.349 Efit -1.359 signerr 0.01
+     b 3 w 0.213 Ey -1.180 Efit -1.217 signerr 0.03 | w 0.216 Ey -1.168 Efit -1.216 signerr 0.03
+     b 4 w 0.196 Ey -0.492 Efit -0.433 signerr 0.33 | w 0.213 Ey -0.501 Efit -0.427 signerr 0.31
+     b 5 w 0.171 Ey +0.372 Efit +0.410 signerr 0.34 | w 0.175 Ey +0.322 Efit +0.410 signerr 0.36
+     b 6 w 0.110 Ey +0.743 Efit +0.721 signerr 0.17 | w 0.118 Ey +0.741 Efit +0.720 signerr 0.18
+     b 7 w 0.046 Ey +0.929 Efit +0.909 signerr 0.11 | w 0.047 Ey +1.079 Efit +0.909 signerr 0.07
+     b 8 w 0.048 Ey +1.167 Efit +1.074 signerr 0.05 | w 0.040 Ey +1.249 Efit +1.068 signerr 0.03
+     b 9 w 0.019 Ey +1.589 Efit +1.315 signerr 0.01 | w 0.016 Ey +1.614 Efit +1.312 signerr 0.02
+  t1 r3:
+     b 0 w 0.020 Ey -1.718 Efit -1.644 signerr 0.02 | w 0.018 Ey -1.675 Efit -1.645 signerr 0.02
+     b 1 w 0.066 Ey -1.438 Efit -1.465 signerr 0.06 | w 0.062 Ey -1.436 Efit -1.465 signerr 0.05
+     b 2 w 0.076 Ey -1.335 Efit -1.339 signerr 0.08 | w 0.069 Ey -1.293 Efit -1.339 signerr 0.08
+     b 3 w 0.201 Ey -1.209 Efit -1.204 signerr 0.10 | w 0.196 Ey -1.205 Efit -1.202 signerr 0.10
+     b 4 w 0.291 Ey -0.953 Efit -0.971 signerr 0.13 | w 0.303 Ey -0.965 Efit -0.972 signerr 0.14
+     b 5 w 0.214 Ey -0.499 Efit -0.485 signerr 0.26 | w 0.217 Ey -0.524 Efit -0.479 signerr 0.27
+     b 6 w 0.081 Ey -0.000 Efit +0.046 signerr 0.46 | w 0.080 Ey +0.068 Efit +0.049 signerr 0.45
+     b 7 w 0.020 Ey +0.381 Efit +0.355 signerr 0.34 | w 0.022 Ey +0.353 Efit +0.355 signerr 0.34
+     b 8 w 0.023 Ey +0.739 Efit +0.713 signerr 0.20 | w 0.024 Ey +0.744 Efit +0.698 signerr 0.20
+     b 9 w 0.008 Ey +1.217 Efit +1.115 signerr 0.03 | w 0.007 Ey +1.162 Efit +1.120 signerr 0.06
+
+=== piecewise-linear readout in p per regime (knots at quantiles .05 .25 .5 .75 .95), cross-fit ===
+  fit V1: d vs regaff all +0.00009 r0 +0.00013 r1 +0.00016 r2 +0.00213 r3 -0.00050 r3noc1 -0.00039
+  fit V2: d vs regaff all +0.00003 r0 +0.00009 r1 +0.00001 r2 +0.00186 r3 -0.00043 r3noc1 -0.00047

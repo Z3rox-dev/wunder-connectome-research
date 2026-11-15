@@ -1,0 +1,9 @@
+r3: stays 1542348 in 346 seq; P(up) 0.5000; stay duration median 2 rows
+belief             (7 feat, 19s): logloss 0.13575  AUC 0.98870   top gain: pd 0.813, p1 0.092, p0 0.058, lva 0.013, imb 0.012, lvb 0.010, spread 0.001
+belief+ctrl        (14 feat, 21s): logloss 0.06356  AUC 0.99707   top gain: mv4 0.661, pd 0.197, p1 0.047, p0 0.042, mv2 0.031, zig 0.006, mv1 0.005, lva 0.003, lvb 0.002, imb 0.002, mv3 0.002, net8 0.001
+belief+ctrl+level  (40 feat, 33s): logloss 0.06233  AUC 0.99728   top gain: b_since 0.466, a_since 0.371, p1 0.053, p0 0.036, mv4 0.032, pd 0.022, zig 0.007, pup_q 0.002, since_q 0.002, a_lastvol 0.001, imb 0.001, mv3 0.001
+logloss change from the level features (over belief+ctrl): -0.00123 +- 0.00014   | from ctrl over belief: -0.07242 +- 0.00256
+   stays lasting 1-5 rows: share 0.903  AUC belief 0.9913  +ctrl 0.9986  +level 0.9988
+   stays lasting 5-20 rows: share 0.075  AUC belief 0.9928  +ctrl 0.9914  +level 0.9912
+   stays lasting 20-100 rows: share 0.018  AUC belief 0.6532  +ctrl 0.6515  +level 0.6491
+   stays lasting 100-500 rows: share 0.005  AUC belief 0.5509  +ctrl 0.5516  +level 0.5492

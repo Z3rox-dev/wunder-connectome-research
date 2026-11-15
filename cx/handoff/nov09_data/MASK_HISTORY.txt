@@ -1,0 +1,36 @@
+Audit storico maschera — 2026-11-09
+
+Conclusione limitata all'evidenza rimasta: NON risulta un test di train_pm_nc_y.npy o train_pm_nc_n.npy sui membri-etichetta KD0. I file furono creati, il modello-maschera valutato, ma non appare nessun train.py che li usa. Non posso dimostrare l'assenza di comandi cancellati/non registrati.
+
+Prove:
+- /workspace/cx/maskmodel2.py: GRU bidirezionale192x2, chunk2500,14ep,bs32. CLI `python maskmodel2.py y nc_y` e `python maskmodel2.py n nc_n` (terzo argomento omesso -> V1; controllo V2 prime300 sequenze, passo5). Gli output hanno nomi train_pm_nc_y.npy e train_pm_nc_n.npy; NON train_pm.npy. Lo script non salva checkpoint maschera.
+- /workspace/cx/logs/mask_nc_y.log: ultimo heldout AUC=.9365, BCE=.1636, media train=.10647035.
+- /workspace/cx/logs/mask_nc_n.log: ultimo heldout AUC=.9413, BCE=.1591, media train=.10647266.
+- /workspace/cx/logs/mask.log (causale): ultimo V2 AUC=.93329435, media train=.09769352. ATTENZIONE: confronto AUC non perfettamente appaiato, nc valuta te[:300], causale tuttaV2.
+- Scan di2754file logs:1340Namespace con maskw, di cui1317 usano data/train_pm.npy e23 stringa vuota;0altri percorsi. Anche nessun riferimento operativo train_pm_nc in script .py/.sh presenti.
+- Sessione storica /root/.claude/projects/-workspace/611d93a5-0ac1-4c3f-993a-f2296d580fe8.jsonl,13ott: creazione e lanci maskmodel2 righe384,392,405,428; nessun comando train.py con path train_pm_nc.
+- Sessione storica /root/.claude/projects/-workspace/80f324e4-964b-4f96-9c62-5dab9afffa50.jsonl,29ott riga49427: tabella pulizia dichiara esplicitamente train_pm_nc_y/n.npy,0.8GB, 'Nessuno script li usa'; cancellazione registrata PLAN.md592.
+- La memoria storica connectome-challenge.md41 chiude 'non-causal/target-aware mask model (same AUC0.93)'; è una chiusura basata sul classificatore maschera, non sul training dei membri.
+
+Il test realmente eseguito contro la maschera vera:
+/workspace/cx/queue_mask.sh:
+B="--cell mingru-H192 --layers 2 --hid 192 --bs 16 --chunk 1000 --epochs 40 --maskw data/train_pm.npy --teacher data/train_tch10.npy --kd 30 --dist 1.0 --lr 0.001 --unmix 1 --seed 96"
+python train.py --name VO_true_s96 $B --validonly true
+python train.py --name VO_pred_s96 $B --validonly pred
+V1sola936seq,40ep, studenti sotto maestroKD30. logs/mask_boot.log: V2 true−pred=−.00251,95%CI[-.00484,−.00016]. Non prova maschera noncausale su10607train, né membri senzaKD, né ricetta earlystop8ep moderna.
+
+Regole locali lette:
+- docs/rules.md11: 'Your solution must only use the training data we provide.'
+- docs/faq.md50: training consentito usando solo train.parquet e valid.parquet forniti.
+- docs/faq.md35–36: si possono definire propri split e maschere usando i dati etichettati forniti.
+- docs/data_overview.md51–52: una prediction può usare solo riga attuale e righe precedenti della stessa sequenza.
+NON c'è un permesso nominativo esplicito per 'future-aware training weights'. Interpretazione ordinaria coerente con tutte le clausole: target e futuro disponibili nei dati forniti possono definire pesi/loss offline; la rete consegnata resta causale, senza pesi futuro calcolati dal test, senza dati esterni o stato tra sequenze. Nessuna modifica/inferenza noncausale è richiesta dalla proposta.
+
+Perché il test non coincide con cambiare maskfloor:
+Sia H la storia causale, Y l'etichetta, M la selezione. Un peso causale c(H)>0 non cambia il Bayes optimum condizionato aH del rischio MSE|Y|: f(H)=E[|Y|Y|H]/E[|Y||H]. Cambiare floor re-distribuisce capacità/gradiente traH, ma non introduce dipendenza daY aHfisso.
+Il rischio vero selezionato usa invece fM(H)=E[M|Y|Y|H]/E[M|Y||H]. Un peso q(H,Y,F)=E[M|H,Y,F], stimato onestamente e usato solo offline, può approssimarlo per la torre delle aspettative. Serve però dipendenza M−Y condizionata alla storia: migliore AUC maschera da futuro in sé NON prova miglior predizione dei target.
+
+Falsificazione economica suggerita:
+1) Residual-logit sopra pm causale con split per sequenza: controlloC, +Y, +futuroF, +YF; BCE/AUC fuori campione (evaluation_audit in corso).
+2) Controllare covarianza residua selezione×errore: E[(M−pm)*|Y|*(Y−p)*phi(H)] fuori campione, non solo AUC. La nostra WLS mostra differenza piccola sulle sole2predizioni (+.00010–.00026), non sulle feature ricche.
+3) Generare q e confrontare membriKD0 contro LE8T8semi. Per isolare l'effetto da una floor diversa, normalizzare la media dei pesi q per regime×quantile(pm), preservando il cambiamento d'ordine interno dovuto aY/F; nessuna funzione della sola pm riproduce questo. Non selezionare iperparametri suV2 e poi chiamarla conferma.

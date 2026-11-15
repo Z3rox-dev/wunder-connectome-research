@@ -1,0 +1,4 @@
+E20_s300                     valid 0.7054 | train-mix valid 0.6619 | train-holdout 0.6233 | regimes[0.819 0.791 0.750 0.466]
+E20_s400                     valid 0.7046 | train-mix valid 0.6610 | train-holdout 0.6231 | regimes[0.819 0.790 0.750 0.464]
+E20_s500                     valid 0.7043 | train-mix valid 0.6608 | train-holdout 0.6230 | regimes[0.818 0.790 0.748 0.465]
+ENSEMBLE of all              valid 0.7060 | train-mix valid 0.6625 | train-holdout 0.6245 | regimes[0.820 0.792 0.751 0.467]

@@ -1,0 +1,18 @@
+loaded static family minGRU
+loaded static family LRU
+loaded static family TCN
+frozen checkpoints verified; starting eight-model inference 14.1
+evaluated sequences 8 /400; seconds 17.2
+evaluated sequences 72 /400; seconds 28.3
+evaluated sequences 136 /400; seconds 39.5
+evaluated sequences 200 /400; seconds 50.7
+evaluated sequences 264 /400; seconds 61.3
+evaluated sequences 328 /400; seconds 72.8
+evaluated sequences 392 /400; seconds 85.4
+uniform {'static': 0.4669714746871292, 'head_only_pair': 0.46168830990482446, 'head_only_blend': 0.46699654715814354, 'combined_pair': 0.4593511437900163, 'combined_blend': 0.46516873049464313, 'full_ft_pair': 0.4540131099227308, 'full_ft_blend': 0.46352790063771176, 'b2p_pair': 0.4562495505777596, 'b2p_blend': 0.4642508251759849}
+uniform combined_blend__minus__head_only_blend {'delta': -0.0018278166635004034, 'paired_sequence_ci95': [-0.0027111033160462927, -0.0010181763243851337], 'paired_sequence_ci97_5': [-0.002810173897735488, -0.000891428409931605]}
+uniform b2p_blend__minus__full_ft_blend {'delta': 0.0007229245382731619, 'paired_sequence_ci95': [0.0002732271891657312, 0.0011439371511627718], 'paired_sequence_ci97_5': [0.00022320080622409977, 0.0012115982286138188]}
+train_pm {'static': 0.6263149488324755, 'head_only_pair': 0.6225046167784658, 'head_only_blend': 0.6260978637460295, 'combined_pair': 0.6211571599275085, 'combined_blend': 0.6248427808116042, 'full_ft_pair': 0.6177040478295805, 'full_ft_blend': 0.623803048432996, 'b2p_pair': 0.6193147686880045, 'b2p_blend': 0.6243508950899777}
+train_pm combined_blend__minus__head_only_blend {'delta': -0.0012550829344253334, 'paired_sequence_ci95': [-0.002067654126765167, -0.0005314687900394104], 'paired_sequence_ci97_5': [-0.002212241820926078, -0.000432498786060459]}
+train_pm b2p_blend__minus__full_ft_blend {'delta': 0.0005478466569815987, 'paired_sequence_ci95': [0.00018075406665154782, 0.0009139767517955866], 'paired_sequence_ci97_5': [0.00012659763647016183, 0.0009625777050955082]}
+FINISHED 87.77315473556519 peak GPU 265030144

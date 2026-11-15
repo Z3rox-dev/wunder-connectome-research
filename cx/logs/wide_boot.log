@@ -1,0 +1,9 @@
+V2       WD_d96H384           - UM_s96              : diff -0.00107  95% CI [-0.00307, +0.00038]  P(diff>0) 0.10
+V2       WD_d128H512          - UM_s96              : diff -0.00076  95% CI [-0.00318, +0.00087]  P(diff>0) 0.27
+V2       WD_d128H512b         - UM_s96              : diff -0.00109  95% CI [-0.00288, +0.00024]  P(diff>0) 0.07
+valid    WD_d96H384           - UM_s96              : diff -0.00048  95% CI [-0.00154, +0.00035]  P(diff>0) 0.18
+valid    WD_d128H512          - UM_s96              : diff -0.00057  95% CI [-0.00186, +0.00039]  P(diff>0) 0.17
+valid    WD_d128H512b         - UM_s96              : diff -0.00038  95% CI [-0.00132, +0.00040]  P(diff>0) 0.18
+holdout  WD_d96H384           - UM_s96              : diff +0.00008  95% CI [-0.00095, +0.00104]  P(diff>0) 0.56
+holdout  WD_d128H512          - UM_s96              : diff -0.00078  95% CI [-0.00194, +0.00027]  P(diff>0) 0.09
+holdout  WD_d128H512b         - UM_s96              : diff +0.00002  95% CI [-0.00117, +0.00123]  P(diff>0) 0.53

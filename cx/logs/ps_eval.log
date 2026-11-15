@@ -1,0 +1,3 @@
+PS_OLD_s96                   valid 0.6920 | train-mix valid 0.6471 | train-holdout 0.6241 | regimes[0.807 0.778 0.737 0.441]
+PS_RND_s96                   valid 0.6922 | train-mix valid 0.6471 | train-holdout 0.6233 | regimes[0.808 0.779 0.738 0.440]
+ENSEMBLE of all              valid 0.6928 | train-mix valid 0.6479 | train-holdout 0.6245 | regimes[0.808 0.779 0.738 0.442]

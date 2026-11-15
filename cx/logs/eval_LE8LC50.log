@@ -1,0 +1,5 @@
+LE8LC50_s300                 valid 0.6861 | train-mix valid 0.6400 | train-holdout 0.6158 | regimes[0.804 0.774 0.731 0.429]
+LE8LC50_s400                 valid 0.6875 | train-mix valid 0.6424 | train-holdout 0.6154 | regimes[0.804 0.773 0.735 0.436]
+LE8LC50_s500                 valid 0.6858 | train-mix valid 0.6399 | train-holdout 0.6138 | regimes[0.804 0.772 0.732 0.429]
+LE8LC50_s600                 valid 0.6875 | train-mix valid 0.6423 | train-holdout 0.6165 | regimes[0.805 0.771 0.733 0.435]
+ENSEMBLE of all              valid 0.6900 | train-mix valid 0.6447 | train-holdout 0.6197 | regimes[0.807 0.776 0.736 0.437]

@@ -1,0 +1,26 @@
+subset /dev/shm/agy_spec/tch/fit_r1.npy 1206
+spec: valid restricted to regime 1 184
+Namespace(name='OOS7_MC4_k500e10_r1_s96', outdir='/dev/shm/agy_day/oos', hid=192, layers=3, cell='rglru-H192-k4-c1536-g80', s_hid=48, rk_hid=8, inst_hid=128, um_var=3, odrop=0.03, hz=5, hzt='4,16,64,256', hzg=1.0, hzm=0.5, tdb=1.0, ema=0.98, epochs=5.0, bs=16, chunk=1000, lr=0.00035, wd=0.01, mse=0.1, wcw=1.0, dist=1.0, maskw='data/train_pm.npy', maskfloor=0.1, addvalid='v1', vrep=2, validonly='', subset='/dev/shm/agy_spec/tch/fit_r1.npy', nseq=0, teacher='/dev/shm/agy_day/tch/train_tchFIT7.npy', kd=500.0, kdreg='1.0,1.0,1.0,2.0', mirror='exact', pmirror=0.5, mirreg='1,2,3', init='/dev/shm/agy_day/oos/OOS7_MC4_k500_r1_soup2.pt', seed=96, evals=1, save_all_evals=0, amp=1, fast=1, graph=1, max_batches=0, w15='', aux_kd=0.0, eval_reg=1, vrep_scale=1) params: 1628051 (decay=1607872, nodecay=20179) nb_steps: 491
+graph: captured first-chunk and continuing-chunk steps
+b 0/491 loss 7.2922 lr 1.54e-05 vram 2.77G t 2.0s
+b 25/491 loss 7.1718 lr 3.50e-04 vram 4.40G t 23.6s
+b 50/491 loss 7.2965 lr 3.47e-04 vram 4.40G t 45.1s
+b 75/491 loss 7.2667 lr 3.40e-04 vram 4.40G t 66.6s
+b 100/491 loss 7.2394 lr 3.27e-04 vram 4.40G t 88.3s
+b 125/491 loss 7.3910 lr 3.11e-04 vram 4.40G t 109.8s
+b 150/491 loss 7.2078 lr 2.90e-04 vram 4.40G t 131.4s
+b 175/491 loss 7.3840 lr 2.67e-04 vram 4.40G t 153.0s
+b 200/491 loss 7.2312 lr 2.40e-04 vram 4.40G t 174.6s
+b 225/491 loss 7.0665 lr 2.12e-04 vram 4.40G t 196.1s
+b 250/491 loss 7.2593 lr 1.83e-04 vram 4.40G t 217.6s
+b 275/491 loss 7.3309 lr 1.54e-04 vram 4.40G t 239.0s
+b 300/491 loss 7.1537 lr 1.25e-04 vram 4.40G t 260.6s
+b 325/491 loss 7.1716 lr 9.75e-05 vram 4.40G t 282.1s
+b 350/491 loss 7.2656 lr 7.24e-05 vram 4.75G t 303.6s
+b 375/491 loss 7.3019 lr 5.01e-05 vram 4.75G t 325.2s
+b 400/491 loss 7.0318 lr 3.14e-05 vram 4.75G t 346.7s
+b 425/491 loss 7.2624 lr 1.67e-05 vram 4.75G t 368.3s
+b 450/491 loss 7.4341 lr 6.57e-06 vram 4.75G t 384.1s
+b 475/491 loss 7.2297 lr 1.17e-06 vram 4.75G t 394.0s
+EVAL {"v1": 0.79812, "v1_t": [0.8015, 0.7947], "v1_all": 0.56767, "v2": 0.78904, "v2_t": [0.7862, 0.7918], "v2_all": 0.55012, "v2_r": [0.0, 0.78904, 0.0, 0.0], "b": 490, "t": 406.5}
+DONE best v1 0.79812

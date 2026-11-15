@@ -1,0 +1,13 @@
+{
+  "random_four_regime_batch_vs_single_max_error": 0.0,
+  "cached_prediction_fixture_max_error": 0.0,
+  "stream_vs_batch_max_error": 0.0,
+  "causal_context_max_error_float32": 1.601454995281415e-07,
+  "prefix_reset_exact": true,
+  "sequences": [
+    0,
+    101,
+    1000
+  ],
+  "rows_each": 500
+}

@@ -1,0 +1,119 @@
+{
+  "state": "complete",
+  "models": [
+    "N9IL_s300",
+    "N9IL_s400",
+    "N9IL_s500",
+    "N9IL_s600"
+  ],
+  "bs": 4,
+  "chunk": 1000,
+  "caches": {
+    "N9IL_s300.own": {
+      "path": "/workspace/cx/handoff/nov09/results/N9IL_s300.own.scored.npy",
+      "shape": [
+        3528273,
+        2
+      ],
+      "dtype": "float32",
+      "all_finite": true,
+      "min": -1.9667125940322876,
+      "max": 1.9724838733673096,
+      "seconds": 0.0038260421715676785,
+      "provenance": "/workspace/cx/handoff/nov09/results/N9IL_s300.own.scored.npy.provenance.json"
+    },
+    "N9IL_s300.export": {
+      "path": "/workspace/cx/handoff/nov09/results/N9IL_s300.export.scored.npy",
+      "shape": [
+        3528273,
+        2
+      ],
+      "dtype": "float32",
+      "all_finite": true,
+      "min": -1.966503381729126,
+      "max": 1.9724043607711792,
+      "seconds": 0.004369773901998997,
+      "provenance": "/workspace/cx/handoff/nov09/results/N9IL_s300.export.scored.npy.provenance.json"
+    },
+    "N9IL_s400.own": {
+      "path": "/workspace/cx/handoff/nov09/results/N9IL_s400.own.scored.npy",
+      "shape": [
+        3528273,
+        2
+      ],
+      "dtype": "float32",
+      "all_finite": true,
+      "min": -1.9601783752441406,
+      "max": 1.9714715480804443,
+      "seconds": 0.004454995971173048,
+      "provenance": "/workspace/cx/handoff/nov09/results/N9IL_s400.own.scored.npy.provenance.json"
+    },
+    "N9IL_s400.export": {
+      "path": "/workspace/cx/handoff/nov09/results/N9IL_s400.export.scored.npy",
+      "shape": [
+        3528273,
+        2
+      ],
+      "dtype": "float32",
+      "all_finite": true,
+      "min": -1.9601435661315918,
+      "max": 1.9717223644256592,
+      "seconds": 0.0044554960913956165,
+      "provenance": "/workspace/cx/handoff/nov09/results/N9IL_s400.export.scored.npy.provenance.json"
+    },
+    "N9IL_s500.own": {
+      "path": "/workspace/cx/handoff/nov09/results/N9IL_s500.own.scored.npy",
+      "shape": [
+        3528273,
+        2
+      ],
+      "dtype": "float32",
+      "all_finite": true,
+      "min": -1.966692328453064,
+      "max": 1.951852798461914,
+      "seconds": 0.004439126001670957,
+      "provenance": "/workspace/cx/handoff/nov09/results/N9IL_s500.own.scored.npy.provenance.json"
+    },
+    "N9IL_s500.export": {
+      "path": "/workspace/cx/handoff/nov09/results/N9IL_s500.export.scored.npy",
+      "shape": [
+        3528273,
+        2
+      ],
+      "dtype": "float32",
+      "all_finite": true,
+      "min": -1.9665906429290771,
+      "max": 1.951387643814087,
+      "seconds": 0.004448906984180212,
+      "provenance": "/workspace/cx/handoff/nov09/results/N9IL_s500.export.scored.npy.provenance.json"
+    },
+    "N9IL_s600.own": {
+      "path": "/workspace/cx/handoff/nov09/results/N9IL_s600.own.scored.npy",
+      "shape": [
+        3528273,
+        2
+      ],
+      "dtype": "float32",
+      "all_finite": true,
+      "min": -1.9588133096694946,
+      "max": 1.9786083698272705,
+      "seconds": 41.72112714801915,
+      "provenance": "/workspace/cx/handoff/nov09/results/N9IL_s600.own.scored.npy.provenance.json"
+    },
+    "N9IL_s600.export": {
+      "path": "/workspace/cx/handoff/nov09/results/N9IL_s600.export.scored.npy",
+      "shape": [
+        3528273,
+        2
+      ],
+      "dtype": "float32",
+      "all_finite": true,
+      "min": -1.9587817192077637,
+      "max": 1.9785492420196533,
+      "seconds": 32.63850454404019,
+      "provenance": "/workspace/cx/handoff/nov09/results/N9IL_s600.export.scored.npy.provenance.json"
+    }
+  },
+  "note": "Cache preparation only. No conclusion or model ranking from an incomplete ensemble.",
+  "completed_at_utc": "2026-11-09T12:18:02.751164+00:00"
+}

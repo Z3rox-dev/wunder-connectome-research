@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/dev/shm/agy_v5/make_g2_splits_and_tch.py", line 207, in <module>
+    cmd_splits()
+  File "/dev/shm/agy_v5/make_g2_splits_and_tch.py", line 53, in cmd_splits
+    assert len(r3_h0) == 2183 and len(r3_h1) == 2183
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+fit_r3_h0: n=2183, clusters={0: 1219, 1: 511, 2: 453}, rms_mean=1.04518
+fit_r3_h1: n=2183, clusters={0: 1218, 1: 511, 2: 454}, rms_mean=1.04458
+fit_r2_h0: n=1686, rms_mean=1.00603
+fit_r2_h1: n=1687, rms_mean=1.00962

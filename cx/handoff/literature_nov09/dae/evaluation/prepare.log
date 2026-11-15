@@ -1,0 +1,2 @@
+{"event": "prepared_cpu_only", "out": "/workspace/cx/handoff/literature_nov09/dae/evaluation", "models": ["LITDAE0_s300", "LITDAE0_s400", "LITDAE0_s500", "LITDAE0_s600", "LITDAE1_s300", "LITDAE1_s400", "LITDAE1_s500", "LITDAE1_s600"], "gpu_started": false}
+{"event": "awaiting_parent_gpu_go_ahead", "baseline_check": "PASS", "gpu_started": false}

@@ -1,0 +1,10 @@
+valid restricted to regime 2 201
+valid-only pool restricted to regime 2 431
+Namespace(name='PW5CT4MF_s96_r2F2', outdir='/workspace/cx/runs_x', hid=192, layers=3, cell='rglru-H192-k4-c1536-g80', s_hid=48, rk_hid=8, inst_hid=128, um_var=3, odrop=0.03, hz=5, hzt='4,16,64,256', hzg=1.0, hzm=0.5, tdb=1.0, ema=0.98, epochs=3.0, bs=16, chunk=1000, lr=0.0002, wd=0.01, mse=0.1, wcw=1.0, dist=1.0, maskw='data/train_pm.npy', maskfloor=0.1, addvalid='v1', vrep=1, validonly='all', subset='', nseq=0, teacher='/dev/shm/tch/train_tchCT3F.npy', kd=30.0, kdreg='1.0,0.75,0.75,2.0', mirror='exact', pmirror=0.5, mirreg='1,2,3', init='runs_x/PW5CT4MF_s96_r2.pt', seed=96, evals=1, save_all_evals=0, amp=1, fast=1, graph=1, max_batches=0) params: 1628051 (decay=1607872, nodecay=20179) nb_steps: 80
+graph: captured first-chunk and continuing-chunk steps
+b 0/80 loss 5.9262 lr 3.68e-05 vram 2.77G t 2.5s
+b 25/80 loss 6.0573 lr 1.61e-04 vram 4.40G t 24.0s
+b 50/80 loss 5.9208 lr 6.36e-05 vram 4.40G t 45.3s
+b 75/80 loss 6.1528 lr 1.49e-06 vram 4.40G t 66.7s
+EVAL {"v1": 0.72509, "v1_t": [0.7235, 0.7267], "v1_all": 0.57673, "v2": 0.71934, "v2_t": [0.7168, 0.7218], "v2_all": 0.57198, "v2_r": [0.85293, 0.79508, 0.76059, 0.48122], "b": 79, "t": 129.8}
+DONE best v1 0.72509

@@ -1,0 +1,31 @@
+bin m1 [[-3.89 -2.27 -1.54 -0.68 -0.38 -0.08 -0.02  0.    0.02  0.07  0.36  0.78
+   1.55  2.61  3.96]
+ [-3.89 -2.3  -1.56 -0.68 -0.38 -0.08 -0.02  0.    0.02  0.07  0.35  0.78
+   1.65  2.47  3.95]] m0 [[1.97 1.5  1.24 0.82 0.61 0.28 0.13 0.   0.13 0.27 0.59 0.88 1.24 1.6
+  1.99]
+ [1.97 1.51 1.24 0.82 0.61 0.28 0.13 0.   0.13 0.27 0.59 0.88 1.28 1.56
+  1.99]]
+Namespace(name='SMOKE_lit', hid=192, layers=2, cell='mingru-H192', proj=0, drop=0.0, epochs=1.0, bs=4, nb=15, fold='', sam=0.0, rw3=1.0, ema=0.0, stdz=0, yclip=0.0, odrop=0.0, innoise=0.0, chunk=1000, lr=0.001, wd=0.01, mse=0.1, maskw='data/train_pm.npy', maskfloor=0.1, nodiff=False, seed=1, teacher='data/train_tch10.npy', kd=30.0, addvalid='', ple=0, knots=16, evals=0, enc='', f32=-1, nseq=24, aux=0.0, ssl=0.0, dist=1.0, slow='', init='', regime=0.0, mirror='', td=0.0, validonly='', shift=0, aug='', swap=0.0, i1aux=0.0, swapw=1.0, flags=0, unmix=1, fdrop=0.0, taps=0, wpow=1.0, center='', zero='', cew=0.0, evt=0, joint=0, nolabel=False, headmlp=0, fut=0.0, hind2='', hid1=256, hw=1.0, feedh=1, laghack=0, hind=0.0, occ=0.0, b1=0.9, b2=0.999, pmirror=0.5, chrono=0.0, kdanneal=0, gdiag=3, kdext=0.0, seqw='', seqwpow=1.0, tsoft='', tsw=1.0, mh=1, wcw=1.0, plr=0, hawk=0, look='', rblab='', rba=1.0, vrep=1, qimb=0, hlg=0.75, kdcorr=3.0, qage=0, senc=0, kdyw=0.0, kdws='y') 454878
+GDIAG 0 {"label": 13.28336, "ce": 6.66289, "kd": 27.05564, "kdcorr": 16.29201}
+GDIAG 3 {"label": 3.48522, "ce": 6.15644, "kd": 9.18662, "kdcorr": 10.53471}
+GDIAG 6 {"label": 3.59568, "ce": 3.61314, "kd": 9.00538, "kdcorr": 7.89532}
+GDIAG 9 {"label": 1.91926, "ce": 4.01772, "kd": 4.81815, "kdcorr": 3.40117}
+GDIAG 12 {"label": 1.14092, "ce": 4.41688, "kd": 3.9023, "kdcorr": 3.16181}
+GDIAG 15 {"label": 2.12894, "ce": 6.63379, "kd": 11.38956, "kdcorr": 2.64872}
+GDIAG 18 {"label": 1.58071, "ce": 3.34166, "kd": 12.80562, "kdcorr": 2.55479}
+b 0/6 loss 9.0110 lr 9.58e-04 t 1s
+EVAL {"v1": 0.4529373355616917, "v1_t": [0.5049, 0.401], "v1_all": 0.2381538281960957, "v2": 0.44804036866373903, "v2_t": [0.5011, 0.395], "v2_all": 0.23387918882596942, "b": 0, "t": 49.285439252853394}
+GDIAG 21 {"label": 1.66753, "ce": 4.3891, "kd": 8.72938, "kdcorr": 3.34268}
+GDIAG 24 {"label": 1.39153, "ce": 4.88001, "kd": 7.11645, "kdcorr": 2.65999}
+GDIAG 27 {"label": 0.90236, "ce": 3.83937, "kd": 3.17426, "kdcorr": 1.87457}
+GDIAG 30 {"label": 1.18915, "ce": 3.00686, "kd": 10.12252, "kdcorr": 3.67375}
+GDIAG 33 {"label": 3.18369, "ce": 3.50335, "kd": 6.0702, "kdcorr": 3.5444}
+GDIAG 36 {"label": 2.0891, "ce": 6.43938, "kd": 11.00362, "kdcorr": 3.17196}
+GDIAG 39 {"label": 3.00392, "ce": 6.24598, "kd": 8.24668, "kdcorr": 2.04601}
+EVAL {"v1": 0.5515200915643557, "v1_t": [0.5694, 0.5336], "v1_all": 0.32194726398131357, "v2": 0.5469372537001371, "v2_t": [0.567, 0.5269], "v2_all": 0.3196872653026178, "b": 1, "t": 105.98583912849426}
+GDIAG 42 {"label": 2.34752, "ce": 10.58435, "kd": 12.28508, "kdcorr": 3.44671}
+GDIAG 45 {"label": 4.82371, "ce": 4.48157, "kd": 5.71252, "kdcorr": 4.00769}
+GDIAG 48 {"label": 1.62505, "ce": 4.05741, "kd": 5.8641, "kdcorr": 2.16111}
+GDIAG 51 {"label": 1.63042, "ce": 4.9392, "kd": 7.48547, "kdcorr": 1.88483}
+GDIAG 54 {"label": 1.68518, "ce": 2.06177, "kd": 7.69961, "kdcorr": 2.54966}
+GDIAG 57 {"label": 2.5993, "ce": 3.87591, "kd": 7.65643, "kdcorr": 4.85889}

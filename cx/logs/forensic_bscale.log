@@ -1,0 +1,9 @@
+large-tick x0.8: -0.00320
+large-tick x0.9: -0.00068
+large-tick x1.1: -0.00081
+large-tick x1.2: -0.00279
+valid large-tick weight share 0.47687683
+large-tick share 0.477: score 0.6936, x0.9 effect -0.00068
+large-tick share 0.550: score 0.6718, x0.9 effect -0.00069
+large-tick share 0.600: score 0.6555, x0.9 effect -0.00068
+large-tick share 0.650: score 0.6379, x0.9 effect -0.00067

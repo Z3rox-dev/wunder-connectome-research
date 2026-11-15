@@ -1,0 +1,6 @@
+{
+  "epoch": 3,
+  "source": "/workspace/cx/research_round3/finetune/student_transfer/STETT_s96/fullft/epoch3.pt",
+  "fixed_before_training": true,
+  "source_sha256": "7b07d0baeaf5ff808520620ecf0fbd453f59f4968d7cc2b149154cfb5cdc1a3f"
+}

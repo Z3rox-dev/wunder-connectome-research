@@ -1,0 +1,55 @@
+COME LEGGERE I RISULTATI DI QUESTA CAMPAGNA
+
+Le tre ipotesi hanno protocolli fissati prima dei rispettivi risultati. Il
+replay temporale è uno screen di adattamento di una epoca e usa soltanto V1.
+R-Drop e denoising sono training completi con flag epochs=8: il checkpoint è
+scelto da V1 come nella ricetta precedente, il confronto principale usa V2.
+
+Per ogni metodo ci sono quattro semi nel candidato e gli stessi quattro nel
+controllo. Il punteggio dell'ensemble si ottiene mediando prima le previsioni,
+poi calcolando la correlazione globale pesata. Non è la media dei punteggi dei
+quattro membri. Non è nemmeno una media delle correlazioni delle sequenze.
+
+Due domande distinte
+
+1. Il meccanismo aggiunto funziona? Confronto candidato meno controllo abbinato.
+   R-Drop: stessa doppia vista con output dropout, con o senza KL simmetrica.
+   Denoising: stesso rumore e decoder, con o senza gradiente di ricostruzione.
+   Replay: stessi forward e stato aggiornato, con o senza gradiente sul prefisso.
+2. La ricetta è utile rispetto a ciò che abbiamo già? Confronto con LE8T.
+   Un metodo può recuperare soltanto il danno introdotto dal proprio controllo.
+   Battere quel controllo non basta a promuoverlo.
+
+Precisione e numero di membri
+
+Il riferimento omogeneo principale è LE8T a quattro semi, ricomputato con le
+stesse impostazioni: batch4, chunk1000, BF16 oppure FP32 senza TF32. I due
+percorsi sono riportati entrambi, senza scegliere a posteriori il migliore.
+Le vecchie otto cache LE8T restano un riferimento supplementare: usano BF16,
+una diversa dimensione delle operazioni e memorizzazione float16. Il frontend
+discreto Unmix è sensibile a queste differenze. Non sono un controllo identico
+alle nuove inferenze FP32, e otto membri non equivalgono a quattro.
+
+Incertezza
+
+Gli intervalli sono bootstrap appaiati di sequenze intere. Tengono insieme le
+righe dipendenti della stessa sequenza. Descrivono l'incertezza del campione
+condizionata ai modelli addestrati; non misurano tutta la variabilità dei semi
+e non correggono la lunga selezione storica di ipotesi su V2. Le delte dei
+quattro semi sono riportate separatamente. La slice clean737 è diagnostica:
+non è diventata un test finale intatto. Anche i regimi sono descrittivi.
+
+Promozione
+
+Il gate dello screen replay è scritto in methods/SCREEN_PROTOCOL.txt. Per le
+campagne complete serve un beneficio rispetto al controllo e alla ricetta
+forte; il traguardo richiesto dal brief è una leva dell'ordine di +0.002.
+Un risultato locale promettente richiede poi una prova attraverso teacher,
+studenti, rifinitura e inferenza CPU. Tutti gli antenati devono escludere V2
+quando V2 è usata per giudicare il trasferimento. I punteggi locali non sono
+nuovi risultati della classifica pubblica.
+
+I documenti dei paper e dei vincitori motivano le ipotesi, non il verdetto.
+Una buona ricostruzione dell'input, un gradiente più vicino al riferimento o
+una loss più bassa non sostituiscono il miglioramento della metrica richiesta.
+Le conclusioni negative restano limitate alla ricetta effettivamente provata.

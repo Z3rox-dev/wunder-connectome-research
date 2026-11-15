@@ -1,0 +1,65 @@
+{
+  "created_utc": "2026-11-09T17:22:02.984145+00:00",
+  "status": "ready_locked_cpu_and_cuda_qa_pass_campaign_not_launched",
+  "files": {
+    "method.py": "e3d1684836adb9036716a4b507f5029a646777a6255e9529da603575cd137067",
+    "source_transform.py": "9198a0464ef42b39391141877696663896f79423f1bf2eca87ec8bc7d621edd1",
+    "train_dae.py": "ab6476a381a70dd89216cd83a646edf3dc788f961f1b946b75a490d5f1f05263",
+    "review_cpu.py": "126d250e031c1c7ef623d51d90a03f97093215963c22587f938ac999d2ada244",
+    "train64_stats.json": "31b0b7bca3734836b92cdda2f1685d1f64bc68b904f95bd59df0eecd727bded2",
+    "PROTOCOL.txt": "39eeabefb9c913dcda817de138bdf3ffef0654621abf59fd988f8f254667ac00",
+    "REVIEW.txt": "37e32a6769c1ce29f7fb2896a13365b5467c5f3c52314b4d9d189614f00e3ee0",
+    "review_cpu.json": "01966dbafd32a087cb8598fd494edda074691d823263f7fe3e2651911529fb85",
+    "smoke_review.py": "21187c0f2e39c8a653f4483a98a7c8c9488cf003bfe000de4d53ed1af9d0a65d",
+    "smoke_review_private.json": "ebb0b7ba0c2d556408051e11ab99cfae4ddd54a9509219334aaa5979e8ca0c0e",
+    "smoke_review_private_retained_trace.json": "811b504440bc903d6d6edbaf7ca11cb552edb73249a0888e80e032db2ed12d92",
+    "smoke_review_private_cleared_trace.json": "556eac9ad8a0be1a483bfe12d08567ba5d43a1aae16853936034b7184a1df893",
+    "lifetime_comparison.json": "580145ea75a42ddaa378d456cb6419608f9479af94b37a66c6785048cd55c323",
+    "source_lock_guard.py": "e1a89abf4110df865a3da4e96faa7d1380a756e02e0a0dc7625c89baf822c159",
+    "source_lock.json": "79cf6af23228ecbe8e43413be8707529ac16cc3bd3d1f740aa4a67af7ba38490",
+    "run_queue.py": "4cc7bd4654d03100c3efec1c22e3047adfaece86b86a1537cfc092cc9e80dbd7",
+    "RUNNER.txt": "f7ce523fbd8d351a9d0f3f357c25fdfc4cfb53bfccf8f98b50541060b981bf14",
+    "cx_literature_dae.conf": "0a195e0deab75e645b01cad19fc38e7ffa8f85f981c00180d6c48c930c4dc7db",
+    "LAUNCH_READINESS.json": "45f31a8b40798324f3be532393cca15abba92c5a7b0840126126ab850c4cabe3",
+    "evaluation/evaluate_dae.py": "c9ee64288a409a7b6cd2ff3391fb339710f97fb47cabb8a267d9f0e4807b8848",
+    "evaluation/PROTOCOL.txt": "dad5361a66374453302a813a21a3a0f9dfe36ca32b61922e75792a7b47bbe63f",
+    "evaluation/clone_source.txt": "146b859053ac46547b102cc2b936e32bdde90741ef9600932e35e7ef397f4025",
+    "evaluation/preregistered_manifest.json": "290ae27f02385a27f5fed9629adff29636a7f96ad92e5b8009e2616c393aea98",
+    "evaluation/baseline_readonly_check.json": "79da5c124c1bcc578eaac9f612d61a7ec5aa87d481cebd58936d61619226e364"
+  },
+  "core_edited": false,
+  "training_started": false,
+  "gpu_used": true,
+  "editorial_previous_hashes": {
+    "REVIEW.txt": "ca1cf7c71da58d5ac6bf1932b19855fd37796527ba35a231b64a28caadc0a35c"
+  },
+  "private_pool_previous_hashes": {
+    "source_transform.py": "da4fc44a9a24493e3b95234c354b938ca450eed90f3506239c04c9b35c9c75b1",
+    "train_dae.py": "10ce67c3b88191adf8e4b232573acef74c717a208fdded6f9fef497d600e4ce4",
+    "review_cpu.py": "01449a981399db0bcd1e0ea43cff45079c42715f3cb67a42470543079b5414a3",
+    "PROTOCOL.txt": "bb4364943b659b2c08f256431e61b3d4932e866a936ddf1d68fcfcac34b0e31d",
+    "REVIEW.txt": "0fc1243490f3bf4cad6eed46c092908aaaa215a65ac35b1a4c0c0b84986c8420",
+    "review_cpu.json": "9d7948cb7285d9a665fa256cc7189aad3efd5d6de1acbe535dfc0b7c134da9d9",
+    "smoke_review.py": "206145861382ef77cf78b4fd65f6f162dd8448390cfabeada1aeb58cf77822fa"
+  },
+  "updated_utc": "2026-11-09T17:51:44.618170+00:00",
+  "graph_pool": "private per first/continuing capture",
+  "pool_choice_rationale": "hardening only; R-Drop shared/private forty-update parity does not establish crash cause",
+  "cuda_smoke_status": "PASS: private pool and last_o release; forty-update eager/graph and lifetime bit parity",
+  "last_o_release_previous_hashes": {
+    "method.py": "f24f41a11827a7240ea7076c4fcfd153d5da9ade95e8e4bd3a8869be441054fa",
+    "train_dae.py": "b18b3d8dd96685aafea6d60d2ef704054d2f2c63fdb6e29a1c88dccd4e3f02cd",
+    "review_cpu.py": "2ae6bf378149083ed57f7af5bbd22f66addfac287ac875f2bc26ecfd7b2b2bb1",
+    "PROTOCOL.txt": "7bb9d5539b88a834664259c614fbd43f85609d7886770f8148ac1ea807f5e210",
+    "REVIEW.txt": "35a6c59f493f75eabe904f29bb8994ec4e729f0f566a426192b86a593a9a7fe9",
+    "review_cpu.json": "a3ea00633dd68b4dc5e3d851a9107488dab960bb92531ef13d44d092148463af",
+    "smoke_review.py": "4f054a7aa733f4310d1c54b09758cb43c943620746150e2a992d0ffedb5a341c"
+  },
+  "campaign_training_started": false,
+  "runner_preparation_previous_hashes": {
+    "train_dae.py": "88d1de451d26d33fdc75763689c1ccc5aaeb51a35260ca59e0a42229a328511f"
+  },
+  "source_lock_sha256": "79cf6af23228ecbe8e43413be8707529ac16cc3bd3d1f740aa4a67af7ba38490",
+  "evaluator_prepare_status": "PASS_CPU_ONLY_zero_baseline_delta",
+  "serial_workers": 1
+}

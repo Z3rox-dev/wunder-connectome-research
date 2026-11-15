@@ -1,0 +1,6 @@
+transient rows share 0.0072  post-flicker rows share 0.0158
+ALL: orig 0.69187 fixed 0.69192 delta +0.00006 | post-flicker rows orig 0.4777 fixed 0.4784
+r0: orig 0.80854 fixed 0.80855 delta +0.00000 | post-flicker rows orig 0.6517 fixed 0.6516
+r1: orig 0.77891 fixed 0.77893 delta +0.00003 | post-flicker rows orig 0.6434 fixed 0.6427
+r2: orig 0.73776 fixed 0.73775 delta -0.00001 | post-flicker rows orig 0.5727 fixed 0.5732
+r3: orig 0.43962 fixed 0.43981 delta +0.00019 | post-flicker rows orig 0.2656 fixed 0.2673

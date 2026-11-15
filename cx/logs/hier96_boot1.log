@@ -1,0 +1,6 @@
+V2       HIER96_s96           - UT10_s96            : diff +0.00035  95% CI [-0.00079, +0.00174]  P(diff>0) 0.70
+V2       HIER_s96             - UT10_s96            : diff +0.00087  95% CI [-0.00053, +0.00281]  P(diff>0) 0.85
+valid    HIER96_s96           - UT10_s96            : diff +0.00011  95% CI [-0.00068, +0.00090]  P(diff>0) 0.61
+valid    HIER_s96             - UT10_s96            : diff +0.00049  95% CI [-0.00037, +0.00150]  P(diff>0) 0.84
+holdout  HIER96_s96           - UT10_s96            : diff +0.00134  95% CI [-0.00005, +0.00281]  P(diff>0) 0.97
+holdout  HIER_s96             - UT10_s96            : diff +0.00138  95% CI [+0.00013, +0.00263]  P(diff>0) 0.98

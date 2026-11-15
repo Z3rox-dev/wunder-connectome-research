@@ -1,0 +1,39 @@
+{
+  "status": "READY_NOT_LAUNCHED",
+  "prepared_utc": "2026-11-09T17:51:44.617066+00:00",
+  "workers": 1,
+  "models": [
+    "LITDAE0_s300",
+    "LITDAE1_s300",
+    "LITDAE0_s400",
+    "LITDAE1_s400",
+    "LITDAE0_s500",
+    "LITDAE1_s500",
+    "LITDAE0_s600",
+    "LITDAE1_s600"
+  ],
+  "source_lock_sha256": "79cf6af23228ecbe8e43413be8707529ac16cc3bd3d1f740aa4a67af7ba38490",
+  "source_files_verified": 28,
+  "gpu_math_sources_match_smoke": true,
+  "evaluator_prepare": "PASS_CPU_ONLY",
+  "metric_bootstrap_helpers_ast_identical_to_rdrop": [
+    "load_layout",
+    "old_expected",
+    "historical_snapshot",
+    "all_metrics",
+    "slices",
+    "controls",
+    "comparisons"
+  ],
+  "baseline_max_abs_error": {
+    "legacy8": 0.0,
+    "homogeneous4.own": 0.0,
+    "homogeneous4.export": 0.0
+  },
+  "predict_bs": 4,
+  "predict_chunk": 1000,
+  "bootstrap_replicates": 5000,
+  "training_started": false,
+  "new_predictions_started": false,
+  "supervisor_config_installed": false
+}

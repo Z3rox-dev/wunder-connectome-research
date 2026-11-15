@@ -1,0 +1,12 @@
+seq 0
+seq 300
+seq 600
+seq 900
+seq 1200
+seq 1500
+seq 1800
+(A) long-memory signed trade flow                all       : V2 base 0.68870 -> 0.68813  diff -0.00057
+(A) long-memory signed trade flow                large tick: V2 base 0.43031 -> 0.42692  diff -0.00339
+(B) best-queue refill / depletion EMAs           all       : V2 base 0.68870 -> 0.68872  diff +0.00002
+(B) best-queue refill / depletion EMAs           large tick: V2 base 0.43031 -> 0.42947  diff -0.00084
+(A+B)                                            large tick: V2 base 0.43031 -> 0.42647  diff -0.00384

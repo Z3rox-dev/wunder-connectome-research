@@ -1,0 +1,77 @@
+{
+  "created_utc": "2026-11-09T18:34:18.871716+00:00",
+  "files": {
+    "train_x.npy": {
+      "path": "/workspace/cx/data/train_x.npy",
+      "bytes": 47519360128,
+      "sha256": "471e7097fdb15d005e72317370c7897aca64272bda4a520d76849cbb970f5a95",
+      "mtime_ns": 1792595176919578127,
+      "inode": 4404502266,
+      "seconds": 45.3322645209264
+    },
+    "train_y.npy": {
+      "path": "/workspace/cx/data/train_y.npy",
+      "bytes": 1697120128,
+      "sha256": "2fe448974c32dc29a72f4a4d82383c95c46d214f33e37930e2e1d020401d43c1",
+      "mtime_ns": 1792593627111943946,
+      "inode": 4348405174,
+      "seconds": 1.6868022410199046
+    },
+    "train_pm.npy": {
+      "path": "/workspace/cx/data/train_pm.npy",
+      "bytes": 424280128,
+      "sha256": "f6cf9c42ea42437dd61e163fd63a6dbc7e6cb5fa1a0c90de819d6e37ae1e1ad0",
+      "mtime_ns": 1792593732322822262,
+      "inode": 4348405176,
+      "seconds": 0.4371925429441035
+    },
+    "train_unit.npy": {
+      "path": "/workspace/cx/data/train_unit.npy",
+      "bytes": 42556,
+      "sha256": "fe341fc59a80d37ec9cfaa5aa756cec83bbffde23b95395234ddf9eca4f95a8a",
+      "mtime_ns": 1792593599454962561,
+      "inode": 4348325357,
+      "seconds": 0.0004981791134923697
+    },
+    "valid_x.npy": {
+      "path": "/workspace/cx/data/valid_x.npy",
+      "bytes": 8391040128,
+      "sha256": "fe829cb57dd10ed81b864391a93eac783b743c40b51d545d14ce8ddb4d8de6ea",
+      "mtime_ns": 1792594594019106667,
+      "inode": 4298968802,
+      "seconds": 8.869576456025243
+    },
+    "valid_y.npy": {
+      "path": "/workspace/cx/data/valid_y.npy",
+      "bytes": 299680128,
+      "sha256": "9c07ff11e0dcdb726c0d82c74667e114ad82628ba6c7b676ac27a1fe2af5344b",
+      "mtime_ns": 1792593615293952635,
+      "inode": 4404502264,
+      "seconds": 0.30134411505423486
+    },
+    "valid_m.npy": {
+      "path": "/workspace/cx/data/valid_m.npy",
+      "bytes": 37460128,
+      "sha256": "789e3d6d177d731179f8d14edb3c5333fc9719f0c70c461cb09fbb5ebc7781af",
+      "mtime_ns": 1792593610286955988,
+      "inode": 4348325340,
+      "seconds": 0.03972318395972252
+    },
+    "valid_unit.npy": {
+      "path": "/workspace/cx/data/valid_unit.npy",
+      "bytes": 7620,
+      "sha256": "474b58a92815a3ec260897bdc7fcc3f61d5e34edd9211153152b9743341894b1",
+      "mtime_ns": 1792593601248961538,
+      "inode": 4348325358,
+      "seconds": 0.0001841699704527855
+    },
+    "lt_cluster_valid.npy": {
+      "path": "/workspace/cx/data/lt_cluster_valid.npy",
+      "bytes": 15112,
+      "sha256": "4f9164756ebc7707fb2805baed85cb10e390c18e968d8e96d9b0e2691b41364e",
+      "mtime_ns": 1792619148582055761,
+      "inode": 4332364596,
+      "seconds": 0.00038546998985111713
+    }
+  }
+}

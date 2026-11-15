@@ -1,0 +1,9 @@
+{
+  "kind": "shared",
+  "epoch": 3,
+  "mean": 0.699107360886344,
+  "seconds": 274.07970094680786,
+  "peak_bytes": 303118336,
+  "frozen_body_unchanged": true,
+  "checkpoint_sha256": "0cbb6a64f94ccf16b417b958ab58c1352c156bdbdfa32f32d974a38066f45263"
+}

@@ -1,0 +1,252 @@
+Waiting {"delta": {"epochs": 3, "running": true}, "mingru": {"epochs": 4, "running": false}, "mingru256": {"epochs": 2, "running": true}}
+Waiting {"delta": {"epochs": 4, "running": false}, "mingru": {"epochs": 4, "running": false}, "mingru256": {"epochs": 3, "running": true}}
+Waiting {"delta": {"epochs": 4, "running": false}, "mingru": {"epochs": 4, "running": false}, "mingru256": {"epochs": 3, "running": true}}
+All three runs complete; freezing checkpoints and starting FULL V1 only.
+infer confirmation4096_s71103 delta_frozen 0 of 936 seconds 0.8
+infer confirmation4096_s71103 delta_frozen 128 of 936 seconds 5.0
+infer confirmation4096_s71103 delta_frozen 256 of 936 seconds 9.2
+infer confirmation4096_s71103 delta_frozen 384 of 936 seconds 13.5
+infer confirmation4096_s71103 delta_frozen 512 of 936 seconds 17.8
+infer confirmation4096_s71103 delta_frozen 640 of 936 seconds 22.2
+infer confirmation4096_s71103 delta_frozen 768 of 936 seconds 26.7
+infer confirmation4096_s71103 delta_frozen 896 of 936 seconds 31.0
+infer confirmation4096_s71103 mingru_frozen 0 of 936 seconds 0.2
+infer confirmation4096_s71103 mingru_frozen 128 of 936 seconds 3.5
+infer confirmation4096_s71103 mingru_frozen 256 of 936 seconds 6.7
+infer confirmation4096_s71103 mingru_frozen 384 of 936 seconds 10.0
+infer confirmation4096_s71103 mingru_frozen 512 of 936 seconds 13.3
+infer confirmation4096_s71103 mingru_frozen 640 of 936 seconds 16.6
+infer confirmation4096_s71103 mingru_frozen 768 of 936 seconds 19.9
+infer confirmation4096_s71103 mingru_frozen 896 of 936 seconds 23.2
+infer confirmation4096_s71103 mingru256_frozen 0 of 936 seconds 0.1
+infer confirmation4096_s71103 mingru256_frozen 128 of 936 seconds 3.5
+infer confirmation4096_s71103 mingru256_frozen 256 of 936 seconds 6.8
+infer confirmation4096_s71103 mingru256_frozen 384 of 936 seconds 10.2
+infer confirmation4096_s71103 mingru256_frozen 512 of 936 seconds 13.5
+infer confirmation4096_s71103 mingru256_frozen 640 of 936 seconds 16.8
+infer confirmation4096_s71103 mingru256_frozen 768 of 936 seconds 20.2
+infer confirmation4096_s71103 mingru256_frozen 896 of 936 seconds 23.5
+{
+  "split": "v1",
+  "selection": {
+    "delta": {
+      "route": "global",
+      "alpha": 0.025,
+      "score": [
+        0.6957071703177643,
+        0.6992099564453205
+      ],
+      "mean": 0.6974585633815424
+    },
+    "mingru": {
+      "route": "global",
+      "alpha": 0.0,
+      "score": [
+        0.695730133003866,
+        0.6991620948003353
+      ],
+      "mean": 0.6974461139021007
+    },
+    "mingru256": {
+      "route": "global",
+      "alpha": 0.0,
+      "score": [
+        0.695730133003866,
+        0.6991620948003353
+      ],
+      "mean": 0.6974461139021007
+    }
+  },
+  "scores": {
+    "static": [
+      0.695730133003866,
+      0.6991620948003353
+    ],
+    "delta_blend": [
+      0.6957071703177643,
+      0.6992099564453205
+    ],
+    "delta_alone": [
+      0.6832083424658542,
+      0.6906887006843554
+    ],
+    "mingru_blend": [
+      0.695730133003866,
+      0.6991620948003353
+    ],
+    "mingru_alone": [
+      0.6846371380893125,
+      0.6906814149582514
+    ],
+    "mingru256_blend": [
+      0.695730133003866,
+      0.6991620948003353
+    ],
+    "mingru256_alone": [
+      0.6836854462325207,
+      0.6903336741674212
+    ]
+  },
+  "comparisons": {
+    "delta_blend__minus__static": {
+      "delta": 1.2449479441789535e-05,
+      "paired_sequence_ci95": [
+        -5.3033581212021116e-05,
+        7.87257167072106e-05
+      ]
+    },
+    "mingru_blend__minus__static": {
+      "delta": 0.0,
+      "paired_sequence_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "delta_blend__minus__mingru_blend": {
+      "delta": 1.2449479441789535e-05,
+      "paired_sequence_ci95": [
+        -5.0283921931786046e-05,
+        7.631115224779054e-05
+      ]
+    },
+    "mingru256_blend__minus__static": {
+      "delta": 0.0,
+      "paired_sequence_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "delta_blend__minus__mingru256_blend": {
+      "delta": 1.2449479441789535e-05,
+      "paired_sequence_ci95": [
+        -5.133707712363794e-05,
+        7.95833106385771e-05
+      ]
+    }
+  },
+  "by_regime": {
+    "0": {
+      "static": [
+        0.797805442026384,
+        0.803247035959033
+      ],
+      "delta_blend": [
+        0.7977790808397138,
+        0.8032619113522302
+      ],
+      "delta_alone": [
+        0.7876204409725709,
+        0.7943564516673279
+      ],
+      "mingru_blend": [
+        0.797805442026384,
+        0.803247035959033
+      ],
+      "mingru_alone": [
+        0.7896163409116076,
+        0.7949199174057006
+      ],
+      "mingru256_blend": [
+        0.797805442026384,
+        0.803247035959033
+      ],
+      "mingru256_alone": [
+        0.7883592284810942,
+        0.7949998793032094
+      ]
+    },
+    "1": {
+      "static": [
+        0.7865919452685941,
+        0.7782105555409435
+      ],
+      "delta_blend": [
+        0.7865794732882478,
+        0.7783100621278194
+      ],
+      "delta_alone": [
+        0.77519233676519,
+        0.7697023424635148
+      ],
+      "mingru_blend": [
+        0.7865919452685941,
+        0.7782105555409435
+      ],
+      "mingru_alone": [
+        0.7781500842451894,
+        0.7702430875098101
+      ],
+      "mingru256_blend": [
+        0.7865919452685941,
+        0.7782105555409435
+      ],
+      "mingru256_alone": [
+        0.7775623463172162,
+        0.769918348560683
+      ]
+    },
+    "2": {
+      "static": [
+        0.7468073912827382,
+        0.7482323430308372
+      ],
+      "delta_blend": [
+        0.7468950877166198,
+        0.748326317691734
+      ],
+      "delta_alone": [
+        0.739638212205151,
+        0.7394855204161725
+      ],
+      "mingru_blend": [
+        0.7468073912827382,
+        0.7482323430308372
+      ],
+      "mingru_alone": [
+        0.7397242093375443,
+        0.7375000514787478
+      ],
+      "mingru256_blend": [
+        0.7468073912827382,
+        0.7482323430308372
+      ],
+      "mingru256_alone": [
+        0.7414249096306073,
+        0.7377733962928095
+      ]
+    },
+    "3": {
+      "static": [
+        0.46649781036569427,
+        0.4439789011318622
+      ],
+      "delta_blend": [
+        0.46643508994181304,
+        0.4440461075112405
+      ],
+      "delta_alone": [
+        0.44193861294095593,
+        0.42935063495763737
+      ],
+      "mingru_blend": [
+        0.46649781036569427,
+        0.4439789011318622
+      ],
+      "mingru_alone": [
+        0.4434593536615644,
+        0.4291663878179779
+      ],
+      "mingru256_blend": [
+        0.46649781036569427,
+        0.4439789011318622
+      ],
+      "mingru256_alone": [
+        0.44113106106791494,
+        0.42751537642357806
+      ]
+    }
+  },
+  "bootstrap": "3000 paired whole-sequence draws, conditional on frozen V1 choices",
+  "metric": "global clipped +/-2 weighted Pearson, abs(clipped y), true valid_m, mean2targets",
+  "caveat": "V1 scores and confidence intervals are selection/in-sample diagnostics, not held-out evidence; V2 is historically reused but excluded from this fit/selection."
+}

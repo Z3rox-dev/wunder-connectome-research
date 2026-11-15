@@ -1,0 +1,9 @@
+V2       HIER_s96             - UT10_s96            : diff +0.00087  95% CI [-0.00053, +0.00281]  P(diff>0) 0.85
+V2       SENC_s96             - UT10_s96            : diff +0.00052  95% CI [-0.00037, +0.00145]  P(diff>0) 0.86
+V2       SS48_s96             - UT10_s96            : diff +0.00125  95% CI [-0.00037, +0.00338]  P(diff>0) 0.92
+valid    HIER_s96             - UT10_s96            : diff +0.00049  95% CI [-0.00037, +0.00150]  P(diff>0) 0.84
+valid    SENC_s96             - UT10_s96            : diff +0.00034  95% CI [-0.00030, +0.00100]  P(diff>0) 0.84
+valid    SS48_s96             - UT10_s96            : diff +0.00049  95% CI [-0.00043, +0.00162]  P(diff>0) 0.81
+holdout  HIER_s96             - UT10_s96            : diff +0.00138  95% CI [+0.00013, +0.00263]  P(diff>0) 0.98
+holdout  SENC_s96             - UT10_s96            : diff +0.00030  95% CI [-0.00092, +0.00145]  P(diff>0) 0.69
+holdout  SS48_s96             - UT10_s96            : diff +0.00077  95% CI [-0.00034, +0.00189]  P(diff>0) 0.91

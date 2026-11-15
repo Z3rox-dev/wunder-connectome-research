@@ -1,0 +1,6 @@
+== scored rows
+  seed pair 0: ALL +0.0010 r0 -0.0011 r1 -0.0000 r2 +0.0005 r3 +0.0045 r3noc1 +0.0012
+  seed pair 1: ALL +0.0008 r0 -0.0000 r1 +0.0007 r2 -0.0004 r3 +0.0024 r3noc1 +0.0002
+  ENSEMBLE ref ALL 0.6919 r0 0.8085 r1 0.7789 r2 0.7378 r3 0.4396 r3noc1 0.4538
+  ENSEMBLE new ALL 0.6926 r0 0.8079 r1 0.7791 r2 0.7378 r3 0.4427 r3noc1 0.4541
+== unscored rows

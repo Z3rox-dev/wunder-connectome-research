@@ -1,0 +1,72 @@
+infer lambda_0_s81103 0 937 seconds 1.5
+infer lambda_0_s81103 128 937 seconds 3.5
+infer lambda_0_s81103 256 937 seconds 5.4
+infer lambda_0_s81103 384 937 seconds 7.4
+infer lambda_0_s81103 512 937 seconds 9.3
+infer lambda_0_s81103 640 937 seconds 11.3
+infer lambda_0_s81103 768 937 seconds 13.3
+infer lambda_0_s81103 896 937 seconds 15.3
+infer lambda_0_s91103 0 937 seconds 0.1
+infer lambda_0_s91103 128 937 seconds 2.1
+infer lambda_0_s91103 256 937 seconds 4.0
+infer lambda_0_s91103 384 937 seconds 5.9
+infer lambda_0_s91103 512 937 seconds 7.9
+infer lambda_0_s91103 640 937 seconds 9.8
+infer lambda_0_s91103 768 937 seconds 11.8
+infer lambda_0_s91103 896 937 seconds 13.8
+infer alpha_0.001_anchor0_s81103_LE8TM_s700_last_allv1 0 937 seconds 0.1
+infer alpha_0.001_anchor0_s81103_LE8TM_s700_last_allv1 128 937 seconds 2.0
+infer alpha_0.001_anchor0_s81103_LE8TM_s700_last_allv1 256 937 seconds 4.0
+infer alpha_0.001_anchor0_s81103_LE8TM_s700_last_allv1 384 937 seconds 5.9
+infer alpha_0.001_anchor0_s81103_LE8TM_s700_last_allv1 512 937 seconds 7.9
+infer alpha_0.001_anchor0_s81103_LE8TM_s700_last_allv1 640 937 seconds 9.8
+infer alpha_0.001_anchor0_s81103_LE8TM_s700_last_allv1 768 937 seconds 11.8
+infer alpha_0.001_anchor0_s81103_LE8TM_s700_last_allv1 896 937 seconds 13.7
+infer alpha_0.001_anchor0_s91103_LE8TM_s800_last_allv1 0 937 seconds 0.1
+infer alpha_0.001_anchor0_s91103_LE8TM_s800_last_allv1 128 937 seconds 2.2
+infer alpha_0.001_anchor0_s91103_LE8TM_s800_last_allv1 256 937 seconds 4.1
+infer alpha_0.001_anchor0_s91103_LE8TM_s800_last_allv1 384 937 seconds 6.1
+infer alpha_0.001_anchor0_s91103_LE8TM_s800_last_allv1 512 937 seconds 8.0
+infer alpha_0.001_anchor0_s91103_LE8TM_s800_last_allv1 640 937 seconds 10.0
+infer alpha_0.001_anchor0_s91103_LE8TM_s800_last_allv1 768 937 seconds 11.9
+infer alpha_0.001_anchor0_s91103_LE8TM_s800_last_allv1 896 937 seconds 13.9
+{
+  "endpoints": {
+    "primary_pair": {
+      "candidate": "combined_pair",
+      "control": "head_only_pair",
+      "candidate_score": 0.6900294624080122,
+      "control_score": 0.6894852440910784,
+      "delta": 0.0005442183169338533,
+      "ci95": [
+        -0.00013843230461323407,
+        0.0011972253999161576
+      ],
+      "ci97_5_bonferroni_two_endpoints": [
+        -0.0002274956647485893,
+        0.001296441065437334
+      ]
+    },
+    "teacher_blend": {
+      "candidate": "b2p_blend",
+      "control": "full_ft_blend",
+      "candidate_score": 0.6912871703622395,
+      "control_score": 0.6913873391986951,
+      "delta": -0.00010016883645558305,
+      "ci95": [
+        -0.0003703835189776544,
+        0.00017406065693718892
+      ],
+      "ci97_5_bonferroni_two_endpoints": [
+        -0.0004120390813464922,
+        0.00021486036477960684
+      ]
+    }
+  },
+  "scored_rows": 1759996,
+  "sequences": 937,
+  "extension": "Endpointteacher selected on V1 only before any new V2, alongside unchanged primary endpoint; all fullV1 checkpoints and alphas fixed before V2.",
+  "multiplicity": "95% descriptive intervals plus97.5% per-endpoint intervals: nominal Bonferroni95% for the two newly specified endpoints only. Does not correct historical project search or include training variability.",
+  "selection_lock_sha256": "9f7352f83560fe3655fad32f52ddacd46e79afdce59e2f3657283a2a32d54398",
+  "supplemental_checkpoint_lock_sha256": "4071f05d32b0930fbbdbf86047dc5f01c186039c636df7570689fa125d894c6e"
+}

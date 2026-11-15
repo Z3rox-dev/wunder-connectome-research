@@ -1,0 +1,3 @@
+LTWF_s96                     valid 0.7109 | train-mix valid 0.6693 | train-holdout 0.6086 | regimes[0.819 0.790 0.749 0.485]
+LTWF_s197                    valid 0.7151 | train-mix valid 0.6747 | train-holdout 0.6089 | regimes[0.820 0.790 0.754 0.497]
+ENSEMBLE of all              valid 0.7169 | train-mix valid 0.6767 | train-holdout 0.6129 | regimes[0.822 0.793 0.756 0.500]

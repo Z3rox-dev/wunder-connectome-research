@@ -1,0 +1,29 @@
+{
+  "decision": "advance from pilot, based only on V1: delta .6746179558 vs mingru .6733453033",
+  "confirmation": {
+    "nseq": 4096,
+    "epochs": 4,
+    "seed": 71103,
+    "batch_size": 8,
+    "v1_selection_count": 192,
+    "families": [
+      "delta",
+      "mingru"
+    ]
+  },
+  "evaluation": "FullV1 blend selection against strong existingteacher; V2 only after freezing both checkpoint and blend; report pilot/expanded status separately",
+  "fla_commit": "cf9f520fcfef873534132e65e61e12d36b77ab62",
+  "shared_asset_sha256": {
+    "/workspace/cx/common.py": "59665459a0bc8c1a289f476410036e757d510465538a9f63d75089f46b1901f1",
+    "/workspace/cx/runs/pnl_22_33.pt": "efb7a87f656b8dd744083f86b283d993aa2f88ff296eca91912c45c81caad234",
+    "/workspace/cx/runs/pnl_33_44.pt": "ef1698354eab8d6989103e225393e7f305d95ff7211e99ab09836622fca39cd3",
+    "/workspace/cx/runs/pnl_74_85.pt": "f205fdd8068a4cf363762c6b0554b4064dd3290227f706fd18fa62736a8352a4",
+    "/workspace/cx/runs/pnl_85_96.pt": "8b22b8b95963bfdfb6f7cc095df0c6feb3e2c2590d1baa411d46a205cb8d4a42"
+  },
+  "new_vast_rentals": 0,
+  "capacity_control_added_before_v2": {
+    "kind": "mingru256",
+    "reason": "Delta525050params vs minGRUH192449390; match extra capacity with H256 and d192 residual width",
+    "same_seed_data_epochs": true
+  }
+}

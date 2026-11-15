@@ -1,0 +1,4 @@
+PXH160_s96                   valid 0.7024 | train-mix valid 0.6585 | train-holdout 0.6245 | regimes[0.816 0.790 0.750 0.459]
+PXH160_s197                  valid 0.7028 | train-mix valid 0.6591 | train-holdout 0.6243 | regimes[0.816 0.790 0.750 0.461]
+PXM2_s96                     valid 0.7034 | train-mix valid 0.6597 | train-holdout 0.6255 | regimes[0.816 0.790 0.751 0.462]
+ENSEMBLE of all              valid 0.7035 | train-mix valid 0.6597 | train-holdout 0.6255 | regimes[0.817 0.791 0.751 0.461]

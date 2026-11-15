@@ -1,0 +1,8 @@
+rows 488653 seqs 198  base pair 0.82436
+recalibration on (p0,p1,pd,ps) only: 0.82454  (delta vs raw +0.00018 +- 0.00024)   [7s]
++ age+exact spread (direct decode)                 0.82451  delta vs recalibration -0.00003 +- 0.00019   [14s]
++ best volumes + imbalance (lvb lva imb)           0.82503  delta vs recalibration +0.00050 +- 0.00032   [21s]
++ episode ep_* (since the last i0 quote change)    0.82431  delta vs recalibration -0.00023 +- 0.00032   [31s]
++ order composition ob_* (fp32 exact)              0.82424  delta vs recalibration -0.00030 +- 0.00044   [49s]
++ physical-time lead ld_* (fp32 exact)             0.82424  delta vs recalibration -0.00029 +- 0.00031   [61s]
++ own bin probabilities (30)                       0.82503  delta vs recalibration +0.00050 +- 0.00036   [74s]

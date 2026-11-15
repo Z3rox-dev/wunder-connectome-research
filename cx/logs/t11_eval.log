@@ -1,0 +1,30 @@
+/venv/main/lib/python3.12/site-packages/torch/cuda/__init__.py:228: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /__w/pytorch/pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+Traceback (most recent call last):
+  File "/workspace/cx/eval_mix.py", line 20, in <module>
+    v,h=get(n); rep(n,v,h); acc=(v,h) if acc is None else (acc[0]+v,acc[1]+h)
+        ^^^^^^
+  File "/workspace/cx/eval_mix.py", line 13, in get
+    ck=torch.load(f'runs/{n}.pt',weights_only=False); m=Net(ck['dscale'],**ck['cfg']).cuda(); m.load_state_dict(ck['sd'])
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/serialization.py", line 1615, in load
+    return _load(
+           ^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/serialization.py", line 2241, in _load
+    result = unpickler.load()
+             ^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/serialization.py", line 2205, in persistent_load
+    typed_storage = load_tensor(
+                    ^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/serialization.py", line 2167, in load_tensor
+    wrap_storage = restore_location(storage, location)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/serialization.py", line 734, in default_restore_location
+    result = fn(storage, location)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/serialization.py", line 667, in _deserialize
+    device = _validate_device(location, backend_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/serialization.py", line 634, in _validate_device
+    raise RuntimeError(
+RuntimeError: Attempting to deserialize object on a CUDA device but torch.cuda.is_available() is False. If you are running on a CPU-only machine, please use torch.load with map_location=torch.device('cpu') to map your storages to the CPU.

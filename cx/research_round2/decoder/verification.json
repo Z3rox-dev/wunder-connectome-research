@@ -1,0 +1,16 @@
+{
+  "signed_numerator_symmetry": true,
+  "even_denominator_symmetry": true,
+  "positive_m0_min": 0.000902678701095283,
+  "memoryless_row_permutation_exact": true,
+  "base_manual_decoder_parity": true,
+  "official_score_and_sequence_moment_parity": {
+    "base": 0.6902725154825058,
+    "affine": 0.6899511187057072,
+    "nonlinear": 0.6901093921716515
+  },
+  "vectorized_metric_tolerance": 1e-10,
+  "observed_max_vectorized_difference": 1.91e-12,
+  "split_disjoint": true,
+  "disk_bytes": 398270361
+}

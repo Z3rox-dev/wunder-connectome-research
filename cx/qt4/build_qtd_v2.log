@@ -1,0 +1,33 @@
+r1 bin0 width restored 3523.99
+r2 start body share 0.7098
+  r2 body it0 tol 0.2: snapped 0.9803 of 1368041 body transitions | bins fitted 97
+  r2 body it1 tol 0.15: snapped 1.0000 of 1368041 body transitions | bins fitted 97
+  r2 body it2 tol 0.1: snapped 1.0000 of 1368041 body transitions | bins fitted 97
+  r2 body it3 tol 0.07: snapped 1.0000 of 1368041 body transitions | bins fitted 97
+  r2 body it4 tol 0.05: snapped 1.0000 of 1368041 body transitions | bins fitted 97
+  r2 body it5 tol 0.03: snapped 1.0000 of 1368041 body transitions | bins fitted 97
+  r2 body it6 tol 0.02: snapped 1.0000 of 1368041 body transitions | bins fitted 97
+  r2 body it7 tol 0.02: snapped 1.0000 of 1368041 body transitions | bins fitted 97
+  r2 body pass2 it0 tol 0.03: snapped 1.0000 of 1368041 body transitions | bins fitted 97
+  r2 body pass2 it1 tol 0.02: snapped 1.0000 of 1368041 body transitions | bins fitted 97
+  r2 body pass2 it2 tol 0.02: snapped 1.0000 of 1368041 body transitions | bins fitted 97
+r2 body share 1.0
+  r2 bin0: tail transitions 60000 | width old 221106.28 (integer share 0.0897) -> best 219967.35 (share 0.3294); coarse candidates 5260
+  r2 bin98: tail transitions 60000 | width old 270062.69 (integer share 0.1619) -> best 269828.59 (share 0.2682); coarse candidates 9386
+FRESH r0 block 0: inc_body 1.0000, inc_ext -, lev_body 1.0000, lev_ext -, ext_rows 0.0000
+FRESH r0 block 1: inc_body 1.0000, inc_ext -, lev_body 1.0000, lev_ext -, ext_rows 0.0000
+FRESH r0 block 2: inc_body 1.0000, inc_ext 0.0134, lev_body 1.0000, lev_ext 0.0057, ext_rows 0.0558
+FRESH r0 block 3: inc_body 1.0000, inc_ext 0.0083, lev_body 1.0000, lev_ext 0.0020, ext_rows 0.0882
+FRESH r1 block 0: inc_body 1.0000, inc_ext 0.0186, lev_body 1.0000, lev_ext 0.0026, ext_rows 0.1364
+FRESH r1 block 1: inc_body 1.0000, inc_ext 0.0088, lev_body 1.0000, lev_ext 0.0010, ext_rows 0.1153
+FRESH r1 block 2: inc_body 1.0000, inc_ext 0.0000, lev_body 1.0000, lev_ext 0.0000, ext_rows 0.0000
+FRESH r1 block 3: inc_body 1.0000, inc_ext -, lev_body 1.0000, lev_ext -, ext_rows 0.0000
+FRESH r2 block 0: inc_body 1.0000, inc_ext 0.1807, lev_body 1.0000, lev_ext 0.0969, ext_rows 0.0075
+FRESH r2 block 1: inc_body 1.0000, inc_ext 0.1420, lev_body 1.0000, lev_ext 0.0151, ext_rows 0.0272
+FRESH r2 block 2: inc_body 1.0000, inc_ext 0.0830, lev_body 1.0000, lev_ext 0.0071, ext_rows 0.3098
+FRESH r2 block 3: inc_body 1.0000, inc_ext 0.0591, lev_body 1.0000, lev_ext 0.0024, ext_rows 0.2863
+FRESH r3 block 0: inc_body 1.0000, inc_ext 1.0000, lev_body 1.0000, lev_ext 1.0000, ext_rows 0.1663
+FRESH r3 block 1: inc_body 1.0000, inc_ext 1.0000, lev_body 1.0000, lev_ext 1.0000, ext_rows 0.0256
+FRESH r3 block 2: inc_body 1.0000, inc_ext 1.0000, lev_body 1.0000, lev_ext 1.0000, ext_rows 0.0052
+FRESH r3 block 3: inc_body 1.0000, inc_ext 1.0000, lev_body 1.0000, lev_ext 1.0000, ext_rows 0.0100
+saved runs/qtd_v2.pt

@@ -1,0 +1,4 @@
+L3DR_s96                     valid 0.7040 | train-mix valid 0.6605 | train-holdout 0.6237 | regimes[0.817 0.790 0.747 0.466]
+L3DR_s600                    valid 0.7038 | train-mix valid 0.6598 | train-holdout 0.6228 | regimes[0.818 0.790 0.743 0.464]
+L3DR_s700                    valid 0.7046 | train-mix valid 0.6613 | train-holdout 0.6239 | regimes[0.817 0.790 0.750 0.466]
+ENSEMBLE of all              valid 0.7054 | train-mix valid 0.6618 | train-holdout 0.6249 | regimes[0.819 0.791 0.749 0.467]

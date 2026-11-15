@@ -1,0 +1,6 @@
+V2       SIAM_s96             - UT10_s96            : diff -0.00045  95% CI [-0.00166, +0.00085]  P(diff>0) 0.24
+V2       SENC_s96             - UT10_s96            : diff +0.00052  95% CI [-0.00037, +0.00145]  P(diff>0) 0.86
+valid    SIAM_s96             - UT10_s96            : diff -0.00061  95% CI [-0.00145, +0.00025]  P(diff>0) 0.08
+valid    SENC_s96             - UT10_s96            : diff +0.00034  95% CI [-0.00030, +0.00100]  P(diff>0) 0.84
+holdout  SIAM_s96             - UT10_s96            : diff +0.00012  95% CI [-0.00103, +0.00136]  P(diff>0) 0.58
+holdout  SENC_s96             - UT10_s96            : diff +0.00030  95% CI [-0.00092, +0.00145]  P(diff>0) 0.69

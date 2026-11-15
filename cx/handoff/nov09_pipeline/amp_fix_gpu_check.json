@@ -1,0 +1,154 @@
+{
+  "status": "passed",
+  "started": "2026-11-09T12:18:56.257345+00:00",
+  "backup_dir": "/workspace/cx/handoff/nov09/core_before_amp_fix",
+  "train_evaluate_forwards_amp_flag": true,
+  "native_predict_signature": "(model, X, idx, bs=64, dev='cuda', chunk=5000, ridx=None, amp=True)",
+  "gpu_name": "NVIDIA GeForce RTX 4090",
+  "prediction_sequence_ids": [
+    0,
+    2,
+    1,
+    3
+  ],
+  "default_predict_vs_backup": {
+    "bit_identical": true,
+    "max_abs": 0.0
+  },
+  "native_fp32_predict_vs_original_wrapper": {
+    "bit_identical": true,
+    "max_abs": 0.0
+  },
+  "updated_helper_control_vs_native_default": {
+    "bit_identical": true,
+    "max_abs": 0.0
+  },
+  "updated_helper_full_vs_native_fp32": {
+    "bit_identical": true,
+    "max_abs": 0.0
+  },
+  "graph_amp1_vs_backup": {
+    "comparison": {
+      "bit_identical": true,
+      "max_abs": 0.0,
+      "changed_tensors": []
+    },
+    "backup": {
+      "amp": true,
+      "optimizer_steps": [
+        4
+      ],
+      "scheduler_steps": 4,
+      "observed_dtypes": {
+        "head": [
+          "torch.bfloat16"
+        ],
+        "first_recurrent_linear": [
+          "torch.bfloat16"
+        ]
+      },
+      "captured_forward_calls": {
+        "head": 4,
+        "first_recurrent_linear": 4
+      },
+      "graphs": [
+        true,
+        false
+      ]
+    },
+    "native": {
+      "amp": true,
+      "optimizer_steps": [
+        4
+      ],
+      "scheduler_steps": 4,
+      "observed_dtypes": {
+        "head": [
+          "torch.bfloat16"
+        ],
+        "first_recurrent_linear": [
+          "torch.bfloat16"
+        ]
+      },
+      "captured_forward_calls": {
+        "head": 4,
+        "first_recurrent_linear": 4
+      },
+      "graphs": [
+        true,
+        false
+      ]
+    }
+  },
+  "graph_amp0_vs_original_wrapper_fix": {
+    "comparison": {
+      "bit_identical": true,
+      "max_abs": 0.0,
+      "changed_tensors": []
+    },
+    "legacy_wrapper": {
+      "amp": false,
+      "optimizer_steps": [
+        4
+      ],
+      "scheduler_steps": 4,
+      "observed_dtypes": {
+        "head": [
+          "torch.float32"
+        ],
+        "first_recurrent_linear": [
+          "torch.float32"
+        ]
+      },
+      "captured_forward_calls": {
+        "head": 4,
+        "first_recurrent_linear": 4
+      },
+      "graphs": [
+        true,
+        false
+      ]
+    },
+    "native": {
+      "amp": false,
+      "optimizer_steps": [
+        4
+      ],
+      "scheduler_steps": 4,
+      "observed_dtypes": {
+        "head": [
+          "torch.float32"
+        ],
+        "first_recurrent_linear": [
+          "torch.float32"
+        ]
+      },
+      "captured_forward_calls": {
+        "head": 4,
+        "first_recurrent_linear": 4
+      },
+      "graphs": [
+        true,
+        false
+      ]
+    }
+  },
+  "graph_amp0_and_amp1_are_distinct": true,
+  "updated_launcher_transform_compatibility": {
+    "native_eval_amp_True": "native",
+    "native_eval_amp_False": "native",
+    "legacy_eval_amp_True": "wrapper",
+    "legacy_eval_amp_False": "wrapper"
+  },
+  "max_allocated_mib": 130.43701171875,
+  "max_reserved_mib": 232.0,
+  "notes": [
+    "Four real validation sequences, one per regime, for prediction parity.",
+    "Each graph case performs four real AdamW updates on in-memory models only; no checkpoint is saved.",
+    "Hooks verify captured head/recurrent-linear output dtype; replays exercise first and continuing graphs.",
+    "Losses are the real formula without torch.compile; CUDA Graph and fused AdamW are real.",
+    "Launcher compatibility checks execute only its source transformation, not long training.",
+    "This validates the AMP flag repair, not a leaderboard improvement."
+  ],
+  "seconds": 4.730884613003582
+}

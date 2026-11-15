@@ -1,0 +1,8 @@
+{
+  "epoch": 3,
+  "source": "/workspace/cx/research_round3/function_anchor/s700_kl10/epoch3.pt",
+  "mean": 0.6992169452490162,
+  "fixed_before_training": true,
+  "peak_bytes": 350324224,
+  "parent_unchanged": true
+}

@@ -1,0 +1,112 @@
+loaded 3528273 scored rows
+causal features 0
+causal features 300
+causal features 600
+causal features 900
+causal features 1200
+causal features 1500
+causal features 1800
+inner identity 0 [0.69132608 0.69656309] 0.6939445830081442
+inner scale 0 [0.69141915 0.69649179] 0.6939554691938042
+inner affine 0 [0.69167883 0.69630555] 0.6939921925199108
+inner warm 0.01 [0.69029533 0.69575221] 0.6930237698914338
+inner warm 0.1 [0.69064545 0.69587761] 0.6932615284751971
+inner warm 1.0 [0.69135852 0.69641031] 0.6938844132366855
+inner activity 0.01 [0.69129439 0.69654333] 0.6939188592330334
+inner activity 0.1 [0.69137824 0.69662704] 0.6940026399422816
+inner activity 1.0 [0.69158289 0.69690142] 0.6942421536779894
+inner all 0.01 [0.69019977 0.69609509] 0.6931474312042136
+inner all 0.1 [0.69055984 0.69623627] 0.6933980560942026
+inner all 1.0 [0.69133069 0.69670415] 0.6940174216496505
+{
+  "baseline": "mean of cached STETT_s96,STETT_s197 validation predictions",
+  "metric": "global masked WP, y/p clipped +/-2, weight abs(clipped y), then average targets",
+  "split": "common.splits RandomState(0), consume train permutation10607 then valid1873: V1=936 random sequences; V2=937 random sequences",
+  "v2_caveat": "No calibration fitting/selection on V2; baseline historical hyperparameter research repeatedly inspected V2. Not a pristine final or chronological holdout. Baseline checkpoint selected by V1; LE8T original training logs unavailable. Existing queue/job source documents LE8T train-only label models, KD=0; job_ett.sh documents STETT trained only on train with KD from ETT train-only teacher ensemble. train_pm mask model is trained on V1.",
+  "features": [
+    "warm_log_i0_price_delta",
+    "warm_log_i1_price_delta",
+    "warm_i0_quote_event_rate",
+    "warm_i0_volume_change",
+    "log_i0_delta_ema256",
+    "log_i1_delta_ema256",
+    "i0_quote_event_ema256",
+    "i0_quote_event_ema2048"
+  ],
+  "feature_causality": "regime and warm features use only x[0:99]; running EMA at step t uses x[:t+1]; zero state per sequence; no labels or masks in feature construction",
+  "v1_inner_train_n": 624,
+  "v1_inner_selection_n": 312,
+  "selected": {
+    "kind": "activity",
+    "lambda": 1.0,
+    "inner_score": [
+      0.691582885958962,
+      0.6969014213970167
+    ],
+    "mean": 0.6942421536779894
+  },
+  "v2_baseline": [
+    0.68455929818404,
+    0.6947646769972864
+  ],
+  "v2_selected": [
+    0.684871244643715,
+    0.6951850139790211
+  ],
+  "v2_delta": 0.00036614172070481565,
+  "paired_sequence_bootstrap_2000_delta_ci95": [
+    9.564485055766486e-05,
+    0.0006623642926246397
+  ],
+  "regime_classifier_accuracy": 0.99893219434063,
+  "elapsed_seconds": 26.347064971923828,
+  "v2_by_regime": {
+    "0": {
+      "baseline": [
+        0.8090798861013015,
+        0.8201868384475756
+      ],
+      "selected": [
+        0.8091036926399301,
+        0.8201866804358972
+      ]
+    },
+    "1": {
+      "baseline": [
+        0.7749281098254114,
+        0.7809649091394797
+      ],
+      "selected": [
+        0.7751758392772904,
+        0.7816385101853552
+      ]
+    },
+    "2": {
+      "baseline": [
+        0.732367486889834,
+        0.7368156019405502
+      ],
+      "selected": [
+        0.7323811546500748,
+        0.7365298410546965
+      ]
+    },
+    "3": {
+      "baseline": [
+        0.435526655185804,
+        0.43417964988593527
+      ],
+      "selected": [
+        0.43548486302646516,
+        0.4339007978554443
+      ]
+    }
+  },
+  "selected_vs_affine": {
+    "v2_delta": -3.6949243887862693e-06,
+    "bootstrap_ci95": [
+      -0.00019598423827241472,
+      0.00017010235684956492
+    ]
+  }
+}

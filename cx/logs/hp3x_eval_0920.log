@@ -1,0 +1,4 @@
+PXM2_s197                    valid 0.7023 | train-mix valid 0.6585 | train-holdout 0.6249 | regimes[0.815 0.791 0.751 0.460]
+PXWD3_s96                    valid 0.7030 | train-mix valid 0.6592 | train-holdout 0.6251 | regimes[0.816 0.791 0.751 0.460]
+PXWD3_s197                   valid 0.7030 | train-mix valid 0.6592 | train-holdout 0.6242 | regimes[0.817 0.791 0.751 0.460]
+ENSEMBLE of all              valid 0.7034 | train-mix valid 0.6596 | train-holdout 0.6256 | regimes[0.817 0.792 0.752 0.461]

@@ -1,0 +1,12 @@
+r3 base TQU.npy: rows 1716179, seqs 697; base score V1 0.5046  V2 0.4353
+ctrl  (16 feat, 45s): base 0.4353 -> 100 rounds 0.4148 (-0.0205)  200 rounds 0.4003 (-0.0351)  300 rounds 0.3917 (-0.0436)
+      top gain: nstay 0.243, mlogdur 0.236, net32 0.092, net8 0.074, lva 0.061, age 0.057, lvb 0.057, imb 0.033, p1 0.032, zig 0.030, p0 0.029, mv4 0.018, mv3 0.014, mv2 0.013, mv1 0.011, spread 0.000
+lvl   (46 feat, 88s): base 0.4353 -> 100 rounds 0.4108 (-0.0245)  200 rounds 0.4021 (-0.0332)  300 rounds 0.3956 (-0.0397)
+      top gain: nstay 0.075, mlogdur 0.067, a_maxvol 0.052, b_lastvol 0.049, b_maxvol 0.044, since_q 0.039, lastdur_q 0.038, a_lastvol 0.038, mlogdur_q 0.036, a_wasbid 0.033, b_wasask 0.032, a_since 0.027, pup_b 0.027, a_vis 0.024, age 0.024, net32 0.023
+per fold lvl - ctrl: +0.0218 +0.0065 -0.0225 +0.0123 +0.0055   | lvl - base: -0.0298 -0.0299 -0.0331 -0.0538 -0.0515
+   age 0-5: weight share 0.160  base 0.4557  ctrl 0.4172  lvl 0.4155
+   age 5-20: weight share 0.144  base 0.4513  ctrl 0.4167  lvl 0.4219
+   age 20-100: weight share 0.365  base 0.4815  ctrl 0.4422  lvl 0.4455
+   age 100-300: weight share 0.218  base 0.4011  ctrl 0.3652  lvl 0.3561
+   age 300-1000: weight share 0.100  base 0.3233  ctrl 0.2184  lvl 0.2642
+   age 1000-1000000000: weight share 0.014  base 0.3018  ctrl 0.2620  lvl 0.2001

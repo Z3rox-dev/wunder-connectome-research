@@ -1,0 +1,52 @@
+Valutazione fissata il 9 novembre 2026, durante il training e prima delle nuove
+predizioni scored R-Drop. Nessun tuning, selezione di semi o blend su V2.
+
+Confronto principale: media uguale LITRD1_s300/400/500/600 meno media uguale
+LITRD0_s300/400/500/600, sulla V2 completa. Riportare entrambe le precisioni:
+own BF16 e export FP32 senza TF32, bs4 e chunk1000 per tutte le nuove inferenze.
+Il checkpoint .pt è quello scelto dal protocollo V1 del trainer già bloccato;
+non selezionare best/last in base a V2. Nessun report parziale di tre semi.
+
+Confronti secondari, fissati per entrambi i bracci e precisioni:
+- quattro LE8T s300–600 omogenei, own/export già disponibili in
+  /workspace/cx/handoff/nov09/results;
+- otto LE8T legacy BF16, riferimento supplementare con vecchia shape/cache
+  float16, dichiaratamente eterogeneo rispetto all'export FP32.
+
+Le cache storiche sono aperte in sola lettura. cache_guard verifica checkpoint,
+precisione, batch, chunk, forma e layout; i vecchi hash di common.py/precision.py
+restano registrati esattamente. Il manifest salva anche hash dei contenuti e
+dei sidecar. Nessuna nuova inferenza baseline prevista.
+
+Nuove cache esclusivamente in questa cartella, dopo il fix AMP. La generazione
+richiede --predict e il via libera esplicito di root; fino ad allora --prepare
+è CPU-only. I sorgenti evaluator/cache_guard/precision/common sono congelati
+nel manifest. Checkpoint e sidecar nuovi sono bloccati dopo completamento di
+tutti gli otto training. Interrompere in caso di cambiamento, senza riusare
+silenziosamente artefatti di un altro percorso numerico.
+
+Metrica: media delle previsioni prima di clipping e metrica. Clip target e
+predizioni a ±2, pesi abs(target clippato), Pearson globale per target e media
+dei due target. Accumulatore float64 per sequenza di evaluate_precision.py.
+Non mediare punteggi dei membri, dei regimi o delle sequenze.
+
+Bootstrap appaiato per sequenza: 5000 repliche, seed9110901, intervalli95%.
+Slice fissati: ALL, V2, clean737, quattro regimi ALL e quattro regimi V2.
+V1, cluster r3 e delte individuali per seme sono descrittivi; niente routing
+o scelta dei semi a posteriori. Tutti gli intervalli sono riportati senza
+scegliere quello positivo; non correggono la lunga ricerca storica.
+clean737 mantiene l'esclusione delle200 sequenze del vecchio mask probe;
+non diventa per questo un test finale intatto per questa nuova campagna.
+
+I controlli vengono prima ricomputati da cache e confrontati con
+baseline_precision_final.json con tolleranza1e-12. Nessun GPU serve per questo.
+
+Comandi:
+/venv/main/bin/python evaluate_rdrop.py --prepare
+# SOLO dopo via libera root e otto training completi:
+/venv/main/bin/python evaluate_rdrop.py --predict
+/venv/main/bin/python evaluate_rdrop.py --report
+
+Output finale: rdrop_final.json e rdrop_final.txt. Una vittoria alpha1>alpha0
+serve per attribuire il beneficio alla consistenza; il confronto con LE8T
+determina utilità rispetto alla ricetta precedente. Nessun guadagno è presunto.

@@ -1,0 +1,38 @@
+GEN_STW5C6N_s96_w85: w15=[0.55, 0.0, 0.35, 0.85]
+GEN_STW5C6N_s96_w85: done (25.5s)
+GEN_STW5CT4N_s197_w85: w15=[0.55, 0.0, 0.35, 0.85]
+GEN_STW5CT4N_s197_w85: done (23.3s)
+GEN_STW5GCT4N_s197_w85: w15=[0.55, 0.0, 0.35, 0.85]
+GEN_STW5GCT4N_s197_w85: done (26.7s)
+GEN_STW5CT4MN_s96_w85: w15=[0.55, 0.0, 0.35, 0.85]
+GEN_STW5CT4MN_s96_w85: done (23.3s)
+AGY_SPC4M_r2_w35_soup3: w15=[0.55, 0.0, 0.35, 0.85]
+AGY_SPC4M_r2_w35_soup3: done (25.4s)
+AGY_SPC4M_r2_w35_s96: w15=[0.55, 0.0, 0.35, 0.85]
+AGY_SPC4M_r2_w35_s96: done (23.7s)
+AGY_SPC4M_r2_w35_akd_s96: w15=[0.55, 0.0, 0.35, 0.85]
+AGY_SPC4M_r2_w35_akd_s96: done (23.7s)
+AGY_SPC4_s197_r2_w35_soup3: w15=[0.55, 0.0, 0.35, 0.85]
+AGY_SPC4_s197_r2_w35_soup3: done (23.4s)
+AGY_SPC4_s197_r2_w35_s197: w15=[0.55, 0.0, 0.35, 0.85]
+AGY_SPC4_s197_r2_w35_s197: done (23.4s)
+AGY_SPC6_r2_w35_s96: w15=[0.55, 0.0, 0.35, 0.85]
+AGY_SPC6_r2_w35_s96: done (23.3s)
+AGY_SPG4_r2_w35_s197: w15=[0.55, 0.0, 0.35, 0.85]
+AGY_SPG4_r2_w35_s197: done (31.4s)
+AGY_SPC4M_r1_w0_soup3: w15=[0.55, 0.0, 0.35, 0.85]
+AGY_SPC4M_r1_w0_soup3: done (23.4s)
+AGY_SPC4M_r1_w0_s96: w15=[0.55, 0.0, 0.35, 0.85]
+AGY_SPC4M_r1_w0_s96: done (23.4s)
+AGY_SPC4M_r1_w0_akd_s96: w15=[0.55, 0.0, 0.35, 0.85]
+AGY_SPC4M_r1_w0_akd_s96: done (23.4s)
+AGY_SPC4_s197_r1_w0_soup3: w15=[0.55, 0.0, 0.35, 0.85]
+AGY_SPC4_s197_r1_w0_soup3: done (23.3s)
+AGY_SPC4_s197_r1_w0_s197: w15=[0.55, 0.0, 0.35, 0.85]
+AGY_SPC4_s197_r1_w0_s197: done (25.8s)
+AGY_SPC4_s197_r0_w55_soup3: w15=[0.55, 0.0, 0.35, 0.85]
+AGY_SPC4_s197_r0_w55_soup3: done (23.6s)
+AGY_SPC4_s197_r0_w55_s197: w15=[0.55, 0.0, 0.35, 0.85]
+AGY_SPC4_s197_r0_w55_s197: done (23.6s)
+AGY_SPC6_r0_w55_s96: w15=[0.55, 0.0, 0.35, 0.85]
+AGY_SPC6_r0_w55_s96: done (23.4s)

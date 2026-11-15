@@ -1,0 +1,51 @@
+{
+  "report_links_checked": 12,
+  "missing_report_links": [],
+  "python_sources_syntax_checked": 29,
+  "completed_backbone_trainings": [
+    {
+      "folder": "delta/delta_n1024_s61103",
+      "epochs_completed": 3,
+      "configured_epochs": 3,
+      "last_checkpoint_exists": true,
+      "best_checkpoint_exists": true
+    },
+    {
+      "folder": "delta/delta_n4096_s71103",
+      "epochs_completed": 4,
+      "configured_epochs": 4,
+      "last_checkpoint_exists": true,
+      "best_checkpoint_exists": true
+    },
+    {
+      "folder": "delta/mingru256_n4096_s71103",
+      "epochs_completed": 4,
+      "configured_epochs": 4,
+      "last_checkpoint_exists": true,
+      "best_checkpoint_exists": true
+    },
+    {
+      "folder": "delta/mingru_n1024_s61103",
+      "epochs_completed": 3,
+      "configured_epochs": 3,
+      "last_checkpoint_exists": true,
+      "best_checkpoint_exists": true
+    },
+    {
+      "folder": "delta/mingru_n4096_s71103",
+      "epochs_completed": 4,
+      "configured_epochs": 4,
+      "last_checkpoint_exists": true,
+      "best_checkpoint_exists": true
+    },
+    {
+      "folder": "tilted_backbone/tilted_n1024_s61103",
+      "epochs_completed": 3,
+      "configured_epochs": 3,
+      "last_checkpoint_exists": true,
+      "best_checkpoint_exists": true
+    }
+  ],
+  "new_vast_rentals": 0,
+  "scope": "Report links, source syntax and completed training artifacts only; detailed numerical checks are in per-experiment verification files."
+}

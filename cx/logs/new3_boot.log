@@ -1,0 +1,6 @@
+V2       RS2k_s96             - UT10_s96            : diff -0.00079  95% CI [-0.00231, +0.00060]  P(diff>0) 0.15
+V2       HSKIP_s96            - UT10_s96            : diff +0.00076  95% CI [-0.00025, +0.00201]  P(diff>0) 0.91
+valid    RS2k_s96             - UT10_s96            : diff -0.00098  95% CI [-0.00193, -0.00010]  P(diff>0) 0.02
+valid    HSKIP_s96            - UT10_s96            : diff +0.00024  95% CI [-0.00049, +0.00101]  P(diff>0) 0.74
+holdout  RS2k_s96             - UT10_s96            : diff -0.00168  95% CI [-0.00318, -0.00017]  P(diff>0) 0.02
+holdout  HSKIP_s96            - UT10_s96            : diff +0.00043  95% CI [-0.00066, +0.00144]  P(diff>0) 0.79

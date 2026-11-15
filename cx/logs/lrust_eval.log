@@ -1,0 +1,5 @@
+STLTLR_s96                   valid 0.7023 | train-mix valid 0.6591 | train-holdout 0.6246 | regimes[0.814 0.787 0.748 0.464]
+STLTLR_s197                  valid 0.7024 | train-mix valid 0.6593 | train-holdout 0.6248 | regimes[0.813 0.788 0.750 0.464]
+STLTL_s96                    valid 0.7087 | train-mix valid 0.6663 | train-holdout 0.6266 | regimes[0.819 0.793 0.754 0.476]
+STLTL_s197                   valid 0.7077 | train-mix valid 0.6654 | train-holdout 0.6269 | regimes[0.817 0.793 0.755 0.475]
+ENSEMBLE of all              valid 0.7063 | train-mix valid 0.6635 | train-holdout 0.6267 | regimes[0.817 0.792 0.753 0.471]

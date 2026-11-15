@@ -1,0 +1,33 @@
+globale: 8 membri 0.6936  tetto (inf membri) 0.6938  accordo metà 0.9985
+
+recuperabile_globale = (tetto - modello) x sensibilità; colonne: peso% | corr 8 | tetto | accordo metà | sens(+.05)
+  +0.00004  [mosse concordi consecutive] t.125 mosse consecutive 1               14.0% | 0.815 | 0.815 | 0.9985 | +0.0072
+  +0.00004  [maschera] t.125 pm >.5                            16.1% | 0.866 | 0.866 | 0.9991 | +0.0097
+  +0.00004  [spread] t.125 spread 3+                         10.8% | 0.869 | 0.869 | 0.9985 | +0.0057
+  +0.00004  [raffica a7] t.125 a7 quartile 3                     11.6% | 0.870 | 0.870 | 0.9987 | +0.0064
+  +0.00004  [(futuro) righe al prossimo cambio] t.125 prossimo cambio tra 1-4           11.1% | 0.889 | 0.889 | 0.9987 | +0.0060
+  +0.00003  [raffica a7] t.125 a7 quartile 1                     12.4% | 0.744 | 0.745 | 0.9983 | +0.0060
+  +0.00003  [spread] G c2 spread 1                           19.6% | 0.459 | 0.459 | 0.9963 | +0.0057
+  +0.00003  [spread] t.125 spread 1                          12.3% | 0.738 | 0.738 | 0.9985 | +0.0059
+  +0.00003  [raffica a7] G c2 a7 quartile 1                      11.1% | 0.428 | 0.429 | 0.9952 | +0.0032
+  +0.00003  [spread] t.241 spread 1                          11.3% | 0.750 | 0.750 | 0.9984 | +0.0054
+  +0.00003  [raffica a7] G c1 a7 quartile 1                       8.1% | 0.381 | 0.381 | 0.9937 | +0.0023
+  +0.00003  [spread] G c1 spread 1                           12.0% | 0.403 | 0.403 | 0.9949 | +0.0035
+  +0.00002  [spread] G c0 spread 1                           15.1% | 0.446 | 0.446 | 0.9963 | +0.0046
+  +0.00002  [raffica a7] G c0 a7 quartile 1                       8.8% | 0.410 | 0.410 | 0.9952 | +0.0027
+  +0.00002  [eta] t.125 eta 0                              5.9% | 0.853 | 0.853 | 0.9984 | +0.0029
+  +0.00002  [(futuro) righe al prossimo cambio] t.125 prossimo cambio tra 0              5.9% | 0.853 | 0.853 | 0.9984 | +0.0029
+  +0.00002  [raffica a7] t.241 a7 quartile 3                      5.9% | 0.834 | 0.835 | 0.9985 | +0.0032
+  +0.00002  [mosse concordi consecutive] t.241 mosse consecutive 1                6.3% | 0.772 | 0.772 | 0.9982 | +0.0030
+  +0.00002  [spread] t.469 spread 1                           7.0% | 0.710 | 0.710 | 0.9978 | +0.0031
+  +0.00002  [mosse concordi consecutive] t.125 mosse consecutive 2                6.2% | 0.803 | 0.803 | 0.9985 | +0.0031
+  +0.00002  [maschera] G c2 pm >.5                             11.8% | 0.515 | 0.515 | 0.9972 | +0.0039
+  +0.00002  [eta] t.125 eta 2-4                            5.5% | 0.838 | 0.838 | 0.9985 | +0.0029
+  +0.00002  [(futuro) righe al prossimo cambio] t.125 prossimo cambio tra 5-19           5.9% | 0.831 | 0.832 | 0.9986 | +0.0031
+  +0.00002  [raffica a7] t.241 a7 quartile 1                      7.1% | 0.723 | 0.723 | 0.9982 | +0.0032
+  +0.00002  [spread] t.125 spread 2                           5.1% | 0.835 | 0.836 | 0.9986 | +0.0027
+  +0.00002  [eta] t.125 eta 5-19                           6.2% | 0.803 | 0.803 | 0.9987 | +0.0033
+  +0.00002  [maschera] t.241 pm >.5                             6.6% | 0.849 | 0.850 | 0.9989 | +0.0038
+  +0.00002  [(futuro) righe al prossimo cambio] t.241 prossimo cambio tra 1-4            5.5% | 0.885 | 0.885 | 0.9986 | +0.0027
+  +0.00002  [mosse concordi consecutive] G c2 mosse consecutive 2                10.2% | 0.429 | 0.429 | 0.9961 | +0.0026
+  +0.00001  [maschera] G c1 pm >.5                              7.7% | 0.458 | 0.458 | 0.9960 | +0.0025

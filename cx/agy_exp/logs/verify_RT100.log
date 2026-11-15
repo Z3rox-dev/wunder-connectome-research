@@ -1,0 +1,14 @@
+================ 6-GATE VERIFICATION: /workspace/submission_RT100_wlob4_ctm_vnni_int8.zip ================
+[GATE 1 PASS] Size = 9.27 MB (< 20.0 MB), files = ['solution.py', 'weights.npz', 'mgu16x.c', 'wlob4_c.c', 'mgu16x_avx2.so']
+[GATE 2 PASS] Precompiled .so AND fresh GCC recompile both passed _selftest!
+[GATE 3 PASS] Exact reset() determinism = 0.00e+00 across all 4 regimes (SO == GCC)!
+  r0 seq=354 (len=3567, quiet_rows=300): corr_all=0.999156 | QUIET corr=0.999860 MAE=0.03324 max_err=0.04812
+  r1 seq=269 (len=4633, quiet_rows=300): corr_all=0.999994 | QUIET corr=1.000000 MAE=0.00072 max_err=0.00405
+  r2 seq=39 (len=4584, quiet_rows=300): corr_all=0.999969 | QUIET corr=0.999953 MAE=0.00508 max_err=0.01362
+  r3 seq=29 (len=2617, quiet_rows=300): corr_all=0.999985 | QUIET corr=0.999979 MAE=0.00212 max_err=0.00667
+[GATE 4 PASS] Deep-quiet (age >= 1000) C-vs-PyTorch parity verified across all regimes!
+[GATE 5 PASS] Official check_submission.py output:
+{'t0': 0.6599853605448294, 't1': 0.7233785046606732, 'weighted_pearson': 0.6916819326027512, 'selected_rows': 51414}
+us/row incl. scorer overhead: 53.3  -> full test (39.4M rows) est. 35.0 min here
+[GATE 6 PASS] Local CPU us/row: NEW=49.19 | RT96=40.20 (38.5m site) | RT98=47.19 (45.95m site)
+              Projected Zen 4 site runtime: ~40.7 min with AVX-512 VNNI (~47.9 min AVX2-only)

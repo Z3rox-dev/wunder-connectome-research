@@ -1,0 +1,16 @@
+Namespace(name='PROD7_F_C4_s300', outdir='/dev/shm/agy_day/prod7', hid=192, layers=3, cell='rglru-H192-k4-c1536-g60', s_hid=48, rk_hid=8, inst_hid=128, um_var=3, odrop=0.03, hz=5, hzt='4,16,64,256', hzg=1.0, hzm=0.5, tdb=1.0, ema=0.985, epochs=2.5, bs=16, chunk=1000, lr=0.0003, wd=0.01, mse=0.1, wcw=1.0, dist=1.0, maskw='data/train_pm.npy', maskfloor=0.1, addvalid='all', vrep=1, validonly='all', subset='', nseq=0, teacher='/dev/shm/agy_day/tch/train_tchCT7XF.npy', kd=60.0, kdreg='0.5,0.75,0.75,1.5', mirror='', pmirror=0.5, mirreg='', init='/workspace/cx/agy_exp/runs/PW5CT4_s300.pt', seed=300, evals=1, save_all_evals=0, amp=1, fast=1, graph=1, max_batches=0, w15='', aux_kd=0.0, eval_reg=-1, vrep_scale=1) params: 1628051 (decay=1607872, nodecay=20179) nb_steps: 292
+graph: captured first-chunk and continuing-chunk steps
+b 0/292 loss 6.2846 lr 1.53e-05 vram 2.15G t 2.1s
+b 25/292 loss 5.8471 lr 2.99e-04 vram 2.40G t 21.5s
+b 50/292 loss 5.9704 lr 2.87e-04 vram 2.40G t 40.9s
+b 75/292 loss 6.0609 lr 2.65e-04 vram 2.40G t 60.3s
+b 100/292 loss 5.6066 lr 2.34e-04 vram 2.40G t 79.7s
+b 125/292 loss 6.1440 lr 1.96e-04 vram 2.40G t 99.2s
+b 150/292 loss 5.0790 lr 1.54e-04 vram 2.40G t 118.7s
+b 175/292 loss 5.3315 lr 1.12e-04 vram 2.40G t 138.2s
+b 200/292 loss 5.3093 lr 7.30e-05 vram 2.40G t 157.7s
+b 225/292 loss 5.8853 lr 4.01e-05 vram 2.40G t 177.2s
+b 250/292 loss 6.3935 lr 1.61e-05 vram 2.40G t 196.7s
+b 275/292 loss 5.9153 lr 2.68e-06 vram 2.40G t 216.2s
+EVAL {"v1": 0.73304, "v1_t": [0.7321, 0.734], "v1_all": 0.58214, "v2": 0.72541, "v2_t": [0.7241, 0.7267], "v2_all": 0.57736, "v2_r": [0.84664, 0.8011, 0.76329, 0.50436], "b": 291, "t": 282.6}
+DONE best v1 0.73304

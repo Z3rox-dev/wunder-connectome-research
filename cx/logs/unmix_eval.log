@@ -1,0 +1,5 @@
+UM_s96                       valid 0.6920 | train-mix valid 0.6471 | train-holdout 0.6223 | regimes[0.807 0.778 0.736 0.442]
+MG9_d192L2_e14               valid 0.6912 | train-mix valid 0.6462 | train-holdout 0.6212 | regimes[0.806 0.777 0.734 0.441]
+UM_s197                      valid 0.6916 | train-mix valid 0.6467 | train-holdout 0.6226 | regimes[0.806 0.778 0.735 0.442]
+UC_s197                      valid 0.6914 | train-mix valid 0.6464 | train-holdout 0.6215 | regimes[0.807 0.777 0.734 0.441]
+ENSEMBLE of all              valid 0.6922 | train-mix valid 0.6472 | train-holdout 0.6227 | regimes[0.807 0.778 0.736 0.442]

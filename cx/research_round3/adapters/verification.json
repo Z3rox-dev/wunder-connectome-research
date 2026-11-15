@@ -1,0 +1,21 @@
+{
+  "zero_init_max_error": {
+    "shared": 0.0,
+    "regime": 0.0
+  },
+  "parameter_counts": {
+    "shared": 42654,
+    "regime": 42654
+  },
+  "passed": true,
+  "split99_vs_unsplit_max_error": 0.0625,
+  "split99_vs_unsplit_FP32_max_error": 1.239776611328125e-05,
+  "head_control_split99_max_error": 0.0625,
+  "zero_initial_B_gradient_nonzero": true,
+  "initial_A_gradient_zero": true,
+  "nonzero_adapter_merge_fp32_verified": true,
+  "route_reset_verified": true,
+  "route_input_only_first99": true,
+  "mask_never_passed_to_model": true,
+  "peak_bytes": 108882944
+}

@@ -1,0 +1,11 @@
+{
+  "v1_baseline_alignment_vs_previous_static_max_score_error": 0.0,
+  "score": [
+    0.695730133003866,
+    0.6991620948003353
+  ],
+  "alpha_zero_identity": true,
+  "r3_route_preserves_other_regimes": true,
+  "v2_data_loaded": false,
+  "checkpoint_freeze_checks": "fullhistory, trainingprocessgone, custombuildsourceSHA"
+}

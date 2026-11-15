@@ -1,0 +1,4 @@
+T11u_tf256                   valid 0.6922 | train-mix valid 0.6476 | train-holdout 0.6214 | regimes[0.805 0.778 0.736 0.445]
+G5_tcn384                    valid 0.6839 | train-mix valid 0.6389 | train-holdout 0.6097 | regimes[0.797 0.768 0.728 0.431]
+L5_lstm256                   valid 0.6890 | train-mix valid 0.6441 | train-holdout 0.6171 | regimes[0.803 0.775 0.733 0.438]
+ENSEMBLE of all              valid 0.6902 | train-mix valid 0.6455 | train-holdout 0.6185 | regimes[0.804 0.776 0.734 0.441]

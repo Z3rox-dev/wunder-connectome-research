@@ -1,0 +1,16 @@
+package sub/RT52  sequences 937 (V2)  regimes [198 163 230 346]
+changes invisible after fp16 rounding (share of float32 changes), by column group and regime:
+  i0 bid px     r0 0.0051 r1 0.0070 r2 0.0109 r3 0.0019
+  i0 ask px     r0 0.0113 r1 0.0085 r2 0.0186 r3 0.0039
+  i0 bid vol    r0 0.0523 r1 0.0945 r2 0.0788 r3 0.0635
+  i0 ask vol    r0 0.0233 r1 0.0851 r2 0.0754 r3 0.0408
+  i0 trade      r0 0.0041 r1 0.0017 r2 0.0017 r3 0.0001
+  i1 px         r0 0.0085 r1 0.0122 r2 0.0112 r3 0.0167
+  i1 vol        r0 0.1165 r1 0.0693 r2 0.1458 r3 0.0184
+  i1 trade      r0 0.0013 r1 0.0021 r2 0.0018 r3 0.0016
+  extras a0-a7  r0 0.0328 r1 0.0290 r2 0.0542 r3 0.0943
+regime 0: n  198  WP fp16-inputs 0.84015  float32-inputs 0.84003  diff -0.00012  corr(p16,p32) scored rows 0.99996/0.99996  max|dp| 0.2650
+regime 1: n  163  WP fp16-inputs 0.80066  float32-inputs 0.80067  diff +0.00001  corr(p16,p32) scored rows 0.99997/0.99997  max|dp| 0.2073
+regime 2: n  230  WP fp16-inputs 0.76566  float32-inputs 0.76537  diff -0.00029  corr(p16,p32) scored rows 0.99994/0.99987  max|dp| 0.3923
+regime 3: n  346  WP fp16-inputs 0.49203  float32-inputs 0.49185  diff -0.00018  corr(p16,p32) scored rows 0.99998/0.99998  max|dp| 0.1171
+regime all: n  937  WP fp16-inputs 0.71953  float32-inputs 0.71942  diff -0.00011  corr(p16,p32) scored rows 0.99997/0.99997  max|dp| 0.3923

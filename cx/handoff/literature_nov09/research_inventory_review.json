@@ -1,0 +1,34 @@
+{
+  "review_date_utc": "2026-11-09T18:16:42.338480+00:00",
+  "challenge_counts": {
+    "base": 12,
+    "supplement": 2,
+    "combined": 14,
+    "external": 13,
+    "current_connectome": 1,
+    "warning": "Includes ongoing Numerai; not 14 verified winner solutions."
+  },
+  "url_counts": {
+    "base_entries": 43,
+    "base_distinct_literal": 43,
+    "supplement_entries": 10,
+    "combined_distinct_literal": 53
+  },
+  "academic_work_counts": {
+    "detailed_lob": 7,
+    "detailed_methods": 8,
+    "brief_general_reviews": 5,
+    "composition_background": 2,
+    "vincent_dae_added": 1,
+    "distinct_total": 23,
+    "warning": "Different reading depth, not 23 replications."
+  },
+  "errata_provenance": "supplement_sources/drw_errata_provenance.json",
+  "audit_outputs": {
+    "RESEARCH_SYNTHESIS.txt": "96edaef0e872373472df5d6da13ae2c6b86c7f124a7aa80a6efa07201f430718",
+    "challenge_supplement.txt": "3f695f587eda9f3900f05e933ef6e24be4c86bd0c1af470d61825469605091c4",
+    "challenge_supplement.json": "1acdff9786973163157178b60ecdee5a2cf6057f3d5985f773fa6aa7021e9f7a",
+    "general_methods_review.txt": "e8f21afaa5bf501e8804df083d72c17bd6290ed4c9f2592a763493071b95daf2"
+  },
+  "editorial_errata_provenance": "supplement_sources/path_errata_provenance.json"
+}

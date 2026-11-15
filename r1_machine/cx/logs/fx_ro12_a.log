@@ -1,0 +1,18 @@
+saved /dev/shm/ro_tmp/SPV_kd60_y10.pt | w15 = [0.55, 0.45, 0.35, 1.0]
+SPV_kd60_y10: done (33s)
+INFER_HOLD_DONE
+INFER_DONE SPV_kd60_y10 amp 72s
+INFER_V1_DONE SPV_kd60_y10 71s
+OK SPV_kd60 09:54:53
+saved /dev/shm/ro_tmp/SPVG_kd60_y10.pt | w15 = [0.55, 0.45, 0.35, 1.0]
+SPVG_kd60_y10: done (23s)
+INFER_HOLD_DONE
+INFER_DONE SPVG_kd60_y10 amp 55s
+INFER_V1_DONE SPVG_kd60_y10 55s
+OK SPVG_kd60 10:29:15
+saved /dev/shm/ro_tmp/SPV_kd120_y10.pt | w15 = [0.55, 0.45, 0.35, 1.0]
+SPV_kd120_y10: done (28s)
+INFER_HOLD_DONE
+INFER_DONE SPV_kd120_y10 amp 53s
+INFER_V1_DONE SPV_kd120_y10 50s
+OK SPV_kd120 10:37:03

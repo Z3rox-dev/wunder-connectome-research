@@ -1,0 +1,4 @@
+KX02_s96                     valid 0.6912 | train-mix valid 0.6464 | train-holdout 0.6212 | regimes[0.805 0.778 0.734 0.442]
+KX05_s96                     valid 0.6884 | train-mix valid 0.6433 | train-holdout 0.6173 | regimes[0.803 0.776 0.731 0.438]
+UM_s96                       valid 0.6920 | train-mix valid 0.6471 | train-holdout 0.6223 | regimes[0.807 0.778 0.736 0.442]
+ENSEMBLE of all              valid 0.6911 | train-mix valid 0.6462 | train-holdout 0.6209 | regimes[0.806 0.778 0.734 0.441]

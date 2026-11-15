@@ -1,0 +1,6 @@
+V2       SIAM_s197            - UT10_s197           : diff +0.00173  95% CI [+0.00015, +0.00392]  P(diff>0) 0.99
+V2       SENC_s197            - UT10_s197           : diff +0.00038  95% CI [-0.00070, +0.00154]  P(diff>0) 0.75
+valid    SIAM_s197            - UT10_s197           : diff +0.00076  95% CI [-0.00017, +0.00195]  P(diff>0) 0.94
+valid    SENC_s197            - UT10_s197           : diff +0.00019  95% CI [-0.00067, +0.00105]  P(diff>0) 0.68
+holdout  SIAM_s197            - UT10_s197           : diff -0.00060  95% CI [-0.00173, +0.00052]  P(diff>0) 0.14
+holdout  SENC_s197            - UT10_s197           : diff +0.00126  95% CI [-0.00012, +0.00280]  P(diff>0) 0.96

@@ -1,0 +1,174 @@
+{
+  "same_weight_arms": {
+    "output_bit_identical": true,
+    "loss_equal": true,
+    "loss": 3.0074219703674316,
+    "clipped_gradient_relative_difference": 0.1524970978498459,
+    "snapshots": [
+      {
+        "snapshot_position": 1744,
+        "same_state_verified": true
+      },
+      {
+        "snapshot_position": 1744,
+        "same_state_verified": true
+      }
+    ]
+  },
+  "runs": {
+    "False": {
+      "eager": {
+        "gradient": false,
+        "graph": false,
+        "optimizer_steps": [
+          40
+        ],
+        "scheduler_steps": 40,
+        "seconds": 1.050353033002466,
+        "batch_losses": [
+          69.59339141845703,
+          75.71436309814453
+        ],
+        "max_allocated_mib": 154.453125,
+        "max_reserved_mib": 232.0,
+        "snapshot_checks": 2,
+        "detached_clone_pointer_checks": 80
+      },
+      "graph": {
+        "gradient": false,
+        "graph": true,
+        "optimizer_steps": [
+          40
+        ],
+        "scheduler_steps": 40,
+        "seconds": 0.41087628109380603,
+        "batch_losses": [
+          69.59339141845703,
+          75.71436309814453
+        ],
+        "max_allocated_mib": 188.42626953125,
+        "max_reserved_mib": 314.0,
+        "snapshot_checks": 2,
+        "detached_clone_pointer_checks": 0,
+        "actual_steps": 40,
+        "new_rows": 160000,
+        "replayed_rows": 38912
+      },
+      "graph_vs_eager": {
+        "max_abs": 0.0,
+        "nonidentical_tensors": 0,
+        "largest": [
+          [
+            "sside_sc",
+            0.0
+          ],
+          [
+            "sside_b",
+            0.0
+          ],
+          [
+            "sgrp",
+            0.0
+          ],
+          [
+            "srest",
+            0.0
+          ],
+          [
+            "htr0",
+            0.0
+          ]
+        ]
+      }
+    },
+    "True": {
+      "eager": {
+        "gradient": true,
+        "graph": false,
+        "optimizer_steps": [
+          40
+        ],
+        "scheduler_steps": 40,
+        "seconds": 1.1818108938168734,
+        "batch_losses": [
+          69.69129180908203,
+          75.77040100097656
+        ],
+        "max_allocated_mib": 189.51025390625,
+        "max_reserved_mib": 290.0,
+        "snapshot_checks": 2,
+        "detached_clone_pointer_checks": 80
+      },
+      "graph": {
+        "gradient": true,
+        "graph": true,
+        "optimizer_steps": [
+          40
+        ],
+        "scheduler_steps": 40,
+        "seconds": 0.37314540799707174,
+        "batch_losses": [
+          69.69129180908203,
+          75.77040100097656
+        ],
+        "max_allocated_mib": 222.6474609375,
+        "max_reserved_mib": 390.0,
+        "snapshot_checks": 2,
+        "detached_clone_pointer_checks": 0,
+        "actual_steps": 40,
+        "new_rows": 160000,
+        "replayed_rows": 38912
+      },
+      "graph_vs_eager": {
+        "max_abs": 0.0,
+        "nonidentical_tensors": 0,
+        "largest": [
+          [
+            "sside_sc",
+            0.0
+          ],
+          [
+            "sside_b",
+            0.0
+          ],
+          [
+            "sgrp",
+            0.0
+          ],
+          [
+            "srest",
+            0.0
+          ],
+          [
+            "htr0",
+            0.0
+          ]
+        ]
+      }
+    }
+  },
+  "baseline_graph": {
+    "gradient": null,
+    "graph": true,
+    "optimizer_steps": [
+      40
+    ],
+    "scheduler_steps": 40,
+    "seconds": 0.13860260602086782,
+    "batch_losses": [
+      69.6563720703125,
+      75.71460723876953
+    ],
+    "max_allocated_mib": 239.169921875,
+    "max_reserved_mib": 404.0,
+    "snapshot_checks": 0,
+    "detached_clone_pointer_checks": 0
+  },
+  "seconds": 7.066363375168294,
+  "status": "passed",
+  "limits": [
+    "Batch4 smoke; throughput includes graph capture and is not steady-state batch16.",
+    "Both experimental arms split new rows744+256; therefore legacy baseline shape is not a sole causal comparator.",
+    "No checkpoint/cache/core writes; temporary optimizer updates only for integration QA."
+  ]
+}

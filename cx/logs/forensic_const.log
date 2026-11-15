@@ -1,0 +1,6 @@
+fraction of sequences where column is constant over first 2000 rows (cols with >1%):
+[(52, np.float64(0.011)), (53, np.float64(0.011)), (54, np.float64(0.011)), (55, np.float64(0.011)), (56, np.float64(0.011)), (57, np.float64(0.011)), (58, np.float64(0.011)), (59, np.float64(0.011)), (60, np.float64(0.011)), (61, np.float64(0.011)), (62, np.float64(0.011)), (63, np.float64(0.011)), (64, np.float64(0.011)), (65, np.float64(0.011)), (66, np.float64(0.011)), (67, np.float64(0.011)), (68, np.float64(0.011)), (69, np.float64(0.011)), (70, np.float64(0.011)), (71, np.float64(0.011)), (72, np.float64(0.011)), (73, np.float64(0.011))]
+regime 0: n 105, drift sd 0.319, CV corr(first-2000 summary -> later drift) -0.212
+regime 1: n 87, drift sd 0.356, CV corr(first-2000 summary -> later drift) -0.104
+regime 2: n 104, drift sd 0.421, CV corr(first-2000 summary -> later drift) +0.250
+regime 3: n 173, drift sd 0.390, CV corr(first-2000 summary -> later drift) -0.175

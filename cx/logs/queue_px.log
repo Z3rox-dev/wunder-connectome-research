@@ -1,0 +1,5 @@
+[32mActivated conda/uv virtual environment at [36m/venv/main[0m
+[32mActivated conda/uv virtual environment at [36m/venv/main[0m
+[32mActivated conda/uv virtual environment at [36m/venv/main[0m
+./queue_hp3x.sh: line 13: logs/hp3x_eval_1001.log: No space left on device
+./queue_px.sh: line 6: logs/queue_px.out: No space left on device

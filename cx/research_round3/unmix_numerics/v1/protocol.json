@@ -1,0 +1,18 @@
+{
+  "common_sha256": "59665459a0bc8c1a289f476410036e757d510465538a9f63d75089f46b1901f1",
+  "kernel_sha256": "91a24137994ccab0b8af08c032436bcfa74ebc0b8e4a3f3829ad15b1a4294d7b",
+  "script_sha256": "bc482b7ff524b21cf48d7b0e146b9a159f81be2d02fc0fdc20fb1a4104dd27af",
+  "inputs": "Train0..3 first1000 rows, plus Train4..35 for feature-only replication",
+  "targets_read": false,
+  "V1_or_V2_read": false,
+  "training": false,
+  "gpu_used": false,
+  "production_changed": false,
+  "hypothesis": "FP64 interpolation and delta-before-projection stabilize hard argmax without changing its mathematical definition.",
+  "tolerances": {
+    "torch_batch_stream_max": 0.001,
+    "C_torch_max": 0.01,
+    "reset": 0.0
+  },
+  "note": "Arithmetic changes can change old-model predictions at near ties; this is not a score claim."
+}

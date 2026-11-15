@@ -1,0 +1,18 @@
+0 10s
+200 85s
+400 159s
+600 234s
+800 313s
+RUN_DONE SMK_RT192f 937 357s
+SMK_RT192f non-finite values: 0  max |prediction|: 1.981  rows >= 99 with both outputs exactly 0: 0
+r0  SMK_RT192f vs SMK_RT190f: identical True  corr 1.00000  max diff 0.0000  rms ratio 1.0000
+r1  SMK_RT192f vs SMK_RT190f: identical True  corr 1.00000  max diff 0.0000  rms ratio 1.0000
+r2  SMK_RT192f vs SMK_RT190f: identical True  corr 1.00000  max diff 0.0000  rms ratio 1.0000
+r3  SMK_RT192f vs SMK_RT190f: identical False  corr 0.99935  max diff 0.2888  rms ratio 1.0008
+in-sample V2 (production nets saw V2: only a sanity level):  r0 0.8450->0.8450  r1 0.7973->0.7973  r2 0.7547->0.7547  r3 0.4823->0.4839  all 0.7172->0.7177
+0 0s
+500 5s
+1000 10s
+1500 15s
+float32 rows (site): 1873 sequences, routed to the true regime 1873 (100.000 %), wrong: []
+rows rounded to fp16: 1873 sequences, routed to the true regime 1871 (99.893 %), wrong: [(149, 2, 0), (1357, 1, 3)]

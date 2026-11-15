@@ -1,0 +1,11 @@
+disagreement std: median 0.03264627 90% 0.062525935 | mean |p| 0.7667264
+ensemble: V1 0.69725 V2 0.68886 holdout 0.62398
+inv k=0.25: V1 0.69390 V2 0.68584 holdout 0.62086
+inv k=0.5: V1 0.68822 V2 0.68034 holdout 0.61538
+inv k=1.0: V1 0.67709 V2 0.66939 holdout 0.60470
+inv k=2.0: V1 0.65957 V2 0.65199 holdout 0.58821
+exp k=0.25: V1 0.67265 V2 0.66518 holdout 0.60059
+exp k=0.5: V1 0.63729 V2 0.63053 holdout 0.56786
+exp k=1.0: V1 0.57048 V2 0.56429 holdout 0.50792
+exp k=2.0: V1 0.46802 V2 0.46172 holdout 0.41852
+corr(disagreement, |error|) t0 0.09568778506286797 t1 0.08780054648650555

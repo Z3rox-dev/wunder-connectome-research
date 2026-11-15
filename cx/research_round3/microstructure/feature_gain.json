@@ -1,0 +1,47 @@
+{
+  "scope": "In-sample GBM split gain, descriptive only; not permutation importance or causal contribution.",
+  "target": {
+    "0": {
+      "prediction_fraction": 0.05805847687158853,
+      "hidden_fraction": 0.25057398037612394,
+      "context_fraction": 0.1973183085901887,
+      "conditional_flow_fraction": 0.49404923416209884,
+      "by_instrument_gain_fraction": [
+        0.2303480009728994,
+        0.2637012331891994
+      ],
+      "by_class_gain_fraction": [
+        0.10272740640759893,
+        0.13294405221858221,
+        0.12280997151226533,
+        0.13556780402365234
+      ],
+      "by_tau_gain_fraction": [
+        0.02312776085793957,
+        0.09914995768724567,
+        0.3717715156169136
+      ]
+    },
+    "1": {
+      "prediction_fraction": 0.02155651893654017,
+      "hidden_fraction": 0.20138158303711595,
+      "context_fraction": 0.2686189017219681,
+      "conditional_flow_fraction": 0.5084429963043757,
+      "by_instrument_gain_fraction": [
+        0.24500918207657235,
+        0.2634338142278034
+      ],
+      "by_class_gain_fraction": [
+        0.12928951768907804,
+        0.1353373479787807,
+        0.0891189389507086,
+        0.1546971916858084
+      ],
+      "by_tau_gain_fraction": [
+        0.020156909627724727,
+        0.10305231982879541,
+        0.3852337668478556
+      ]
+    }
+  }
+}

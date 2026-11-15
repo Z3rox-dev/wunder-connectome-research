@@ -1,0 +1,33 @@
+[W1113 12:38:30.526147819 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 400556032 bytes (free: 267452416, total: 25250627584).
+
+==================== CT3 OOF VERIFY — STANDARD UNWEIGHTED ====================
+Teacher                     ALL       r0       r1       r2       r3   boot_diff +- sd (vs CTF)
+CTF                     0.69983  0.81739  0.78774  0.74852  0.45039
+WL5G_xf                 0.69926  0.81452  0.78860  0.75023  0.45093  -0.00050 +- 0.00094
+CT3_protected           0.70084  0.81816  0.78883  0.75046  0.45223  +0.00102 +- 0.00018
+
+==================== CT3 OOF VERIFY — QUIET-WEIGHTED (1x/3x/5x) ====================
+Teacher                     ALL       r0       r1       r2       r3   boot_diff +- sd (vs CTF)
+CTF                     0.67363  0.81500  0.78471  0.74235  0.43131
+WL5G_xf                 0.67248  0.81212  0.78585  0.74295  0.43014  -0.00107 +- 0.00122
+CT3_protected           0.67460  0.81576  0.78597  0.74417  0.43292  +0.00098 +- 0.00023
+
+==================== CT3 OOF VERIFY — PER-REGIME QUOTE-AGE CELLS ====================
+Teacher                   r0<100r0:100-300   r0>=300    r1<300   r1>=300    r2<300   r2>=300    r3<300 r3:300-1k  r3>=1000
+CTF                      0.82472   0.66508   0.65857   0.78937   0.56270   0.75195   0.64572   0.46258   0.36873   0.33401
+WL5G_xf                  0.82176   0.66652   0.65630   0.79010   0.57838   0.75431   0.62857   0.46394   0.36681   0.31380
+CT3_protected            0.82543   0.66769   0.65857   0.79039   0.57310   0.75396   0.64572   0.46455   0.36947   0.33401
+
+[VERIFY VALID] ALL_unw=0.70084 ALL_qw=0.67460 r2>=300=0.64572 r3>=1000=0.33401
+Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.
+Have fun!
+Traceback (most recent call last):
+  File "/workspace/cx/agy_exp/build_ct3_s2.py", line 184, in <module>
+    main()
+  File "/workspace/cx/agy_exp/build_ct3_s2.py", line 111, in main
+    np.lib.format.write_array(p_v.stdin, P_ct3f_f16, version=(1, 0))
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_format_impl.py", line 772, in write_array
+    array.tofile(fp)
+OSError: obtaining file position failed
+Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.
+Have fun!

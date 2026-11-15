@@ -1,0 +1,104 @@
+REVIEW INDIPENDENTE R-DROP — 9 NOVEMBRE 2026
+
+Esito: PASS per la ricetta esatta di run_queue.py. Nessun difetto bloccante
+individuato. Questo smoke verifica implementazione e capacità di esecuzione;
+non misura generalizzazione, score o stabilità di otto epoche.
+
+File letti: PROTOCOL.txt, method.py, train_rdrop.py, run_queue.py; confronto
+con train.py GraphStep e Net.forward/common.predict in common.py.
+Non ho modificato core, method.py, trainer o runner. Il benchmark aggiorna
+solo copie temporanee del checkpoint LE8T_s300, senza salvare pesi.
+
+1. OBIETTIVO
+
+method.py:11-15 implementa 0.5*(KL(a||b)+KL(b||a)), sommata sui 15 bin
+e sui due target, con gradienti attraverso entrambe le viste.
+Il confronto numerico con due KL esplicite dà errore massimo 2.38e-7;
+simmetria e KL su logits identici sono esatte. I gradienti di entrambe
+le viste sono non nulli. I gradienti KL delle righe con peso zero sono zero.
+
+method.py:18-36 conserva Pearson, MSE e CE di ciascuna vista, poi media
+le due supervised loss. KL usa lo stesso rw della CE, con identico
+denominatore. Alpha0 coincide esattamente, in loss e gradienti CPU,
+con la media calcolata separatamente. La scala alpha1 è relativa alla
+MEDIA delle supervised loss: è l'adattamento dichiarato, non una pretesa
+replica numerica di qualsiasi convenzione del paper originale.
+
+2. DUE VISTE E STATO
+
+method.py:39-48 chiama due volte model sulla stessa shape e sul medesimo
+stato in ingresso; conserva lo stato della prima vista. common.py:900-901
+applica odrop dopo la ricorrenza. Per LE8T hskip=0, evt=0, drop=0,
+fdrop=0: il dropout non modifica lo stato da propagare.
+
+Su input Train reali: differenza massima fra stati restituiti 0, mutazione
+dello stato in ingresso 0, mentre le uscite dei due branch differiscono.
+La valutazione con odrop=.1 e odrop=0 produce uscite e stati identici
+(errore massimo 0), perché model.eval disabilita il dropout.
+
+3. PARITÀ SENZA DROPOUT
+
+Provati stato iniziale nullo e stato continuato, due passaggi interi
+della stessa shape. Loss, uscite e KL sono identici.
+FP32: errore relativo L2 dei gradienti 7.61e-9 / 8.58e-9;
+errore massimo assoluto 1.49e-8.
+BF16: errore relativo L2 0.000496 / 0.000540, coseno almeno 0.999999854;
+massimo assoluto 0.0009765625. È la differenza di arrotondamento fra
+un accumulo completo e due mezzi backward; non un errore dell'obiettivo.
+Il controllo alpha0 a due forward è quindi importante anche numericamente.
+
+4. CUDA GRAPH E RNG
+
+Capture di due forward interi, input e pesi mantenuti fissi, senza update:
+RMSE fra viste nei quattro replay 0.3345–0.6359;
+RMSE della prima vista fra replay successivi 0.4015–0.4496.
+Il generatore casuale avanza; i branch non condividono accidentalmente
+una maschera e il replay non ricicla sempre quella di capture.
+
+Il benchmark usa il GraphStep estratto dal train.py corrente, sostituendo
+solo _body nello stesso modo del wrapper. Include warm-up su side stream,
+due grafi first/continuing, pool condiviso, copie di stato, clip gradienti,
+AdamW fused e OneCycle eager; loss compilate e FASTSCAN abilitato.
+
+5. MEMORIA E TEMPO
+
+Input reali: 16 sequenze Train, quattro per regime, chunk1000.
+Ventì optimizer step temporanei misurati per braccio:
+
+alpha0: media 7.040 ms/step, mediana 7.091 ms;
+        picco allocato 0.869 GB, riservato 1.049 GB.
+alpha1: media 6.729 ms/step, mediana 6.705 ms;
+        picco allocato 0.886 GB, riservato 1.082 GB.
+
+Entrambi finiscono con loss finite. Il campione temporale è corto, i job
+condividono la GPU e il secondo riusa cache di compilazione: non dedurre
+che alpha1 sia più veloce. I picchi includono i tensori vivi nello smoke,
+ma non la successiva inferenza di tutta Valid o i buffer dati di un job lungo.
+Non costituiscono una previsione precisa dei tempi di otto epoche.
+
+6. WRAPPER, RICETTA E LIMITI
+
+train_rdrop.py:30-32 rimuove odrop soltanto dalla lista di opzioni vietate
+dal vecchio GraphStep; train.py:78 continua ad assegnarlo al modello.
+Il dataset, producer, batch, chunk, numero di update e scheduler restano
+quelli del train.py. run_queue.py:16-20 usa la ricetta LE8T e due lane
+alpha0/alpha1 con gli stessi quattro semi. I due branch non vengono
+concatenati lungo B, evitando il noto cambiamento numerico Unmix BF16.
+
+Nota minore già segnalata a root: train_rdrop.py:38 registra eval_bs=16
+come default, mentre install_precision usa default64 se CX_EVAL_BS manca.
+run_queue.py:38 imposta esplicitamente16, quindi i job previsti sono corretti.
+Se si rende il wrapper utilizzabile fuori runner, uniformare quel default.
+
+Il log mostra una warning PyTorch sul nodo AccumulateGrad mantenuto vivo
+fra stream; capture e replay hanno comunque completato. Non è stato
+soppresso il messaggio. Il warning di conversione tensore→scalare riguarda
+soltanto la registrazione delle misure dello smoke.
+
+La correttezza dello stato richiede la ricetta esatta: varianti future come
+hskip=2 costruirebbero memoria dopo odrop e richiederebbero una nuova review.
+Gli assert del wrapper non intendono validare tutte le combinazioni future.
+
+Artefatti: smoke_review.py, smoke_review.json, smoke_review.log.
+Lo JSON contiene hash dei sorgenti esaminati e del GraphStep estratto,
+identificativi delle sequenze e tutte le misure. Nessun nuovo score Valid.

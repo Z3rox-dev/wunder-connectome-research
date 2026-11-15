@@ -1,0 +1,14 @@
+regime 0 corr(p0,p1) on scored V1 -0.8934  corr(y0,y1) -0.7553
+regime 1 corr(p0,p1) on scored V1 -0.9436  corr(y0,y1) -0.8082
+regime 2 corr(p0,p1) on scored V1 -0.9743  corr(y0,y1) -0.8998
+regime 3 corr(p0,p1) on scored V1 -0.8063  corr(y0,y1) -0.9387
+ t0 r0 coef [ 0.964 -0.015 -0.006]  V2 raw 0.8148 new 0.8148
+ t0 r1 coef [1.038 0.071 0.005]  V2 raw 0.7725 new 0.7725
+ t0 r2 coef [ 0.933  0.036 -0.037]  V2 raw 0.7306 new 0.7304
+ t0 r3 coef [1.024 0.06  0.022]  V2 raw 0.4344 new 0.4335
+t0 V2 global raw 0.6858 new 0.6859
+ t1 r0 coef [-0.048  0.926 -0.026]  V2 raw 0.8198 new 0.8197
+ t1 r1 coef [-0.087  0.878 -0.041]  V2 raw 0.7791 new 0.7788
+ t1 r2 coef [ 0.181  1.066 -0.087]  V2 raw 0.7366 new 0.7381
+ t1 r3 coef [-0.049  0.886 -0.109]  V2 raw 0.4315 new 0.4313
+t1 V2 global raw 0.6943 new 0.6948

@@ -1,0 +1,3 @@
+{'t0': 0.6897564779050325, 't1': 0.6973052476943588, 'weighted_pearson': 0.6935308627996957, 'selected_rows': 3528273}
+us/row incl. scorer overhead: 68.7  -> full test (39.4M rows) est. 45.1 min here
+CHECK_U22_DONE

@@ -1,0 +1,223 @@
+bin m1 [[-3.89 -2.29 -1.49 -0.7  -0.34 -0.08 -0.02  0.    0.02  0.08  0.33  0.81
+   1.63  2.58  3.96]
+ [-3.89 -2.3  -1.5  -0.71 -0.34 -0.08 -0.02  0.    0.02  0.07  0.33  0.81
+   1.65  2.55  3.96]] m0 [[1.97 1.5  1.22 0.83 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.27 1.59
+  1.99]
+ [1.97 1.51 1.22 0.84 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.28 1.58
+  1.99]]
+Namespace(name='LE8TND_s300', hid=192, layers=2, cell='mingru-H192', proj=0, drop=0.0, epochs=8.0, bs=16, nb=15, fold='', sam=0.0, rw3=1.0, ema=0.0, stdz=0, yclip=0.0, odrop=0.0, innoise=0.0, chunk=1000, lr=0.001, wd=0.01, mse=0.1, maskw='data/train_pm.npy', maskfloor=0.1, nodiff=True, seed=300, teacher='data/train_tch10.npy', kd=0.0, addvalid='v1', ple=0, knots=16, evals=4, enc='', f32=-1, nseq=0, aux=0.0, ssl=0.0, dist=1.0, slow='', init='', regime=0.0, mirror='', td=0.0, validonly='', shift=0, aug='', swap=0.0, i1aux=0.0, swapw=1.0, flags=0, unmix=1, fdrop=0.0, taps=0, wpow=1.0, center='', zero='', cew=0.0, evt=0, joint=0, nolabel=False, headmlp=0, fut=0.0, hind2='', hid1=256, hw=1.0, feedh=1, laghack=0, hind=0.0, occ=0.0, b1=0.9, b2=0.999, pmirror=0.5, chrono=0.0, kdanneal=0, gdiag=0, kdext=0.0, seqw='', seqwpow=1.0, tsoft='', tsw=1.0, mh=1, wcw=1.0, plr=0, hawk=0, look='', rblab='', rba=1.0, vrep=0, qimb=0, hier=0, siam=0, sside=0, hskip=0, reset=0, gmom=0.0, hlg=0.0, kdcorr=0.0, qage=0, senc=0, kdyw=0.0, kdws='y', subset='', vkd=1.0, kdreg='0.5,0.5,0.5,2', sx='', jit=0.0, seqcorr=0.0, dclip=5.0, sxev=0, kdc1=1.0, aux4=0.0, auxfs=0.0, fast=1, graph=1, evd=0, swa=0.0, swalr=0.0, period=0, opt='adamw', curric=0.0, curmode='small', vfloor=-1.0, kdmf=-1.0, kdaux='', kdauxw=1.0, smear=0.0, mixup=0.0, trainp='', qdw=0.0, vgroup='', tw=0.0, twp=0.5, dann=0.0, lablarge=1.0, winset='', winmode='rand', compile=1, win=0, burn=300, wbs=64) 433374
+fast: fused AdamW, compiled losses, Triton minGRU scan, no per-chunk sync
+E1028 19:53:36.036000 468107 site-packages/torch/_subclasses/fake_tensor.py:3212] [0/0] failed while attempting to run meta for aten.mm.default
+E1028 19:53:36.036000 468107 site-packages/torch/_subclasses/fake_tensor.py:3212] [0/0] Traceback (most recent call last):
+E1028 19:53:36.036000 468107 site-packages/torch/_subclasses/fake_tensor.py:3212] [0/0]   File "/venv/main/lib/python3.12/site-packages/torch/_subclasses/fake_tensor.py", line 3208, in _dispatch_impl
+E1028 19:53:36.036000 468107 site-packages/torch/_subclasses/fake_tensor.py:3212] [0/0]     r = func(*args, **kwargs)
+E1028 19:53:36.036000 468107 site-packages/torch/_subclasses/fake_tensor.py:3212] [0/0]         ^^^^^^^^^^^^^^^^^^^^^
+E1028 19:53:36.036000 468107 site-packages/torch/_subclasses/fake_tensor.py:3212] [0/0]   File "/venv/main/lib/python3.12/site-packages/torch/_ops.py", line 916, in __call__
+E1028 19:53:36.036000 468107 site-packages/torch/_subclasses/fake_tensor.py:3212] [0/0]     return self._op(*args, **kwargs)
+E1028 19:53:36.036000 468107 site-packages/torch/_subclasses/fake_tensor.py:3212] [0/0]            ^^^^^^^^^^^^^^^^^^^^^^^^^
+E1028 19:53:36.036000 468107 site-packages/torch/_subclasses/fake_tensor.py:3212] [0/0]   File "/venv/main/lib/python3.12/site-packages/torch/_prims_common/wrappers.py", line 313, in _fn
+E1028 19:53:36.036000 468107 site-packages/torch/_subclasses/fake_tensor.py:3212] [0/0]     result = fn(*args, **kwargs)
+E1028 19:53:36.036000 468107 site-packages/torch/_subclasses/fake_tensor.py:3212] [0/0]              ^^^^^^^^^^^^^^^^^^^
+E1028 19:53:36.036000 468107 site-packages/torch/_subclasses/fake_tensor.py:3212] [0/0]   File "/venv/main/lib/python3.12/site-packages/torch/_meta_registrations.py", line 2580, in meta_mm
+E1028 19:53:36.036000 468107 site-packages/torch/_subclasses/fake_tensor.py:3212] [0/0]     torch._check(
+E1028 19:53:36.036000 468107 site-packages/torch/_subclasses/fake_tensor.py:3212] [0/0]   File "/venv/main/lib/python3.12/site-packages/torch/__init__.py", line 2140, in _check
+E1028 19:53:36.036000 468107 site-packages/torch/_subclasses/fake_tensor.py:3212] [0/0]     _check_with(RuntimeError, cond, message)
+E1028 19:53:36.036000 468107 site-packages/torch/_subclasses/fake_tensor.py:3212] [0/0]   File "/venv/main/lib/python3.12/site-packages/torch/__init__.py", line 2118, in _check_with
+E1028 19:53:36.036000 468107 site-packages/torch/_subclasses/fake_tensor.py:3212] [0/0]     raise error_type(message_evaluated)
+E1028 19:53:36.036000 468107 site-packages/torch/_subclasses/fake_tensor.py:3212] [0/0] RuntimeError: a and b must have same reduction dim, but got [16000, 112] X [288, 192].
+Traceback (most recent call last):
+  File "/workspace/cx/train.py", line 368, in <module>
+    if GS is not None: tl = GS.batch(x, y, w, M2, tch, rbl, kdr); step += nch
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/train.py", line 279, in batch
+    s._load(c, F); l, ns = s._body(first); opt.step(); sched.step(); _swalr(); tl += l
+                           ^^^^^^^^^^^^^^
+  File "/workspace/cx/train.py", line 257, in _body
+    o, ns = model(s.sx, None if first else s.state)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1261, in compile_wrapper
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py", line 2649, in __call__
+    result = self._torchdynamo_orig_backend(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py", line 2333, in __call__
+    result = self._inner_convert(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py", line 778, in __call__
+    result = _compile(
+             ^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py", line 2116, in _compile
+    guarded_code, tracer_output = compile_inner(code, one_graph, hooks)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_utils_internal.py", line 114, in wrapper_function
+    return function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py", line 1701, in compile_inner
+    result = _compile_inner(code, one_graph, hooks)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py", line 1761, in _compile_inner
+    dynamo_output = compile_frame(
+                    ^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py", line 1598, in compile_frame
+    bytecode, tracer_output = transform_code_object(code, transform)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/bytecode_transformation.py", line 1843, in transform_code_object
+    tracer_output = transformations(instructions, code_options)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py", line 1569, in transform
+    tracer_output = trace_frame(
+                    ^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py", line 369, in _fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py", line 968, in trace_frame
+    run_tracer()
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py", line 949, in run_tracer
+    tracer.run()
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 2094, in run
+    while self.step():
+          ^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 1752, in step
+    self.exception_handler(e)
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 2974, in exception_handler
+    bubble_exception_to_interpreter()
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 2924, in bubble_exception_to_interpreter
+    raise e.with_traceback(raised_exception.__traceback__) from None
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 1747, in step
+    self.dispatch_table[inst.opcode](self, inst)
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 1105, in wrapper
+    return inner_fn(self, inst)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 4750, in CALL
+    self._call(inst)
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 4741, in _call
+    self.call_function(fn, args, kwargs)
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 1637, in call_function
+    self.push(fn.call_function(self, args, kwargs))  # type: ignore[arg-type]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/variables/lazy.py", line 707, in realize_and_forward
+    return getattr(self.realize(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/variables/nn_module.py", line 1372, in call_function
+    return variables.UserFunctionVariable(fn, source=source).call_function(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/variables/functions.py", line 971, in call_function
+    return super().call_function(tx, args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/variables/functions.py", line 577, in call_function
+    return tx.inline_user_function_return(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 1665, in inline_user_function_return
+    return InliningInstructionTranslator.inline_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 5996, in inline_call
+    return tracer.inline_call_()
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 6231, in inline_call_
+    self.run()
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 2094, in run
+    while self.step():
+          ^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 1752, in step
+    self.exception_handler(e)
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 2975, in exception_handler
+    raise raised_exception
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 1747, in step
+    self.dispatch_table[inst.opcode](self, inst)
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 1105, in wrapper
+    return inner_fn(self, inst)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 4750, in CALL
+    self._call(inst)
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 4741, in _call
+    self.call_function(fn, args, kwargs)
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 1637, in call_function
+    self.push(fn.call_function(self, args, kwargs))  # type: ignore[arg-type]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/variables/lazy.py", line 707, in realize_and_forward
+    return getattr(self.realize(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/variables/nn_module.py", line 1372, in call_function
+    return variables.UserFunctionVariable(fn, source=source).call_function(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/variables/functions.py", line 971, in call_function
+    return super().call_function(tx, args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/variables/functions.py", line 577, in call_function
+    return tx.inline_user_function_return(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 1665, in inline_user_function_return
+    return InliningInstructionTranslator.inline_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 5996, in inline_call
+    return tracer.inline_call_()
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 6231, in inline_call_
+    self.run()
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 2094, in run
+    while self.step():
+          ^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 1752, in step
+    self.exception_handler(e)
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 2975, in exception_handler
+    raise raised_exception
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 1747, in step
+    self.dispatch_table[inst.opcode](self, inst)
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 1105, in wrapper
+    return inner_fn(self, inst)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 4750, in CALL
+    self._call(inst)
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 4741, in _call
+    self.call_function(fn, args, kwargs)
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 1637, in call_function
+    self.push(fn.call_function(self, args, kwargs))  # type: ignore[arg-type]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/variables/lazy.py", line 707, in realize_and_forward
+    return getattr(self.realize(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/variables/torch.py", line 3512, in call_function
+    tensor_variable = wrap_fx_proxy(
+                      ^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/variables/builder.py", line 3770, in wrap_fx_proxy
+    return wrap_fx_proxy_cls(target_cls=TensorVariable, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/variables/builder.py", line 3845, in wrap_fx_proxy_cls
+    out: VTTypeAlias = _wrap_fx_proxy(
+                       ^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/variables/builder.py", line 3976, in _wrap_fx_proxy
+    example_value = get_fake_value(proxy.node, tx, allow_non_graph_fake=True)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/utils.py", line 4098, in get_fake_value
+    return _get_fake_value_impl(node, tx, allow_non_graph_fake)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/_dynamo/utils.py", line 4345, in _get_fake_value_impl
+    raise FakeTensorObservedException(msg, real_stack=e.real_stack) from None
+torch._dynamo.exc.TorchRuntimeError: RuntimeError when making fake tensor call
+  Explanation: Dynamo failed to run FX node with fake tensors: call_function <built-in function linear>(*(FakeTensor(..., device='cuda:0', size=(16, 1000, 112)), Parameter(FakeTensor(..., device='cuda:0', size=(192, 288), requires_grad=True)), Parameter(FakeTensor(..., device='cuda:0', size=(192,), requires_grad=True))), **{}): got RuntimeError('a and b must have same reduction dim, but got [16000, 112] X [288, 192].')
+  Hint: Your code may result in an error when running in eager. Please double check that your code doesn't contain a similar error when actually running eager/uncompiled. You can do this by removing the `torch.compile` call, or by using `torch.compiler.set_stance("force_eager")`. 
+
+  Developer debug context: 
+
+ For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb4315.html
+
+from user code:
+   File "/workspace/cx/common.py", line 724, in forward
+    o, h = self.rnn(f, h)
+           ^^^^^^^^^^^^^^
+  File "/workspace/cx/common.py", line 522, in forward
+    x = self.inp(f); hs = []
+        ^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/linear.py", line 134, in forward
+    return F.linear(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Set TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). For even more developer context, set TORCH_LOGS="+dynamo"
+

@@ -1,0 +1,4 @@
+RBL5a1_s96                   valid 0.6927 | train-mix valid 0.6479 | train-holdout 0.6226 | regimes[0.807 0.779 0.736 0.444]
+RBL5a05_s96                  valid 0.6926 | train-mix valid 0.6477 | train-holdout 0.6234 | regimes[0.808 0.779 0.736 0.443]
+UT10_s96                     valid 0.6926 | train-mix valid 0.6479 | train-holdout 0.6229 | regimes[0.807 0.779 0.737 0.443]
+ENSEMBLE of all              valid 0.6930 | train-mix valid 0.6482 | train-holdout 0.6234 | regimes[0.808 0.779 0.737 0.444]

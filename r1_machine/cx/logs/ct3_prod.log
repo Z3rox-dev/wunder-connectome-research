@@ -1,0 +1,35 @@
+production members [96, 197] 1-view
+valid 0 27s
+valid 384 51s
+valid 768 75s
+valid 1152 99s
+valid 1536 121s
+train 0 145s
+train 384 169s
+train 768 193s
+train 1152 217s
+train 1536 241s
+train 1920 265s
+train 2304 289s
+train 2688 313s
+train 3072 337s
+train 3456 361s
+train 3840 385s
+train 4224 409s
+train 4608 433s
+train 4992 457s
+train 5376 481s
+train 5760 505s
+train 6144 528s
+train 6528 552s
+train 6912 576s
+train 7296 600s
+train 7680 624s
+train 8064 648s
+train 8448 672s
+train 8832 696s
+train 9216 720s
+train 9600 745s
+train 9984 769s
+train 10368 783s
+PREDICT_DONE prod

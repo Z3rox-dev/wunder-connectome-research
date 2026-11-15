@@ -1,0 +1,193 @@
+bin m1 [[-3.89 -2.29 -1.49 -0.7  -0.34 -0.08 -0.02  0.    0.02  0.08  0.33  0.81
+   1.63  2.58  3.96]
+ [-3.89 -2.3  -1.5  -0.71 -0.34 -0.08 -0.02  0.    0.02  0.07  0.33  0.81
+   1.65  2.55  3.96]] m0 [[1.97 1.5  1.22 0.83 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.27 1.59
+  1.99]
+ [1.97 1.51 1.22 0.84 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.28 1.58
+  1.99]]
+Namespace(name='LE5S_s197', hid=192, layers=2, cell='mingru-H192-s16', proj=0, drop=0.0, epochs=5.0, bs=16, nb=15, fold='', sam=0.0, rw3=1.0, ema=0.0, stdz=0, yclip=0.0, odrop=0.0, innoise=0.0, chunk=1000, lr=0.001, wd=0.01, mse=0.1, maskw='data/train_pm.npy', maskfloor=0.1, nodiff=False, seed=197, teacher='data/train_tch10.npy', kd=0.0, addvalid='v1', ple=0, knots=16, evals=4, enc='', f32=-1, nseq=0, aux=0.0, ssl=0.0, dist=1.0, slow='', init='', regime=0.0, mirror='', td=0.0, validonly='', shift=0, aug='', swap=0.0, i1aux=0.0, swapw=1.0, flags=0, unmix=1, fdrop=0.0, taps=0, wpow=1.0, center='', zero='', cew=0.0, evt=0, joint=0, nolabel=False, headmlp=0, fut=0.0, hind2='', hid1=256, hw=1.0, feedh=1, laghack=0, hind=0.0, occ=0.0, b1=0.9, b2=0.999, pmirror=0.5, chrono=0.0, kdanneal=0, gdiag=0, kdext=0.0, seqw='', seqwpow=1.0, tsoft='', tsw=1.0, mh=1, wcw=1.0, plr=0, hawk=0, look='', rblab='', rba=1.0, vrep=3, qimb=0, hier=128, siam=0, sside=48, hskip=0, reset=0, gmom=0.0, hlg=0.0, kdcorr=0.0, qage=0, senc=0, kdyw=0.0, kdws='y', subset='', vkd=1.0, kdreg='0.5,0.5,0.5,2', sx='', jit=0.0, seqcorr=0.0, dclip=5.0, sxev=0, kdc1=1.0, aux4=0.0, auxfs=0.0, fast=1, graph=1, evd=0, swa=0.0, swalr=0.0, period=0, mixup=0.0, trainp='', qdw=0.0, vgroup='', tw=0.0, twp=0.5, dann=0.0, lablarge=1.0, winset='', winmode='rand', compile=1, win=0, burn=300, wbs=64) 542382
+fast: fused AdamW, compiled losses, Triton minGRU scan, no per-chunk sync
+/venv/main/lib/python3.12/site-packages/torch/autograd/graph.py:1072: UserWarning: The AccumulateGrad node's stream does not match the stream of the node that produced the incoming gradient. This may incur unnecessary synchronization and break CUDA graph capture if the AccumulateGrad node's stream is the default stream. This mismatch is caused by an AccumulateGrad node created prior to the current iteration being kept alive. This can happen if the autograd graph is still being kept alive by tensors such as the loss, or if you are using DDP, which will stash a reference to the node. To resolve the mismatch, delete all references to the autograd graph or ensure that DDP initialization is performed under the same stream as subsequent forwards. If the mismatch is intentional, you can use torch.autograd.graph.set_warn_on_accumulate_grad_stream_mismatch(False) to suppress this warning. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/input_buffer.cpp:310.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+graph: captured first-chunk and continuing-chunk steps
+b 0/3482 loss 6.3872 lr 4.01e-05 t 3s
+b 20/3482 loss 4.8476 lr 7.41e-05 t 7s
+b 40/3482 loss 4.1959 lr 1.66e-04 t 11s
+b 60/3482 loss 4.1014 lr 3.03e-04 t 16s
+b 80/3482 loss 4.0142 lr 4.68e-04 t 20s
+b 100/3482 loss 4.0320 lr 6.40e-04 t 24s
+b 120/3482 loss 4.1093 lr 7.96e-04 t 28s
+b 140/3482 loss 4.1977 lr 9.17e-04 t 33s
+b 160/3482 loss 4.1800 lr 9.87e-04 t 37s
+b 180/3482 loss 3.8123 lr 1.00e-03 t 41s
+b 200/3482 loss 3.8272 lr 1.00e-03 t 45s
+b 220/3482 loss 3.7624 lr 1.00e-03 t 50s
+b 240/3482 loss 3.8325 lr 9.99e-04 t 54s
+b 260/3482 loss 3.8916 lr 9.98e-04 t 58s
+b 280/3482 loss 4.0300 lr 9.97e-04 t 62s
+b 300/3482 loss 4.1582 lr 9.96e-04 t 67s
+b 320/3482 loss 3.6376 lr 9.95e-04 t 71s
+b 340/3482 loss 3.9260 lr 9.94e-04 t 75s
+b 360/3482 loss 3.6930 lr 9.92e-04 t 79s
+b 380/3482 loss 3.7386 lr 9.90e-04 t 84s
+b 400/3482 loss 3.7535 lr 9.88e-04 t 88s
+b 420/3482 loss 4.0306 lr 9.86e-04 t 92s
+b 440/3482 loss 3.9889 lr 9.84e-04 t 96s
+b 460/3482 loss 3.7483 lr 9.82e-04 t 101s
+b 480/3482 loss 3.7378 lr 9.79e-04 t 105s
+b 500/3482 loss 3.9378 lr 9.76e-04 t 109s
+b 520/3482 loss 3.5213 lr 9.73e-04 t 113s
+b 540/3482 loss 3.7689 lr 9.70e-04 t 118s
+b 560/3482 loss 3.5145 lr 9.67e-04 t 122s
+b 580/3482 loss 3.7110 lr 9.63e-04 t 126s
+b 600/3482 loss 3.9935 lr 9.59e-04 t 131s
+b 620/3482 loss 3.4278 lr 9.56e-04 t 135s
+b 640/3482 loss 3.6733 lr 9.52e-04 t 139s
+b 660/3482 loss 3.9784 lr 9.48e-04 t 143s
+b 680/3482 loss 3.6705 lr 9.43e-04 t 148s
+b 700/3482 loss 3.8027 lr 9.39e-04 t 152s
+b 720/3482 loss 3.6083 lr 9.34e-04 t 156s
+b 740/3482 loss 3.7661 lr 9.29e-04 t 160s
+b 760/3482 loss 4.0575 lr 9.24e-04 t 165s
+b 780/3482 loss 3.5310 lr 9.19e-04 t 169s
+b 800/3482 loss 3.6466 lr 9.14e-04 t 173s
+b 820/3482 loss 4.0622 lr 9.09e-04 t 177s
+b 840/3482 loss 3.9101 lr 9.03e-04 t 181s
+b 860/3482 loss 3.5884 lr 8.97e-04 t 186s
+EVAL {"v1": 0.6831772891215699, "v1_t": [0.6808, 0.6855], "v1_all": 0.5078456708786834, "v2": 0.6761196973565788, "v2_t": [0.6729, 0.6793], "v2_all": 0.4979638742776207, "b": 869, "t": 222.90024590492249}
+b 880/3482 loss 3.4880 lr 8.92e-04 t 225s
+b 900/3482 loss 3.7628 lr 8.86e-04 t 230s
+b 920/3482 loss 3.7017 lr 8.79e-04 t 234s
+b 940/3482 loss 3.6875 lr 8.73e-04 t 238s
+b 960/3482 loss 3.7276 lr 8.67e-04 t 242s
+b 980/3482 loss 3.4335 lr 8.60e-04 t 247s
+b 1000/3482 loss 3.4885 lr 8.54e-04 t 251s
+b 1020/3482 loss 3.6130 lr 8.47e-04 t 255s
+b 1040/3482 loss 3.7070 lr 8.40e-04 t 259s
+b 1060/3482 loss 4.0426 lr 8.33e-04 t 264s
+b 1080/3482 loss 3.4057 lr 8.26e-04 t 268s
+b 1100/3482 loss 3.6846 lr 8.19e-04 t 272s
+b 1120/3482 loss 3.6818 lr 8.11e-04 t 276s
+b 1140/3482 loss 3.7327 lr 8.04e-04 t 281s
+b 1160/3482 loss 3.7353 lr 7.96e-04 t 285s
+b 1180/3482 loss 3.6014 lr 7.88e-04 t 289s
+b 1200/3482 loss 3.2243 lr 7.81e-04 t 293s
+b 1220/3482 loss 3.4810 lr 7.73e-04 t 298s
+b 1240/3482 loss 3.7011 lr 7.65e-04 t 302s
+b 1260/3482 loss 3.6396 lr 7.57e-04 t 306s
+b 1280/3482 loss 3.9086 lr 7.48e-04 t 310s
+b 1300/3482 loss 3.3757 lr 7.40e-04 t 315s
+b 1320/3482 loss 3.7503 lr 7.32e-04 t 319s
+b 1340/3482 loss 3.4211 lr 7.23e-04 t 323s
+b 1360/3482 loss 3.4860 lr 7.15e-04 t 328s
+b 1380/3482 loss 3.6643 lr 7.06e-04 t 332s
+b 1400/3482 loss 3.5038 lr 6.97e-04 t 336s
+b 1420/3482 loss 3.4625 lr 6.89e-04 t 340s
+b 1440/3482 loss 3.7551 lr 6.80e-04 t 344s
+b 1460/3482 loss 3.7059 lr 6.71e-04 t 349s
+b 1480/3482 loss 4.0841 lr 6.62e-04 t 353s
+b 1500/3482 loss 3.5391 lr 6.53e-04 t 357s
+b 1520/3482 loss 3.9868 lr 6.44e-04 t 361s
+b 1540/3482 loss 3.7483 lr 6.35e-04 t 366s
+b 1560/3482 loss 3.5202 lr 6.26e-04 t 370s
+b 1580/3482 loss 3.6338 lr 6.17e-04 t 374s
+b 1600/3482 loss 3.4555 lr 6.07e-04 t 378s
+b 1620/3482 loss 3.4928 lr 5.98e-04 t 383s
+b 1640/3482 loss 3.4429 lr 5.89e-04 t 387s
+b 1660/3482 loss 3.9459 lr 5.79e-04 t 391s
+b 1680/3482 loss 3.8226 lr 5.70e-04 t 395s
+b 1700/3482 loss 3.6792 lr 5.61e-04 t 400s
+b 1720/3482 loss 3.4646 lr 5.51e-04 t 404s
+EVAL {"v1": 0.6959648553857176, "v1_t": [0.6936, 0.6984], "v1_all": 0.531992080187742, "v2": 0.6834724805334466, "v2_t": [0.6792, 0.6878], "v2_all": 0.5185362300969609, "b": 1739, "t": 441.74999046325684}
+b 1740/3482 loss 3.8310 lr 5.42e-04 t 442s
+b 1760/3482 loss 3.8369 lr 5.32e-04 t 446s
+b 1780/3482 loss 3.5388 lr 5.23e-04 t 450s
+b 1800/3482 loss 3.9956 lr 5.13e-04 t 455s
+b 1820/3482 loss 3.4720 lr 5.04e-04 t 459s
+b 1840/3482 loss 3.3946 lr 4.94e-04 t 463s
+b 1860/3482 loss 3.6008 lr 4.85e-04 t 467s
+b 1880/3482 loss 3.8724 lr 4.75e-04 t 472s
+b 1900/3482 loss 3.6405 lr 4.66e-04 t 476s
+b 1920/3482 loss 3.6207 lr 4.56e-04 t 480s
+b 1940/3482 loss 3.8709 lr 4.47e-04 t 484s
+b 1960/3482 loss 3.5040 lr 4.37e-04 t 489s
+b 1980/3482 loss 3.6700 lr 4.28e-04 t 493s
+b 2000/3482 loss 4.0985 lr 4.19e-04 t 497s
+b 2020/3482 loss 3.6292 lr 4.09e-04 t 501s
+b 2040/3482 loss 3.2770 lr 4.00e-04 t 506s
+b 2060/3482 loss 3.6066 lr 3.91e-04 t 510s
+b 2080/3482 loss 3.4589 lr 3.82e-04 t 514s
+b 2100/3482 loss 3.5771 lr 3.72e-04 t 518s
+b 2120/3482 loss 3.4471 lr 3.63e-04 t 523s
+b 2140/3482 loss 3.7524 lr 3.54e-04 t 527s
+b 2160/3482 loss 3.4743 lr 3.45e-04 t 531s
+b 2180/3482 loss 3.1076 lr 3.36e-04 t 535s
+b 2200/3482 loss 3.8069 lr 3.27e-04 t 543s
+b 2220/3482 loss 3.5137 lr 3.18e-04 t 569s
+b 2240/3482 loss 3.6672 lr 3.09e-04 t 573s
+b 2260/3482 loss 3.7989 lr 3.01e-04 t 577s
+b 2280/3482 loss 3.6859 lr 2.92e-04 t 582s
+b 2300/3482 loss 3.8864 lr 2.83e-04 t 586s
+b 2320/3482 loss 3.6151 lr 2.75e-04 t 602s
+b 2340/3482 loss 3.6144 lr 2.67e-04 t 639s
+b 2360/3482 loss 3.5227 lr 2.58e-04 t 647s
+b 2380/3482 loss 3.4531 lr 2.50e-04 t 652s
+b 2400/3482 loss 3.5347 lr 2.42e-04 t 656s
+b 2420/3482 loss 3.5437 lr 2.34e-04 t 660s
+b 2440/3482 loss 3.7463 lr 2.26e-04 t 664s
+b 2460/3482 loss 3.5782 lr 2.18e-04 t 669s
+b 2480/3482 loss 3.5180 lr 2.10e-04 t 673s
+b 2500/3482 loss 3.1514 lr 2.02e-04 t 677s
+b 2520/3482 loss 3.6720 lr 1.95e-04 t 681s
+b 2540/3482 loss 3.4661 lr 1.87e-04 t 686s
+b 2560/3482 loss 3.5873 lr 1.80e-04 t 690s
+b 2580/3482 loss 3.7333 lr 1.73e-04 t 694s
+b 2600/3482 loss 3.5991 lr 1.66e-04 t 698s
+EVAL {"v1": 0.7072032461645155, "v1_t": [0.7048, 0.7096], "v1_all": 0.5468042750588815, "v2": 0.6887421163369093, "v2_t": [0.6843, 0.6932], "v2_all": 0.5271015315072302, "b": 2609, "t": 788.773796081543}
+b 2620/3482 loss 3.4210 lr 1.59e-04 t 792s
+b 2640/3482 loss 3.6108 lr 1.52e-04 t 796s
+b 2660/3482 loss 3.8656 lr 1.45e-04 t 800s
+b 2680/3482 loss 4.0546 lr 1.39e-04 t 805s
+b 2700/3482 loss 3.5179 lr 1.32e-04 t 809s
+b 2720/3482 loss 3.4959 lr 1.26e-04 t 813s
+b 2740/3482 loss 3.6230 lr 1.19e-04 t 817s
+b 2760/3482 loss 3.4445 lr 1.13e-04 t 822s
+b 2780/3482 loss 3.6538 lr 1.07e-04 t 826s
+b 2800/3482 loss 3.6290 lr 1.02e-04 t 830s
+b 2820/3482 loss 3.5041 lr 9.60e-05 t 834s
+b 2840/3482 loss 3.6122 lr 9.05e-05 t 839s
+b 2860/3482 loss 3.8049 lr 8.52e-05 t 843s
+b 2880/3482 loss 3.3783 lr 8.00e-05 t 847s
+b 2900/3482 loss 3.6856 lr 7.49e-05 t 851s
+b 2920/3482 loss 3.3780 lr 7.00e-05 t 856s
+b 2940/3482 loss 3.8461 lr 6.53e-05 t 860s
+b 2960/3482 loss 3.3420 lr 6.07e-05 t 864s
+b 2980/3482 loss 3.4158 lr 5.63e-05 t 868s
+b 3000/3482 loss 3.1065 lr 5.20e-05 t 873s
+b 3020/3482 loss 3.5183 lr 4.79e-05 t 877s
+b 3040/3482 loss 3.4854 lr 4.40e-05 t 881s
+b 3060/3482 loss 3.6609 lr 4.02e-05 t 886s
+b 3080/3482 loss 3.6412 lr 3.66e-05 t 890s
+b 3100/3482 loss 3.6783 lr 3.31e-05 t 894s
+b 3120/3482 loss 3.5401 lr 2.99e-05 t 898s
+b 3140/3482 loss 3.5173 lr 2.68e-05 t 903s
+b 3160/3482 loss 3.8549 lr 2.38e-05 t 907s
+b 3180/3482 loss 3.3986 lr 2.11e-05 t 911s
+b 3200/3482 loss 3.6383 lr 1.85e-05 t 915s
+b 3220/3482 loss 3.6309 lr 1.61e-05 t 920s
+b 3240/3482 loss 3.5769 lr 1.38e-05 t 924s
+b 3260/3482 loss 3.4727 lr 1.18e-05 t 928s
+b 3280/3482 loss 3.4153 lr 9.87e-06 t 932s
+b 3300/3482 loss 3.4247 lr 8.16e-06 t 937s
+b 3320/3482 loss 3.4818 lr 6.63e-06 t 941s
+b 3340/3482 loss 3.4017 lr 5.27e-06 t 945s
+b 3360/3482 loss 3.3922 lr 4.09e-06 t 949s
+b 3380/3482 loss 3.4178 lr 3.09e-06 t 954s
+b 3400/3482 loss 3.6966 lr 2.28e-06 t 958s
+b 3420/3482 loss 3.6941 lr 1.64e-06 t 962s
+b 3440/3482 loss 3.4756 lr 1.18e-06 t 966s
+b 3460/3482 loss 4.0618 lr 8.99e-07 t 971s
+EVAL {"v1": 0.7141234171011681, "v1_t": [0.7127, 0.7155], "v1_all": 0.5545687459832729, "v2": 0.6887037151086897, "v2_t": [0.684, 0.6934], "v2_all": 0.5300307008550393, "b": 3479, "t": 1082.779135942459}
+b 3480/3482 loss 3.6207 lr 8.00e-07 t 1083s
+EVAL {"v1": 0.7141246989427777, "v1_t": [0.7128, 0.7155], "v1_all": 0.5545735192495755, "v2": 0.6886970630503053, "v2_t": [0.684, 0.6934], "v2_all": 0.5300319555108342, "b": 3481, "t": 1096.2725057601929}
+DONE best v1 0.7141246989427777

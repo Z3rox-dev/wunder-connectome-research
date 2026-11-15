@@ -1,0 +1,9 @@
+SMK_RT102r3 non-finite values: 0  max |prediction|: 1.982  rows >= 99 with both outputs exactly 0: 0
+SMK_RT102sk non-finite values: 0  max |prediction|: 1.982  rows >= 99 with both outputs exactly 0: 0
+r0  RT102 r3pair vs RT102sk: corr 1.00000  max diff 0.0000  rms ratio 1.0000
+r1  RT102 r3pair vs RT102sk: corr 1.00000  max diff 0.0000  rms ratio 1.0000
+r2  RT102 r3pair vs RT102sk: corr 1.00000  max diff 0.0000  rms ratio 1.0000
+r3  RT102 r3pair vs RT102sk: corr 0.99814  max diff 0.3535  rms ratio 0.9990
+
+== global (V2): SMK_RT102r3 0.7264  SMK_RT102sk 0.7259
+SMOKE2_DONE

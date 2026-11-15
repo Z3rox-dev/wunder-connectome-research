@@ -1,0 +1,19 @@
+{"source_seed": 197, "mode": "fullft", "epoch": 1, "batch": 0, "loss": 3.7051995158195496, "seconds": 7.464046001434326}
+{"source_seed": 197, "mode": "fullft", "epoch": 1, "batch": 24, "loss": 3.4806281781196593, "seconds": 14.011916637420654}
+{"source_seed": 197, "mode": "fullft", "epoch": 1, "batch": 48, "loss": 3.450322157266189, "seconds": 20.51036310195923}
+{"source_seed": 197, "mode": "fullft", "epoch": 1, "batch": 72, "loss": 3.4246217925254614, "seconds": 26.783701419830322}
+{"source_seed": 197, "mode": "fullft", "epoch": 1, "batch": 96, "loss": 3.3687504348066666, "seconds": 33.17341637611389}
+{"completed": {"epoch": 1, "diagnostic_score": [0.7039927201226581, 0.7072911458369991], "mean": 0.7056419329798287, "seconds": 44.66552448272705, "score_is_in_sample": true}, "source_seed": 197, "mode": "fullft"}
+{"source_seed": 197, "mode": "fullft", "epoch": 2, "batch": 0, "loss": 3.0291900992393495, "seconds": 44.904677629470825}
+{"source_seed": 197, "mode": "fullft", "epoch": 2, "batch": 24, "loss": 3.3481893804073333, "seconds": 50.780574798583984}
+{"source_seed": 197, "mode": "fullft", "epoch": 2, "batch": 48, "loss": 3.3916763764254902, "seconds": 56.867637634277344}
+{"source_seed": 197, "mode": "fullft", "epoch": 2, "batch": 72, "loss": 3.357497111575244, "seconds": 63.051297187805176}
+{"source_seed": 197, "mode": "fullft", "epoch": 2, "batch": 96, "loss": 3.344514506625146, "seconds": 69.20143795013428}
+{"completed": {"epoch": 2, "diagnostic_score": [0.710632123148152, 0.7128381510198188], "mean": 0.7117351370839855, "seconds": 81.2415943145752, "score_is_in_sample": true}, "source_seed": 197, "mode": "fullft"}
+{"source_seed": 197, "mode": "fullft", "epoch": 3, "batch": 0, "loss": 3.2440848112106324, "seconds": 81.53597927093506}
+{"source_seed": 197, "mode": "fullft", "epoch": 3, "batch": 24, "loss": 3.320571768283844, "seconds": 88.04088544845581}
+{"source_seed": 197, "mode": "fullft", "epoch": 3, "batch": 48, "loss": 3.3303067024873227, "seconds": 94.52656507492065}
+{"source_seed": 197, "mode": "fullft", "epoch": 3, "batch": 72, "loss": 3.3261848293755154, "seconds": 104.8306679725647}
+{"source_seed": 197, "mode": "fullft", "epoch": 3, "batch": 96, "loss": 3.320660520767428, "seconds": 111.68421649932861}
+{"completed": {"epoch": 3, "diagnostic_score": [0.7126268737901733, 0.7140700998536894], "mean": 0.7133484868219313, "seconds": 124.00153589248657, "score_is_in_sample": true}, "source_seed": 197, "mode": "fullft"}
+{"done": "fullft", "source_seed": 197, "selected": {"epoch": 3, "source": "/workspace/cx/research_round3/finetune/student_transfer/STETT_s197/fullft/epoch3.pt", "fixed_before_training": true, "source_sha256": "47b8fa2aac649019c86a86ac3233e9563afd26779ceff28179d1937c13f57e2a"}, "seconds": 124.0076367855072, "peak_bytes": 337851392}

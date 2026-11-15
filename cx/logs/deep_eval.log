@@ -1,0 +1,4 @@
+MG8_d160L3                   valid 0.6912 | train-mix valid 0.6462 | train-holdout 0.6218 | regimes[0.806 0.777 0.734 0.441]
+MG8_d192L2_e14               valid 0.6912 | train-mix valid 0.6464 | train-holdout 0.6210 | regimes[0.806 0.777 0.734 0.442]
+MG8_d192L2_e14s2             valid 0.6917 | train-mix valid 0.6468 | train-holdout 0.6203 | regimes[0.806 0.777 0.734 0.442]
+ENSEMBLE of all              valid 0.6919 | train-mix valid 0.6470 | train-holdout 0.6217 | regimes[0.807 0.778 0.735 0.442]

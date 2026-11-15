@@ -1,0 +1,498 @@
+{
+  "selection": {
+    "baseline_tune": 0.701922153293256,
+    "selections": {
+      "independent": {
+        "epoch": 20,
+        "alpha": 0.25,
+        "tune_score": 0.7026649669317054
+      },
+      "sparse_joint": {
+        "epoch": 20,
+        "alpha": 0.25,
+        "tune_score": 0.7025851276958726
+      }
+    },
+    "support": {
+      "0": {
+        "classes": 96,
+        "unique_quantized_pairs": 529,
+        "exact_pair_fit_mass": 0.6747864734870133,
+        "fit_rows": 30240
+      },
+      "1": {
+        "classes": 96,
+        "unique_quantized_pairs": 152,
+        "exact_pair_fit_mass": 0.9891083901010471,
+        "fit_rows": 30720
+      },
+      "2": {
+        "classes": 39,
+        "unique_quantized_pairs": 39,
+        "exact_pair_fit_mass": 1.0,
+        "fit_rows": 46720
+      },
+      "3": {
+        "classes": 21,
+        "unique_quantized_pairs": 21,
+        "exact_pair_fit_mass": 1.0,
+        "fit_rows": 74080
+      }
+    },
+    "seeds": [
+      701,
+      1701
+    ],
+    "tune_history": {
+      "independent": [
+        {
+          "epoch": 0,
+          "alpha": 0.0,
+          "tune_score": 0.701922153293256
+        },
+        {
+          "epoch": 0,
+          "alpha": 0.1,
+          "tune_score": 0.7019337063840227
+        },
+        {
+          "epoch": 0,
+          "alpha": 0.25,
+          "tune_score": 0.7019423306622635
+        },
+        {
+          "epoch": 0,
+          "alpha": 0.5,
+          "tune_score": 0.7019333301028293
+        },
+        {
+          "epoch": 0,
+          "alpha": 1.0,
+          "tune_score": 0.7018266152116354
+        },
+        {
+          "epoch": 1,
+          "alpha": 0.0,
+          "tune_score": 0.701922153293256
+        },
+        {
+          "epoch": 1,
+          "alpha": 0.1,
+          "tune_score": 0.7021417174224676
+        },
+        {
+          "epoch": 1,
+          "alpha": 0.25,
+          "tune_score": 0.7023914472268702
+        },
+        {
+          "epoch": 1,
+          "alpha": 0.5,
+          "tune_score": 0.7025880036283746
+        },
+        {
+          "epoch": 1,
+          "alpha": 1.0,
+          "tune_score": 0.7021087850385632
+        },
+        {
+          "epoch": 2,
+          "alpha": 0.0,
+          "tune_score": 0.701922153293256
+        },
+        {
+          "epoch": 2,
+          "alpha": 0.1,
+          "tune_score": 0.7021710779513577
+        },
+        {
+          "epoch": 2,
+          "alpha": 0.25,
+          "tune_score": 0.7024155229999205
+        },
+        {
+          "epoch": 2,
+          "alpha": 0.5,
+          "tune_score": 0.702462777701356
+        },
+        {
+          "epoch": 2,
+          "alpha": 1.0,
+          "tune_score": 0.7010987132908263
+        },
+        {
+          "epoch": 4,
+          "alpha": 0.0,
+          "tune_score": 0.701922153293256
+        },
+        {
+          "epoch": 4,
+          "alpha": 0.1,
+          "tune_score": 0.7022377459701126
+        },
+        {
+          "epoch": 4,
+          "alpha": 0.25,
+          "tune_score": 0.7025333499592676
+        },
+        {
+          "epoch": 4,
+          "alpha": 0.5,
+          "tune_score": 0.7025288406797452
+        },
+        {
+          "epoch": 4,
+          "alpha": 1.0,
+          "tune_score": 0.7005071174910851
+        },
+        {
+          "epoch": 8,
+          "alpha": 0.0,
+          "tune_score": 0.701922153293256
+        },
+        {
+          "epoch": 8,
+          "alpha": 0.1,
+          "tune_score": 0.7022840132209454
+        },
+        {
+          "epoch": 8,
+          "alpha": 0.25,
+          "tune_score": 0.7025760301292716
+        },
+        {
+          "epoch": 8,
+          "alpha": 0.5,
+          "tune_score": 0.702360073447632
+        },
+        {
+          "epoch": 8,
+          "alpha": 1.0,
+          "tune_score": 0.6990840497035788
+        },
+        {
+          "epoch": 12,
+          "alpha": 0.0,
+          "tune_score": 0.701922153293256
+        },
+        {
+          "epoch": 12,
+          "alpha": 0.1,
+          "tune_score": 0.7023177820136022
+        },
+        {
+          "epoch": 12,
+          "alpha": 0.25,
+          "tune_score": 0.7026329835747724
+        },
+        {
+          "epoch": 12,
+          "alpha": 0.5,
+          "tune_score": 0.7023740414403776
+        },
+        {
+          "epoch": 12,
+          "alpha": 1.0,
+          "tune_score": 0.6986527296052901
+        },
+        {
+          "epoch": 20,
+          "alpha": 0.0,
+          "tune_score": 0.701922153293256
+        },
+        {
+          "epoch": 20,
+          "alpha": 0.1,
+          "tune_score": 0.7023425804277116
+        },
+        {
+          "epoch": 20,
+          "alpha": 0.25,
+          "tune_score": 0.7026649669317054
+        },
+        {
+          "epoch": 20,
+          "alpha": 0.5,
+          "tune_score": 0.7023291957182389
+        },
+        {
+          "epoch": 20,
+          "alpha": 1.0,
+          "tune_score": 0.698065449870179
+        }
+      ],
+      "sparse_joint": [
+        {
+          "epoch": 0,
+          "alpha": 0.0,
+          "tune_score": 0.701922153293256
+        },
+        {
+          "epoch": 0,
+          "alpha": 0.1,
+          "tune_score": 0.701348541192598
+        },
+        {
+          "epoch": 0,
+          "alpha": 0.25,
+          "tune_score": 0.699373598115567
+        },
+        {
+          "epoch": 0,
+          "alpha": 0.5,
+          "tune_score": 0.6932973075088289
+        },
+        {
+          "epoch": 0,
+          "alpha": 1.0,
+          "tune_score": 0.6723605252997664
+        },
+        {
+          "epoch": 1,
+          "alpha": 0.0,
+          "tune_score": 0.701922153293256
+        },
+        {
+          "epoch": 1,
+          "alpha": 0.1,
+          "tune_score": 0.7019483098548922
+        },
+        {
+          "epoch": 1,
+          "alpha": 0.25,
+          "tune_score": 0.7017263316178459
+        },
+        {
+          "epoch": 1,
+          "alpha": 0.5,
+          "tune_score": 0.7007081792909089
+        },
+        {
+          "epoch": 1,
+          "alpha": 1.0,
+          "tune_score": 0.696561482409491
+        },
+        {
+          "epoch": 2,
+          "alpha": 0.0,
+          "tune_score": 0.701922153293256
+        },
+        {
+          "epoch": 2,
+          "alpha": 0.1,
+          "tune_score": 0.702030090215735
+        },
+        {
+          "epoch": 2,
+          "alpha": 0.25,
+          "tune_score": 0.701964340997132
+        },
+        {
+          "epoch": 2,
+          "alpha": 0.5,
+          "tune_score": 0.701279996326037
+        },
+        {
+          "epoch": 2,
+          "alpha": 1.0,
+          "tune_score": 0.6979777320427896
+        },
+        {
+          "epoch": 4,
+          "alpha": 0.0,
+          "tune_score": 0.701922153293256
+        },
+        {
+          "epoch": 4,
+          "alpha": 0.1,
+          "tune_score": 0.7021175437715081
+        },
+        {
+          "epoch": 4,
+          "alpha": 0.25,
+          "tune_score": 0.7021653839166548
+        },
+        {
+          "epoch": 4,
+          "alpha": 0.5,
+          "tune_score": 0.7016121444203965
+        },
+        {
+          "epoch": 4,
+          "alpha": 1.0,
+          "tune_score": 0.6982929895309244
+        },
+        {
+          "epoch": 8,
+          "alpha": 0.0,
+          "tune_score": 0.701922153293256
+        },
+        {
+          "epoch": 8,
+          "alpha": 0.1,
+          "tune_score": 0.7021949556118241
+        },
+        {
+          "epoch": 8,
+          "alpha": 0.25,
+          "tune_score": 0.7022964727291919
+        },
+        {
+          "epoch": 8,
+          "alpha": 0.5,
+          "tune_score": 0.7016517214041414
+        },
+        {
+          "epoch": 8,
+          "alpha": 1.0,
+          "tune_score": 0.697398269822308
+        },
+        {
+          "epoch": 12,
+          "alpha": 0.0,
+          "tune_score": 0.701922153293256
+        },
+        {
+          "epoch": 12,
+          "alpha": 0.1,
+          "tune_score": 0.7022777060469847
+        },
+        {
+          "epoch": 12,
+          "alpha": 0.25,
+          "tune_score": 0.7024668785714738
+        },
+        {
+          "epoch": 12,
+          "alpha": 0.5,
+          "tune_score": 0.7018567563592537
+        },
+        {
+          "epoch": 12,
+          "alpha": 1.0,
+          "tune_score": 0.6971734853071159
+        },
+        {
+          "epoch": 20,
+          "alpha": 0.0,
+          "tune_score": 0.701922153293256
+        },
+        {
+          "epoch": 20,
+          "alpha": 0.1,
+          "tune_score": 0.7023327262028989
+        },
+        {
+          "epoch": 20,
+          "alpha": 0.25,
+          "tune_score": 0.7025851276958726
+        },
+        {
+          "epoch": 20,
+          "alpha": 0.5,
+          "tune_score": 0.7020149212888074
+        },
+        {
+          "epoch": 20,
+          "alpha": 1.0,
+          "tune_score": 0.697077665742939
+        }
+      ]
+    },
+    "selection_uses": "V1 inner tune312 sequences only",
+    "outer_v2_scored": false,
+    "matched": "same backbone,data,weightedBayes,optimizer,loss,steps,regime specialization; sparse joint has more head parameters (74,112 vs23,160)",
+    "fit_rows": 181760,
+    "tune_rows": 49920,
+    "fixed_epochs": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      12,
+      20
+    ],
+    "fixed_blends": [
+      0,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ]
+  },
+  "v2": {
+    "original": {
+      "global": 0.6840771776063518,
+      "regimes": {
+        "0": 0.8143569738138552,
+        "1": 0.7722582622930909,
+        "2": 0.724818436454539,
+        "3": 0.41755137593556324
+      },
+      "delta_original": 0.0,
+      "paired_sequence_bootstrap95": [
+        0.0,
+        0.0
+      ]
+    },
+    "independent": {
+      "global": 0.6843883620995148,
+      "regimes": {
+        "0": 0.8150335060431797,
+        "1": 0.7732276305970839,
+        "2": 0.7259239975657283,
+        "3": 0.416628532553983
+      },
+      "delta_original": 0.0003111844931630303,
+      "paired_sequence_bootstrap95": [
+        -0.0003032074535109813,
+        0.0009640921814245833
+      ]
+    },
+    "independent_pure": {
+      "global": 0.6786573503960138,
+      "regimes": {
+        "0": 0.8115433890336814,
+        "1": 0.7703236064044425,
+        "2": 0.7243130901618766,
+        "3": 0.4017166069602864
+      },
+      "delta_original": -0.0054198272103379574,
+      "paired_sequence_bootstrap95": [
+        -0.008182093806606252,
+        -0.0027046351008459314
+      ]
+    },
+    "sparse_joint": {
+      "global": 0.6842935872817482,
+      "regimes": {
+        "0": 0.8149624668267719,
+        "1": 0.7729390721760094,
+        "2": 0.7266874300758109,
+        "3": 0.4163336254922261
+      },
+      "delta_original": 0.00021640967539637845,
+      "paired_sequence_bootstrap95": [
+        -0.0004060863827134581,
+        0.0008551679035984638
+      ]
+    },
+    "sparse_joint_pure": {
+      "global": 0.6778355659441881,
+      "regimes": {
+        "0": 0.8105097174000149,
+        "1": 0.7699133809113377,
+        "2": 0.7255195419041671,
+        "3": 0.400101535928319
+      },
+      "delta_original": -0.0062416116621636375,
+      "paired_sequence_bootstrap95": [
+        -0.00889177005848781,
+        -0.0038073218876691684
+      ]
+    }
+  },
+  "wall_seconds": 17.489248514175415,
+  "gpu_peak_bytes": 413477376
+}

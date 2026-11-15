@@ -1,0 +1,19 @@
+{"kind": "head", "epoch": 1, "batch": 0, "loss": 3.371435058116913, "seconds": 1.3905305862426758}
+{"kind": "head", "epoch": 1, "batch": 16, "loss": 3.3264872291508842, "seconds": 12.87956166267395}
+{"kind": "head", "epoch": 1, "batch": 32, "loss": 3.398377579269987, "seconds": 23.79280734062195}
+{"kind": "head", "epoch": 1, "batch": 48, "loss": 3.3933163322964495, "seconds": 34.41995072364807}
+{"kind": "head", "epoch": 1, "batch": 64, "loss": 3.3543625781169304, "seconds": 45.62519335746765}
+{"completed": {"epoch": 1, "score": [0.6969583862747306, 0.7001780740484619], "mean": 0.6985682301615963, "seconds": 79.68054008483887}, "kind": "head"}
+{"kind": "head", "epoch": 2, "batch": 0, "loss": 3.5702530980110168, "seconds": 80.37580800056458}
+{"kind": "head", "epoch": 2, "batch": 16, "loss": 3.4283568249029273, "seconds": 91.28410983085632}
+{"kind": "head", "epoch": 2, "batch": 32, "loss": 3.4120000727248914, "seconds": 102.39713740348816}
+{"kind": "head", "epoch": 2, "batch": 48, "loss": 3.3837102843790636, "seconds": 112.54609990119934}
+{"kind": "head", "epoch": 2, "batch": 64, "loss": 3.3802838430037867, "seconds": 123.36266613006592}
+{"completed": {"epoch": 2, "score": [0.6969313237123442, 0.7007679084404173], "mean": 0.6988496160763807, "seconds": 159.4754195213318}, "kind": "head"}
+{"kind": "head", "epoch": 3, "batch": 0, "loss": 3.530806338787079, "seconds": 160.32704973220825}
+{"kind": "head", "epoch": 3, "batch": 16, "loss": 3.2784351433024685, "seconds": 171.08941864967346}
+{"kind": "head", "epoch": 3, "batch": 32, "loss": 3.3362580900842493, "seconds": 182.2057638168335}
+{"kind": "head", "epoch": 3, "batch": 48, "loss": 3.3609938756543762, "seconds": 192.2860724925995}
+{"kind": "head", "epoch": 3, "batch": 64, "loss": 3.3528080679820134, "seconds": 202.78710508346558}
+{"completed": {"epoch": 3, "score": [0.6970189469727198, 0.7007859635448366], "mean": 0.6989024552587781, "seconds": 239.57684230804443}, "kind": "head"}
+{"kind": "head", "epoch": 3, "mean": 0.6989024552587781, "seconds": 239.581684589386, "peak_bytes": 302690304, "frozen_body_unchanged": true, "checkpoint_sha256": "061a668f7233012cd57719a009df01a28901c1e89ee543b56da331b69661688d"}

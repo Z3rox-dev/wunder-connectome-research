@@ -1,0 +1,21 @@
+{
+  "applied": false,
+  "files": {
+    "train.py": {
+      "before_sha256": "edcc23aad48bee170cde99f2c4e261e467a64c57a046ebce09f28c7db475aba2",
+      "proposed_sha256": "400e96d3d80cf493a727cea8e48aa7c95e7af4395030b946990b2c1308682415"
+    },
+    "common.py": {
+      "before_sha256": "b24f51fad10cdff413eead6672ee6faab22338427fca81b000308415f1ef01bf",
+      "proposed_sha256": "00f22461b8a2b4f8ec3e6592739dd49b099c2765d58230c39419db92838f1cb2"
+    },
+    "handoff/nov09_pipeline/precision.py": {
+      "before_sha256": "ef2948f77aae4ad224d36934727af1b448ef3e270800901851fc244030117fa1",
+      "proposed_sha256": "40c9c93d6ed19f52ae4aa5952e7caf0de4c5bf023a6ec5a7bc27e9d4ba2d7ecb"
+    },
+    "handoff/nov09_pipeline/train_truefp32.py": {
+      "before_sha256": "4cb95f951d965e3289c6400e6dc50403614339b910315d5b46c22a365f2e6f92",
+      "proposed_sha256": "963119f208e4fe90ef043f29710412795068dac71c492cbb179e73d6369cbe90"
+    }
+  }
+}

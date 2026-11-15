@@ -1,0 +1,84 @@
+JANE STREET 2020: CODICE PRIMARIO AE E DIFFERENZE DAL TEST LOCALE
+2026-11-09 UTC. Ispezione soltanto; nessuna esecuzione del notebook remoto.
+
+Fonte autore:
+https://www.kaggle.com/code/gogo827jz/jane-street-supervised-autoencoder-mlp
+Download pubblico, senza credenziali:
+https://www.kaggle.com/api/v1/kernels/pull/gogo827jz/jane-street-supervised-autoencoder-mlp
+Notebook v2, autore Yirun Zhang; source SHA256:
+0efc01e64f74bf52e2267285641222775d9a2de172114e1e3bcf7d517af570fc
+Salvati js20_primary_notebook.ipynb e risposta API originale in questa cartella.
+La metadata API lastRunTime recente non prova data originale del codice.
+
+Controverifica storica nel repo del co-vincitore Mingjie Wang, licenza MIT:
+https://github.com/MingjieWang0606/Kaggle-Jane-Street-AE-MLP-xgb-TOP1/tree/c979e3574104d09a341a116b39ae38cbc2e6e806
+Commit datato 2022-01-19; notebook current-1th-jane-street-ae-mlp-xgb.ipynb,
+blob 4266b465cc3087546494ff42a1d8d6321a88f082. create_ae_mlp, params e fit
+letti via plugin GitHub: stessi dettagli principali del notebook autore v2.
+
+MECCANISMO EFFETTIVO
+Input 130 -> BatchNorm -> GaussianNoise(.03527936123679956) -> Dense 96 ->
+BatchNorm -> swish = encoder. Decoder: Dropout(.038424974585075086) -> Dense 130.
+Target decoder = X RAW pulito passato a model.fit, non l'output BatchNorm.
+La trasformazione input è rumorosa, l'obiettivo è pulito: vero denoising.
+Dal decoder: Dense 96/BN/swish/Dropout(.424092...) -> 5 sigmoid, loss BCE aux.
+Classificatore principale: concat(BN input, encoder), BN/dropout, MLP 896/448/448/256,
+5 sigmoid. Non c'è skip input->decoder. Esiste skip input->classificatore principale.
+
+compile dichiara MSE decoder, BCE ae_action, BCE action, senza loss_weights:
+coefficienti relativi impliciti 1. MSE media sulle 130 colonne; BCE media sui 5 label.
+fit riceve target [X,y,y] e unico sample_weight=mean(abs(resp,resp1..4)) per riga.
+Input fit: date>85, weight>0, forward fill, poi 0. Label: segno di ciascuna delle 5 resp.
+Batch 4096, Adam 1e-3, label_smoothing 0 nella config finale. Fold temporali purgati,
+AE fit insieme al modello dentro ciascun fold, non prefit su futuri fold.
+
+DISCREPANZA DOCUMENTALE DA NON NASCONDERE
+Il resoconto sostiene earlystop BCE del classificatore; il notebook v2 e il repo
+storico monitorano val_action_AUC. Non scegliere arbitrariamente una delle due
+versioni come prova del comportamento finale: riportare entrambi. Per la challenge
+attuale il nostro endpoint resta V1 weighted Pearson secondo ricetta controllata.
+
+COSA NON È DIMOSTRATO
+L'ablation isolata ricostruzione vs rumore non è fornita dal vincitore. Il successo
+si riferisce al sistema completo e a utility di trading, non alla nostra metrica.
+La fonte DRW 2025 dichiara AE utile ma non pubblica codice/ablation numerica sufficiente
+a identificarlo con questo denoising AE. Non è una replica indipendente del decoder.
+Nessun peso esterno importato. Disegno locale implementato indipendentemente.
+
+STORIA LOCALE: LA CHIUSURA PER ANALOGIA ERA PIÙ FORTE DELLA PROVA
+PLAN.md:562 assimilava supervised AE/reconstruction a SSLP+noise e lo dichiarava chiuso.
+train.py:594-599, train.py.bak_sslp:421-426 e job_sslp.sh provano invece:
+Linear(hid,3*112) su output RNN, SmoothL1(delta futuri a 1/8/64 normalizzati dscale/sqrt(h)),
+4 ep no-label pretraining poi 8 ep supervised, 4 semi circa -.0002. Nessuna ricostruzione
+di x corrente pulito con input corrotto. Audit indipendente pipeline_audit concorda.
+Questa è evidenza negativa su una famiglia vicina, non un test diretto DAE.
+
+ADATTAMENTO PROPOSTO E MOTIVAZIONE
+Stesso Net LE8T, stesso rumore dopo Feat .03527936123679956 nei due bracci. last_o
+ricorrente -> Linear 192,112 indipendente -> ricostruzione corrente; nessuna strada
+diretta x->decoder. Non aggiungere subito altra testa supervisionata: isolare la
+sola ricostruzione con loss e rumore controllati. Decoder esclusivamente training.
+
+Nell'originale il rumore segue BN; qui segue Feat che non è BN. Stesso numero non
+garantisce stesso SNR e non viene rivendicato. Una replica letterale cambierebbe
+l'encoder/inferenza, confondendo l'obiettivo ausiliario.
+
+Scala: train64 scelti con seed 20261109 dal fit canonico, hold400 escluso, righe 99::16,
+79616 righe totali. std minima .0398, massima 2.875; a6 contribuisce 3.55% all'energia
+raw, a7 8.78%; feature statiche con media 2 hanno energia alta ma varianza piccola.
+Decisione fissata prima di score: target (raw-mean_train64)/max(std_train64,.001),
+nessun clipping. MSE media su 112, pesi row-selection identici a CE, coefficiente alpha 1
+vs alpha 0. Standardizzazione è scelta nostra motivata dall'eterogeneità della scala;
+non attribuirla al notebook originale. Ogni feature ha scala nominale comparabile.
+Non usare statistiche del batch o della sequenza futura, né fit su valid/test.
+
+Controllo: entrambi i bracci creano lo stesso decoder, optimizer e RNG; alpha 0 esegue
+lo stesso calcolo, moltiplicato 0. Il decoder non entra mai in Net.state_dict/config.
+Salvare separatamente pesi ausiliari e stats per l'audit. Clipping e GraphStep devono
+includere decoder: altrimenti il test dichiara un obiettivo che non viene ottimizzato.
+
+Costo teorico extra: 21616 parametri e 43008 FLOP forward/riga per la trasformazione lineare, circa
+688 MFLOP
+per chunk 16x1000, più backward e MSE residua. Non è una stima di tempo GPU misurata.
+Zero nuovo costo di inferenza e zero nuovi parametri nel checkpoint Net esportato.
+Lo smoke GPU e la coda lunga non sono stati avviati da questo agente.

@@ -1,0 +1,21 @@
+[12:58:46] START OOS7_RG_k500_r3_s96
+[12:58:46] START OOS7_RG_k500_r3_s197
+[13:21:54] DONE  OOS7_RG_k500_r3_s96 (rc=0)
+[13:21:55] DONE  OOS7_RG_k500_r3_s197 (rc=0)
+SOUP /dev/shm/agy_day/oos/OOS7_RG_k500_r3_soup2.pt (2 nets) max|w0-w1|=0.25861
+[13:21:56] START OOS7_RGM_k500_r3_s96
+[13:21:56] START OOS7_RGM_k500_r3_s197
+[13:44:16] DONE  OOS7_RGM_k500_r3_s197 (rc=0)
+[13:44:17] DONE  OOS7_RGM_k500_r3_s96 (rc=0)
+SOUP /dev/shm/agy_day/oos/OOS7_RGM_k500_r3_soup2.pt (2 nets) max|w0-w1|=0.27362
+[13:44:18] START OOS7_MC4_k500_r1_s197
+[13:44:18] START OOS7_MC4_k500_r1_s96
+[13:51:43] DONE  OOS7_MC4_k500_r1_s96 (rc=0)
+[13:51:44] DONE  OOS7_MC4_k500_r1_s197 (rc=0)
+SOUP /dev/shm/agy_day/oos/OOS7_MC4_k500_r1_soup2.pt (2 nets) max|w0-w1|=0.18633
+[13:51:45] START OOS7_C4_k500_r1_s300
+[13:51:45] START OOS7_C4_k500_r1_s197
+[13:58:24] DONE  OOS7_C4_k500_r1_s300 (rc=0)
+[13:58:24] DONE  OOS7_C4_k500_r1_s197 (rc=0)
+SOUP /dev/shm/agy_day/oos/OOS7_C4_k500_r1_soup2.pt (2 nets) max|w0-w1|=0.12695
+[13:58:25] ALL DONE

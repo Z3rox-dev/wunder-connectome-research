@@ -1,0 +1,8 @@
+{
+  "date_utc": "2026-11-09T18:16:42.338480+00:00",
+  "authorization": "Root authorized editorial path fix; reports not source-locked by training.",
+  "file": "general_methods_review.txt",
+  "before_sha256": "2d68aedf9afd45c99d56ede7540af8ba02b969783bbc93aad3bbc00eb7d26dd8",
+  "after_sha256": "e8f21afaa5bf501e8804df083d72c17bd6290ed4c9f2592a763493071b95daf2",
+  "backup": "handoff/literature_nov09/supplement_sources/general_methods_review.txt.before_path_errata"
+}

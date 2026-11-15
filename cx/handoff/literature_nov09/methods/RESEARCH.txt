@@ -1,0 +1,98 @@
+RICERCA METODI GENERALI — 9 NOVEMBRE 2026
+Autore: agente pipeline_audit. Letteratura primaria, audit in sola lettura.
+Letteratura e audit inizialmente in sola lettura. Dopo autorizzazione root: sonda GPU a pesi fissi, QA del trainer isolato e smoke temporanei; nessun training di ricerca lungo avviato. Dettagli in TBPTT_RESULTS.txt.
+
+CONCLUSIONE OPERATIVA
+
+Non emerge dalla letteratura una tecnica con evidenza sufficiente per promettere +0.002 qui. Due ipotesi restano diagnosticabili a costo basso: (H1) credito ricorrente perso ai confini TBPTT, a parità di frequenza degli aggiornamenti; (H2) proiezione categoriale che preserva esattamente il target sotto la misura pesata. H1 è la priorità relativa. La sonda successiva ha rilevato circa20–21% di errore relativo del gradiente contro full2000, ridotto a9% con replay256; non è evidenza di score. H2 ha controindizi locali forti. La loss Pearson con momenti globali NON è nuova: research_round3 l'ha già implementata e confrontata. Il punto più utile della ricerca è questa distinzione fra meccanismo teorico, esperimento già svolto e residuo realmente non coperto.
+
+I risultati scientifici riguardano altri obiettivi, dati e modelli. Nessun delta pubblicato viene convertito in un delta atteso sul leaderboard. Le ipotesi sotto sono nostre inferenze; i paper non le hanno testate su Alfa Connectome.
+
+OTTO LAVORI PRIMARI LETTI
+
+P1. Tallec, Ollivier — Unbiasing Truncated Backpropagation Through Time, 2017, preprint.
+https://arxiv.org/pdf/1705.08209
+Letti: §§2–4, Proposizione1/equazioni10–13, esperimenti§6, Fig.4.
+Metodo: ARTBP randomizza il troncamento e corregge i contributi retropropagati con probabilità di sopravvivenza; randomizzare soltanto la lunghezza non basta. L'identità di non distorsione è riferita alla derivata della traiettoria fissata. La varianza dipende dal campionamento. Il confronto comprende un sistema sintetico e un LSTM character-level Penn Treebank, con sei esecuzioni e vantaggio test piccolo. Non dimostra che stimatori senza bias superino TBPTT ben tarato in ogni applicazione. Pertinenza: separa memoria del forward e credito del gradiente. Non propongo una replica ARTBP integrale: le correzioni interne alla scansione e le lunghezze casuali complicano CUDA Graph e possono aumentare la varianza.
+
+P2. Aicher, Foti, Fox — Adaptively Truncating Backpropagation Through Time to Control Gradient Bias, UAI2019, proceedings2020.
+https://proceedings.mlr.press/v115/aicher20a/aicher20a.pdf
+Letti: assunzione(A-1), §§3–4, Algoritmo1, §§5.1–5.3, Fig.1–3.
+Metodo: stimare il decadimento delle derivate rispetto agli stati passati e scegliere un orizzonte in funzione del bias relativo tollerato. L'analisi assume decadimento geometrico in media; la stima pratica introduce ulteriori approssimazioni. Il percorso BPTT(2K,K) distingue ampiezza della retropropagazione e stride. Gli esperimenti sintetici controllano il bias; PTB/WikiText mostrano prestazioni comparabili ai migliori K fissi, non un vantaggio universale. Pertinenza: suggerisce una sonda del gradiente prima di spendere in training più lungo. Non abbiamo dimostrato l'assunzione di decadimento per minGRU su questi dati.
+
+P3. Yan, Miao, Yu, Huang — B2P-Corr: Batch-to-Population Gradient Estimators for Non-Decomposable Correlation Losses, arXivv2, ottobre2026; record arXiv dichiara accettazione NeurIPS2026.
+https://arxiv.org/html/2610.38171v2
+Letti: §§3–5, §6.2 Tabella1, appendiciC.2–C.4/E.3–E.4.
+Metodo: pseudo-loss con coefficienti da momenti globali scollegati dal grafo; varianti EMA e U-statistiche/reservoir. La teoria EMA richiede momenti condizionalmente non distorti, passi decrescenti e parametri più lenti dello sketch: è un risultato di tracking, non convergenza generale del training non convesso. Il vantaggio nei benchmark aumenta nei minibatch piccoli; l'appendice misura sensibilità ad alpha e reservoir. Le righe LOB fortemente dipendenti non soddisfano automaticamente le ipotesi iid. Copertura locale completa del meccanismo in research_round3/global_correlation; non rilanciare come novità.
+
+P4. Gneiting — Making and Evaluating Point Forecasts, JASA2011.
+https://arxiv.org/pdf/0912.0902
+Letti: §2.4, Teorema2.7 ed equazione11 nella versione arXiv; struttura dei punteggi consistenti.
+Risultato: moltiplicare un punteggio per una funzione dell'osservazione cambia il funzionale ottimo; per errore quadratico pesato la previsione è E[w(Y)Y]/E[w(Y)]. Questo sostiene la lettura già presente, non prova che serva una nuova testa. Il paper tratta consistenza statistica, non ablation di reti o guadagni finanziari. Qui occorre distinguere pesi per target, selezione delle righe e pesi condivisi fra i due target. CE inclinata con media semplice era già stata provata correttamente nel round2; il vecchio flag cew non è un sostituto equivalente, ma questa differenza non è più una novità sperimentale.
+
+P5. Imani, Luedemann, Scholnick-Hughes, Elelimy, White — Investigating the Histogram Loss in Regression, JMLR27(66),2026.
+https://jmlr.org/papers/volume27/24-0260/24-0260.pdf
+Letti: §3.3 Proposizione2, §§4.5–4.8, Tabella2, appendiceC.
+Metodo: confronta etichette istogramma hard, gaussiane e proiezione su due supporti vicini. La proiezione preserva la media dell'osservazione e rimuove quel bias di discretizzazione; HL-Gauss resta migliore in varie prove. Studia separatamente bias, smoothing e ottimizzazione. Le prove sulla media ordinaria non garantiscono la conservazione del rapporto pesato della gara. Il teorema sul bias degli istogrammi uniformi assume code trascurabili; non si applica direttamente ai15bin irregolari locali. HL-Gauss è già negativo qui su quattro semi: nessun motivo per rifare lo stesso test. H2 usa una diversa identità esatta e conserva una prior bassa.
+
+P6. Passalis, Tefas, Kanniainen, Gabbouj, Iosifidis — Deep Adaptive Input Normalization for Time Series Forecasting, TNNLS2020; preprint2019.
+https://arxiv.org/pdf/1902.07892
+Letti: §II, §III ablation, TabelleI–II.
+Metodo: shift, scala e gate appresi dalle statistiche dell'input. Gli autori separano i tre componenti e confrontano normalizzazioni fisse, BatchNorm e InstanceNorm su FI-2010 e carichi elettrici; FI-2010 usa anche campionamento bilanciato per classe. Questo è un limite importante nel trasferimento a una Pearson globale pesata. Non dimostra che normalizzare cancelli solo nuisance: qui le statistiche dei libri descrivono stato economico utile. Centratura causale e matching di momenti locale sono già peggiori. Non prioritario; un futuro adattamento dovrebbe conservare livelli/scale originali e usare esclusivamente il prefisso disponibile, senza stato fra sequenze.
+
+P7. Kim et al. — Reversible Instance Normalization for Accurate Time-Series Forecasting Against Distribution Shift, ICLR2022.
+https://openreview.net/forum?id=cGDAkQo1C0p
+PDF primario accessibile letto, versione anonima di review:
+https://openreview.net/references/pdf?id=ZQvHUtx85Z
+Letti: §3.1, §4.2.2 Tabella3, §4.2.3, algoritmo appendiceA.3.
+Metodo: normalizza ogni finestra osservata e ripristina media/scala nell'uscita. Il confronto con normalizzazione sola e RevBN evidenzia il ruolo della trasformazione inversa nei benchmark forecasting. Qui feature112 e target2 non sono le stesse variabili: non esiste una denormalizzazione automatica giustificata. Usare statistiche delle20mila righe per prevedere righe interne violerebbe causalità; usare solo prefissi è un nuovo adattamento, con rumore delle statistiche iniziali. La fonte prova un meccanismo in forecasting, non una leva valida per questi target. Nessun test proposto adesso.
+
+P8. Yao et al. — Wild-Time: A Benchmark of in-the-Wild Distribution Shift over Time, NeurIPS2022 Datasets and Benchmarks.
+https://arxiv.org/pdf/2211.14238
+Letti: protocolli Eval-Fix/Eval-Stream, §§5.2–5.3 Tabelle1–2, appendiceC.3.2.
+Confronta13approcci di famiglie diverse con metadata temporali; nessuno elimina generalmente il deterioramento fuori periodo. I metodi invarianti trattano finestre temporali come domini e ne modificano il campionamento. Qui l'ordine interno dei seq_ix è mescolato: inventare domini cronologici o trasferire stato fra sequenze non è un'applicazione valida. Il contributo operativo è il giudice: addestrare solo sul vecchio periodo e giudicare sul successivo; V1→V2 è stesso periodo e non sostituisce questo controllo. Non dà una ricetta universale da aggiungere dopo DANN/GroupDRO già nulli.
+
+CONFRONTO CON GLI ESPERIMENTI LOCALI
+
+Il registro iniziale era incompleto. La lettura successiva di research_round2/RISULTATI.md e research_round3/RISULTATI.md cambia la selezione delle idee. Gli artefatti del3novembre hanno precedenza su una deduzione dall'assenza di una voce in LIBRO_NERO.
+
+- Pearson batch: common.py:968–975; GraphStep train.py:343–366. --gmom train.py:497–505 usa solo medie EMA, varianze e covarianza del blocco. PLAN:135–136 documenta gmom neutro su studenti. Questo da solo non copriva momenti completi.
+- Ma research_round3/global_correlation/global_loss.py:12–57 copre proprio sei momenti, massa globale, coefficienti detach, update dopo loss e refresh sull'intero fitting. verify_gradient.py verifica l'identità anche fra blocchi diseguali. REPORT.md: prova su due parent, V1 fit/tune e refit V1→V2. Coppia B2P0.68961824 vs fullFT0.68938111; blend B2P0.69128717 vs fullFT0.69138734. Nessun miglioramento robusto dell'ensemble. Resterebbe il diverso stadio inizializzazione→membri solo-train, non una tecnica inedita; non è la priorità raccomandata.
+- LDM: PLAN402/407 e LIBRO_NERO60, Pearson tolta e MSE1+CE, risultato nullo anche come diversità. È un forte controindizio contro attribuire il plateau alla Pearson corrente. Non prova uguaglianza dei gradienti né equivalenza al training globale, ma abbassa la prior.
+- CE inclinata: research_round2/tilted_backbone/train_tilted.py:140 usa |y_k| e bucket hard per target, con decoder corretto e parità iniziale. REPORT: end-to-end1024seq/3ep−0.00044925 vs controllo; testa congelata−0.00006683. Non ripetere la sola inclinazione.
+- HL-Gauss: PLAN280/282, quattro membri, singoli−0.0007medio; ensemble0.6892 vs0.6894. train.py:571–577 integra Gaussiane di larghezza relativa al bin. Questo non è una prova di etichette two-hot con media esatta sotto la misura pesata.
+- Quantizzazione: LIBRO_NERO61, nb33 modelli-etichetta+0.0003, guadagno teacher non trasferito allo student. Tick-heads e decoder per spread già sfruttati. Controindizi perH2.
+- Normalizzazione: LIBRO_NERO50; PLAN161/162 centratura solo-train−0.0034; PLAN618 matching transduttivo peggiora. Quest'ultimo non sarebbe comunque utilizzabile con stato fra sequenze.
+- Chunk: PLAN229 prova2000/4000; PLAN690 prova500/2000; LIBRO_NERO31. Cambiano insieme orizzonte e numero di optimizerstep. Non trovato un test con replay del prefisso e stesso stride/numero loss/step.
+- N9IL: handoff/nov09/RESULTS.txt; quattro semi ensemble0.69322879 controLE8T8 0.69357955; export a parità di quattro modelli0.69335863 vs0.69342405. Riordinare le coorti non ricostruisce il gradiente attraverso il detach. È tuttavia evidenza contraria a una facile soluzione del rumore temporale.
+- N9FP/N9UM/N9MASK:16training complessivi, nessuna leva≥.002. Numerica ora uniforme e bug AMP corretto. Non modificare precisione o selettore mentre si verifica una delle nuove ipotesi.
+
+H1 — CREDITO DEL GRADIENTE AI CONFINI, STRIDE INVARIATO
+
+Meccanismo nostro, motivato daP1/P2: con chunk1000 una previsione alla posizione1 del chunk ha praticamente nessun credito sui parametri che hanno costruito lo stato precedente; alla posizione50 ha49passi. Il forward conserva quella storia, ma detach elimina il percorso di derivazione. La questione è il bordo periodico, non soltanto una memoria utile oltre1000righe. N9IL conserva lo stesso detach; aumentare chunk riduce il numero di step; reset e finestre cambiano anche il forward.
+
+Sonda preregistrata ed eseguita su32sequenze hold400 in8gruppi di4, bilanciate per regime, checkpoint fisso e pesi(.1+pm)|y|, ottenere stato all'inizio di una finestra2000 da un prefisso causale. Stessi parametri e medesimi input per i due percorsi; loss soltanto sulle ultime1000righe. Confrontare gradienti (A) finestra2000 senza detach centrale e(B) detach centrale. Ripetere con loss soltanto prime64/256righe della seconda metà e con loss restante. Non fare optimizerstep. Separare CE, Pearson/MSE e somma. Eseguita su due checkpoint; inizializzazione non ancora verificata, quindi il risultato riguarda reti già adattate al troncamento. Verificare prima la parità del forward con segmentazione e precisione identiche, dati gli errori Unmix già noti.
+
+Endpoint: coseno, norma ||gA−gB||/||gA||, direzione media dei gradienti dei gruppi, quota del disallineamento per strato e regime. La quantità rispetto ai pesi è necessaria: una derivata dello stato piccola non basta a dimostrare un bias piccolo sui parametri. Criterio di arresto scelto qui: se errore relativo mediano<1% e coseno medio>.999 su entrambi i checkpoint, non addestrare. Se>5% replicato, documentare effetto e solo allora considerare il controllo di training. Le soglie sono criteri operativi, non teoremi di score.
+
+Training eventualmente giustificato:1000nuove righe/update, replay delle128/256precedenti con gradiente, loss solo sulle1000nuove. Controllo obbligatorio: stesso replay ai parametri correnti ma prefisso no-grad, per separare credito dal refresh dello stato. Stesse sequenze, ordine, LR, step, loss,8epoche e4semi solo-train. Nessuna duplicazione del peso delle righe del replay. Stato separato/reset a ogni sequenza. A inferenza nessun parametro o operazione in più. Overhead teorico di lettura righe12.8–25.6%; tempo e memoria effettivi vanno misurati. Non trasferire alla cieca l'ARTBP con reweighting interno alla scansione.
+
+Rischi: minGRU può avere memoria differenziale già cortissima; il bias potrebbe essere regolarizzazione utile; il replay fresco altera stato e training se manca il controllo no-grad. I precedenti chunk sweep, cronoinit negativo e assenza di beneficio da memoria supplementare sono controindizi. Non quantifico un delta atteso.
+
+H2 — TARGET TWO-HOT CON FUNZIONALE PESATO ESATTO
+
+Meccanismo nostro, motivato daP4/P5: il bin hard conserva una classe ma sostituisce la posizione del target al suo interno con statistiche globali. Stimare p(bin|X) perfettamente non basta se E[|y|y|bin,X] ed E[|y||bin,X] dipendono daX. Il decoder corrente è corretto per le statistiche apprese, non una prova di sufficienza dei15bin per ogniX.
+
+Con supporti ordinati c_j che includono−2e2, rappresentare ogni y clippato con due probabilità b_j(y), tali che somma b=1 e somma c_j b_j=y. Addestrare separatamente ogni target con(.1+pm)|y_k|*CE(b(y_k),q_k); leggere somma c_j q_j. All'ottimo di popolazione q_j(X)=E[w b_j(Y)|X]/E[w|X], quindi la media è esattamenteE[wY|X]/E[w|X]. L'inclinazione del round2 usava ancora bucket hard; HL-Gauss non impone questa identità. Questa non è un'accusa di bug al decoder attuale: è una diversa approssimazione finita del medesimo funzionale.
+
+Sonda CPU preliminare, NON eseguita: leggere le tabelle m1/m0 già esportate e y/pm per sequenza, senza modello GPU. Misurare perregime e bin il residuo y−c_bucket e la sua energia pesata. Questo è soltanto margine di approssimazione, non segnale causale. Il test decisivo economico è un rifit delle stesse teste su feature congelate già disponibili nel round2: hard tilted vs two-hot tilted, stessi15supporti/stessa massa target/stessa regolarizzazione e selezione suV1 interna; nessuna scelta suV2. Gli endpoint±2 devono essere uguali in entrambi i bracci; eventuale variazione di scala non va attribuita al two-hot. Predire il residuo usando etichette future sarebbe un falso positivo.
+
+Falsificazione: se il rifit non batte il controllo equivalente o il vantaggio è soltanto una scala perregime, fermare. Solo un vantaggio fuori fitting coerente potrebbe motivare quattro semi KD0 completi. Nella produzione tick-based il meccanismo potrebbe già essere quasi annullato: il bersaglio primario è il teacher a15bin comuni. Nessun cambio di numero logits, quindi costo CPU atteso invariato; eventuali supporti perregime devono usare lo stesso routing già disponibile. Anche qui non si promette un delta.
+
+Rischi: CE inclinata hard e HL-Gauss già falliti; nb33 nullo; il migliore risultato pubblicato HL-Gauss non implica superiorità two-hot; la rete può già correggere l'errore entro-bin tramite Pearson/MSE. Questa è una prior bassa, inferiore aH1.
+
+GIUDICE COMUNE E CRITERIO DI PROMOZIONE
+
+Prima meccanismo, poi4semi solo-train a pari numero membri/costo contro controllo fresco, poi ensemble4/8 e celle r0/r1/r2/r3c0/c1/c2. Riutilizzare evaluator con provenance e stessa precisione/bs4/chunk1000; non sommare delta di esperimenti con basi diverse. Bootstrap per sequenza quantifica incertezza condizionata ai training, non sostituisce i semi. Per un teacher contano qualità e complementarità a pari dimensione, poi trasferimento agli studenti: un vantaggio del singolo non basta. V1/V2 sono storicamente riutilizzati, nessun p-value qui è una prova finale incontaminata. Una sonda positiva non autorizza automaticamente training lungo; root decide la priorità operativa.
+
+File complementari: bibliography.json (fonti e sezioni), hypotheses.json (protocolli), GLOBAL_PEARSON_DERIVATION.txt (derivazione e audit dell'esperimento già esistente).

@@ -1,0 +1,15 @@
+Replaced A_mg: ['runs/MA15CT2F_s96.pt', 'runs/MA25CT2F_s197.pt'] [[0.65, 0.65, 0.65], [0.35, 0.35, 0.35]] qtd: [0, 1]
+BUILT /workspace/out/submission_RT101_ct2_wlob4_vnni_int8.zip (9.51 MB) tags=('a', 'b') selftest=True
+-rw-rw-r-- 1 root root 9967140 Nov 13 05:43 /workspace/out/submission_RT101_ct2_wlob4_vnni_int8.zip
+
+/workspace/out/RT101_ct2_wlob4_vnni_int8:
+total 9908
+drwxrwxr-x  3 root root     146 Nov 13 05:43 .
+drwxrwxr-x 11 root root    4096 Nov 13 05:43 ..
+drwxrwxr-x  2 root root      46 Nov 13 05:43 __pycache__
+-rw-rw-r--  1 root root   23352 Nov 13 05:43 mgu16x.c
+-rwxrwxr-x  1 root root  165552 Nov 13 05:43 mgu16x_avx2.so
+-rw-rw-r--  1 root root   15712 Nov 13 05:43 solution.py
+-rw-rw-r--  1 root root 9854637 Nov 13 05:43 weights.npz
+-rw-rw-r--  1 root root   74236 Nov 13 05:43 wlob4_c.c
+BUILD_DONE

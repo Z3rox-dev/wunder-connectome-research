@@ -1,0 +1,13 @@
+V2 seqs 937 per regime [198, 163, 230, 346] | scored share of required rows 0.094
+VAlx_s96     r0 sc 0.8117 un 0.5613 all 0.6129 | r1 sc 0.7788 un 0.4895 all 0.5256 | r2 sc 0.7352 un 0.3805 all 0.4005 | r3 sc 0.4310 un 0.2264 all 0.2818
+VAlx_s197    r0 sc 0.8154 un 0.5652 all 0.6166 | r1 sc 0.7788 un 0.4890 all 0.5252 | r2 sc 0.7355 un 0.3791 all 0.3992 | r3 sc 0.4323 un 0.2299 all 0.2845
+PXWD3_s96    r0 sc 0.8134 un 0.5620 all 0.6138 | r1 sc 0.7791 un 0.4890 all 0.5253 | r2 sc 0.7350 un 0.3777 all 0.3980 | r3 sc 0.4293 un 0.2272 all 0.2818
+PXWD3_s197   r0 sc 0.8153 un 0.5634 all 0.6152 | r1 sc 0.7791 un 0.4887 all 0.5250 | r2 sc 0.7345 un 0.3784 all 0.3986 | r3 sc 0.4316 un 0.2280 all 0.2830
+PXH160_s96   r0 sc 0.8143 un 0.5639 all 0.6154 | r1 sc 0.7784 un 0.4884 all 0.5247 | r2 sc 0.7350 un 0.3789 all 0.3990 | r3 sc 0.4304 un 0.2257 all 0.2812
+PXH160_s197  r0 sc 0.8145 un 0.5637 all 0.6153 | r1 sc 0.7785 un 0.4890 all 0.5251 | r2 sc 0.7349 un 0.3798 all 0.3998 | r3 sc 0.4317 un 0.2271 all 0.2824
+PXM2_s96     r0 sc 0.8150 un 0.5646 all 0.6161 | r1 sc 0.7783 un 0.4886 all 0.5248 | r2 sc 0.7355 un 0.3809 all 0.4009 | r3 sc 0.4320 un 0.2255 all 0.2815
+PXM2_s197    r0 sc 0.8123 un 0.5621 all 0.6136 | r1 sc 0.7792 un 0.4902 all 0.5263 | r2 sc 0.7353 un 0.3782 all 0.3984 | r3 sc 0.4300 un 0.2255 all 0.2809
+LGK6_s96     r0 sc 0.8097 un 0.5600 all 0.6114 | r1 sc 0.7776 un 0.4870 all 0.5233 | r2 sc 0.7347 un 0.3787 all 0.3988 | r3 sc 0.4297 un 0.2256 all 0.2809
+LGK6_s197    r0 sc 0.8096 un 0.5601 all 0.6114 | r1 sc 0.7779 un 0.4859 all 0.5225 | r2 sc 0.7347 un 0.3774 all 0.3977 | r3 sc 0.4306 un 0.2254 all 0.2811
+VAlxDA_s96   r0 sc 0.8153 un 0.5647 all 0.6162 | r1 sc 0.7785 un 0.4880 all 0.5243 | r2 sc 0.7344 un 0.3749 all 0.3953 | r3 sc 0.4306 un 0.2260 all 0.2814
+VAlxDA_s197  r0 sc 0.8118 un 0.5611 all 0.6127 | r1 sc 0.7788 un 0.4873 all 0.5239 | r2 sc 0.7351 un 0.3782 all 0.3984 | r3 sc 0.4297 un 0.2267 all 0.2816

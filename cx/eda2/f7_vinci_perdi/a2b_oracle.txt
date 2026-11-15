@@ -1,0 +1,6 @@
+base modello 0.6936; tabella su uscite del modello (D,A) 0.6893 (-0.0042)
+  + oracolo corsa/tocco                0.7096  guadagno globale +0.0203
+  + oracolo direzione                  0.8575  guadagno globale +0.1682
+  + oracolo corsa/tocco e direzione    0.8989  guadagno globale +0.2095
+  + oracolo k (0=tocco)                0.7284  guadagno globale +0.0391
+  + oracolo tutto (classe e k)         0.9086  guadagno globale +0.2192

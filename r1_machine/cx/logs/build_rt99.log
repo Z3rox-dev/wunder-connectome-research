@@ -1,0 +1,19 @@
+Replaced A_mg: ['runs_p/MA15CTF_s96.pt', 'runs_p/MA25CTF_s197.pt'] [[0.65, 0.65, 0.65], [0.35, 0.35, 0.35]] qtd: [0, 1]
+BUILT /workspace/out/RT99_ct_vnni_avx2only.zip (9.55 MB) tags=('a', 'b') selftest=True
+a reference shift max abs 0.03083580732345581
+b reference shift max abs 0.015700995922088623
+selftest avx2 True | cpu_has_vnni here False
+PredictionModel kernel: mgu16x_avx2.so
+-rw-rw-r-- 1 root root 10069366 Nov 12 20:16 /workspace/out/submission_RT99_ct_vnni_int8.zip
+
+/workspace/out/RT99_ct_vnni:
+total 10944
+drwxrwxr-x 2 root root      121 Nov 12 20:16 .
+drwxrwxr-x 3 root root      149 Nov 12 20:16 ..
+-rw-rw-r-- 1 root root    19255 Nov 12 20:15 mgu16x.c
+-rwxrwxr-x 1 root root   136520 Nov 12 20:16 mgu16x_avx2.so
+-rwxrwxr-x 1 root root   144800 Nov 12 20:16 mgu16x_vnni.so
+-rw-rw-r-- 1 root root    15638 Nov 12 20:16 solution.py
+-rw-rw-r-- 1 root root 10816274 Nov 12 20:16 weights.npz
+-rw-rw-r-- 1 root root    65402 Nov 12 20:15 wlob3_c.c
+BUILD_DONE

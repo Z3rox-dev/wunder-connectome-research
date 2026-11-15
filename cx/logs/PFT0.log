@@ -1,0 +1,42 @@
+bin m1 [[-3.89 -2.29 -1.49 -0.7  -0.34 -0.08 -0.02  0.    0.02  0.08  0.33  0.81
+   1.63  2.58  3.96]
+ [-3.89 -2.3  -1.5  -0.71 -0.34 -0.08 -0.02  0.    0.02  0.07  0.33  0.81
+   1.65  2.55  3.96]] m0 [[1.97 1.5  1.22 0.83 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.27 1.59
+  1.99]
+ [1.97 1.51 1.22 0.84 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.28 1.58
+  1.99]]
+Namespace(name='PFT0', hid=192, layers=2, cell='mingru-H192', proj=0, drop=0.0, epochs=1.0, bs=16, nb=15, fold='', sam=0.0, rw3=1.0, ema=0.0, stdz=0, yclip=0.0, odrop=0.0, innoise=0.0, chunk=1000, lr=0.001, wd=0.01, mse=0.1, maskw='data/train_pm.npy', maskfloor=0.1, nodiff=False, seed=300, teacher='', kd=0.0, addvalid='', ple=0, knots=16, evals=1, enc='', f32=-1, nseq=0, aux=0.0, ssl=0.0, dist=1.0, slow='', init='', regime=0.0, mirror='', td=0.0, validonly='', shift=0, aug='', swap=0.0, i1aux=0.0, swapw=1.0, flags=0, unmix=1, fdrop=0.0, taps=0, wpow=1.0, center='', zero='', cew=0.0, evt=0, joint=0, nolabel=False, headmlp=0, fut=0.0, hind2='', hid1=256, hw=1.0, feedh=1, laghack=0, hind=0.0, occ=0.0, b1=0.9, b2=0.999, pmirror=0.5, chrono=0.0, kdanneal=0, gdiag=0, kdext=0.0, seqw='', seqwpow=1.0, tsoft='', tsw=1.0, mh=1, wcw=1.0, plr=0, hawk=0, look='', rblab='', rba=1.0, vrep=1, qimb=0, hier=128, siam=0, sside=48, hskip=0, reset=0, gmom=0.0, hlg=0.0, kdcorr=0.0, qage=0, senc=0, kdyw=0.0, kdws='y', subset='', vkd=1.0, kdreg='', sx='', jit=0.0, seqcorr=0.0, dclip=5.0, sxev=0, kdc1=1.0, aux4=0.0, auxfs=0.0, fast=0, vgroup='', tw=0.0, twp=0.5, dann=0.0, lablarge=1.0, winset='', winmode='rand', compile=1, win=0, burn=300, wbs=64) 449390
+b 0/637 loss 6.1541 lr 4.23e-05 t 3s
+b 20/637 loss 4.0836 lr 7.52e-04 t 5s
+b 40/637 loss 4.0699 lr 9.99e-04 t 8s
+b 60/637 loss 4.2477 lr 9.94e-04 t 11s
+b 80/637 loss 3.6969 lr 9.84e-04 t 13s
+b 100/637 loss 4.2676 lr 9.68e-04 t 16s
+b 120/637 loss 4.0709 lr 9.47e-04 t 19s
+b 140/637 loss 3.8707 lr 9.22e-04 t 21s
+b 160/637 loss 4.0335 lr 8.92e-04 t 24s
+b 180/637 loss 3.6562 lr 8.57e-04 t 27s
+b 200/637 loss 3.7151 lr 8.19e-04 t 29s
+b 220/637 loss 3.9086 lr 7.78e-04 t 32s
+b 240/637 loss 4.0247 lr 7.33e-04 t 35s
+b 260/637 loss 3.9103 lr 6.86e-04 t 37s
+b 280/637 loss 3.8628 lr 6.37e-04 t 40s
+b 300/637 loss 3.8537 lr 5.87e-04 t 42s
+b 320/637 loss 4.1191 lr 5.35e-04 t 45s
+b 340/637 loss 3.8399 lr 4.83e-04 t 48s
+b 360/637 loss 3.6472 lr 4.32e-04 t 50s
+b 380/637 loss 3.8235 lr 3.81e-04 t 53s
+b 400/637 loss 3.7392 lr 3.31e-04 t 56s
+b 420/637 loss 3.9625 lr 2.83e-04 t 59s
+b 440/637 loss 3.6382 lr 2.38e-04 t 61s
+b 460/637 loss 3.6812 lr 1.95e-04 t 64s
+b 480/637 loss 3.7935 lr 1.56e-04 t 67s
+b 500/637 loss 3.9569 lr 1.20e-04 t 69s
+b 520/637 loss 3.6123 lr 8.86e-05 t 72s
+b 540/637 loss 3.6250 lr 6.15e-05 t 74s
+b 560/637 loss 3.8135 lr 3.91e-05 t 77s
+b 580/637 loss 3.9275 lr 2.17e-05 t 79s
+b 600/637 loss 3.8228 lr 9.48e-06 t 82s
+b 620/637 loss 3.7690 lr 2.51e-06 t 85s
+EVAL {"v1": 0.6869845125630083, "v1_t": [0.6835, 0.6905], "v1_all": 0.5167478597243294, "v2": 0.680973228398817, "v2_t": [0.6745, 0.6875], "v2_all": 0.5101117168447482, "b": 636, "t": 96.1355791091919}
+DONE best v1 0.6869845125630083

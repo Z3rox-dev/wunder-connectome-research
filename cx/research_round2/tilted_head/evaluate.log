@@ -1,0 +1,9 @@
+fullV2 0 937 seconds 2
+fullV2 128 937 seconds 6
+fullV2 256 937 seconds 10
+fullV2 384 937 seconds 14
+fullV2 512 937 seconds 19
+fullV2 640 937 seconds 23
+fullV2 768 937 seconds 27
+fullV2 896 937 seconds 32
+DONE {"selection": {"ordinary": {"epoch": 20, "alpha": 0.25, "score": 0.7026437076809207}, "tilted": {"epoch": 20, "alpha": 0.25, "score": 0.702636708394921}}, "scored_rows": 1759996, "sequences": 937, "scores": {"native": {"global_wp": 0.686612256589287, "by_regime": {"0": 0.8162045620375817, "1": 0.7745382270070805, "2": 0.7313971325379877, "3": 0.42331731439023035}}, "base": {"global_wp": 0.6866122565893386, "by_regime": {"0": 0.8162045620375817, "1": 0.7745382270070805, "2": 0.7313971325379877, "3": 0.4233173143904245}}, "ordinary": {"global_wp": 0.6869158662364918, "by_regime": {"0": 0.8169152951084527, "1": 0.7752465907471751, "2": 0.7324350848510103, "3": 0.42243690880662665}}, "tilted": {"global_wp": 0.6868490348545983, "by_regime": {"0": 0.816779299303938, "1": 0.7751368029207206, "2": 0.7323352211736116, "3": 0.4224656172198219}}}, "differences": {"ordinary_minus_base": {"delta": 0.0003036096471532579, "ci95": [-0.00023972382953089955, 0.0009015995523408002], "fraction_positive": 0.8605}, "tilted_minus_base": {"delta": 0.00023677826525969614, "ci95": [-0.00032189698842698675, 0.000845018528864086], "fraction_positive": 0.803}, "tilted_minus_ordinary": {"delta": -6.683138189356175e-05, "ci95": [-0.00015252841004133598, -6.299693314959502e-06], "fraction_positive": 0.014}}, "seconds": 32.87514686584473, "gpu_peak_bytes": 150525952, "causal_regime_mismatches": 2, "native_vs_halfcache_max_abs": 3.2782554626464844e-07, "note": "No hyperparameters selected on V2; two-head-seed ensembles, frozen Train-only backbone. V2 historically explored elsewhere."}

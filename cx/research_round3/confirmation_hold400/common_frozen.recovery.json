@@ -1,0 +1,21 @@
+{
+  "method": "Exact SHA256 recovery by toggling eleven diff hunks between latest backup and live file; no guessed implementation accepted",
+  "old_source": "/workspace/cx/common.py.bak_tick2",
+  "new_source": "/workspace/cx/common.py",
+  "new_hunks": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+  ],
+  "sha256": "59665459a0bc8c1a289f476410036e757d510465538a9f63d75089f46b1901f1",
+  "observed_live_sha256": "b24f51fad10cdff413eead6672ee6faab22338427fca81b000308415f1ef01bf",
+  "difference": "Only predict helper dispatch changed from model(...) to Net.forward(model,...); frozen local Net is used for evaluation."
+}

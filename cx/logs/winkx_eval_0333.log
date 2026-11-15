@@ -1,0 +1,4 @@
+KL3W_s96                     valid 0.7072 | train-mix valid 0.6639 | train-holdout 0.6241 | regimes[0.821 0.791 0.749 0.471]
+KL3W_s197                    valid 0.7057 | train-mix valid 0.6621 | train-holdout 0.6248 | regimes[0.819 0.792 0.746 0.468]
+KL3W_s300                    valid 0.7074 | train-mix valid 0.6647 | train-holdout 0.6230 | regimes[0.819 0.791 0.749 0.475]
+ENSEMBLE of all              valid 0.7083 | train-mix valid 0.6653 | train-holdout 0.6254 | regimes[0.821 0.793 0.751 0.474]

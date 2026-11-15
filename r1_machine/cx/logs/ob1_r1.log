@@ -1,0 +1,11 @@
+r1: 347 sequences, 536650 scored rows, 63 features
+0 4s
+50 7s
+100 14s
+150 20s
+200 25s
+250 29s
+300 35s
+anatomy: levels emptied 643301 (single tracked order 0.759); adds 10523243; cancels 9975998: exact-size match 0.604, of a tracked order 0.603, born <= 5 rows before 0.383; parity failures 0.00000
+most frequent round-trip sizes (lots: count): 100:1347854, 70:588321, 1:254306, 56:207791, 50:197183, 15:130643, 150:129842, 200:74389, 10:68812, 52:47443, 220:45636, 2:45332, 55:44531, 3:40857, 512:40703, 306:36571, 513:31157, 511:28667, 240:27464, 509:26053
+saved (536650, 63) 41s

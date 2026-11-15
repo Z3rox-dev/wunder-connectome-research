@@ -1,0 +1,25 @@
+Namespace(name='MA25CT4F_s197', hid=192, layers=2, cell='mingru-H192', proj=0, drop=0.0, epochs=3.0, bs=16, nb=25, fold='', sam=0.0, rw3=1.0, ema=0.0, stdz=0, yclip=0.0, odrop=0.0, innoise=0.0, chunk=1000, lr=0.0002, wd=0.01, mse=0.1, maskw='data/train_pm.npy', maskfloor=0.1, maskwm='', mirreg='', vscale=0.0, pvscale=1.0, nodiff=False, seed=7, teacher='/dev/shm/tch/train_tchCT3F.npy', kd=30.0, swap2=0.0, swap2reg='', swap2anneal=0, addvalid='', ple=0, knots=16, evals=1, enc='', f32=-1, nseq=0, aux=0.0, ssl=0.0, dist=1.0, slow='', init='runs/MA25CT4_s197_last.pt', regime=0.0, mirror='', td=0.0, validonly='all', shift=0, aug='', swap=0.0, i1aux=0.0, swapw=1.0, flags=0, unmix=1, fdrop=0.0, taps=0, wpow=1.0, center='', zero='', cew=0.0, evt=0, joint=0, nolabel=False, headmlp=0, fut=0.0, hind2='', hid1=256, hw=1.0, feedh=1, laghack=0, hind=0.0, occ=0.0, b1=0.9, b2=0.999, pmirror=0.5, chrono=0.0, kdanneal=0, gdiag=0, kdext=0.0, seqw='', seqwpow=1.0, tsoft='', tsw=1.0, mh=1, wcw=1.0, plr=0, hawk=0, look='', rblab='', rba=1.0, vrep=1, qimb=0, hier=128, siam=0, sside=48, hskip=0, reset=0, gmom=0.0, hlg=0.0, kdcorr=0.0, qage=0, senc=0, kdyw=0.0, kdws='y', subset='', vkd=1.0, kdreg='0.5,0.5,0.5,2', sx='', jit=0.0, seqcorr=0.0, dclip=5.0, sxev=0, kdc1=1.0, aux4=0.0, auxfs=0.0, fast=1, graph=1, evd=0, swa=0.0, swalr=0.0, period=0, rcond=0, opt='adamw', amp=1, zdiff=0, curric=0.0, curmode='small', vfloor=-1.0, kdmf=-1.0, kdaux='', kdauxw=1.0, smear=0.0, mixup=0.0, trainp='', qdw=0.0, vgroup='', tw=0.0, twp=0.5, mcond=0, tdkd=0, hzt='', hzg=1.0, hzm=0.0, tdc=0.0, tdm=32, tdb=1.0, tdx=0, dro=0.0, tick=1, crps=0.0, vrepsl='', dann=0.0, lablarge=1.0, winset='', winmode='rand', compile=1, win=0, burn=300, wbs=64) 453250
+fast: fused AdamW, compiled losses, Triton minGRU scan, no per-chunk sync
+/venv/main/lib/python3.12/site-packages/torch/autograd/graph.py:1072: UserWarning: The AccumulateGrad node's stream does not match the stream of the node that produced the incoming gradient. This may incur unnecessary synchronization and break CUDA graph capture if the AccumulateGrad node's stream is the default stream. This mismatch is caused by an AccumulateGrad node created prior to the current iteration being kept alive. This can happen if the autograd graph is still being kept alive by tensors such as the loss, or if you are using DDP, which will stash a reference to the node. To resolve the mismatch, delete all references to the autograd graph or ensure that DDP initialization is performed under the same stream as subsequent forwards. If the mismatch is intentional, you can use torch.autograd.graph.set_warn_on_accumulate_grad_stream_mismatch(False) to suppress this warning. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/input_buffer.cpp:310.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+graph: captured first-chunk and continuing-chunk steps
+b 0/351 loss 3.7353 lr 9.54e-06 t 4s
+b 20/351 loss 3.5626 lr 2.00e-04 t 8s
+b 40/351 loss 3.3305 lr 1.98e-04 t 11s
+b 60/351 loss 3.6838 lr 1.92e-04 t 15s
+b 80/351 loss 3.4737 lr 1.83e-04 t 19s
+b 100/351 loss 3.4270 lr 1.71e-04 t 22s
+b 120/351 loss 3.3472 lr 1.56e-04 t 26s
+b 140/351 loss 3.2487 lr 1.40e-04 t 29s
+b 160/351 loss 3.3952 lr 1.22e-04 t 33s
+b 180/351 loss 3.1821 lr 1.03e-04 t 36s
+b 200/351 loss 3.4602 lr 8.44e-05 t 40s
+b 220/351 loss 2.9991 lr 6.61e-05 t 43s
+b 240/351 loss 3.3780 lr 4.91e-05 t 47s
+b 260/351 loss 3.4182 lr 3.39e-05 t 51s
+b 280/351 loss 3.7783 lr 2.11e-05 t 54s
+b 300/351 loss 3.2565 lr 1.10e-05 t 58s
+b 320/351 loss 3.5587 lr 4.11e-06 t 61s
+b 340/351 loss 3.0666 lr 5.99e-07 t 65s
+EVAL {"v1": 0.730757080401409, "v1_t": [0.7293, 0.7322], "v1_all": 0.5813519280754285, "v2": 0.7247378132224791, "v2_t": [0.7223, 0.7272], "v2_all": 0.5769907054066594, "b": 350, "t": 91.76669192314148}
+DONE best v1 0.730757080401409

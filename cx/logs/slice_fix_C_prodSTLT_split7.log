@@ -1,0 +1,8 @@
+prod descriptors ['spread', 'lrsEv', 'rsEv1', 'a0', 'baFromMax', 'segV', 'ap0', 'ap1'] bins 6 regimes with bins [0, 1, 2] split 7 FIX(raw base) True
+  fit half0: regime-affine vs raw all -0.00086 r0 -0.00000 r1 -0.00000 r2 -0.00000 r3 +0.00000 r3noc1 +0.00000
+  fit half1: regime-affine vs raw all -0.00059 r0 +0.00000 r1 -0.00000 r2 +0.00000 r3 +0.00000 r3noc1 -0.00000
+  lambda 0.001: fit h0->h1 all +0.00045 r0 -0.00081 r1 -0.00100 r2 +0.00202 r3 +0.00000 r3noc1 +0.00000 | fit h1->h0 all +0.00126 r0 +0.00047 r1 +0.00048 r2 +0.00364 r3 +0.00000 r3noc1 +0.00000 | mean all vs regaff +0.00086 vs raw +0.00013
+  lambda 0.01: fit h0->h1 all +0.00042 r0 -0.00109 r1 -0.00053 r2 +0.00228 r3 +0.00000 r3noc1 +0.00000 | fit h1->h0 all +0.00135 r0 +0.00068 r1 +0.00062 r2 +0.00379 r3 +0.00000 r3noc1 +0.00000 | mean all vs regaff +0.00088 vs raw +0.00016
+  lambda 0.1: fit h0->h1 all +0.00078 r0 -0.00019 r1 -0.00009 r2 +0.00278 r3 +0.00000 r3noc1 +0.00000 | fit h1->h0 all +0.00131 r0 +0.00067 r1 +0.00058 r2 +0.00341 r3 +0.00000 r3noc1 +0.00000 | mean all vs regaff +0.00104 vs raw +0.00032
+  lambda 0.3: fit h0->h1 all +0.00090 r0 +0.00013 r1 +0.00015 r2 +0.00233 r3 +0.00000 r3noc1 +0.00000 | fit h1->h0 all +0.00121 r0 +0.00057 r1 +0.00049 r2 +0.00262 r3 +0.00000 r3noc1 +0.00000 | mean all vs regaff +0.00106 vs raw +0.00033
+  lambda 1: fit h0->h1 all +0.00093 r0 +0.00022 r1 +0.00018 r2 +0.00135 r3 +0.00000 r3noc1 +0.00000 | fit h1->h0 all +0.00101 r0 +0.00035 r1 +0.00030 r2 +0.00146 r3 +0.00000 r3noc1 +0.00000 | mean all vs regaff +0.00097 vs raw +0.00025

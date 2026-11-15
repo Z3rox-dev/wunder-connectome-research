@@ -1,0 +1,95 @@
+{
+  "report": "/workspace/cx/handoff/literature_nov09/rt80_fstep_weight_audit.json",
+  "checkpoints_verified": 5,
+  "a_blend": [
+    {
+      "regime": 0,
+      "A0_weight": 0.65,
+      "A1_weight": 0.35
+    },
+    {
+      "regime": 1,
+      "A0_weight": 0.5,
+      "A1_weight": 0.5
+    },
+    {
+      "regime": 2,
+      "A0_weight": 0.4,
+      "A1_weight": 0.6
+    }
+  ],
+  "branches": {
+    "all": [
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "true": [
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "v1": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "pred": [
+      [
+        0.20000000298023224,
+        0.800000011920929
+      ]
+    ]
+  },
+  "weights": {
+    "r0/r1/r2": {
+      "warmup": {
+        "row": 0,
+        "true_mask": 0.0,
+        "label_weight_at_abs_y_1": 0.0,
+        "ce_row_weight": 0.0,
+        "kd_weight_before_global_mean": 1.5
+      },
+      "unscored_after_warmup": {
+        "row": 99,
+        "true_mask": 0.0,
+        "label_weight_at_abs_y_1": 0.10000000149011612,
+        "ce_row_weight": 0.10000000149011612,
+        "kd_weight_before_global_mean": 1.5
+      },
+      "scored": {
+        "row": 100,
+        "true_mask": 1.0,
+        "label_weight_at_abs_y_1": 1.100000023841858,
+        "ce_row_weight": 1.100000023841858,
+        "kd_weight_before_global_mean": 16.5
+      }
+    },
+    "r3": {
+      "warmup": {
+        "row": 0,
+        "true_mask": 0.0,
+        "label_weight_at_abs_y_1": 0.0,
+        "ce_row_weight": 0.0,
+        "kd_weight_before_global_mean": 6.0
+      },
+      "unscored_after_warmup": {
+        "row": 99,
+        "true_mask": 0.0,
+        "label_weight_at_abs_y_1": 0.10000000149011612,
+        "ce_row_weight": 0.10000000149011612,
+        "kd_weight_before_global_mean": 6.0
+      },
+      "scored": {
+        "row": 100,
+        "true_mask": 1.0,
+        "label_weight_at_abs_y_1": 1.100000023841858,
+        "ce_row_weight": 1.100000023841858,
+        "kd_weight_before_global_mean": 66.0
+      }
+    }
+  }
+}

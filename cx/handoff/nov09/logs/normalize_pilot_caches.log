@@ -1,0 +1,64 @@
+{"event": "prediction_progress", "name": "N9FP_s300", "variant": "own", "done": 4, "total": 1873, "seconds": 2.0}
+{"event": "prediction_progress", "name": "N9FP_s300", "variant": "own", "done": 104, "total": 1873, "seconds": 4.1}
+{"event": "prediction_progress", "name": "N9FP_s300", "variant": "own", "done": 204, "total": 1873, "seconds": 6.1}
+{"event": "prediction_progress", "name": "N9FP_s300", "variant": "own", "done": 304, "total": 1873, "seconds": 8.1}
+{"event": "prediction_progress", "name": "N9FP_s300", "variant": "own", "done": 404, "total": 1873, "seconds": 10.1}
+{"event": "prediction_progress", "name": "N9FP_s300", "variant": "own", "done": 504, "total": 1873, "seconds": 12.0}
+{"event": "prediction_progress", "name": "N9FP_s300", "variant": "own", "done": 604, "total": 1873, "seconds": 14.0}
+{"event": "prediction_progress", "name": "N9FP_s300", "variant": "own", "done": 704, "total": 1873, "seconds": 15.8}
+{"event": "prediction_progress", "name": "N9FP_s300", "variant": "own", "done": 804, "total": 1873, "seconds": 17.7}
+{"event": "prediction_progress", "name": "N9FP_s300", "variant": "own", "done": 904, "total": 1873, "seconds": 19.5}
+{"event": "prediction_progress", "name": "N9FP_s300", "variant": "own", "done": 1004, "total": 1873, "seconds": 21.3}
+{"event": "prediction_progress", "name": "N9FP_s300", "variant": "own", "done": 1104, "total": 1873, "seconds": 23.2}
+{"event": "prediction_progress", "name": "N9FP_s300", "variant": "own", "done": 1204, "total": 1873, "seconds": 25.2}
+{"event": "prediction_progress", "name": "N9FP_s300", "variant": "own", "done": 1304, "total": 1873, "seconds": 27.4}
+{"event": "prediction_progress", "name": "N9FP_s300", "variant": "own", "done": 1404, "total": 1873, "seconds": 29.4}
+{"event": "prediction_progress", "name": "N9FP_s300", "variant": "own", "done": 1504, "total": 1873, "seconds": 31.3}
+{"event": "prediction_progress", "name": "N9FP_s300", "variant": "own", "done": 1604, "total": 1873, "seconds": 33.1}
+{"event": "prediction_progress", "name": "N9FP_s300", "variant": "own", "done": 1704, "total": 1873, "seconds": 34.9}
+{"event": "prediction_progress", "name": "N9FP_s300", "variant": "own", "done": 1804, "total": 1873, "seconds": 36.7}
+CANONICAL N9FP_s300 own {"rmse": 0.0004341482232511522, "max_abs": 0.35706184804439545, "exact_fraction": 0.03613665949318547}
+CANONICAL N9FP_s300 export {"rmse": 0.0004341482232511522, "max_abs": 0.35706184804439545, "exact_fraction": 0.03613665949318547}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "own", "done": 4, "total": 1873, "seconds": 0.2}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "own", "done": 104, "total": 1873, "seconds": 2.2}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "own", "done": 204, "total": 1873, "seconds": 4.3}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "own", "done": 304, "total": 1873, "seconds": 6.3}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "own", "done": 404, "total": 1873, "seconds": 8.4}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "own", "done": 504, "total": 1873, "seconds": 10.4}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "own", "done": 604, "total": 1873, "seconds": 12.4}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "own", "done": 704, "total": 1873, "seconds": 14.5}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "own", "done": 804, "total": 1873, "seconds": 16.6}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "own", "done": 904, "total": 1873, "seconds": 18.7}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "own", "done": 1004, "total": 1873, "seconds": 20.7}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "own", "done": 1104, "total": 1873, "seconds": 22.7}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "own", "done": 1204, "total": 1873, "seconds": 24.8}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "own", "done": 1304, "total": 1873, "seconds": 26.8}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "own", "done": 1404, "total": 1873, "seconds": 28.9}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "own", "done": 1504, "total": 1873, "seconds": 30.9}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "own", "done": 1604, "total": 1873, "seconds": 32.9}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "own", "done": 1704, "total": 1873, "seconds": 35.0}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "own", "done": 1804, "total": 1873, "seconds": 37.0}
+CANONICAL N9UM_s300 own {"rmse": 0.0013944296522554304, "max_abs": 0.3147669993340969, "exact_fraction": 0.1239690069334204}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "export", "done": 4, "total": 1873, "seconds": 0.1}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "export", "done": 104, "total": 1873, "seconds": 1.9}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "export", "done": 204, "total": 1873, "seconds": 3.8}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "export", "done": 304, "total": 1873, "seconds": 5.6}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "export", "done": 404, "total": 1873, "seconds": 7.4}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "export", "done": 504, "total": 1873, "seconds": 9.2}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "export", "done": 604, "total": 1873, "seconds": 11.2}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "export", "done": 704, "total": 1873, "seconds": 13.1}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "export", "done": 804, "total": 1873, "seconds": 14.9}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "export", "done": 904, "total": 1873, "seconds": 16.8}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "export", "done": 1004, "total": 1873, "seconds": 18.6}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "export", "done": 1104, "total": 1873, "seconds": 20.6}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "export", "done": 1204, "total": 1873, "seconds": 22.4}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "export", "done": 1304, "total": 1873, "seconds": 24.2}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "export", "done": 1404, "total": 1873, "seconds": 26.0}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "export", "done": 1504, "total": 1873, "seconds": 27.7}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "export", "done": 1604, "total": 1873, "seconds": 29.5}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "export", "done": 1704, "total": 1873, "seconds": 31.3}
+{"event": "prediction_progress", "name": "N9UM_s300", "variant": "export", "done": 1804, "total": 1873, "seconds": 33.1}
+CANONICAL N9UM_s300 export {"rmse": 0.00048594342742350703, "max_abs": 0.3152705505490303, "exact_fraction": 0.03821798936760279}
+REPORT unmix_final.json {"own": {"all_valid": -2.0905644104729504e-07, "V1": 3.6206327347354517e-07, "V2": -7.695613204461438e-07, "V2_clean737": -1.1485569770819382e-06, "r0": 1.5936393582549613e-07, "r1": -1.8107622523633182e-07, "r2": 3.03329729334223e-07, "r3": -9.553960486075042e-07, "r3_c0": 2.864941552105371e-06, "r3_c1": -5.68683088986166e-06, "r3_c2": -1.2175480191833898e-06, "r3_noc1": 6.18123531581638e-07}, "export": {"all_valid": 1.5023925137302996e-07, "V1": 3.345165511259296e-07, "V2": -3.274575610667796e-08, "V2_clean737": -3.560171257799283e-08, "r0": -3.7900270255519786e-08, "r1": 2.978144260090687e-07, "r2": -4.4789307884762763e-07, "r3": 4.70474966596246e-07, "r3_c0": 3.164337954553176e-06, "r3_c1": -8.630915597773736e-07, "r3_c2": -9.562830681764112e-07, "r3_noc1": 9.032359580274374e-07}}
+REPORT fp32_final.json {"own": {"all_valid": -6.358005455453508e-09, "V1": 3.458593784699815e-07, "V2": -3.529927626866325e-07, "V2_clean737": -3.8054175732771256e-07, "r0": -1.9069095313906104e-07, "r1": 3.1510985676330705e-07, "r2": -5.271423926256347e-07, "r3": 8.404177337384411e-08, "r3_c0": 2.060581722251875e-06, "r3_c1": -6.198671741453055e-07, "r3_c2": -1.1481685238678985e-06, "r3_noc1": 3.04555875796364e-07}, "export": {"all_valid": -6.358005455453508e-09, "V1": 3.458593784699815e-07, "V2": -3.529927626866325e-07, "V2_clean737": -3.8054175732771256e-07, "r0": -1.9069095313906104e-07, "r1": 3.1510985676330705e-07, "r2": -5.271423926256347e-07, "r3": 8.404177337384411e-08, "r3_c0": 2.060581722251875e-06, "r3_c1": -6.198671741453055e-07, "r3_c2": -1.1481685238678985e-06, "r3_noc1": 3.04555875796364e-07}}
+COMPLETE /workspace/cx/handoff/nov09/results/bs4_normalization.json

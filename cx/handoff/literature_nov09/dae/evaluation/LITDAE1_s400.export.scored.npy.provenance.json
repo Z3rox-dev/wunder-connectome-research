@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "name": "LITDAE1_s400",
+  "variant": "export",
+  "bs": 4,
+  "chunk": 1000,
+  "checkpoint_sha256": "9b5e324811ad104369637a6649a40a81b91064ae00ce1e3c8f903a97082dd86a",
+  "precision_mode": "control",
+  "eval_amp": false,
+  "fastscan": true,
+  "tf32": false,
+  "input_dtype": "float16",
+  "prediction_dtype": "float32",
+  "common_sha256": "00f22461b8a2b4f8ec3e6592739dd49b099c2765d58230c39419db92838f1cb2",
+  "precision_patch_sha256": "40c9c93d6ed19f52ae4aa5952e7caf0de4c5bf023a6ec5a7bc27e9d4ba2d7ecb",
+  "offsets_sha256": "a23a657d658a57aaa405b10927bc1e436e7587a3be404b487386b5b2cd44718d",
+  "shape": [
+    3528273,
+    2
+  ]
+}

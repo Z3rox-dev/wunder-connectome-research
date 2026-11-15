@@ -1,0 +1,140 @@
+{
+  "review_date_utc": "2026-11-09",
+  "scope": "12 challenge; sole fonti primarie per fatti tecnici. Nessuna esecuzione del codice remoto. Catalogo di trasferibilita, non replica degli score.",
+  "source_cautions": [
+    "Le pagine Kaggle spesso non espongono testo con open; utilizzati estratti indicizzati della stessa pagina primaria, senza aggirare accessi privati.",
+    "GitHub plugin fetch usato per contenuti; repository search ha restituito timeout. Notebook originale JS20 ottenuto con endpoint pubblico Kaggle kernels/pull, senza credenziali.",
+    "G-Research vincitore Meme Lord Capital non ha una soluzione primaria recuperata: la lista che gli attribuisce AE JaneStreet e contestata nella lista stessa. Non usata.",
+    "JaneStreet2024 evgeniavolkova e 8a privata, non 1a. Primo ms capital .013890 dalla leaderboard; meccanismo del primo non verificato.",
+    "TwoSigma Financial Modeling e TwoSigma News sono competizioni diverse: l'intervista Bestfitting 5o appartiene alla prima, non alla seconda.",
+    "Current Connectome: esistenza di repo gia citati localmente soltanto; nessuna importazione di codice o strategie dei partecipanti correnti. Nessun vincitore finale disponibile alla data della ricerca."
+  ],
+  "challenges": [
+    {
+      "id": "g_research_crypto_2021_2022",
+      "metric": "Pearson ponderata per asset, non |y| e non media di Pearson per sequenza.",
+      "structure": "14 criptovalute, dati OHLCV ad alta frequenza; API causale per timestamp con piu asset contemporanei; fase finale su dati futuri.",
+      "evidence": "Leaderboard ufficiale: primo Meme Lord Capital .0326, secondo Nathaniel Maddux .0283, terzo GABA .0232. Resoconti primari recuperati per secondo e terzo, non per primo.",
+      "mechanism": "Secondo: singolo LightGBM, feature engineering guidato da importanza, CV walk-forward6fold lunghi e sovrapposti con gap. Autore dichiara esplicitamente che non pubblica feature o codice. Terzo: Close soltanto, log-ratio a medie/lag multiscala e differenze dal mercato; modelli per moneta e notebook train/inference pubblici.",
+      "transfer": "Validazione e implementazione incrementale trasferibili. Le feature di mercato richiedono tutti gli asset sincroni: non disponibili qui oltre i due strumenti nello stesso input. Nessuna nuova architettura giustificata. Il vantaggio delle feature residuali al mercato non prova valore di i1, gia sondato localmente.",
+      "code_status": "Secondo non pubblicato per dichiarazione; terzo notebook autore pubblici, non eseguiti.",
+      "urls": ["https://www.kaggle.com/c/g-research-crypto-forecasting/", "https://www.kaggle.com/c/g-research-crypto-forecasting/leaderboard", "https://www.kaggle.com/competitions/g-research-crypto-forecasting/writeups/nathaniel-maddux-2nd-place-solution", "https://www.kaggle.com/competitions/g-research-crypto-forecasting/writeups/gaba-3rd-place-solution", "https://www.kaggle.com/code/sugghi/training-3rd-place-solution", "https://www.kaggle.com/code/sugghi/inference-3rd-place-solution"]
+    },
+    {
+      "id": "jane_street_2020_2021",
+      "metric": "Utility di trading: PnL per giorno e fattore tipo Sharpe troncato; azione0/1, non Pearson.",
+      "structure": "130 feature anonime e5resp training; stream causale di opportunita, senza usare futuro nell'inferenza; test realmente futuro.",
+      "evidence": "Writeup vincitore Cats Trading/Yirun Zhang, notebook originale dell'autore e repo del coautore Mingjie Wang. Score6022.202 del solo AE-MLP e dichiarato dall'autore; nessuna replica nostra.",
+      "mechanism": "Denoising AE supervisionato addestrato congiuntamente al classificatore in ciascun fold. Encoder rumoroso, ricostruzione input pulito, ramo aux di classificazione dal decoder e classificatore da input+encoder. Pesi media|5resp|, tre semi; feature fitting dentro fold per evitare leakage.",
+      "transfer": "Candidato piu pertinente: ricostruzione denoising training-only sullo stato causale, con controllo stesso rumore. Diverso da SSL locale futuredelta. Non importare utility/action classifier o normalizzazione di batch alla cieca. La proposta last_o->112 senza skip e una nuova adattazione, non replica esatta.",
+      "code_status": "Codice primario letto, non eseguito. MIT repo co-vincitore commit c979e3574104d09a341a116b39ae38cbc2e6e806; notebook Kaggle v2 hash SHA256 0efc01e64f74bf52e2267285641222775d9a2de172114e1e3bcf7d517af570fc. Vedere js20_ae_audit.txt.",
+      "urls": ["https://www.kaggle.com/competitions/jane-street-market-prediction/overview/evaluation", "https://www.kaggle.com/competitions/jane-street-market-prediction/writeups/cats-trading-yirun-s-solution-1st-place-training-s", "https://www.kaggle.com/code/gogo827jz/jane-street-supervised-autoencoder-mlp", "https://github.com/MingjieWang0606/Kaggle-Jane-Street-AE-MLP-xgb-TOP1/tree/c979e3574104d09a341a116b39ae38cbc2e6e806"]
+    },
+    {
+      "id": "jane_street_2024_2025",
+      "metric": "R2 ponderato senza centratura: 1-sum(w*(y-p)^2)/sum(w*y^2) su responder6.",
+      "structure": "79feature,9responders, simboli e date persistenti, dati per timestamp e responder passati rivelati; API causale, sei mesi futuri.",
+      "evidence": "Primo ms capital .013890 dalla leaderboard; soluzione primaria del primo non trovata. Ottava Evgeniia Grigoreva .010434: writeup e repo verificati.",
+      "mechanism": "Ottava: GRU giornaliera, feature medie di mercato/rolling per simbolo, responder ausiliari, aggiornamento supervisionato a ogni nuovo giorno. Autrice attribuisce circa+.008 CV all'online learning e circa+.001 agli aux; sei modelli aggiungono molto meno.",
+      "transfer": "La leva maggiore non e legale/realizzabile: Connectome non rivela target nel test e vieta stato cross-seq. Medie cross-symbol non osservabili. Aux di orizzonte e GRU gia coperti localmente. Non chiamare questa ricetta soluzione vincitrice del primo posto.",
+      "code_status": "Repo evgeniavolkova/kagglejanestreet solution.md letto via plugin; codice pubblico, licenza root non dichiarata nella metadata. Nessuna esecuzione/importazione.",
+      "urls": ["https://www.kaggle.com/competitions/jane-street-real-time-market-data-forecasting/overview/timeline", "https://www.kaggle.com/competitions/jane-street-real-time-market-data-forecasting/leaderboard", "https://www.kaggle.com/competitions/jane-street-real-time-market-data-forecasting/data", "https://www.kaggle.com/c/jane-street-real-time-market-data-forecasting/writeups/evgeniia-grigoreva-private-lb-8th-solution", "https://github.com/evgeniavolkova/kagglejanestreet/blob/master/solution.md"]
+    },
+    {
+      "id": "optiver_realized_volatility_2021",
+      "metric": "RMSPE, quindi errore quadratico diviso y^2, target volatilita positivo.",
+      "structure": "Finestre book/trades di600secondi per stock/time_id; inferenza per finestra completa, contesto cross-stock e cross-window disponibile.",
+      "evidence": "Primo nyanp: writeup, notebook pubblicato e ablation autore. Ensemble RMSPE privata .19545; singolo LGBM .19699 sufficiente al primo secondo ablation autore.",
+      "mechanism": "Nearest-neighbor aggregation lungo tempo/stock, misure prezzo recuperato dal tick, volatilita e size; ricostruzione time_id per CV. Ablation senza tick leak resta competitiva .20367: non attribuire tutto al recupero prezzi. Rank normalization quasi nulla sul privato.",
+      "transfer": "La ricostruzione dell'ordine e aggregazione fra sequenze/test non trasferiscono. Una memoria nearest-neighbor limitata al prefisso stessa seq sarebbe meccanismo diverso e deve battere event-memory gia testata; non eredita evidenza di questa vittoria. RMSPE premia errori relativi, opposto al nostro peso|y|.",
+      "code_status": "Notebook autore pubblico Apache2.0, non eseguito; nessuna verifica di runtime su1CPU39.4Mrighe.",
+      "urls": ["https://www.kaggle.com/c/optiver-realized-volatility-prediction/overview/evaluation", "https://www.kaggle.com/competitions/optiver-realized-volatility-prediction/discussion/274970", "https://www.kaggle.com/c/optiver-realized-volatility-prediction/discussion/302626", "https://www.kaggle.com/code/nyanpn/1st-place-public-2nd-place-solution"]
+    },
+    {
+      "id": "optiver_trading_close_2023_2024",
+      "metric": "MAE della variazione relativa al movimento dell'indice.",
+      "structure": "200stock,55timestamp per asta di chiusura; book+auction, API temporale, etichette passate rivelate e storia fra giorni.",
+      "evidence": "Vincitore hyd, resoconto primario con ablation. Blend CatBoost/GRU/Transformer .5/.3/.2; dichiarato private5.4030, limite runtime impedisce ultimo aggiornamento completo.",
+      "mechanism": "300feature rolling e auction; Transformer lungo asse STOCK, non tempo; retrain ogni12giorni e rimozione media pesata cross-section delle previsioni. Incrementi documentati da aggiornamenti e postprocessing, non solo famiglia di rete.",
+      "transfer": "Mean-neutralization sfrutta identita del target e paniere completo, assenti qui. Online labels/cross-day memory non permessi. Attenzione cross-stock non e sostegno a Transformer temporale Connectome. Rolling causali di stessa seq gia coperti; prudenza sul runtime anche in un vincitore.",
+      "code_status": "Resoconto con snippet primari; non identificato repo completo del vincitore in questa ricerca.",
+      "urls": ["https://www.kaggle.com/competitions/optiver-trading-at-the-close/overview", "https://www.kaggle.com/competitions/optiver-trading-at-the-close/discussion/487446"]
+    },
+    {
+      "id": "drw_crypto_2025",
+      "metric": "Pearson ordinaria fra label e prediction, senza nostro clipping/pesi.",
+      "structure": "Feature proprietarie tabulari+volume; test rimescolato con timestamp modificati nel reboot ufficiale. Audit finale contro future peeking.",
+      "evidence": "A_A, writeup ufficialmente marcato1st. SingleMLP .124public/.131private sono dichiarazioni dell'autore; codice primario non recuperato.",
+      "mechanism": "Riduzione feature collineari con medoid, selezione SHAP stabile fra6fold, combinazioni lineari, AE8feature. SGD e miscela .6MSE+.4Pearson. L'autore dichiara AE importante ma non fornisce ablation quantitativa isolata.",
+      "transfer": "Dichiarazione indipendente dell’autore sull’utilita di un AE, non prova di denoising ne dello stesso meccanismo AE JaneStreet: corruzione, training, scala e decoder DRW non documentati. Stabilita di feature fra fold e utile, ma qui dati obfuscati e Unmix gia molto lavorato. Scartare timestamp reconstruction e filtraggio scelto sul publicLB.",
+      "code_status": "Solo writeup primario verificato. Non attribuire a lui repo generici omonimi o i notebook di altri partecipanti.",
+      "urls": ["https://www.kaggle.com/competitions/drw-crypto-market-prediction", "https://www.kaggle.com/competitions/drw-crypto-market-prediction/writeups/drw-solution-1st", "https://www.kaggle.com/competitions/drw-crypto-market-prediction/discussion/589052"]
+    },
+    {
+      "id": "ubiquant_2022",
+      "metric": "Media Pearson per time_id secondo testo della valutazione riportato nelle discussioni primarie; pagina overview/evaluation aperta senza testo leggibile. Non confonderla con Pearson pooled Connectome.",
+      "structure": "300alpha anonimizzati per investimento e time_id, mercato cross-section disponibile nei batch di test.",
+      "evidence": "Primi K-I-Y: writeup primario con codice delle medie; LGBM+TabNet5fold ciascuno. Autori riconoscono componente di fortuna.",
+      "mechanism": "100medie contemporanee pertime_id sulle feature piu correlate, circa .141->.154 CV LGBM. Dati recenti/supplementari e controllo durata training; modello alternativo con piu overfit e senza supplemento molto peggiore.",
+      "transfer": "Il principale gain usa cross-section completa; non si puo calcolare su sequenze indipendenti ne imitare con media futura della seq. TabNet di per se non e il meccanismo dimostrato. Regularization/datawindow gia coperti localmente.",
+      "code_status": "Snippet autore nel writeup; repo completo vincitore non verificato.",
+      "urls": ["https://www.kaggle.com/competitions/ubiquant-market-prediction/overview/evaluation", "https://www.kaggle.com/c/ubiquant-market-prediction/discussion/302181", "https://www.kaggle.com/competitions/ubiquant-market-prediction/writeups/k-i-y-1st-place-solution-our-betting-strategy"]
+    },
+    {
+      "id": "two_sigma_financial_modeling_2016_2017",
+      "metric": "R=sign(R2)*sqrt(abs(R2)), R2 da SSE centrata; score minimo-1. NON Pearson.",
+      "structure": "Id strumenti e timestamp; panel sincrono, API KaggleGym e reward temporale. Budget60min/16GB simile nominalmente, carico diverso.",
+      "evidence": "Intervista primaria Kaggle del5o Bestfitting e writeup TeamRocket titolo13o/meta12o; primo non recuperato. Non attribuire la loro tecnica al vincitore1o.",
+      "mechanism": "Bestfitting: trasformazioni/lag, feature predette primo livello, medie mercato, ensemble adattivo Ridge/ExtraTrees secondo regime. Reinforcementlearning tentato ma scartato. TeamRocket: anche ridge rolling su proxy technical20-technical30.",
+      "transfer": "Featurepanel e reward/delayedproxy non osservabili qui. Meta-feature OOF e residualtraining sono concetti trasferibili, ma posthocensemble/regime gia coperti; la fonte non dimostra boosting neurale congiunto. Non usare errore nel catalogo che chiama questa intervista TwoSigmaNews.",
+      "code_status": "Intervista autore/organizzatore; TeamRocket notebook pubblico collegato ma non eseguito. Nessuna replica1o.",
+      "urls": ["https://www.kaggle.com/competitions/two-sigma-financial-modeling/overview/submission-instructions", "https://medium.com/kaggle-blog/two-sigma-financial-modeling-code-competition-5th-place-winners-interview-team-best-fitting-279a493c76bd", "https://www.kaggle.com/competitions/two-sigma-financial-modeling/writeups/the-team-rocket-4-public-13-private-solution"]
+    },
+    {
+      "id": "two_sigma_news_2018_2019",
+      "metric": "Media/deviazione standard del PnL giornaliero confidence[-1,1]*10daymarketadjustedreturn*universe.",
+      "structure": "News Reuters e dati mercato Intrinio perstock/giorno, API causale e fase futura. Fonte ufficiale: chiusaagosto2019, dati rimossi.",
+      "evidence": "Nessuna soluzione primaria vincitrice trovata con attribuzione affidabile. Le liste di winning solutions rinviano talvolta alla diversa Financial Modeling2017.",
+      "mechanism": "NON VERIFICATO: nessuna affermazione tecnica su un presunto vincitore. Disponibile starter ufficiale pubblico, che non e soluzione vincitrice.",
+      "transfer": "Notizie ed entita reali non esistono nel contratto Connectome; externaldata vietati. Utile solo il controllo di disponibilita temporale e del target. Priorita bassa, nessun training motivato da questa challenge.",
+      "code_status": "Starter ufficiale disponibile; codice di un vincitore non verificato.",
+      "urls": ["https://www.kaggle.com/competitions/two-sigma-financial-news/overview", "https://www.kaggle.com/competitions/two-sigma-financial-news/data", "https://www.kaggle.com/code/dster/two-sigma-news-official-getting-started-kernel"]
+    },
+    {
+      "id": "winton_2015_2016",
+      "metric": "WeightedMAE con pesi distinti intraday/daily.",
+      "structure": "Ogni riga e finestra5giorni:25feature anonime,2rendimenti precedenti e primi120min;60min futuri+2rendimenti daily da predire.",
+      "evidence": "Contratto e metrica ufficiali letti; thread18584 di solution sharing trovato ma non leggibile. Non verificato un resoconto del primo o repo del vincitore.",
+      "mechanism": "NON VERIFICATO per il vincitore. Repo scolastici/LSTM e progetti successivi non sono prova di una soluzione premiata.",
+      "transfer": "Problema multi-horizon a finestra e weightedmedian/MAE diverso da weightedPearson streaming. Nessuna indicazione per cambiare architettura; non dedurre ceiling o positivita dalle baseline quasi-zero di altri autori.",
+      "code_status": "Nessun codice vincitore verificato; non confondere repositoripubblici generici con winning solutions.",
+      "urls": ["https://www.kaggle.com/c/the-winton-stock-market-challenge", "https://www.kaggle.com/competitions/the-winton-stock-market-challenge/data", "https://www.kaggle.com/c/the-winton-stock-market-challenge/discussion/18584"]
+    },
+    {
+      "id": "wunder_predictorium_2025_2026",
+      "metric": "Media2weightedPearson, pesi|target| e clipping prediction[-6,6]; verificato FAQ ufficiale. Non stesso clipping Connectome.",
+      "structure": "32feature,seq1000righe,99warmup;10721train/1444valid;1CPU16GB60min per~1500seq, noexternalmarketdata.",
+      "evidence": "Regole ufficiali e repo londrwus/solution_wunderfund letto; rank43/score.2958 sono auto-dichiarati, non vincitore verificato. Nessun resoconto primario top8 recuperato.",
+      "mechanism": "Partecipante43: mixGRU/LSTM e baseline, weightedMSE, global+warmupnormalization, augmentation, checkpointaveraging; resoconto distingue train+valid in-sample e scoreclaimsite. Non garantita semantica dei livelli inferita dall'autore.",
+      "transfer": "Il contratto e l'analogia piu vicina, ma inferenza~1.5Mrighe contro39.4M e una normalizzazione diversa. Ricette gia estesamente coperte; guadagni del partecipante non certificano meccanismo nuovo. Non copiare featuredepth dai nomi anonimi.",
+      "code_status": "Repo pubblico partecipante43, README verificato viaGitHub; non codice vincitore. Nessuna esecuzione o pesi importati.",
+      "urls": ["https://wundernn.io/predictorium/docs/timeline", "https://wundernn.io/predictorium/docs/faq", "https://wundernn.io/predictorium/docs/data_overview", "https://github.com/londrwus/solution_wunderfund"]
+    },
+    {
+      "id": "wunder_connectome_2026_current",
+      "metric": "Media2GlobalWeightedPearson pooled, clip target/pred[-2,2], peso|clippedtarget|, maschera need_prediction AND is_scored.",
+      "structure": "112feature2strumenti,seq20000,reset perseq,39.4Mrighe test,1CPU16GB60min, nessunexternaldata/labeltest/crossseqstate.",
+      "evidence": "Fonti ufficiali locali e web coerenti. Challenge ancora in corso: nessun vincitore finale alla data2026-11-09. Repo pubblici correnti esistono, gia menzionati nel LibroNero, ma non sono catalogati come winning solutions.",
+      "mechanism": "Non estratto dai partecipanti correnti, secondo mandato root e regola no-sharing. Riferimento locale nostro: RT80 .66853 dichiarato sito nel registro, nessuna comparazione con score locali di altri.",
+      "transfer": "Usare solo contratto per filtrare le idee delle challenge concluse. Ogni proposta deve superare auditdi causalita, metrica, ancestralholdout, runtime e stesso numero membri.",
+      "code_status": "Nessuna importazione/esecuzione di codice dei partecipanti correnti. Esistenza di repo non implica autorizzazione o qualita scientifica.",
+      "urls": ["https://wundernn.io/connectome/docs/data_overview", "https://wundernn.io/docs/faq", "https://wundernn.io/connectome/docs/rules"]
+    }
+  ],
+  "decision": {
+    "best_new_external_lead": "Denoising reconstruction con supervisione congiunta, JS20 codice primario + DRW resoconto indipendente, da adattare con decoder esclusivamente training e controllo rumore identico.",
+    "not_established": "Non trovata una prova di challenge vincente che renda joint-neural-ensemble, R-Drop o full-event-generative automaticamente superiori qui. R-Drop rimane motivazione scientifica separata.",
+    "blocked_transfers": ["Online supervised updates su etichette rivelate", "Cross-sectional averages/neutralization su altri asset", "Ricostruzione time_id/test sequencing", "Batch future access", "External news/marketdata", "GPU o9ore budget come prova di costoCPU"],
+    "next_test": "Confronto noise-only vs stesso noise+reconstruction,4semi ciascuno, KD0trainonly, decodertrainingonly, scalar normalization fissata su train, nessun tuningV2. Non una replica letterale del classificatore JaneStreet."
+  }
+}

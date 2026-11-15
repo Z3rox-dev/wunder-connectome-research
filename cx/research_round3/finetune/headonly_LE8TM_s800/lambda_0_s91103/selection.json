@@ -1,0 +1,6 @@
+{
+  "epoch": 3,
+  "source": "/workspace/cx/research_round3/finetune/headonly_LE8TM_s800/lambda_0_s91103/epoch3.pt",
+  "mean": 0.6969182203156912,
+  "fixed_before_replication": true
+}

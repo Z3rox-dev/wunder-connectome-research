@@ -1,0 +1,4 @@
+built valid_tchCT3.npy
+built valid_tchCT3F.npy
+built train_tchCT3.npy
+CT3_READY c = [0.30000001192092896, 0.30000001192092896, 0.30000001192092896, 0.30000001192092896, 0.0, 0.0, 0.5, 0.0] 1-view

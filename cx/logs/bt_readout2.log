@@ -1,0 +1,16 @@
+raw                                        trees [0, 0]  V2 large-tick wp 0.4329 | c0 0.4565 c1 0.3803 c2 0.4510 | V1-es 0.4793
+M                                          trees [2, 6]  V2 large-tick wp 0.4329 | c0 0.4565 c1 0.3803 c2 0.4510 | V1-es 0.4794
+MF                                         trees [19, 40]  V2 large-tick wp 0.4279 | c0 0.4527 c1 0.3662 c2 0.4512 | V1-es 0.4811
+M+imb/depth(178-195,240-267)               trees [4, 18]  V2 large-tick wp 0.4324 | c0 0.4572 c1 0.3778 c2 0.4507 | V1-es 0.4805
+M+queue activity(196-239)                  trees [1, 1]  V2 large-tick wp 0.4328 | c0 0.4565 c1 0.3801 c2 0.4510 | V1-es 0.4791
+M+last-event signature(268-311)            trees [28, 1]  V2 large-tick wp 0.4316 | c0 0.4575 c1 0.3764 c2 0.4495 | V1-es 0.4798
+M+trades(312-335,338,339,345-348,361,362)  trees [1, 14]  V2 large-tick wp 0.4333 | c0 0.4570 c1 0.3811 c2 0.4509 | V1-es 0.4794
+M+timing/activity(336-366 rest)            trees [41, 2]  V2 large-tick wp 0.4260 | c0 0.4546 c1 0.3597 c2 0.4492 | V1-es 0.4809
+raw                                        GLOBAL V2 0.69008
+M                                          GLOBAL V2 0.69009
+MF                                         GLOBAL V2 0.68873
+M+imb/depth(178-195,240-267)               GLOBAL V2 0.68995
+M+queue activity(196-239)                  GLOBAL V2 0.69005
+M+last-event signature(268-311)            GLOBAL V2 0.68974
+M+trades(312-335,338,339,345-348,361,362)  GLOBAL V2 0.69019
+M+timing/activity(336-366 rest)            GLOBAL V2 0.68812

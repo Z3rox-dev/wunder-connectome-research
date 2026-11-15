@@ -1,0 +1,15 @@
+EVAL 0 937 sec 2.0
+EVAL 128 937 sec 7.6
+EVAL 256 937 sec 13.3
+EVAL 384 937 sec 20.0
+EVAL 512 937 sec 26.7
+EVAL 640 937 sec 34.0
+EVAL 768 937 sec 41.1
+EVAL 896 937 sec 47.7
+Traceback (most recent call last):
+  File "/workspace/cx/research_round3/temporal/evaluate.py", line 79, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/cx/research_round3/temporal/evaluate.py", line 77, in main
+    np.savez(OUT/'full_v2_predictions.npz',**{n:np.concatenate(a) for n,a in store.items()},seq=np.concatenate(seq_store),row=np.concatenate(row_store))
+TypeError: numpy.savez() got multiple values for keyword argument 'row'

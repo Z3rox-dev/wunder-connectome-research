@@ -1,0 +1,3 @@
+INFER_TRAIN_DONE /dev/shm/cln/L5R (4366, 20000, 2) 205s
+INFER_TRAIN_DONE /dev/shm/cln/L5G (4366, 20000, 2) 243s
+CLN teacher written 4366 sequences; rms 0.805390477180481

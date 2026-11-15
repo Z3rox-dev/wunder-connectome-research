@@ -1,0 +1,17 @@
+[09:14:54] WAITING FOR MAIN_Q_DONE
+[09:37:24] START OOS_SPG4_r3_kd22_hz_s197_v6
+[09:37:24] START OOS_SPC6_r3_kd12_hz_s96_v6
+[09:52:20] DONE  OOS_SPC6_r3_kd12_hz_s96_v6 (rc=0)
+[09:55:46] DONE  OOS_SPG4_r3_kd22_hz_s197_v6 (rc=0)
+[09:55:46] START STEP4A INFER
+[09:57:36] DONE  STEP4A
+[09:57:36] START PROD_MC6_ct6_kd12_hz_r3_s197
+[09:57:36] START PROD_MC6_ct6_kd12_hz_r3_s96
+[10:13:48] DONE  PROD_MC6_ct6_kd12_hz_r3_s197 (rc=0)
+[10:13:48] DONE  PROD_MC6_ct6_kd12_hz_r3_s96 (rc=0)
+[10:13:48] START PROD_G4s197_ct6_kd8_hz_r3_s197
+[10:13:48] START PROD_MC6_ct6_kd12_hz_r3_s300
+[10:30:46] DONE  PROD_MC6_ct6_kd12_hz_r3_s300 (rc=0)
+[10:33:26] DONE  PROD_G4s197_ct6_kd8_hz_r3_s197 (rc=0)
+SOUP /dev/shm/agy_day/prod_runs/PROD_MC6_ct6_kd12_hz_r3_soup3.pt (3 nets) max|w0-w1|=0.53513
+[10:33:27] ALL DONE

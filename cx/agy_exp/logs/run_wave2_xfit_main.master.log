@@ -1,0 +1,18 @@
+=== [PHASE A] WL3HZV1_s{96,197,300} (subset_all + V1x3, 7.0 ep, um_var=3, hzt=5,20) START 02:05:44Z ===
+Launched WL3HZV1_s96 pid=1678781
+Launched WL3HZV1_s197 pid=1678840
+Launched WL3HZV1_s300 pid=1678874
+scp: stat local "35988": No such file or directory
+scp: stat local "35988": No such file or directory
+scp: stat local "35988": No such file or directory
+scp: stat local "35988": No such file or directory
+=== [PHASE A DONE] WL3HZV1 shipped to s2 at 03:33:59Z ===
+=== [PHASE B] WL3HZV2_s{96,197,300} (subset_all + V2x3, 7.0 ep, um_var=3, hzt=5,20) START 03:33:59Z ===
+Launched WL3HZV2_s96 pid=1682196
+Launched WL3HZV2_s197 pid=1682244
+Launched WL3HZV2_s300 pid=1682280
+scp: stat local "35988": No such file or directory
+scp: stat local "35988": No such file or directory
+scp: stat local "35988": No such file or directory
+scp: stat local "35988": No such file or directory
+=== [PHASE B DONE] WL3HZV2 shipped to s2 at 05:01:14Z ===

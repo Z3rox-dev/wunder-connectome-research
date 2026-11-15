@@ -1,0 +1,3 @@
+STNK_s96                     valid 0.7278 | train-mix valid 0.6907 | train-holdout 0.6226 | regimes[0.824 0.794 0.757 0.533]
+STNK_s197                    valid 0.7289 | train-mix valid 0.6923 | train-holdout 0.6222 | regimes[0.824 0.794 0.756 0.537]
+ENSEMBLE of all              valid 0.7292 | train-mix valid 0.6924 | train-holdout 0.6233 | regimes[0.825 0.795 0.758 0.536]

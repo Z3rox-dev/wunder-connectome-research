@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "historical_caches_accepted": 40,
+  "rejected": [
+    "batch_mismatch",
+    "chunk_mismatch",
+    "current_code_mismatch_for_new_inference"
+  ],
+  "notes": [
+    "Read-only scoring retains recorded inference code provenance.",
+    "New inference requires current code identity.",
+    "No GPU or prediction recomputation."
+  ]
+}

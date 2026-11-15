@@ -1,0 +1,4 @@
+KDA_kd30                     valid 0.6913 | train-mix valid 0.6464 | train-holdout 0.6213 | regimes[0.806 0.777 0.734 0.441]
+KDA_anneal                   valid 0.6908 | train-mix valid 0.6459 | train-holdout 0.6200 | regimes[0.806 0.775 0.734 0.441]
+KDA_kd0                      valid 0.6859 | train-mix valid 0.6399 | train-holdout 0.6144 | regimes[0.804 0.772 0.728 0.430]
+ENSEMBLE of all              valid 0.6914 | train-mix valid 0.6463 | train-holdout 0.6214 | regimes[0.807 0.777 0.735 0.441]

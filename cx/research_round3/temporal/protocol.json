@@ -1,0 +1,21 @@
+{
+  "hypothesis": "Explicit retrieval of the last eight quote-event hidden states adds information lost by a single recurrent summary, beyond equally sized row-lag retrieval.",
+  "literature": [
+    {"url":"https://arxiv.org/abs/2610.02917", "title":"Event History Over Scale: Compact Transformers for Low-Latency Limit Order Book Forecasting", "scope":"Oct2026 preprint; motivates event history, but uses actual L3 data absent here. Our event tokens are hidden states at observed i0 quote changes, not recovered L3 orders."},
+    {"url":"https://proceedings.mlr.press/v32/koutnik14.html", "title":"A Clockwork RNN", "scope":"Different temporal clocks motivate a matched clock comparison, not a claim of identical architecture."}
+  ],
+  "novelty": "Existing evt/evu recurrent event states, sxev/hskip EMA, hawk, qage, PATH/SIG and row-TF already exist; this tests content-dependent finite retrieval of individual event states against identical lag-state attention.",
+  "backbone":"/workspace/cx/runs/LE8TM_s700_last.pt",
+  "cache":"/workspace/cx/research_round2/joint_head",
+  "fit":"Same 512 Train +624V1fit as cache; V1fit sample weights x3",
+  "selection":"Same disjoint312V1tune as cache; no V2 reads during fitting/selection",
+  "memory":{"tokens":8,"event":"Last8 x110<-5 rows at or before anchor", "row_lags":[0,1,2,4,8,16,32,64], "dimension":32, "PCA":"mean/std and PCA eigensystem fit on Train512 anchor hidden states only"},
+  "variants":["current-only residual MLP","row-history attention","event-history attention"],
+  "seeds":[73103,74103],
+  "epochs":[0,1,2,4,8,12,20],
+  "alphas":[0,0.1,0.25,0.5,1],
+  "optimizer":"AdamW lr.001 wd.1 batch4096; identical row orders by seed; all residual output layers zero-initialized",
+  "promotion":"Only a V1-selected event-memory improvement over original AND matched row-memory control warrants frozen V2 evaluation. If not, preserve negative result without V2 query.",
+  "resource_limits":{"GPU_GB":3,"disk_MB":400},
+  "state":"All rows update observed quote-event history; masks choose loss/evaluation rows only. Reset per sequence. No target/need_prediction-dependent state."
+}

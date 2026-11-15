@@ -1,0 +1,3 @@
+LE5MF3_s96                   valid 0.6966 | train-mix valid 0.6522 | train-holdout 0.6159 | regimes[0.811 0.783 0.742 0.450]
+LE5MF3_s197                  valid 0.6969 | train-mix valid 0.6528 | train-holdout 0.6158 | regimes[0.810 0.783 0.742 0.453]
+ENSEMBLE of all              valid 0.6981 | train-mix valid 0.6539 | train-holdout 0.6176 | regimes[0.812 0.784 0.744 0.453]

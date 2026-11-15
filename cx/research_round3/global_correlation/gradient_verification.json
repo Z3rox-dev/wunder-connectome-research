@@ -1,0 +1,8 @@
+{
+  "exact_vs_pseudo_parameter_gradient_max_abs": 6.938893903907228e-17,
+  "exact_vs_partitioned_pseudo_gradient_max_abs": 6.938893903907228e-17,
+  "naive_block_gradient_relative_error_fixture": 0.7020491416472608,
+  "zero_weight_gradient_zero": true,
+  "clipped_prediction_gradient_zero": true,
+  "scope": "Exact algebraic identity at frozen full-population moments; does not assert EMA is exact during SGD."
+}

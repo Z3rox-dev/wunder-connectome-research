@@ -1,0 +1,8 @@
+r3 b0: change rows 103559, with extreme-bin column 0.164 | non-extreme rows: coh med 0.410 int.02 med 0.195 (min 0.026) | single-source: n 27961 coh med 1.000 int.02 med 0.131 units 0.2755
+r3 b1: change rows 108944, with extreme-bin column 0.013 | non-extreme rows: coh med 0.385 int.02 med 0.169 (min 0.019) | single-source: n 31305 coh med 0.999 int.02 med 0.242 units 0.2701
+r3 b2: change rows 24700, with extreme-bin column 0.000 | non-extreme rows: coh med 0.884 int.02 med 0.301 (min 0.154) | single-source: n 7384 coh med 1.000 int.02 med 0.693 units 0.1376
+r3 b3: change rows 24599, with extreme-bin column 0.000 | non-extreme rows: coh med 0.926 int.02 med 0.367 (min 0.165) | single-source: n 7339 coh med 0.903 int.02 med 0.616 units 0.1376
+r2 b0: change rows 114179, with extreme-bin column 0.029 | non-extreme rows: coh med 0.424 int.02 med 0.283 (min 0.166) | single-source: n 24970 coh med 0.998 int.02 med 0.759 units 0.106
+r2 b1: change rows 112186, with extreme-bin column 0.007 | non-extreme rows: coh med 0.531 int.02 med 0.342 (min 0.157) | single-source: n 25923 coh med 0.997 int.02 med 0.726 units 0.2108
+r2 b2: change rows 119227, with extreme-bin column 0.300 | non-extreme rows: coh med 0.451 int.02 med 0.295 (min 0.100) | single-source: n 22368 coh med 0.997 int.02 med 0.778 units 0.1765
+r2 b3: change rows 115343, with extreme-bin column 0.132 | non-extreme rows: coh med 0.523 int.02 med 0.335 (min 0.119) | single-source: n 26675 coh med 0.985 int.02 med 0.721 units 0.2118

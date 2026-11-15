@@ -1,0 +1,29 @@
+{"start": "delta", "rows_per_epoch": 20480000, "params": 525050}
+{"kind": "delta", "epoch": 1, "batch": 0, "loss": 6.4971980333328245, "seconds": 5.745701979962178}
+{"kind": "delta", "epoch": 1, "batch": 16, "loss": 5.046231950731839, "seconds": 11.19379383791238}
+{"kind": "delta", "epoch": 1, "batch": 32, "loss": 4.703359673239968, "seconds": 16.520639114896767}
+{"kind": "delta", "epoch": 1, "batch": 48, "loss": 4.5321805413888425, "seconds": 21.669051158009097}
+{"kind": "delta", "epoch": 1, "batch": 64, "loss": 4.423613345439618, "seconds": 27.3322155890055}
+{"kind": "delta", "epoch": 1, "batch": 80, "loss": 4.361597092504854, "seconds": 32.91628997691441}
+{"kind": "delta", "epoch": 1, "batch": 96, "loss": 4.315978891702042, "seconds": 38.110855576000176}
+{"kind": "delta", "epoch": 1, "batch": 112, "loss": 4.279706806735655, "seconds": 43.594855308998376}
+{"epoch": 1, "v1": [0.6376868347001905, 0.6316978769824776], "mean": 0.634692355841334, "seconds": 52.877943544997834}
+{"kind": "delta", "epoch": 2, "batch": 0, "loss": 3.665698003768921, "seconds": 53.23218188295141}
+{"kind": "delta", "epoch": 2, "batch": 16, "loss": 3.9413270010667687, "seconds": 58.6585428789258}
+{"kind": "delta", "epoch": 2, "batch": 32, "loss": 3.947167669281815, "seconds": 64.16769207490142}
+{"kind": "delta", "epoch": 2, "batch": 48, "loss": 3.9677783759272827, "seconds": 69.44282553298399}
+{"kind": "delta", "epoch": 2, "batch": 64, "loss": 3.9545690886790936, "seconds": 74.93322379596066}
+{"kind": "delta", "epoch": 2, "batch": 80, "loss": 3.926218071248796, "seconds": 80.40811209799722}
+{"kind": "delta", "epoch": 2, "batch": 96, "loss": 3.924255539830198, "seconds": 85.92318189993966}
+{"kind": "delta", "epoch": 2, "batch": 112, "loss": 3.915663000862155, "seconds": 91.44252939498983}
+{"epoch": 2, "v1": [0.6672240861706005, 0.6759884357245017], "mean": 0.671606260947551, "seconds": 100.67015777796041}
+{"kind": "delta", "epoch": 3, "batch": 0, "loss": 4.128374183177948, "seconds": 101.02522137691267}
+{"kind": "delta", "epoch": 3, "batch": 16, "loss": 3.8862785283256978, "seconds": 106.44879565900192}
+{"kind": "delta", "epoch": 3, "batch": 32, "loss": 3.8287347558772926, "seconds": 111.8852340929443}
+{"kind": "delta", "epoch": 3, "batch": 48, "loss": 3.832355831350599, "seconds": 117.34382543992251}
+{"kind": "delta", "epoch": 3, "batch": 64, "loss": 3.830528126496535, "seconds": 122.85975680197589}
+{"kind": "delta", "epoch": 3, "batch": 80, "loss": 3.816887918666557, "seconds": 128.27727950992994}
+{"kind": "delta", "epoch": 3, "batch": 96, "loss": 3.827278204431239, "seconds": 133.67667224199977}
+{"kind": "delta", "epoch": 3, "batch": 112, "loss": 3.829231590507305, "seconds": 138.69029850291554}
+{"epoch": 3, "v1": [0.6714531924938002, 0.6777827190706537], "mean": 0.6746179557822269, "seconds": 160.35436832392588}
+{"done": "delta", "best_v1": 0.6746179557822269, "seconds": 160.36706036690157}

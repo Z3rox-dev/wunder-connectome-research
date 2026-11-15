@@ -1,0 +1,66 @@
+{
+  "created_utc": "2026-11-03T22:46:34.323678+00:00",
+  "training_protocol": "/workspace/cx/research_round3/finetune/student_transfer_protocol.json",
+  "training_protocol_sha256": "68e60fe0619979fbb2b6ba76aab29a467860911a97566cb32232ac4655920c3d",
+  "source_seeds": [
+    96,
+    197
+  ],
+  "models": [
+    "original",
+    "fullft",
+    "combined"
+  ],
+  "pair_weights": [
+    0.5,
+    0.5
+  ],
+  "primary": "combined_pair minus fullft_pair",
+  "secondary": [
+    "combined_pair minus original_pair",
+    "fullft_pair minus original_pair"
+  ],
+  "epochs": 3,
+  "selection": "none; all methods and epoch fixed in training protocol",
+  "metric": "Global clipped y/p\u00b12, abs(clipped y), true valid_m after99 warmup, mean2targets",
+  "bootstrap_count": 3000,
+  "bootstrap_seed": 112103,
+  "regime_diagnostics": "causal classifier from first99 feature rows, never target labels or routing",
+  "conditioning": "Additional transfer endpoint, execution triggered by positive but inconclusive clean-parent V2; CIs descriptive, not pristine independent confirmation",
+  "no_train_hold400": "Both original STETT students saw all Train, including hold400",
+  "script_sha256": "7ab9dd7ffa3fbc74e92414429d880322467bb4c3236bd88174268a973c9c9332",
+  "locked_utc": "2026-11-03T23:04:50.109319+00:00",
+  "models_frozen": {
+    "original_96": {
+      "path": "/workspace/cx/runs/STETT_s96_last.pt",
+      "sha256": "3bb1bbc65da6f261cfc6583de0d7c0ca1db58e8f38d4bf8804e0f29205a64bb9"
+    },
+    "fullft_96": {
+      "path": "/workspace/cx/research_round3/finetune/student_transfer/STETT_s96/fullft/epoch3.pt",
+      "sha256": "7b07d0baeaf5ff808520620ecf0fbd453f59f4968d7cc2b149154cfb5cdc1a3f"
+    },
+    "combined_96": {
+      "path": "/workspace/cx/research_round3/finetune/student_transfer/STETT_s96/combined/epoch3.pt",
+      "sha256": "e2981dd6e8f627c8a5acddf7a676129ddc05c1be63a01633c1b14cb17d7397d9"
+    },
+    "original_197": {
+      "path": "/workspace/cx/runs/STETT_s197_last.pt",
+      "sha256": "01814019e6988d86b1e3feee84fff9d5b179788dcd83b808f9184978a0ea06bc"
+    },
+    "fullft_197": {
+      "path": "/workspace/cx/research_round3/finetune/student_transfer/STETT_s197/fullft/epoch3.pt",
+      "sha256": "47b8fa2aac649019c86a86ac3233e9563afd26779ceff28179d1937c13f57e2a"
+    },
+    "combined_197": {
+      "path": "/workspace/cx/research_round3/finetune/student_transfer/STETT_s197/combined/epoch3.pt",
+      "sha256": "5acf0c8ef9331eea4f608a2ce9ec176ef836dc895e9b23572132785b97422956"
+    }
+  },
+  "classifier": "/workspace/cx/runs/regime_clf.npz",
+  "classifier_sha256": "d25c6e5ecfd977428f6aade96e7e8936f59b15af5f04f4684498960cf63ec638",
+  "common_sha256": "59665459a0bc8c1a289f476410036e757d510465538a9f63d75089f46b1901f1",
+  "common_path": "/workspace/cx/research_round3/finetune/recovered_common.py",
+  "evaluator_runtime_path": "/workspace/cx/research_round3/finetune/student_evaluate_frozen.py",
+  "evaluator_runtime_sha256": "b266f3321384848b0aed4384d39e842a37ef424c1c87ab45a36eae1b505d352e",
+  "runtime_migration_manifest_sha256": "a1a95dfd8e7b05874acd11e279e23aaae45df07591b51f64310b3f539ed12b71"
+}

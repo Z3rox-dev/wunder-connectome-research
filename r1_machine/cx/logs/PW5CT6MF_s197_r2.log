@@ -1,0 +1,26 @@
+subset data/all_r2.npy 3488
+valid restricted to regime 2 431
+Namespace(name='PW5CT6MF_s197_r2', outdir='/workspace/cx/runs_x', hid=192, layers=3, cell='rglru-H192-k4-c1536-g80', s_hid=48, rk_hid=8, inst_hid=128, um_var=3, odrop=0.03, hz=5, hzt='4,16,64,256', hzg=1.0, hzm=0.5, tdb=1.0, ema=0.98, epochs=2.0, bs=16, chunk=1000, lr=0.0002, wd=0.01, mse=0.1, wcw=1.0, dist=1.0, maskw='data/train_pm.npy', maskfloor=0.1, addvalid='all', vrep=1, validonly='', subset='data/all_r2.npy', nseq=0, teacher='/workspace/tch_oof/sp6/train_tchSP6.npy', kd=30.0, kdreg='1.0,0.75,0.75,2.0', mirror='exact', pmirror=0.5, mirreg='1,2,3', init='audit_wl5/agyF/PW5CT6MF_s197.pt', seed=197, evals=1, save_all_evals=0, amp=1, fast=1, graph=1, max_batches=0) params: 1628051 (decay=1607872, nodecay=20179) nb_steps: 489
+graph: captured first-chunk and continuing-chunk steps
+b 0/489 loss 6.2503 lr 8.79e-06 vram 2.77G t 2.2s
+b 25/489 loss 6.3524 lr 2.00e-04 vram 4.42G t 18.5s
+b 50/489 loss 6.1377 lr 1.98e-04 vram 4.42G t 36.0s
+b 75/489 loss 6.2095 lr 1.94e-04 vram 4.42G t 63.3s
+b 100/489 loss 6.2500 lr 1.87e-04 vram 4.42G t 100.8s
+b 125/489 loss 6.1143 lr 1.77e-04 vram 4.42G t 139.5s
+b 150/489 loss 6.2281 lr 1.66e-04 vram 4.42G t 178.8s
+b 175/489 loss 6.0420 lr 1.52e-04 vram 4.42G t 218.9s
+b 200/489 loss 6.3644 lr 1.37e-04 vram 4.42G t 257.6s
+b 225/489 loss 6.1003 lr 1.21e-04 vram 4.42G t 295.9s
+b 250/489 loss 6.2953 lr 1.04e-04 vram 4.42G t 335.1s
+b 275/489 loss 6.2512 lr 8.71e-05 vram 4.42G t 374.8s
+b 300/489 loss 6.2808 lr 7.06e-05 vram 4.42G t 409.3s
+b 325/489 loss 6.3455 lr 5.49e-05 vram 4.42G t 442.5s
+b 350/489 loss 6.3355 lr 4.06e-05 vram 4.42G t 475.2s
+b 375/489 loss 6.1891 lr 2.79e-05 vram 4.42G t 503.8s
+b 400/489 loss 6.4234 lr 1.73e-05 vram 4.42G t 524.9s
+b 425/489 loss 6.2150 lr 9.08e-06 vram 4.42G t 547.0s
+b 450/489 loss 6.2723 lr 3.43e-06 vram 4.42G t 568.5s
+b 475/489 loss 6.3001 lr 5.43e-07 vram 4.42G t 580.2s
+EVAL {"v1": 0.72504, "v1_t": [0.7236, 0.7265], "v1_all": 0.57487, "v2": 0.71837, "v2_t": [0.7162, 0.7205], "v2_all": 0.56942, "v2_r": [0.85247, 0.79531, 0.75667, 0.47928], "b": 488, "t": 635.9}
+DONE best v1 0.72504

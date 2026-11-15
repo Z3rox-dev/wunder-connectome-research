@@ -1,0 +1,225 @@
+{
+  "created_utc": "2026-11-09T18:40:29.025596+00:00",
+  "canonical_source_lock_sha256": "79cf6af23228ecbe8e43413be8707529ac16cc3bd3d1f740aa4a67af7ba38490",
+  "remote_root": "/workspace/cx_lit_dae_nov09",
+  "remote_interpreter": "/workspace/cx_lit_dae_nov09_env/bin/python",
+  "files": {
+    "common.py": {
+      "remote_sha256": "00f22461b8a2b4f8ec3e6592739dd49b099c2765d58230c39419db92838f1cb2",
+      "bytes": 77808,
+      "canonical_sha256": "00f22461b8a2b4f8ec3e6592739dd49b099c2765d58230c39419db92838f1cb2",
+      "byte_identical": true
+    },
+    "train.py": {
+      "remote_sha256": "400e96d3d80cf493a727cea8e48aa7c95e7af4395030b946990b2c1308682415",
+      "bytes": 68705,
+      "canonical_sha256": "400e96d3d80cf493a727cea8e48aa7c95e7af4395030b946990b2c1308682415",
+      "byte_identical": true
+    },
+    "linscan.py": {
+      "remote_sha256": "5423700feaa569c5d02cd3deeda40ed5dda4ae8e735292c809a64d3068516859",
+      "bytes": 4873,
+      "canonical_sha256": "5423700feaa569c5d02cd3deeda40ed5dda4ae8e735292c809a64d3068516859",
+      "byte_identical": true
+    },
+    "handoff/nov09_pipeline/precision.py": {
+      "remote_sha256": "40c9c93d6ed19f52ae4aa5952e7caf0de4c5bf023a6ec5a7bc27e9d4ba2d7ecb",
+      "bytes": 1614,
+      "canonical_sha256": "40c9c93d6ed19f52ae4aa5952e7caf0de4c5bf023a6ec5a7bc27e9d4ba2d7ecb",
+      "byte_identical": true
+    },
+    "handoff/nov09_pipeline/cache_guard.py": {
+      "remote_sha256": "4889f8f59c00d264e37273d1596225423c05c4e671ec2ee126e59f5c5086e6c4",
+      "bytes": 3343,
+      "canonical_sha256": "4889f8f59c00d264e37273d1596225423c05c4e671ec2ee126e59f5c5086e6c4",
+      "byte_identical": true
+    },
+    "handoff/nov09_pipeline/evaluate_precision.py": {
+      "remote_sha256": "c992991f4a854cbaa804ee6b9abeaf67479fc5de384a7f09c050cf54a3baa5ea",
+      "bytes": 13993,
+      "canonical_sha256": "c992991f4a854cbaa804ee6b9abeaf67479fc5de384a7f09c050cf54a3baa5ea",
+      "byte_identical": true
+    },
+    "handoff/literature_nov09/dae/method.py": {
+      "remote_sha256": "e3d1684836adb9036716a4b507f5029a646777a6255e9529da603575cd137067",
+      "bytes": 2864,
+      "canonical_sha256": "e3d1684836adb9036716a4b507f5029a646777a6255e9529da603575cd137067",
+      "byte_identical": true
+    },
+    "handoff/literature_nov09/dae/source_transform.py": {
+      "remote_sha256": "9198a0464ef42b39391141877696663896f79423f1bf2eca87ec8bc7d621edd1",
+      "bytes": 3623,
+      "canonical_sha256": "9198a0464ef42b39391141877696663896f79423f1bf2eca87ec8bc7d621edd1",
+      "byte_identical": true
+    },
+    "handoff/literature_nov09/dae/train_dae.py": {
+      "remote_sha256": "864c14faf0bce845a701eee3974b0d57bbe7b8b93bb1854b54e1957f35fc5f2c",
+      "bytes": 3815,
+      "canonical_sha256": "ab6476a381a70dd89216cd83a646edf3dc788f961f1b946b75a490d5f1f05263",
+      "byte_identical": false
+    },
+    "handoff/literature_nov09/dae/source_lock_guard.py": {
+      "remote_sha256": "b56c623c4240984f6bf176c8acd152030763e76b61986be95f2f04104210a0db",
+      "bytes": 4068,
+      "canonical_sha256": "e1a89abf4110df865a3da4e96faa7d1380a756e02e0a0dc7625c89baf822c159",
+      "byte_identical": false
+    },
+    "handoff/literature_nov09/dae/run_queue.py": {
+      "remote_sha256": "5e57d486836b7e3dfb84f241c26aa38966e034c760d9698a3b47d7dedfbd42ee",
+      "bytes": 9390,
+      "canonical_sha256": "4cc7bd4654d03100c3efec1c22e3047adfaece86b86a1537cfc092cc9e80dbd7",
+      "byte_identical": false
+    },
+    "handoff/literature_nov09/dae/smoke_review.py": {
+      "remote_sha256": "cd211bdeb648e9ccac2fdad54acf1fcc9b9902f822860c5b5c9676bacc592b4a",
+      "bytes": 26129,
+      "canonical_sha256": "21187c0f2e39c8a653f4483a98a7c8c9488cf003bfe000de4d53ed1af9d0a65d",
+      "byte_identical": false
+    },
+    "handoff/literature_nov09/dae/review_cpu.py": {
+      "remote_sha256": "af65d8559380bed162206fd1ec78e359294a5902755a74bc0d4d7c3b0f560f40",
+      "bytes": 9173,
+      "canonical_sha256": "126d250e031c1c7ef623d51d90a03f97093215963c22587f938ac999d2ada244",
+      "byte_identical": false
+    },
+    "handoff/literature_nov09/dae/train64_stats.json": {
+      "remote_sha256": "31b0b7bca3734836b92cdda2f1685d1f64bc68b904f95bd59df0eecd727bded2",
+      "bytes": 13095,
+      "canonical_sha256": "31b0b7bca3734836b92cdda2f1685d1f64bc68b904f95bd59df0eecd727bded2",
+      "byte_identical": true
+    },
+    "handoff/literature_nov09/dae/PROTOCOL.txt": {
+      "remote_sha256": "39eeabefb9c913dcda817de138bdf3ffef0654621abf59fd988f8f254667ac00",
+      "bytes": 4870,
+      "canonical_sha256": "39eeabefb9c913dcda817de138bdf3ffef0654621abf59fd988f8f254667ac00",
+      "byte_identical": true
+    },
+    "handoff/literature_nov09/dae/REVIEW.txt": {
+      "remote_sha256": "37e32a6769c1ce29f7fb2896a13365b5467c5f3c52314b4d9d189614f00e3ee0",
+      "bytes": 4189,
+      "canonical_sha256": "37e32a6769c1ce29f7fb2896a13365b5467c5f3c52314b4d9d189614f00e3ee0",
+      "byte_identical": true
+    },
+    "handoff/literature_nov09/dae/RUNNER.txt": {
+      "remote_sha256": "f7ce523fbd8d351a9d0f3f357c25fdfc4cfb53bfccf8f98b50541060b981bf14",
+      "bytes": 2490,
+      "canonical_sha256": "f7ce523fbd8d351a9d0f3f357c25fdfc4cfb53bfccf8f98b50541060b981bf14",
+      "byte_identical": true
+    },
+    "handoff/literature_nov09/dae/cx_literature_dae.conf": {
+      "remote_sha256": "53c43c85b91933604bf136402db7c7c00a39f186b1a7db4a1e97af2eff1d09be",
+      "bytes": 799,
+      "canonical_sha256": "0a195e0deab75e645b01cad19fc38e7ffa8f85f981c00180d6c48c930c4dc7db",
+      "byte_identical": false
+    },
+    "handoff/literature_nov09/dae/review_cpu.json": {
+      "remote_sha256": "01966dbafd32a087cb8598fd494edda074691d823263f7fe3e2651911529fb85",
+      "bytes": 1670,
+      "canonical_sha256": "01966dbafd32a087cb8598fd494edda074691d823263f7fe3e2651911529fb85",
+      "byte_identical": true
+    },
+    "handoff/literature_nov09/dae/smoke_review_private_cleared_trace.json": {
+      "remote_sha256": "556eac9ad8a0be1a483bfe12d08567ba5d43a1aae16853936034b7184a1df893",
+      "bytes": 52869,
+      "canonical_sha256": "556eac9ad8a0be1a483bfe12d08567ba5d43a1aae16853936034b7184a1df893",
+      "byte_identical": true
+    },
+    "handoff/literature_nov09/dae/lifetime_comparison.json": {
+      "remote_sha256": "580145ea75a42ddaa378d456cb6419608f9479af94b37a66c6785048cd55c323",
+      "bytes": 1054,
+      "canonical_sha256": "580145ea75a42ddaa378d456cb6419608f9479af94b37a66c6785048cd55c323",
+      "byte_identical": true
+    },
+    "handoff/literature_nov09/dae/evaluation/evaluate_dae.py": {
+      "remote_sha256": "c9ee64288a409a7b6cd2ff3391fb339710f97fb47cabb8a267d9f0e4807b8848",
+      "bytes": 16535,
+      "canonical_sha256": "c9ee64288a409a7b6cd2ff3391fb339710f97fb47cabb8a267d9f0e4807b8848",
+      "byte_identical": true
+    },
+    "handoff/literature_nov09/dae/evaluation/PROTOCOL.txt": {
+      "remote_sha256": "dad5361a66374453302a813a21a3a0f9dfe36ca32b61922e75792a7b47bbe63f",
+      "bytes": 3105,
+      "canonical_sha256": "dad5361a66374453302a813a21a3a0f9dfe36ca32b61922e75792a7b47bbe63f",
+      "byte_identical": true
+    },
+    "handoff/literature_nov09/dae/evaluation/clone_source.txt": {
+      "remote_sha256": "146b859053ac46547b102cc2b936e32bdde90741ef9600932e35e7ef397f4025",
+      "bytes": 311,
+      "canonical_sha256": "146b859053ac46547b102cc2b936e32bdde90741ef9600932e35e7ef397f4025",
+      "byte_identical": true
+    },
+    "runs/pnl_22_33.pt": {
+      "remote_sha256": "efb7a87f656b8dd744083f86b283d993aa2f88ff296eca91912c45c81caad234",
+      "bytes": 6639,
+      "canonical_sha256": "efb7a87f656b8dd744083f86b283d993aa2f88ff296eca91912c45c81caad234",
+      "byte_identical": true
+    },
+    "runs/pnl_33_44.pt": {
+      "remote_sha256": "ef1698354eab8d6989103e225393e7f305d95ff7211e99ab09836622fca39cd3",
+      "bytes": 6639,
+      "canonical_sha256": "ef1698354eab8d6989103e225393e7f305d95ff7211e99ab09836622fca39cd3",
+      "byte_identical": true
+    },
+    "runs/pnl_74_85.pt": {
+      "remote_sha256": "f205fdd8068a4cf363762c6b0554b4064dd3290227f706fd18fa62736a8352a4",
+      "bytes": 6639,
+      "canonical_sha256": "f205fdd8068a4cf363762c6b0554b4064dd3290227f706fd18fa62736a8352a4",
+      "byte_identical": true
+    },
+    "runs/pnl_85_96.pt": {
+      "remote_sha256": "8b22b8b95963bfdfb6f7cc095df0c6feb3e2c2590d1baa411d46a205cb8d4a42",
+      "bytes": 6639,
+      "canonical_sha256": "8b22b8b95963bfdfb6f7cc095df0c6feb3e2c2590d1baa411d46a205cb8d4a42",
+      "byte_identical": true
+    },
+    "handoff/literature_nov09/dae/source_lock.json": {
+      "remote_sha256": "79cf6af23228ecbe8e43413be8707529ac16cc3bd3d1f740aa4a67af7ba38490",
+      "bytes": 6964,
+      "canonical_sha256": "79cf6af23228ecbe8e43413be8707529ac16cc3bd3d1f740aa4a67af7ba38490",
+      "byte_identical": true
+    },
+    "runs/LE8T_s300.pt": {
+      "remote_sha256": "b0a164c5940f994aacefcb6e0bdd33c1c67ab52d28ff33f94f911d45136836ae",
+      "bytes": 1854048,
+      "canonical_sha256": "b0a164c5940f994aacefcb6e0bdd33c1c67ab52d28ff33f94f911d45136836ae",
+      "byte_identical": true
+    },
+    "handoff/literature_nov09/dae/path_runtime.py": {
+      "remote_sha256": "98daf7d370a554b4827817ffba3ace7c1937d7e052c973f6ea3a192652d40627",
+      "bytes": 2955,
+      "canonical_sha256": null,
+      "byte_identical": false
+    },
+    "handoff/literature_nov09/dae/compare_remote_smoke.py": {
+      "remote_sha256": "daa3600772ad12ff3e9e88b240c285125552b1a99dfde5ee69191992eb8b7438",
+      "bytes": 2462,
+      "canonical_sha256": null,
+      "byte_identical": false
+    },
+    "finalize_remote.py": {
+      "remote_sha256": "7aa6023fc24ca3aa6d1693c7d90488043c4706a0f9489645112cf2e188e49ff9",
+      "bytes": 5048,
+      "canonical_sha256": null,
+      "byte_identical": false
+    },
+    "provenance/dataset_equivalence.json": {
+      "remote_sha256": "7c0ac6b7435e1c1da786598a7946eb4720d578b0fca6d7cb2ee58143198f0428",
+      "bytes": 1779,
+      "canonical_sha256": null,
+      "byte_identical": false
+    },
+    "provenance/local_dataset_hashes.json": {
+      "remote_sha256": "1f6e0ec5ee8ea045a85eaca7aeb9610f09b6ba426d6e622bd045af23778db36f",
+      "bytes": 2698,
+      "canonical_sha256": null,
+      "byte_identical": false
+    },
+    "provenance/remote_dataset_hashes.json": {
+      "remote_sha256": "5ab192a4dffcea396b39e315f07e5eed4c69c2fbf707648a5952ea296501c738",
+      "bytes": 2696,
+      "canonical_sha256": null,
+      "byte_identical": false
+    }
+  },
+  "changes": "Only relocation, provenance, read-only input policy and dual-lock orchestration; no mathematical-source edits."
+}

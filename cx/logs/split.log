@@ -1,0 +1,7 @@
+STETA_s96+STETB_s197                         ALLV all 0.6934 | r0 0.8088 r1 0.7800 r2 0.7402 r3 0.4433 r3-noc1 0.4563
+STETT_s96+STETT_s197                         ALLV all 0.6932 | r0 0.8080 r1 0.7800 r2 0.7401 r3 0.4435 r3-noc1 0.4566
+STETT_s300+STETT_s400                        ALLV all 0.6937 | r0 0.8090 r1 0.7808 r2 0.7397 r3 0.4440 r3-noc1 0.4573
+STETA_s96                                    ALLV all 0.6931 | r0 0.8085 r1 0.7794 r2 0.7392 r3 0.4432 r3-noc1 0.4568
+STETB_s197                                   ALLV all 0.6924 | r0 0.8077 r1 0.7792 r2 0.7394 r3 0.4418 r3-noc1 0.4543
+STETT_s96                                    ALLV all 0.6930 | r0 0.8085 r1 0.7795 r2 0.7392 r3 0.4428 r3-noc1 0.4566
+STETT_s197                                   ALLV all 0.6923 | r0 0.8055 r1 0.7794 r2 0.7396 r3 0.4435 r3-noc1 0.4560

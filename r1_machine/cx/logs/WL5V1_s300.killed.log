@@ -1,0 +1,12 @@
+subset data/subset_all.npy 10607
+Namespace(name='WL5V1_s300', outdir='/workspace/cx/runs_p', hid=192, layers=3, cell='rglru-H192-k4-c1536-g80', s_hid=48, rk_hid=8, inst_hid=128, um_var=3, odrop=0.06, hz=5, hzt='4,16,64,256', hzg=1.0, hzm=0.5, tdb=1.0, ema=0.995, epochs=7.0, bs=16, chunk=1000, lr=0.001, wd=0.02, mse=0.1, wcw=1.0, dist=1.0, maskw='data/train_pm.npy', maskfloor=0.1, addvalid='v1', vrep=3, validonly='', subset='data/subset_all.npy', nseq=0, teacher='', kd=0.0, kdreg='', mirror='exact', pmirror=0.5, mirreg='1,2,3', init='', seed=300, evals=1, save_all_evals=0, amp=1, fast=1, graph=1, max_batches=0) params: 1628051 (decay=1607872, nodecay=20179) nb_steps: 5050
+graph: captured first-chunk and continuing-chunk steps
+b 0/5050 loss 11.8108 lr 4.00e-05 vram 2.63G t 2.8s
+b 25/5050 loss 6.7369 lr 6.49e-05 vram 3.37G t 35.0s
+b 50/5050 loss 6.9496 lr 1.33e-04 vram 3.52G t 66.7s
+b 75/5050 loss 7.0626 lr 2.39e-04 vram 3.52G t 99.0s
+b 100/5050 loss 6.5134 lr 3.72e-04 vram 3.52G t 131.3s
+b 125/5050 loss 6.9372 lr 5.19e-04 vram 3.52G t 163.2s
+b 150/5050 loss 6.6702 lr 6.66e-04 vram 3.52G t 195.5s
+b 175/5050 loss 7.0170 lr 7.99e-04 vram 3.65G t 227.9s
+b 200/5050 loss 5.9975 lr 9.05e-04 vram 3.65G t 259.5s

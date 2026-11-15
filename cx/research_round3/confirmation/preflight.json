@@ -1,0 +1,14 @@
+{
+  "metric_error": 6.661338147750939e-16,
+  "permutation_error": 3.3306690738754696e-16,
+  "selection_sequences": 312,
+  "selection_rows": 606240,
+  "V1_static_targets": [
+    0.6990956745759361,
+    0.7006877096247082
+  ],
+  "V1_static_mean": 0.6998916921003222,
+  "zero_addition_wins_exact_tie": true,
+  "V2_read": false,
+  "GPU_inference": false
+}

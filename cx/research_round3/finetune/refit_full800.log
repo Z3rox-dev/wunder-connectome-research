@@ -1,0 +1,28 @@
+{"lambda": 0.0, "source": "LE8TM_s800_last.pt", "epoch": 1, "batch": 0, "loss": 3.7206797003746033, "seconds": 7.743528842926025}
+{"lambda": 0.0, "source": "LE8TM_s800_last.pt", "epoch": 1, "batch": 16, "loss": 3.503215356434093, "seconds": 12.083981037139893}
+{"lambda": 0.0, "source": "LE8TM_s800_last.pt", "epoch": 1, "batch": 32, "loss": 3.489197732101787, "seconds": 16.415659189224243}
+{"lambda": 0.0, "source": "LE8TM_s800_last.pt", "epoch": 1, "batch": 48, "loss": 3.4688240581629226, "seconds": 20.649433612823486}
+{"lambda": 0.0, "source": "LE8TM_s800_last.pt", "epoch": 1, "batch": 64, "loss": 3.466067554125419, "seconds": 24.94301676750183}
+{"lambda": 0.0, "source": "LE8TM_s800_last.pt", "epoch": 1, "batch": 80, "loss": 3.4335663269331427, "seconds": 29.33248519897461}
+{"lambda": 0.0, "source": "LE8TM_s800_last.pt", "epoch": 1, "batch": 96, "loss": 3.385662211708187, "seconds": 33.5474853515625}
+{"lambda": 0.0, "source": "LE8TM_s800_last.pt", "epoch": 1, "batch": 112, "loss": 3.3907415509223937, "seconds": 37.696361780166626}
+{"completed": {"epoch": 1, "score": [0.7021945133922884, 0.706043741374465], "mean": 0.7041191273833767, "seconds": 44.694000482559204, "anchor_squared": 21.059328079223633}, "lambda": 0.0, "source": "LE8TM_s800_last.pt"}
+{"lambda": 0.0, "source": "LE8TM_s800_last.pt", "epoch": 2, "batch": 0, "loss": 3.0175968766212464, "seconds": 44.936861515045166}
+{"lambda": 0.0, "source": "LE8TM_s800_last.pt", "epoch": 2, "batch": 16, "loss": 3.377657968156478, "seconds": 49.03141450881958}
+{"lambda": 0.0, "source": "LE8TM_s800_last.pt", "epoch": 2, "batch": 32, "loss": 3.391063999226599, "seconds": 53.326913356781006}
+{"lambda": 0.0, "source": "LE8TM_s800_last.pt", "epoch": 2, "batch": 48, "loss": 3.412680918343213, "seconds": 57.450541734695435}
+{"lambda": 0.0, "source": "LE8TM_s800_last.pt", "epoch": 2, "batch": 64, "loss": 3.369950762987137, "seconds": 61.90615653991699}
+{"lambda": 0.0, "source": "LE8TM_s800_last.pt", "epoch": 2, "batch": 80, "loss": 3.381991758464295, "seconds": 66.18332886695862}
+{"lambda": 0.0, "source": "LE8TM_s800_last.pt", "epoch": 2, "batch": 96, "loss": 3.3662333369255064, "seconds": 74.05737471580505}
+{"lambda": 0.0, "source": "LE8TM_s800_last.pt", "epoch": 2, "batch": 112, "loss": 3.3673023064579586, "seconds": 80.6275086402893}
+{"completed": {"epoch": 2, "score": [0.7073510808937006, 0.7105048911942856], "mean": 0.7089279860439931, "seconds": 103.91233706474304, "anchor_squared": 39.91529083251953}, "lambda": 0.0, "source": "LE8TM_s800_last.pt"}
+{"lambda": 0.0, "source": "LE8TM_s800_last.pt", "epoch": 3, "batch": 0, "loss": 3.2716139793395995, "seconds": 104.20247673988342}
+{"lambda": 0.0, "source": "LE8TM_s800_last.pt", "epoch": 3, "batch": 16, "loss": 3.387768995411256, "seconds": 108.71717929840088}
+{"lambda": 0.0, "source": "LE8TM_s800_last.pt", "epoch": 3, "batch": 32, "loss": 3.349471281333403, "seconds": 113.13878202438354}
+{"lambda": 0.0, "source": "LE8TM_s800_last.pt", "epoch": 3, "batch": 48, "loss": 3.3596865455715026, "seconds": 117.2877995967865}
+{"lambda": 0.0, "source": "LE8TM_s800_last.pt", "epoch": 3, "batch": 64, "loss": 3.3500789892673493, "seconds": 121.21319055557251}
+{"lambda": 0.0, "source": "LE8TM_s800_last.pt", "epoch": 3, "batch": 80, "loss": 3.3506898677643435, "seconds": 125.29578924179077}
+{"lambda": 0.0, "source": "LE8TM_s800_last.pt", "epoch": 3, "batch": 96, "loss": 3.3474612677834696, "seconds": 129.592449426651}
+{"lambda": 0.0, "source": "LE8TM_s800_last.pt", "epoch": 3, "batch": 112, "loss": 3.3342805594997067, "seconds": 133.83724331855774}
+{"completed": {"epoch": 3, "score": [0.7091181096233682, 0.7116621864344369], "mean": 0.7103901480289025, "seconds": 141.2163507938385, "anchor_squared": 43.905269622802734}, "lambda": 0.0, "source": "LE8TM_s800_last.pt"}
+{"done": 0.0, "source": "LE8TM_s800_last.pt", "selection": {"epoch": 3, "source": "/workspace/cx/research_round3/finetune/refit_LE8TM_s800/lambda_0_s91103/epoch3.pt", "mean": 0.7103901480289025, "fixed_before_replication": true}, "seconds": 141.2218360900879, "peak_bytes": 329324032}

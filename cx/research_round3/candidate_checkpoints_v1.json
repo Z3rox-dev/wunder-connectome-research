@@ -1,0 +1,26 @@
+{
+  "original": [
+    "/workspace/cx/runs/LE8TM_s700_last.pt",
+    "/workspace/cx/runs/LE8TM_s800_last.pt"
+  ],
+  "full_ft": [
+    "/workspace/cx/research_round3/finetune/lambda_0_s81103/epoch3.pt",
+    "/workspace/cx/research_round3/finetune/replica_LE8TM_s800/lambda_0_s91103/epoch3.pt"
+  ],
+  "head_only": [
+    "/workspace/cx/research_round3/finetune/headonly_LE8TM_s700/lambda_0_s81103/epoch3.pt",
+    "/workspace/cx/research_round3/finetune/headonly_LE8TM_s800/lambda_0_s91103/epoch3.pt"
+  ],
+  "l2sp": [
+    "/workspace/cx/research_round3/finetune/lambda_0.01_s81103/epoch3.pt",
+    "/workspace/cx/research_round3/finetune/replica_LE8TM_s800/lambda_0.01_s91103/epoch3.pt"
+  ],
+  "b2p": [
+    "/workspace/cx/research_round3/global_correlation/alpha_0.001_s81103/epoch3.pt",
+    "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0_s91103_LE8TM_s800_last/epoch3.pt"
+  ],
+  "combined": [
+    "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0.01_s81103_LE8TM_s700_last/epoch3.pt",
+    "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0.01_s91103_LE8TM_s800_last/epoch3.pt"
+  ]
+}

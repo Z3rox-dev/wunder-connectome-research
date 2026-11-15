@@ -1,0 +1,845 @@
+{
+  "design": {
+    "new_models": [
+      "N9FP_s300",
+      "N9FP_s400",
+      "N9FP_s500",
+      "N9FP_s600",
+      "N9UM_s300",
+      "N9UM_s400",
+      "N9UM_s500",
+      "N9UM_s600",
+      "N9MASK_s300",
+      "N9MASK_s400",
+      "N9MASK_s500",
+      "N9MASK_s600",
+      "N9IL_s300",
+      "N9IL_s400",
+      "N9IL_s500",
+      "N9IL_s600"
+    ],
+    "legacy_models": [
+      "LE8T_s300",
+      "LE8T_s400",
+      "LE8T_s500",
+      "LE8T_s600",
+      "LE8T_s700",
+      "LE8T_s800",
+      "LE8T_s900",
+      "LE8T_s1000"
+    ],
+    "variants": [
+      "own",
+      "export"
+    ],
+    "comparisons": [
+      "equal_weight_new16_vs_legacy8",
+      "equal_weight_all24_vs_legacy8"
+    ],
+    "output": "/workspace/cx/handoff/nov09_data/combined_final.json",
+    "bootstrap_replicates": 1000,
+    "selection": "No selection or tuning: all four families and all four seeds retained."
+  },
+  "baseline": {
+    "name": "LE8T8 historical BF16",
+    "metrics": {
+      "all_valid": 0.6935795483211358,
+      "V1": 0.6968850895840797,
+      "V2": 0.6903386600430894,
+      "V2_clean737": 0.6919874314729467,
+      "r0": 0.8094486910030478,
+      "r1": 0.7796716038436406,
+      "r2": 0.7400880835080488,
+      "r3": 0.4436898715266835,
+      "r3_c0": 0.4492976026719928,
+      "r3_c1": 0.4060162094194123,
+      "r3_c2": 0.4630383038756276,
+      "r3_noc1": 0.45689666107859783
+    }
+  },
+  "homogeneous_legacy4_references": {
+    "first4_s300_s600": {
+      "all_valid": 0.6932060960237421,
+      "V1": 0.6963977242456141,
+      "V2": 0.6900761832935062,
+      "V2_clean737": 0.691734995122869,
+      "r0": 0.809134668848798,
+      "r1": 0.7791033387035631,
+      "r2": 0.7392064901709485,
+      "r3": 0.4432344779871361,
+      "r3_c0": 0.4481910722473944,
+      "r3_c1": 0.40609277113113285,
+      "r3_c2": 0.46278061992087527,
+      "r3_noc1": 0.4562521478372201
+    },
+    "last4_s700_s1000": {
+      "all_valid": 0.6932556427057994,
+      "V1": 0.6966717384403154,
+      "V2": 0.6899069953743334,
+      "V2_clean737": 0.6915503350852887,
+      "r0": 0.8091551019244855,
+      "r1": 0.7795405234295757,
+      "r2": 0.7400304141286578,
+      "r3": 0.4429707720074658,
+      "r3_c0": 0.4492510592484952,
+      "r3_c1": 0.40466215143933704,
+      "r3_c2": 0.4621724870380355,
+      "r3_noc1": 0.45640290421638835
+    }
+  },
+  "ensembles": {
+    "own": {
+      "new16": {
+        "member_count": 16,
+        "weight_per_member": 0.0625,
+        "new_members": [
+          "N9FP_s300.own",
+          "N9FP_s400.own",
+          "N9FP_s500.own",
+          "N9FP_s600.own",
+          "N9UM_s300.own",
+          "N9UM_s400.own",
+          "N9UM_s500.own",
+          "N9UM_s600.own",
+          "N9MASK_s300.own",
+          "N9MASK_s400.own",
+          "N9MASK_s500.own",
+          "N9MASK_s600.own",
+          "N9IL_s300.own",
+          "N9IL_s400.own",
+          "N9IL_s500.own",
+          "N9IL_s600.own"
+        ],
+        "legacy_members": [],
+        "precision_label": "new members evaluated at their own configured precision; comparison baseline is historical BF16",
+        "metrics": {
+          "all_valid": 0.6939218895516814,
+          "V1": 0.6970677779168075,
+          "V2": 0.6908348832762776,
+          "V2_clean737": 0.6926707710193034,
+          "r0": 0.8097412573500681,
+          "r1": 0.7805240309388192,
+          "r2": 0.7397284693875623,
+          "r3": 0.4442259519811962,
+          "r3_c0": 0.44770220075869305,
+          "r3_c1": 0.40750883403177907,
+          "r3_c2": 0.4647347479598013,
+          "r3_noc1": 0.4571144061367665
+        },
+        "vs_LE8T8": {
+          "delta_by_slice": {
+            "all_valid": 0.0003423412305456619,
+            "V1": 0.0001826883327278317,
+            "V2": 0.0004962232331882088,
+            "V2_clean737": 0.0006833395463566871,
+            "r0": 0.00029256634702024,
+            "r1": 0.0008524270951785207,
+            "r2": -0.00035961412048646224,
+            "r3": 0.0005360804545126996,
+            "r3_c0": -0.0015954019132997654,
+            "r3_c1": 0.0014926246123667664,
+            "r3_c2": 0.0016964440841736872,
+            "r3_noc1": 0.0002177450581686835
+          },
+          "sequence_bootstrap": {
+            "all_valid": {
+              "delta": 0.0003423412305456619,
+              "ci95": [
+                -0.00020576480152403875,
+                0.0008148171773219774
+              ],
+              "sd": 0.0002619546183801666,
+              "fraction_delta_nonpositive": 0.105,
+              "replicates": 1000
+            },
+            "V2": {
+              "delta": 0.0004962232331882088,
+              "ci95": [
+                -0.0001525949290145101,
+                0.0011347493634728588
+              ],
+              "sd": 0.00032691644166360105,
+              "fraction_delta_nonpositive": 0.065,
+              "replicates": 1000
+            },
+            "V2_clean737": {
+              "delta": 0.0006833395463566871,
+              "ci95": [
+                2.51556033915551e-05,
+                0.001300654872332624
+              ],
+              "sd": 0.00033582209405822654,
+              "fraction_delta_nonpositive": 0.024,
+              "replicates": 1000
+            },
+            "r0": {
+              "delta": 0.00029256634702024,
+              "ci95": [
+                -0.00016268356065140822,
+                0.0006773400875646679
+              ],
+              "sd": 0.0002213638515562985,
+              "fraction_delta_nonpositive": 0.1,
+              "replicates": 1000
+            },
+            "r1": {
+              "delta": 0.0008524270951785207,
+              "ci95": [
+                0.0003556838481434704,
+                0.0013752901063572296
+              ],
+              "sd": 0.0002624515847843364,
+              "fraction_delta_nonpositive": 0.0,
+              "replicates": 1000
+            },
+            "r2": {
+              "delta": -0.00035961412048646224,
+              "ci95": [
+                -0.0011071566078977107,
+                0.0003612821042175945
+              ],
+              "sd": 0.000380288296159828,
+              "fraction_delta_nonpositive": 0.811,
+              "replicates": 1000
+            },
+            "r3": {
+              "delta": 0.0005360804545126996,
+              "ci95": [
+                -0.001181562160851049,
+                0.002303440892218505
+              ],
+              "sd": 0.0008853513064321285,
+              "fraction_delta_nonpositive": 0.238,
+              "replicates": 1000
+            }
+          }
+        }
+      },
+      "all24": {
+        "member_count": 24,
+        "weight_per_member": 0.041666666666666664,
+        "new_members": [
+          "N9FP_s300.own",
+          "N9FP_s400.own",
+          "N9FP_s500.own",
+          "N9FP_s600.own",
+          "N9UM_s300.own",
+          "N9UM_s400.own",
+          "N9UM_s500.own",
+          "N9UM_s600.own",
+          "N9MASK_s300.own",
+          "N9MASK_s400.own",
+          "N9MASK_s500.own",
+          "N9MASK_s600.own",
+          "N9IL_s300.own",
+          "N9IL_s400.own",
+          "N9IL_s500.own",
+          "N9IL_s600.own"
+        ],
+        "legacy_members": [
+          "LE8T_s300.legacy",
+          "LE8T_s400.legacy",
+          "LE8T_s500.legacy",
+          "LE8T_s600.legacy",
+          "LE8T_s700.legacy",
+          "LE8T_s800.legacy",
+          "LE8T_s900.legacy",
+          "LE8T_s1000.legacy"
+        ],
+        "precision_label": "new members evaluated at their own configured precision; comparison baseline is historical BF16",
+        "metrics": {
+          "all_valid": 0.6939750658280397,
+          "V1": 0.6971724581800655,
+          "V2": 0.6908384343038869,
+          "V2_clean737": 0.6926128461717462,
+          "r0": 0.8097701704331666,
+          "r1": 0.7803826941277104,
+          "r2": 0.7400556950904387,
+          "r3": 0.44436050076802897,
+          "r3_c0": 0.4485350738843082,
+          "r3_c1": 0.4073541064088899,
+          "r3_c2": 0.4644729244372837,
+          "r3_noc1": 0.4573451503368734
+        },
+        "vs_LE8T8": {
+          "delta_by_slice": {
+            "all_valid": 0.0003955175069039196,
+            "V1": 0.0002873685959857708,
+            "V2": 0.0004997742607975031,
+            "V2_clean737": 0.0006254146987995091,
+            "r0": 0.0003214794301187318,
+            "r1": 0.000711090284069793,
+            "r2": -3.238841761010747e-05,
+            "r3": 0.0006706292413454773,
+            "r3_c0": -0.0007625287876846243,
+            "r3_c1": 0.001337896989477616,
+            "r3_c2": 0.001434620561656108,
+            "r3_noc1": 0.00044848925827556396
+          },
+          "sequence_bootstrap": {
+            "all_valid": {
+              "delta": 0.0003955175069039196,
+              "ci95": [
+                2.879489523090195e-05,
+                0.0007095019274989233
+              ],
+              "sd": 0.00017377113138933472,
+              "fraction_delta_nonpositive": 0.014,
+              "replicates": 1000
+            },
+            "V2": {
+              "delta": 0.0004997742607975031,
+              "ci95": [
+                6.768254666882912e-05,
+                0.0009228447694149043
+              ],
+              "sd": 0.0002166637793989565,
+              "fraction_delta_nonpositive": 0.012,
+              "replicates": 1000
+            },
+            "V2_clean737": {
+              "delta": 0.0006254146987995091,
+              "ci95": [
+                0.0001905055329109451,
+                0.001036382858988924
+              ],
+              "sd": 0.00022251734844164436,
+              "fraction_delta_nonpositive": 0.006,
+              "replicates": 1000
+            },
+            "r0": {
+              "delta": 0.0003214794301187318,
+              "ci95": [
+                3.234033406130099e-05,
+                0.0005717625899761796
+              ],
+              "sd": 0.00014221869307369357,
+              "fraction_delta_nonpositive": 0.016,
+              "replicates": 1000
+            },
+            "r1": {
+              "delta": 0.000711090284069793,
+              "ci95": [
+                0.0003793575851637809,
+                0.0010586878523962725
+              ],
+              "sd": 0.00017616936807046137,
+              "fraction_delta_nonpositive": 0.0,
+              "replicates": 1000
+            },
+            "r2": {
+              "delta": -3.238841761010747e-05,
+              "ci95": [
+                -0.0005234015081953203,
+                0.00044210043178254934
+              ],
+              "sd": 0.0002493756341128594,
+              "fraction_delta_nonpositive": 0.527,
+              "replicates": 1000
+            },
+            "r3": {
+              "delta": 0.0006706292413454773,
+              "ci95": [
+                -0.000481567810489987,
+                0.0018541196673755088
+              ],
+              "sd": 0.0005917876026166113,
+              "fraction_delta_nonpositive": 0.11,
+              "replicates": 1000
+            }
+          }
+        }
+      }
+    },
+    "export": {
+      "new16": {
+        "member_count": 16,
+        "weight_per_member": 0.0625,
+        "new_members": [
+          "N9FP_s300.export",
+          "N9FP_s400.export",
+          "N9FP_s500.export",
+          "N9FP_s600.export",
+          "N9UM_s300.export",
+          "N9UM_s400.export",
+          "N9UM_s500.export",
+          "N9UM_s600.export",
+          "N9MASK_s300.export",
+          "N9MASK_s400.export",
+          "N9MASK_s500.export",
+          "N9MASK_s600.export",
+          "N9IL_s300.export",
+          "N9IL_s400.export",
+          "N9IL_s500.export",
+          "N9IL_s600.export"
+        ],
+        "legacy_members": [],
+        "precision_label": "new members evaluated in FP32; comparison baseline is historical BF16",
+        "metrics": {
+          "all_valid": 0.6939246986407593,
+          "V1": 0.6972155962114952,
+          "V2": 0.6906951741042049,
+          "V2_clean737": 0.6925253391095875,
+          "r0": 0.8097447351255093,
+          "r1": 0.780587465798606,
+          "r2": 0.7392694318893911,
+          "r3": 0.4444150421972964,
+          "r3_c0": 0.4479324900625335,
+          "r3_c1": 0.4076515186841343,
+          "r3_c2": 0.4649079668114947,
+          "r3_noc1": 0.45731627908841693
+        },
+        "vs_LE8T8": {
+          "delta_by_slice": {
+            "all_valid": 0.0003451503196235661,
+            "V1": 0.0003305066274155166,
+            "V2": 0.000356514061115476,
+            "V2_clean737": 0.0005379076366407443,
+            "r0": 0.0002960441224614252,
+            "r1": 0.0009158619549654023,
+            "r2": -0.0008186516186576842,
+            "r3": 0.0007251706706128958,
+            "r3_c0": -0.001365112609459318,
+            "r3_c1": 0.0016353092647219958,
+            "r3_c2": 0.0018696629358671002,
+            "r3_noc1": 0.00041961800981910047
+          },
+          "sequence_bootstrap": {
+            "all_valid": {
+              "delta": 0.0003451503196235661,
+              "ci95": [
+                -0.0002282389712397359,
+                0.0008450821881007431
+              ],
+              "sd": 0.00027443861147992047,
+              "fraction_delta_nonpositive": 0.104,
+              "replicates": 1000
+            },
+            "V2": {
+              "delta": 0.000356514061115476,
+              "ci95": [
+                -0.0003873633013557698,
+                0.0010069858065461456
+              ],
+              "sd": 0.0003520160123364013,
+              "fraction_delta_nonpositive": 0.143,
+              "replicates": 1000
+            },
+            "V2_clean737": {
+              "delta": 0.0005379076366407443,
+              "ci95": [
+                -0.00016696706386211957,
+                0.0012106121807377995
+              ],
+              "sd": 0.0003544334815088016,
+              "fraction_delta_nonpositive": 0.068,
+              "replicates": 1000
+            },
+            "r0": {
+              "delta": 0.0002960441224614252,
+              "ci95": [
+                -0.00015546002721714968,
+                0.0007050622074809693
+              ],
+              "sd": 0.00022681668053152782,
+              "fraction_delta_nonpositive": 0.109,
+              "replicates": 1000
+            },
+            "r1": {
+              "delta": 0.0009158619549654023,
+              "ci95": [
+                0.00036251372590835883,
+                0.0015158783515426045
+              ],
+              "sd": 0.00029335838826340165,
+              "fraction_delta_nonpositive": 0.001,
+              "replicates": 1000
+            },
+            "r2": {
+              "delta": -0.0008186516186576842,
+              "ci95": [
+                -0.001872229587614399,
+                0.00012489608902662417
+              ],
+              "sd": 0.000526931038936104,
+              "fraction_delta_nonpositive": 0.945,
+              "replicates": 1000
+            },
+            "r3": {
+              "delta": 0.0007251706706128958,
+              "ci95": [
+                -0.0011515837191059142,
+                0.002612831090690677
+              ],
+              "sd": 0.0009544266025350481,
+              "fraction_delta_nonpositive": 0.213,
+              "replicates": 1000
+            }
+          }
+        }
+      },
+      "all24": {
+        "member_count": 24,
+        "weight_per_member": 0.041666666666666664,
+        "new_members": [
+          "N9FP_s300.export",
+          "N9FP_s400.export",
+          "N9FP_s500.export",
+          "N9FP_s600.export",
+          "N9UM_s300.export",
+          "N9UM_s400.export",
+          "N9UM_s500.export",
+          "N9UM_s600.export",
+          "N9MASK_s300.export",
+          "N9MASK_s400.export",
+          "N9MASK_s500.export",
+          "N9MASK_s600.export",
+          "N9IL_s300.export",
+          "N9IL_s400.export",
+          "N9IL_s500.export",
+          "N9IL_s600.export"
+        ],
+        "legacy_members": [
+          "LE8T_s300.legacy",
+          "LE8T_s400.legacy",
+          "LE8T_s500.legacy",
+          "LE8T_s600.legacy",
+          "LE8T_s700.legacy",
+          "LE8T_s800.legacy",
+          "LE8T_s900.legacy",
+          "LE8T_s1000.legacy"
+        ],
+        "precision_label": "MIXED PRECISION ENSEMBLE: 16 new FP32 predictions plus 8 historical BF16 predictions",
+        "metrics": {
+          "all_valid": 0.6940204809030157,
+          "V1": 0.6973117383015917,
+          "V2": 0.6907915806288399,
+          "V2_clean737": 0.6925617384520859,
+          "r0": 0.8097881337121055,
+          "r1": 0.7804461516443598,
+          "r2": 0.7398382891985306,
+          "r3": 0.44458481605367195,
+          "r3_c0": 0.44878200771178367,
+          "r3_c1": 0.4075652818187687,
+          "r3_c2": 0.46468012398430875,
+          "r3_noc1": 0.45757197503608654
+        },
+        "vs_LE8T8": {
+          "delta_by_slice": {
+            "all_valid": 0.0004409325818799381,
+            "V1": 0.0004266487175119682,
+            "V2": 0.00045292058575052696,
+            "V2_clean737": 0.000574306979139183,
+            "r0": 0.00033944270905761353,
+            "r1": 0.000774547800719172,
+            "r2": -0.00024979430951821424,
+            "r3": 0.0008949445269884615,
+            "r3_c0": -0.0005155949602091425,
+            "r3_c1": 0.0015490723993564215,
+            "r3_c2": 0.0016418201086811357,
+            "r3_noc1": 0.0006753139574887101
+          },
+          "sequence_bootstrap": {
+            "all_valid": {
+              "delta": 0.0004409325818799381,
+              "ci95": [
+                6.588530572410601e-05,
+                0.0007725907687697347
+              ],
+              "sd": 0.00018205981207551023,
+              "fraction_delta_nonpositive": 0.01,
+              "replicates": 1000
+            },
+            "V2": {
+              "delta": 0.00045292058575052696,
+              "ci95": [
+                -3.498148756646835e-05,
+                0.0008834991407832365
+              ],
+              "sd": 0.00023317870048041896,
+              "fraction_delta_nonpositive": 0.033,
+              "replicates": 1000
+            },
+            "V2_clean737": {
+              "delta": 0.000574306979139183,
+              "ci95": [
+                0.00011389946701045594,
+                0.0010247808555226307
+              ],
+              "sd": 0.00023456382947618655,
+              "fraction_delta_nonpositive": 0.011,
+              "replicates": 1000
+            },
+            "r0": {
+              "delta": 0.00033944270905761353,
+              "ci95": [
+                4.4003639415951534e-05,
+                0.0006061473523995998
+              ],
+              "sd": 0.00014617977679093675,
+              "fraction_delta_nonpositive": 0.014,
+              "replicates": 1000
+            },
+            "r1": {
+              "delta": 0.000774547800719172,
+              "ci95": [
+                0.0003997695233588339,
+                0.0011780000237125831
+              ],
+              "sd": 0.00019708588960874363,
+              "fraction_delta_nonpositive": 0.0,
+              "replicates": 1000
+            },
+            "r2": {
+              "delta": -0.00024979430951821424,
+              "ci95": [
+                -0.0009263137990547843,
+                0.0003543434172620263
+              ],
+              "sd": 0.0003373403148412384,
+              "fraction_delta_nonpositive": 0.746,
+              "replicates": 1000
+            },
+            "r3": {
+              "delta": 0.0008949445269884615,
+              "ci95": [
+                -0.00035408734989958305,
+                0.002154087284938238
+              ],
+              "sd": 0.0006383571148167392,
+              "fraction_delta_nonpositive": 0.072,
+              "replicates": 1000
+            }
+          }
+        }
+      }
+    }
+  },
+  "evaluator": "/workspace/cx/handoff/nov09_pipeline/evaluate_precision.py",
+  "evaluator_sha256": "6f60b5fcc69df13da4e35d6ebb6bbce9a6beee1d1a5a2a069698ddb38d4e736b",
+  "sources": {
+    "LE8T_s300.legacy": {
+      "path": "/workspace/cx/handoff/nov09/results/LE8T_s300.legacy.scored.npy",
+      "bytes": 14113220,
+      "dtype": "float16"
+    },
+    "LE8T_s400.legacy": {
+      "path": "/workspace/cx/handoff/nov09/results/LE8T_s400.legacy.scored.npy",
+      "bytes": 14113220,
+      "dtype": "float16"
+    },
+    "LE8T_s500.legacy": {
+      "path": "/workspace/cx/handoff/nov09/results/LE8T_s500.legacy.scored.npy",
+      "bytes": 14113220,
+      "dtype": "float16"
+    },
+    "LE8T_s600.legacy": {
+      "path": "/workspace/cx/handoff/nov09/results/LE8T_s600.legacy.scored.npy",
+      "bytes": 14113220,
+      "dtype": "float16"
+    },
+    "LE8T_s700.legacy": {
+      "path": "/workspace/cx/handoff/nov09/results/LE8T_s700.legacy.scored.npy",
+      "bytes": 14113220,
+      "dtype": "float16"
+    },
+    "LE8T_s800.legacy": {
+      "path": "/workspace/cx/handoff/nov09/results/LE8T_s800.legacy.scored.npy",
+      "bytes": 14113220,
+      "dtype": "float16"
+    },
+    "LE8T_s900.legacy": {
+      "path": "/workspace/cx/handoff/nov09/results/LE8T_s900.legacy.scored.npy",
+      "bytes": 14113220,
+      "dtype": "float16"
+    },
+    "LE8T_s1000.legacy": {
+      "path": "/workspace/cx/handoff/nov09/results/LE8T_s1000.legacy.scored.npy",
+      "bytes": 14113220,
+      "dtype": "float16"
+    },
+    "N9FP_s300.own": {
+      "path": "/workspace/cx/handoff/nov09/results/N9FP_s300.own.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9FP_s400.own": {
+      "path": "/workspace/cx/handoff/nov09/results/N9FP_s400.own.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9FP_s500.own": {
+      "path": "/workspace/cx/handoff/nov09/results/N9FP_s500.own.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9FP_s600.own": {
+      "path": "/workspace/cx/handoff/nov09/results/N9FP_s600.own.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9UM_s300.own": {
+      "path": "/workspace/cx/handoff/nov09/results/N9UM_s300.own.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9UM_s400.own": {
+      "path": "/workspace/cx/handoff/nov09/results/N9UM_s400.own.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9UM_s500.own": {
+      "path": "/workspace/cx/handoff/nov09/results/N9UM_s500.own.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9UM_s600.own": {
+      "path": "/workspace/cx/handoff/nov09/results/N9UM_s600.own.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9MASK_s300.own": {
+      "path": "/workspace/cx/handoff/nov09/results/N9MASK_s300.own.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9MASK_s400.own": {
+      "path": "/workspace/cx/handoff/nov09/results/N9MASK_s400.own.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9MASK_s500.own": {
+      "path": "/workspace/cx/handoff/nov09/results/N9MASK_s500.own.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9MASK_s600.own": {
+      "path": "/workspace/cx/handoff/nov09/results/N9MASK_s600.own.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9IL_s300.own": {
+      "path": "/workspace/cx/handoff/nov09/results/N9IL_s300.own.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9IL_s400.own": {
+      "path": "/workspace/cx/handoff/nov09/results/N9IL_s400.own.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9IL_s500.own": {
+      "path": "/workspace/cx/handoff/nov09/results/N9IL_s500.own.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9IL_s600.own": {
+      "path": "/workspace/cx/handoff/nov09/results/N9IL_s600.own.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9FP_s300.export": {
+      "path": "/workspace/cx/handoff/nov09/results/N9FP_s300.export.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9FP_s400.export": {
+      "path": "/workspace/cx/handoff/nov09/results/N9FP_s400.export.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9FP_s500.export": {
+      "path": "/workspace/cx/handoff/nov09/results/N9FP_s500.export.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9FP_s600.export": {
+      "path": "/workspace/cx/handoff/nov09/results/N9FP_s600.export.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9UM_s300.export": {
+      "path": "/workspace/cx/handoff/nov09/results/N9UM_s300.export.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9UM_s400.export": {
+      "path": "/workspace/cx/handoff/nov09/results/N9UM_s400.export.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9UM_s500.export": {
+      "path": "/workspace/cx/handoff/nov09/results/N9UM_s500.export.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9UM_s600.export": {
+      "path": "/workspace/cx/handoff/nov09/results/N9UM_s600.export.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9MASK_s300.export": {
+      "path": "/workspace/cx/handoff/nov09/results/N9MASK_s300.export.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9MASK_s400.export": {
+      "path": "/workspace/cx/handoff/nov09/results/N9MASK_s400.export.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9MASK_s500.export": {
+      "path": "/workspace/cx/handoff/nov09/results/N9MASK_s500.export.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9MASK_s600.export": {
+      "path": "/workspace/cx/handoff/nov09/results/N9MASK_s600.export.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9IL_s300.export": {
+      "path": "/workspace/cx/handoff/nov09/results/N9IL_s300.export.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9IL_s400.export": {
+      "path": "/workspace/cx/handoff/nov09/results/N9IL_s400.export.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9IL_s500.export": {
+      "path": "/workspace/cx/handoff/nov09/results/N9IL_s500.export.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    },
+    "N9IL_s600.export": {
+      "path": "/workspace/cx/handoff/nov09/results/N9IL_s600.export.scored.npy",
+      "bytes": 28226312,
+      "dtype": "float32"
+    }
+  },
+  "layout_source": "/workspace/cx/handoff/nov09/results/valid_scored_layout.npz",
+  "rows": 3528273,
+  "excluded_V2_ids_sha256": "e506d03ca84a7b19c551e2f4a4ad52e172478015581d2b9f265a2e7701164c7e",
+  "component_reports": {
+    "N9FP": "/workspace/cx/handoff/nov09/results/fp32_final.json",
+    "N9UM": "/workspace/cx/handoff/nov09/results/unmix_final.json",
+    "N9MASK": "/workspace/cx/handoff/nov09/results/mask_final.json",
+    "N9IL": "/workspace/cx/handoff/nov09/results/interleave_final.json"
+  },
+  "notes": [
+    "Fixed complementarity check, not an equal-member-count comparison: new16 and all24 are compared with legacy8.",
+    "No search over weights, subsets, families or seeds; every new model has equal weight.",
+    "The separate homogeneous four-member family comparisons remain the relevant same-size screens; the combined result does not replace them.",
+    "The two historical four-member references are included for context only; neither makes a 16-vs-8 or 24-vs-8 comparison equal-size.",
+    "Historical checkpoints are not contemporary matched training controls, so this does not isolate a causal benefit of an individual change.",
+    "All24 uses equal per-model weights: new families jointly contribute 2/3 and the historical baseline 1/3.",
+    "Own and export are reported separately; export all24 is explicitly mixed FP32-new/BF16-historical, not an all-FP32 ensemble.",
+    "Only scored rows >=99; targets and predictions clipped +/-2; float64 global weighted-correlation moments.",
+    "Bootstrap resamples whole independent sequences with paired candidate/control draws, not training seeds.",
+    "V1 selected checkpoints. clean737 excludes the 200 V2 mask-probe sequences but is not a historically untouched holdout.",
+    "This is a local complementarity measurement, not a leaderboard result or a deployable package.",
+    "CPU only; no original caches, evaluator, core code or experiment registries modified."
+  ]
+}

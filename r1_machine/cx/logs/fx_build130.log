@@ -1,0 +1,8 @@
+BUILT /workspace/out/submission_RT129base.zip (8.88 MB) tags=('a', 'b') selftest=True
+patched /workspace/out/RT129/solution.py |   r0-partner
+submission_RT129_ct3_wlob5_unmir_preFwl_ro13_r3labgla_r0gatez_int8.zip ['mgu16x.c', 'mgu16x_avx2.so', 'solution.py', 'weights.npz', 'wlob5_c.c'] 9313454
+0062dcb7fe679d50fdb5588d39908dd1  submission_RT129_ct3_wlob5_unmir_preFwl_ro13_r3labgla_r0gatez_int8.zip
+ZIP129_DONE
+RUN_DONE SMK_RT129 937 111s
+SMK_RT129 finite True max|p| 1.989 zero rows after warm-up 0
+SMOKE129_DONE

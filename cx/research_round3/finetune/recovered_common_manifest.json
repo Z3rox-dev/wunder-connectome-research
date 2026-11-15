@@ -1,0 +1,20 @@
+{
+  "sha256": "59665459a0bc8c1a289f476410036e757d510465538a9f63d75089f46b1901f1",
+  "path": "/workspace/cx/research_round3/finetune/recovered_common.py",
+  "backup": "common.py.bak_tick2",
+  "current_sha256": "b24f51fad10cdff413eead6672ee6faab22338427fca81b000308415f1ef01bf",
+  "opcode_choices": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+  ],
+  "note": "Exact cryptographic reconstruction; original common.py untouched"
+}

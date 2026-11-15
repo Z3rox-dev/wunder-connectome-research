@@ -1,0 +1,6 @@
+V2       HIER_s300            - UT10_s300           : diff +0.00030  95% CI [-0.00102, +0.00159]  P(diff>0) 0.68
+V2       SENC_s300            - UT10_s300           : diff +0.00003  95% CI [-0.00121, +0.00125]  P(diff>0) 0.53
+valid    HIER_s300            - UT10_s300           : diff +0.00034  95% CI [-0.00046, +0.00114]  P(diff>0) 0.78
+valid    SENC_s300            - UT10_s300           : diff -0.00009  95% CI [-0.00092, +0.00072]  P(diff>0) 0.43
+holdout  HIER_s300            - UT10_s300           : diff +0.00141  95% CI [+0.00018, +0.00287]  P(diff>0) 0.99
+holdout  SENC_s300            - UT10_s300           : diff +0.00089  95% CI [-0.00046, +0.00224]  P(diff>0) 0.91

@@ -1,0 +1,18 @@
+LE8LRU_s96                   valid 0.6976 | train-mix valid 0.6538 | train-holdout 0.6193 | regimes[0.809 0.785 0.744 0.454]
+Traceback (most recent call last):
+  File "/workspace/cx/eval_mix.py", line 20, in <module>
+    v,h=get(n); rep(n,v,h); acc=(v,h) if acc is None else (acc[0]+v,acc[1]+h)
+        ^^^^^^
+  File "/workspace/cx/eval_mix.py", line 13, in get
+    ck=torch.load(f'runs/{n}.pt',weights_only=False); m=Net(ck['dscale'],**ck['cfg']).cuda(); m.load_state_dict(ck['sd'])
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/serialization.py", line 1565, in load
+    with _open_file_like(f, "rb") as opened_file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/serialization.py", line 795, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/serialization.py", line 776, in __init__
+    super().__init__(open(name, mode))  # noqa: SIM115
+                     ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'runs/LE8LRU_s197.pt'

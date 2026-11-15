@@ -1,0 +1,196 @@
+{
+  "source_hashes": {
+    "method.py": "5e0a0b11867c812dcf70b30b9e6a0fbd9433a5fe2215a0853df8200ff76ce8e9",
+    "train_rdrop.py": "13caf4e78bddfbefd4ea5d32cddc12decb23ff3b2fb0440631d6b22b015aa68e",
+    "PROTOCOL.txt": "c95692056aebdaf2617eae598dcc2650739ebdcee3306b9e19881e70edba0af7"
+  },
+  "torch": "2.14.0+cu130",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "scope": "real Train inputs; benchmark updates throwaway model only; no checkpoint written",
+  "cfg": {
+    "hid": 192,
+    "layers": 2,
+    "use_diff": true,
+    "drop": 0.0,
+    "cell": "mingru-H192",
+    "proj": 0,
+    "heads": 2,
+    "ple": 0,
+    "knots": 16,
+    "enc": "",
+    "dist": 15,
+    "slow": "",
+    "hind": "",
+    "hid1": 256,
+    "feedh": 1,
+    "headmlp": 0,
+    "flags": 0,
+    "unmix": 1,
+    "fdrop": 0.0,
+    "taps": 0,
+    "evt": 0,
+    "joint": 0,
+    "center": "",
+    "zero": "",
+    "stdz": 0,
+    "mh": 1,
+    "plr": 0,
+    "hawk": 0,
+    "qimb": 0,
+    "qage": 0,
+    "senc": 0,
+    "reset": 0,
+    "hskip": 0,
+    "sside": 48,
+    "siam": 0,
+    "hier": 128,
+    "sx": "",
+    "dclip": 5.0,
+    "sxev": 0
+  },
+  "data": {
+    "seqids": [
+      0,
+      12,
+      29,
+      98,
+      1,
+      18,
+      19,
+      32,
+      2,
+      7,
+      10,
+      14,
+      3,
+      4,
+      5,
+      6
+    ],
+    "batch": 16,
+    "chunk": 1000,
+    "source": "train",
+    "mask": "train_pm+.1, warm-up excluded"
+  },
+  "kl_formula": {
+    "reference_max_abs": 2.384185791015625e-07,
+    "symmetry_max_abs": 0.0,
+    "equal_max_abs": 0.0,
+    "min_kl": 0.8302054405212402,
+    "gradient_a_norm": 2.3378617763519287,
+    "gradient_b_norm": 2.2166695594787598
+  },
+  "no_drop_amp0_continuing0": {
+    "loss_single": 4.915702819824219,
+    "loss_dual": 4.915702819824219,
+    "loss_diff": 0.0,
+    "output_difference": 0.0,
+    "state_difference": 0.0,
+    "kl": 0.0,
+    "gradient": {
+      "max_abs": 1.4901161193847656e-08,
+      "rel_l2": 7.611628660697534e-09,
+      "cosine": 0.9999999999999998
+    }
+  },
+  "no_drop_amp0_continuing1": {
+    "loss_single": 4.811479091644287,
+    "loss_dual": 4.811479091644287,
+    "loss_diff": 0.0,
+    "output_difference": 0.0,
+    "state_difference": 0.0,
+    "kl": 0.0,
+    "gradient": {
+      "max_abs": 1.4901161193847656e-08,
+      "rel_l2": 8.583259436534263e-09,
+      "cosine": 0.9999999999999999
+    }
+  },
+  "no_drop_amp1_continuing0": {
+    "loss_single": 4.952280521392822,
+    "loss_dual": 4.952280521392822,
+    "loss_diff": 0.0,
+    "output_difference": 0.0,
+    "state_difference": 0.0,
+    "kl": 0.0,
+    "gradient": {
+      "max_abs": 0.0009765625,
+      "rel_l2": 0.0004962085513398051,
+      "cosine": 0.9999998768885109
+    }
+  },
+  "no_drop_amp1_continuing1": {
+    "loss_single": 4.852841854095459,
+    "loss_dual": 4.852841854095459,
+    "loss_diff": 0.0,
+    "output_difference": 0.0,
+    "state_difference": 0.0,
+    "kl": 0.0,
+    "gradient": {
+      "max_abs": 0.0009765625,
+      "rel_l2": 0.0005403722170740366,
+      "cosine": 0.9999998540648745
+    }
+  },
+  "state_and_dropout": {
+    "output_rmse": 0.5339118838310242,
+    "incoming_mutation": 0.0,
+    "returned_state_difference": 0.0
+  },
+  "eval_identity": {
+    "max_abs": 0.0,
+    "state_difference": 0.0
+  },
+  "capture_rng": {
+    "branch_rmse": [
+      0.3721213936805725,
+      0.33453789353370667,
+      0.39169859886169434,
+      0.6359393000602722
+    ],
+    "replay_a_rmse": [
+      0.4014661908149719,
+      0.4318539500236511,
+      0.4495716691017151
+    ],
+    "fixed_inputs_and_weights": true
+  },
+  "actual_graphstep_sha256": "c5949dfbe26c34e0c7a992e37143c2916cfbbb64d657cba96b249cda888bf70f",
+  "actual_graph_benchmark_alpha0": {
+    "alpha": 0.0,
+    "batch": 16,
+    "chunk": 1000,
+    "timed_steps": 20,
+    "seconds_per_step_median": 0.007091459934599698,
+    "seconds_per_step_mean": 0.007039833045564592,
+    "capture_and_warmup_s": 0.8437235779128969,
+    "peak_allocated_gb": 0.868770304,
+    "peak_reserved_gb": 1.048576,
+    "initial_loss_per_chunk": 3.8659839630126953,
+    "final_loss_per_chunk": 2.0981621742248535,
+    "all_finite": true,
+    "note": "short disposable benchmark; not a score or model selection"
+  },
+  "actual_graph_benchmark_alpha1": {
+    "alpha": 1.0,
+    "batch": 16,
+    "chunk": 1000,
+    "timed_steps": 20,
+    "seconds_per_step_median": 0.006705034233164042,
+    "seconds_per_step_mean": 0.006728546938393265,
+    "capture_and_warmup_s": 0.12091925111599267,
+    "peak_allocated_gb": 0.885809664,
+    "peak_reserved_gb": 1.082130432,
+    "initial_loss_per_chunk": 4.368287086486816,
+    "final_loss_per_chunk": 2.2688894271850586,
+    "all_finite": true,
+    "note": "short disposable benchmark; not a score or model selection"
+  },
+  "status": "PASS",
+  "alpha0_and_kl_mask_cpu": {
+    "loss_diff": 0.0,
+    "gradient_max_abs": 0.0,
+    "kl_masked_row_gradient": 0.0,
+    "kl": 1.8395025730133057
+  }
+}

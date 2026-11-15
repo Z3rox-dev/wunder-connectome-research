@@ -1,5 +1,7 @@
 # Connectome research recovery backup
 
+> **Aggiornamento finale 2026-11-15:** stato a fine gara (record pubblico 0,67421, `RT174f`), note complete, pacchetti inviati e script di tutte le macchine: vedi [`FINALE_2026-11-15.md`](FINALE_2026-11-15.md). Il resto di questo file descrive il backup del 2026-10-15.
+
 Private snapshot recovered from Vast instance 55620698 on 2026-10-15.
 
 - `cx/`: training, export, evaluation, queue scripts and experiment logs.

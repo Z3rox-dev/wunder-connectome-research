@@ -1,0 +1,2 @@
+Evaluating 1 package(s) on V2 (937 seqs, nproc=10)
+RT118      | finite=True max|p|=1.9858 | V2=0.72210 (t0=0.72029, t1=0.72391) V2_all=0.57172 | r=[0.84591, 0.79707, 0.75722, 0.49764] | 186.7s

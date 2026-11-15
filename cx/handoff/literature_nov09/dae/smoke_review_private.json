@@ -1,0 +1,1004 @@
+{
+  "status": "PASS",
+  "pool": "private",
+  "torch": "2.14.0+cu130",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "batch": 16,
+  "chunk": 1000,
+  "optimizer_updates_per_arm": 40,
+  "alpha_values": [
+    0.0,
+    1.0
+  ],
+  "scope": "Train data; disposable updates; no checkpoint saved",
+  "rng_comparison": "eager restores the state observed before each graph update",
+  "source_hashes": {
+    "/workspace/cx/handoff/literature_nov09/dae/smoke_review.py": "4f054a7aa733f4310d1c54b09758cb43c943620746150e2a992d0ffedb5a341c",
+    "/workspace/cx/handoff/literature_nov09/dae/method.py": "f24f41a11827a7240ea7076c4fcfd153d5da9ade95e8e4bd3a8869be441054fa",
+    "/workspace/cx/handoff/literature_nov09/dae/source_transform.py": "9198a0464ef42b39391141877696663896f79423f1bf2eca87ec8bc7d621edd1",
+    "/workspace/cx/handoff/literature_nov09/dae/train_dae.py": "b18b3d8dd96685aafea6d60d2ef704054d2f2c63fdb6e29a1c88dccd4e3f02cd",
+    "/workspace/cx/handoff/literature_nov09/dae/PROTOCOL.txt": "7bb9d5539b88a834664259c614fbd43f85609d7886770f8148ac1ea807f5e210",
+    "/workspace/cx/handoff/literature_nov09/dae/train64_stats.json": "31b0b7bca3734836b92cdda2f1685d1f64bc68b904f95bd59df0eecd727bded2",
+    "/workspace/cx/train.py": "400e96d3d80cf493a727cea8e48aa7c95e7af4395030b946990b2c1308682415",
+    "/workspace/cx/common.py": "00f22461b8a2b4f8ec3e6592739dd49b099c2765d58230c39419db92838f1cb2",
+    "/workspace/cx/runs/LE8T_s300.pt": "b0a164c5940f994aacefcb6e0bdd33c1c67ab52d28ff33f94f911d45136836ae"
+  },
+  "data": {
+    "seqids": [
+      [
+        0,
+        12,
+        29,
+        98,
+        1,
+        18,
+        19,
+        32,
+        2,
+        7,
+        10,
+        14,
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        106,
+        134,
+        143,
+        148,
+        33,
+        34,
+        38,
+        47,
+        24,
+        26,
+        27,
+        35,
+        8,
+        11,
+        13,
+        15
+      ]
+    ],
+    "split": "canonical train fit, excludes hold400",
+    "mask": "train_pm + .1; zero first 99 rows"
+  },
+  "reconstruction_formula": {
+    "reference_abs_diff": 0.0,
+    "exact_reconstruction_loss": 0.0,
+    "zero_weight_grad_nonzero": 0,
+    "clean_target_gradient_is_none": true
+  },
+  "alpha0_amp0_continuing0": {
+    "amp": false,
+    "continuing": false,
+    "loss_abs_diff": 0.0,
+    "alpha0_gradient": {
+      "max_abs": 0.0,
+      "rel_l2": 0.0
+    },
+    "alpha0_decoder_grad_norm": 0.0,
+    "alpha1_decoder_grad_norm": 0.14129488170146942,
+    "alpha1_model_gradient_change": 0.09605177491903305,
+    "latent_max_abs": 0.0,
+    "state_max_abs": 0.0,
+    "input_unchanged": true
+  },
+  "alpha0_amp0_continuing1": {
+    "amp": false,
+    "continuing": true,
+    "loss_abs_diff": 0.0,
+    "alpha0_gradient": {
+      "max_abs": 0.0,
+      "rel_l2": 0.0
+    },
+    "alpha0_decoder_grad_norm": 0.0,
+    "alpha1_decoder_grad_norm": 0.1613779515028,
+    "alpha1_model_gradient_change": 0.1055109053850174,
+    "latent_max_abs": 0.0,
+    "state_max_abs": 0.0,
+    "input_unchanged": true
+  },
+  "alpha0_amp1_continuing0": {
+    "amp": true,
+    "continuing": false,
+    "loss_abs_diff": 0.0,
+    "alpha0_gradient": {
+      "max_abs": 0.0,
+      "rel_l2": 0.0
+    },
+    "alpha0_decoder_grad_norm": 0.0,
+    "alpha1_decoder_grad_norm": 0.13906890153884888,
+    "alpha1_model_gradient_change": 0.09489922225475311,
+    "latent_max_abs": 0.0,
+    "state_max_abs": 0.0,
+    "input_unchanged": true
+  },
+  "alpha0_amp1_continuing1": {
+    "amp": true,
+    "continuing": true,
+    "loss_abs_diff": 0.0,
+    "alpha0_gradient": {
+      "max_abs": 0.0,
+      "rel_l2": 0.0
+    },
+    "alpha0_decoder_grad_norm": 0.0,
+    "alpha1_decoder_grad_norm": 0.1599142700433731,
+    "alpha1_model_gradient_change": 0.10483872890472412,
+    "latent_max_abs": 0.0,
+    "state_max_abs": 0.0,
+    "input_unchanged": true
+  },
+  "eval_checkpoint_identity": {
+    "output_max_abs": 0.0,
+    "state_max_abs": 0.0,
+    "checkpoint_keys_equal": true,
+    "decoder_registered": false
+  },
+  "capture_noise_rng": {
+    "replay_rmse": [
+      0.12101434171199799,
+      0.12298807501792908,
+      0.12275287508964539
+    ],
+    "reset_max_abs": 0.0,
+    "fixed_inputs_weights_and_state": true
+  },
+  "graph_source": {
+    "core_pool": "shared",
+    "prepared_dae_pool": "private",
+    "tested_pool": "private",
+    "transformed_class_sha256": "9def32f77216f45326243b0b78d024396065a8fc38d9dab7a99e1489e5cd10d6",
+    "notes": "Actual DAE GraphStep including decoder params and two warmup optimizer updates."
+  },
+  "graph_alpha0": {
+    "seconds": 1.5079004899598658,
+    "peak_allocated_gb": 0.68341504,
+    "peak_reserved_gb": 1.304428544,
+    "decoder_optimizer_and_capture": true,
+    "first_loss": 3.6235387325286865,
+    "last_loss": 3.590808391571045
+  },
+  "eager_graph_40_alpha0": {
+    "alpha": 0.0,
+    "updates": 40,
+    "eager_seconds": 0.6681782880332321,
+    "max_loss_abs_diff": 0.0,
+    "max_weight_abs_diff": 0.0,
+    "max_gradient_abs_diff": 0.0,
+    "max_gradient_rel_l2": 0.0,
+    "rng_after_all_equal": true,
+    "final_state_max_abs": 0.0,
+    "final_eval_max_abs": 0.0,
+    "per_update": [
+      {
+        "update": 1,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 2,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 3,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 4,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 5,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 6,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 7,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 8,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 9,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 10,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 11,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 12,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 13,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 14,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 15,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 16,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 17,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 18,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 19,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 20,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 21,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 22,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 23,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 24,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 25,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 26,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 27,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 28,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 29,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 30,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 31,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 32,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 33,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 34,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 35,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 36,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 37,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 38,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 39,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 40,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      }
+    ],
+    "limitation": "Instrumentation synchronizes observations; timings are diagnostic, not throughput estimates.",
+    "bitwise_equal": true
+  },
+  "graph_alpha1": {
+    "seconds": 0.476460451958701,
+    "peak_allocated_gb": 0.700454912,
+    "peak_reserved_gb": 1.346371584,
+    "decoder_optimizer_and_capture": true,
+    "first_loss": 4.950414657592773,
+    "last_loss": 5.515141010284424
+  },
+  "eager_graph_40_alpha1": {
+    "alpha": 1.0,
+    "updates": 40,
+    "eager_seconds": 0.673526736209169,
+    "max_loss_abs_diff": 0.0,
+    "max_weight_abs_diff": 0.0,
+    "max_gradient_abs_diff": 0.0,
+    "max_gradient_rel_l2": 0.0,
+    "rng_after_all_equal": true,
+    "final_state_max_abs": 0.0,
+    "final_eval_max_abs": 0.0,
+    "per_update": [
+      {
+        "update": 1,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 2,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 3,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 4,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 5,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 6,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 7,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 8,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 9,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 10,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 11,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 12,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 13,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 14,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 15,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 16,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 17,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 18,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 19,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 20,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 21,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 22,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 23,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 24,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 25,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 26,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 27,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 28,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 29,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 30,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 31,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 32,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 33,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 34,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 35,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 36,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 37,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 38,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 39,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      },
+      {
+        "update": 40,
+        "loss_abs_diff": 0.0,
+        "weight_max_abs": 0.0,
+        "gradient": {
+          "max_abs": 0.0,
+          "rel_l2": 0.0
+        },
+        "rng_after_equal": true
+      }
+    ],
+    "limitation": "Instrumentation synchronizes observations; timings are diagnostic, not throughput estimates.",
+    "bitwise_equal": true
+  }
+}

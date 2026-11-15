@@ -1,0 +1,29 @@
+Audit dati 2026-11-09 — risultati verificati
+
+1) Routing di RT80 sui primi 99 passi di tutta valid
+Replica esatta delle statistiche del classificatore, input memmap fp16.
+Errori 2/1873: seq149 r2->r0; seq1357 r1->r3. Peso |clip(y)| sulle righe valutate coinvolte 0.000643265; energia |y|y² coinvolta 0.000421395. Non suggerisce una leva da +.002. Non prova i tassi sul test né quantifica l'errore finale del pacchetto.
+Artefatto: routing.json.
+
+2) Perdita di precisione nelle feature Unmix
+Unmix.g(...) produce FP32, ma il matmul g@W.T sotto autocast torna BF16; quindi ds=s-sp sottrae valori già arrotondati e alimenta argmax/sign/indicatore del componente dominante.
+Sonda CPU BF16 contro CPU FP32, 8 sequenze/regime, 640k righe totali, stessi dati fp16. Sulle righe con cambio nei volumi i0 il componente dominante differisce nel 26–45%; segno nel 16–28%; vettore delta interamente azzerato nell'1.5–10.5%. R3: componente 36.16%/39.50%, segno21.14%/21.80%. I delta di grande energia restano allineati (coseno .9983/.9996 per i0-r3): il danno è nei piccoli flussi/flag discreti, non nella varianza globale. Anche imponendo |delta dominante FP32|>.05, r3 cambia componente nel35.48%/38.98%.
+Questo è un difetto numerico verificato, NON una prova di vantaggio sul punteggio. Richiede training coerente FP32 o Unmix con autocast disabilitato, poi confronto>=4semi.
+Artefatti: precision_unmix.py, precision_unmix.json. Pipeline_audit ha crosscheck GPU autonomo e prova storica --amp0 ignorato da GraphStep, che rende la chiusura precedente FP32 non conclusiva.
+
+3) Differenza di calibrazione indotta dalla maschera
+Ensemble LE8T a8semi (solo-train), fitting su V1 con PMfromv2 OOF oppure m vero. Valutazione su V2 scored. Fit normal equations WLS su una riga ogni10, stesso campione per tutti i pesi. Nessuna feature seq_ix; split solo per sequenza.
+Base V2=.690338429.
+Affinita' [1,p0,p1] per regime×target: pm+.1=.690487843; m+.1=.690584796: +.000096953.
+13feature (polinomi + hinge p_target), ridge.001: pm+.1=.690602611; m+.1=.690836641: +.000234030. Senza floor: pm=.690450977; m=.690709451: +.000258474.
+Il vantaggio della maschera vera in questo esperimento e' piccolo ma positivo; NON conferma la precedente affermazione "pm migliore di m vero" e non chiude l'utilita' delle pm noncausali. Questo controllo misura solo momenti condizionati sulle2previsioni, non l'apprendimento della rappresentazione dalle112feature. Scegliere la migliore tra le4ridge suV2 sarebbe selezione: riportata ridge.001 come valore illustrativo, nessuna submission proposta.
+Artefatti: mask_moments.py, mask_moments.json.
+
+Nessun file core, registro, checkpoint o cache preesistente modificato. Nessun training o processo GPU avviato da questo audit.
+
+4) Inputfp16 contro float32 ufficiale, Unmix interamente FP32
+Stesse32sequenze della sonda precedente,8perregime; lettura parquet ufficiale. Verificata esattamente la corrispondenza x32.astype(fp16)==valid_x.
+Componenti dominanti i0 diverse (bid/ask): r0 2.28%/.44%;r1 5.28%/4.77%;r2 6.91%/6.12%;r3 3.82%/1.94%.
+Su |delta dominante FP32|>.05: r0 .996%/.359%;r1 1.72%/1.64%;r2 .912%/1.43%;r3 3.13%/1.47%.
+RMS relativo delta i0 .06–.25%;coseno>.9999968. I valori per BF16matmul erano26–45%componente dominante diversa e24–41%su delta forti: effetto inputfp16 molto più piccolo, concentrato su delta minuscoli. Non dimostra matematicamente l'assenza d'interazione ma non giustifica riaprire subito il costoso recupero completo inputfp32.
+Artefatti: precision_input.py,json.

@@ -1,0 +1,9 @@
+{
+  "mode": "w",
+  "epoch": 3,
+  "score": 0.6995423324632091,
+  "delta_vs_L2SP": 4.034380241546565e-06,
+  "passes_threshold": false,
+  "checkpoint_sha256": "64edafa51e5b12c61b04d3f0f1cb36c8fe5ff851d0bcf567130c03707c9145b4",
+  "peak_bytes": 338036224
+}

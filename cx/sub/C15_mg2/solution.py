@@ -1,0 +1,119 @@
+"""Alfa Connectome submission: average of several streaming minGRU networks, evaluated row by row by a small C kernel
+(AVX2/F16C, half-precision weights) through ctypes. Falls back to a runtime-compiled build, a portable fp32 build, and finally
+to a single-model ONNX graph; every C engine is self-tested against stored reference outputs before use."""
+import os
+for _k in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"):
+    os.environ.setdefault(_k, "1")
+import ctypes as C, subprocess, tempfile
+from pathlib import Path
+import numpy as np
+
+HERE = Path(__file__).resolve().parent
+NF = 112
+
+
+def _flags():
+    try:
+        for line in open("/proc/cpuinfo"):
+            if line.startswith("flags"):
+                return set(line.split(":", 1)[1].split())
+    except Exception:
+        pass
+    return set()
+
+
+class _CEngine:
+    def __init__(self, so, z, half):
+        self.lib = C.CDLL(str(so)); self.lib.mg_step.restype = None; self.half = half
+        dims = z["dims"].astype(np.int32); self.nm = len(dims); self.dims = dims
+        self.hdr = np.ascontiguousarray(dims.ravel()); P = C.POINTER(C.c_float); PH = C.POINTER(C.c_uint16)
+        self.S = [np.zeros(NF + 1 + int(h[2] * h[1]) + 2 * NF + 6 * int(max(h[0], h[1])) + 2 * int(h[3]) + 16, np.float32) for h in dims]
+        self.Sp = (P * self.nm)(*[s.ctypes.data_as(P) for s in self.S]); self.hp = self.hdr.ctypes.data_as(C.POINTER(C.c_int))
+        self.out = np.zeros(2, np.float32); self.op = self.out.ctypes.data_as(P); self.xb = np.zeros(NF, np.float32); self.xp = self.xb.ctypes.data_as(P)
+        if half:
+            self.Wf = [np.ascontiguousarray(z[f"f{i}"]) for i in range(self.nm)]; self.Wh = [np.ascontiguousarray(z[f"h{i}"]) for i in range(self.nm)]
+            self.Wfp = (P * self.nm)(*[w.ctypes.data_as(P) for w in self.Wf]); self.Whp = (PH * self.nm)(*[w.ctypes.data_as(PH) for w in self.Wh])
+            self.args = (self.nm, self.hp, self.Wfp, self.Whp, self.Sp, self.xp, self.op)
+        else:
+            self.W = [np.ascontiguousarray(z[f"p{i}"]) for i in range(self.nm)]; self.Wp = (P * self.nm)(*[w.ctypes.data_as(P) for w in self.W])
+            self.args = (self.nm, self.hp, self.Wp, self.Sp, self.xp, self.op)
+        self.f = self.lib.mg_step; self.reset()
+
+    def reset(self):
+        for s in self.S:
+            s[:] = 0.0; s[NF] = 1.0
+
+    def step(self, x):
+        self.xb[:] = x; self.f(*self.args); return self.out
+
+
+class _OnnxEngine:
+    def __init__(self):
+        import onnxruntime as ort
+        so = ort.SessionOptions(); so.intra_op_num_threads = 1; so.inter_op_num_threads = 1
+        so.execution_mode = ort.ExecutionMode.ORT_SEQUENTIAL; so.graph_optimization_level = ort.GraphOptimizationLevel.ORT_ENABLE_ALL
+        self.s = ort.InferenceSession(str(HERE / "model.onnx"), so, providers=["CPUExecutionProvider"])
+        self.hn = [i.name for i in self.s.get_inputs()][2:]; self.on = [o.name for o in self.s.get_outputs()]
+        self.shapes = [tuple(i.shape) for i in self.s.get_inputs()][2:]; self.reset()
+
+    def reset(self):
+        self.prev = None; self.h = [np.zeros(s, np.float32) for s in self.shapes]
+
+    def step(self, x):
+        x = x.reshape(1, -1)
+        if self.prev is None:
+            self.prev = x.copy()
+        feed = {"x": x, "prev": self.prev}
+        for n, h in zip(self.hn, self.h):
+            feed[n] = h
+        out = self.s.run(self.on, feed); self.h = out[1:]; self.prev = x.copy(); return out[0][0]
+
+
+def _selftest(eng, z):
+    try:
+        eng.reset(); xs = z["ref_x"]; ys = z["ref_y"]
+        out = np.stack([eng.step(x).copy() for x in xs]); eng.reset()
+        return bool(np.isfinite(out).all() and np.abs(out - ys).max() < 5e-3)
+    except Exception:
+        return False
+
+
+def _build(src, flags, tmp):
+    so = Path(tmp) / (Path(src).stem + ".so")
+    r = subprocess.run(["gcc", "-O3", *flags, "-ffast-math", "-shared", "-fPIC", "-o", str(so), str(src), "-lm"], capture_output=True, timeout=120)
+    return so if r.returncode == 0 and so.exists() else None
+
+
+class PredictionModel:
+    def __init__(self):
+        z = np.load(HERE / "weights.npz"); fl = _flags(); self.eng = None; self.kind = "onnx"
+        self._tmp = tempfile.mkdtemp(prefix="mg_")
+        cands = []
+        if {"avx2", "fma", "f16c"} <= fl:
+            cands += [("shipped-avx2", lambda: HERE / "mgv16_avx2.so", True), ("gcc-avx2", lambda: _build(HERE / "mgv16.c", ["-mavx2", "-mfma", "-mf16c"], self._tmp), True)]
+        cands += [("gcc-portable", lambda: _build(HERE / "mg.c", ["-march=native"], self._tmp), False)]
+        for name, get, half in cands:
+            try:
+                so = get()
+                if so is None:
+                    continue
+                eng = _CEngine(so, z, half)
+                if _selftest(eng, z if half else {"ref_x": z["ref_x"], "ref_y": z["ref_y32"]}):
+                    self.eng = eng; self.kind = name; break
+            except Exception:
+                continue
+        if self.eng is None:
+            self.eng = _OnnxEngine()
+        self.seq = None
+
+    def predict(self, data_point):
+        x = np.asarray(data_point.state, dtype=np.float32).reshape(-1)
+        if data_point.seq_ix != self.seq:
+            self.seq = data_point.seq_ix; self.eng.reset()
+        y = self.eng.step(x)
+        if not data_point.need_prediction:
+            return None
+        y = np.asarray(y, dtype=np.float32).reshape(2).copy()
+        if not (np.isfinite(y).all() and np.abs(y).max() <= 2.0):
+            y = np.clip(np.nan_to_num(y, nan=0.0, posinf=2.0, neginf=-2.0), -2.0, 2.0)
+        return y

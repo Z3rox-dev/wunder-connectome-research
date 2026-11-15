@@ -1,0 +1,3 @@
+STE8_s96                     valid 0.7109 | train-mix valid 0.6686 | train-holdout 0.6253 | regimes[0.822 0.793 0.755 0.480]
+STE8_s197                    valid 0.7107 | train-mix valid 0.6683 | train-holdout 0.6252 | regimes[0.822 0.793 0.755 0.479]
+ENSEMBLE of all              valid 0.7112 | train-mix valid 0.6689 | train-holdout 0.6258 | regimes[0.823 0.794 0.756 0.480]

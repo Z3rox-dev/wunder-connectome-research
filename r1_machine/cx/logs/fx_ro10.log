@@ -1,0 +1,33 @@
+saved runs_x/STW5T_s96_qlo.pt | w15 = [0.0, 0.0, 0.0, 0.4]
+STW5T_s96_qlo: done (37s)
+INFER_HOLD_DONE
+INFER_DONE STW5T_s96_qlo amp 87s
+saved runs_x/STW5T_s96_qhi.pt | w15 = [1.0, 1.0, 1.0, 0.4]
+STW5T_s96_qhi: done (40s)
+INFER_HOLD_DONE
+INFER_DONE STW5T_s96_qhi amp 102s
+saved runs_x/SPC4M_r2_qlo.pt | w15 = [0.0, 0.0, 0.0, 0.4]
+SPC4M_r2_qlo: done (51s)
+INFER_HOLD_DONE
+INFER_DONE SPC4M_r2_qlo amp 99s
+saved runs_x/SPC4M_r2_qhi.pt | w15 = [1.0, 1.0, 1.0, 0.4]
+SPC4M_r2_qhi: done (46s)
+INFER_HOLD_DONE
+INFER_DONE SPC4M_r2_qhi amp 78s
+saved runs_x/SPC4M_r1_qlo.pt | w15 = [0.0, 0.0, 0.0, 0.4]
+SPC4M_r1_qlo: done (37s)
+INFER_HOLD_DONE
+INFER_DONE SPC4M_r1_qlo amp 116s
+saved runs_x/SPC4M_r1_qhi.pt | w15 = [1.0, 1.0, 1.0, 0.4]
+SPC4M_r1_qhi: done (37s)
+INFER_HOLD_DONE
+INFER_DONE SPC4M_r1_qhi amp 77s
+saved runs_x/SPC4_r0_qlo.pt | w15 = [0.0, 0.0, 0.0, 0.4]
+SPC4_r0_qlo: done (28s)
+INFER_HOLD_DONE
+INFER_DONE SPC4_r0_qlo amp 60s
+saved runs_x/SPC4_r0_qhi.pt | w15 = [1.0, 1.0, 1.0, 0.4]
+SPC4_r0_qhi: done (35s)
+INFER_HOLD_DONE
+INFER_DONE SPC4_r0_qhi amp 88s
+RO10_DONE

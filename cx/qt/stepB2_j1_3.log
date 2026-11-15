@@ -1,0 +1,29 @@
+regime 0 px-unchanged in-bin events 138658 | eigenvalues of the direction covariance: [0.681 0.265 0.011 0.007 0.006 0.006 0.005 0.005 0.005 0.005 0.004]
+regime 1 px-unchanged in-bin events 153259 | eigenvalues of the direction covariance: [0.7   0.184 0.041 0.021 0.013 0.011 0.01  0.007 0.005 0.005 0.003]
+regime 2 px-unchanged in-bin events 208393 | eigenvalues of the direction covariance: [0.677 0.25  0.028 0.014 0.009 0.005 0.005 0.004 0.003 0.003 0.002]
+regime 3 px-unchanged in-bin events 109500 | eigenvalues of the direction covariance: [0.781 0.18  0.015 0.006 0.005 0.003 0.003 0.002 0.002 0.002 0.001]
+distinct exact directions (pooled): 220 top weights [1.168 0.543 0.161 0.083 0.051 0.024 0.021 0.015 0.013 0.013 0.011 0.011 0.011 0.01 ]
+  accept w 1.1683 [-0.011  0.06   0.064  0.71   0.209 -0.186 -0.562  0.164 -0.07   0.09   0.234]
+  accept w 0.0826 [-0.024 -0.025 -0.209 -0.332  0.263  0.223 -0.025  0.005 -0.2    0.315  0.766]
+  accept w 0.0055 [ 0.49   0.008 -0.497  0.023 -0.11   0.168 -0.112  0.29   0.525  0.295 -0.111]
+  accept w 0.0011 [-0.519 -0.066  0.141  0.046  0.087  0.541 -0.045  0.31  -0.036  0.436 -0.34 ]
+  accept w 0.0011 [ 0.111 -0.502  0.398  0.019  0.329  0.22  -0.085 -0.377  0.513 -0.048  0.081]
+  accept w 0.0008 [-0.256  0.051 -0.129 -0.362  0.6   -0.394 -0.129  0.356  0.246 -0.209 -0.146]
+greedy orthogonal basis size 6
+  init from block 1 fit: final L1 1.21014
+  init from block 3 fit: final L1 1.21014
+  restart 0 final L1 1.21078
+  restart 1 final L1 1.21059
+  restart 2 final L1 1.21923
+  restart 3 final L1 1.21050
+  restart 4 final L1 1.21084
+  restart 5 final L1 1.21552
+orthogonality error 6.771225150483762e-06 | greedy directions recovered (|cos| with best column): [1.    1.    0.707 0.707 0.707 0.707]
+regime 0: number of active sources per event: 1: 0.229 2: 0.310 3+: 0.460 | activity share per source [0.998 0.969 0.958 0.946 0.951 0.957 0.941 0.949 0.931 0.951 0.944]
+     base unit per source [0.122 0.122 0.244 1.219 0.244 1.219 0.244 1.219 0.244 1.219 1.219] | share of increments within 0.02 of an integer multiple [0.964 0.971 0.993 1.    0.995 1.    0.995 1.    0.995 1.    1.   ]
+regime 1: number of active sources per event: 1: 0.432 2: 0.387 3+: 0.182 | activity share per source [0.996 0.937 0.933 0.92  0.929 0.93  0.909 0.919 0.908 0.921 0.916]
+     base unit per source [0.042 0.042 0.042 0.42  0.14  0.042 0.042 0.042 0.042 0.042 0.042] | share of increments within 0.02 of an integer multiple [0.986 0.993 0.995 1.    1.    0.995 0.998 0.997 0.999 0.997 0.999]
+regime 2: number of active sources per event: 1: 0.250 2: 0.417 3+: 0.333 | activity share per source [0.998 0.96  0.96  0.941 0.943 0.954 0.935 0.944 0.921 0.949 0.93 ]
+     base unit per source [0.002 0.002 0.021 0.    0.002 0.021 0.021 0.021 0.002 0.021 0.021] | share of increments within 0.02 of an integer multiple [0.995 1.    1.    0.11  1.    1.    1.    1.    1.    1.    1.   ]
+regime 3: number of active sources per event: 1: 0.400 2: 0.470 3+: 0.131 | activity share per source [0.996 0.946 0.928 0.896 0.91  0.932 0.872 0.916 0.845 0.912 0.888]
+     base unit per source [0.014 0.014 0.014 0.014 0.014 0.    0.014 0.    0.014 0.014 0.014] | share of increments within 0.02 of an integer multiple [0.999 1.    0.997 1.    0.999 0.32  1.    0.298 1.    1.    1.   ]

@@ -1,0 +1,17 @@
+{
+  "delta": {
+    "selected_epoch": 4,
+    "selected_192_v1_score": 0.6994601815596939,
+    "params": 525050
+  },
+  "mingru": {
+    "selected_epoch": 4,
+    "selected_192_v1_score": 0.7015723775939723,
+    "params": 449390
+  },
+  "mingru256": {
+    "selected_epoch": 4,
+    "selected_192_v1_score": 0.701662086699641,
+    "params": 523374
+  }
+}

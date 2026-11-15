@@ -1,0 +1,14 @@
+rms ratio mix/FAR per regime [1.0806 1.0877 1.0662 1.0745]
+valid        ALL       r0       r1       r2       r3
+FAR       0.7072   0.8191   0.7906   0.7516   0.4725
+MIX       0.7087   0.8212   0.7925   0.7531   0.4742
+train 0
+train 1280
+train 2560
+train 3840
+train 5120
+train 6400
+train 7680
+train 8960
+train 10240
+DONE

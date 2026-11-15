@@ -1,0 +1,133 @@
+loaded minGRU
+loaded LRU
+loaded TCN
+evaluated 0
+evaluated 100
+evaluated 200
+evaluated 300
+{
+  "fixed_readout_sha256": "6fd6c354b68e1775b5122786a3a1083c38215bd8765c3ac338ff27276ad5e196",
+  "fit": "unchanged V1-only weights",
+  "n_sequences": 400,
+  "n_rows": 7960400,
+  "provenance": "train.py defaults fit=common.splits.fit and recipes use no subset override. Available original LE8LRUT_s96 and LE8TCNT_s96 logs show subset empty,kd0,vrep0. Remote original logs missing for remaining models; exclusion supported by source recipes and previous records, not immutable manifests. h cache ordering is sorted common.splits.hold in eval_mix.py.",
+  "mask_caveat": "No true train is_scored mask exists: uniform and train_pm-weighted metrics are diagnostics, not official challenge scores.",
+  "prior_use_caveat": "Hold400 was not used for current readout training/selection, but project history inspected it for prior research; not an untouched final test.",
+  "results": {
+    "uniform": {
+      "static": [
+        0.4638222457132566,
+        0.47012070366097936
+      ],
+      "conditional": [
+        0.46367358536588155,
+        0.4704430531329516
+      ],
+      "delta": 8.684456229859916e-05,
+      "paired_sequence_bootstrap_ci95": [
+        -0.0006322001841723137,
+        0.0007980989752942539
+      ],
+      "by_regime": {
+        "0": {
+          "static": [
+            0.6348880748683481,
+            0.6203040072569229
+          ],
+          "conditional": [
+            0.6353437592597948,
+            0.6205888025823657
+          ]
+        },
+        "1": {
+          "static": [
+            0.5426246063127332,
+            0.5534082412542839
+          ],
+          "conditional": [
+            0.5417235380880295,
+            0.5503740519569202
+          ]
+        },
+        "2": {
+          "static": [
+            0.41510114567377243,
+            0.43621991134722415
+          ],
+          "conditional": [
+            0.4141121094906614,
+            0.43520461811479305
+          ]
+        },
+        "3": {
+          "static": [
+            0.32536420235547986,
+            0.33638100379415337
+          ],
+          "conditional": [
+            0.3257881723035908,
+            0.3387232143319373
+          ]
+        }
+      }
+    },
+    "pseudo": {
+      "static": [
+        0.6232535082534468,
+        0.6293763894115024
+      ],
+      "conditional": [
+        0.6227850444417813,
+        0.6286677212136589
+      ],
+      "delta": -0.0005885660047545427,
+      "paired_sequence_bootstrap_ci95": [
+        -0.0013941164679489913,
+        3.310170334862176e-05
+      ],
+      "by_regime": {
+        "0": {
+          "static": [
+            0.7202436987383976,
+            0.7202879973504518
+          ],
+          "conditional": [
+            0.7202893287421537,
+            0.7198947757795946
+          ]
+        },
+        "1": {
+          "static": [
+            0.6578258861798364,
+            0.6773569555925016
+          ],
+          "conditional": [
+            0.6568988580756387,
+            0.6732848155967569
+          ]
+        },
+        "2": {
+          "static": [
+            0.6202386180878144,
+            0.6295071843265889
+          ],
+          "conditional": [
+            0.62028007611356,
+            0.6293232378307487
+          ]
+        },
+        "3": {
+          "static": [
+            0.4910773216511763,
+            0.5067533066892536
+          ],
+          "conditional": [
+            0.49026828601901606,
+            0.5067427119945804
+          ]
+        }
+      }
+    }
+  },
+  "seconds": 6.676203727722168
+}

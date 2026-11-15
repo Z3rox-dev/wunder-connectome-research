@@ -1,0 +1,30 @@
+{
+  "approved": true,
+  "wrapper_sha256": "698ef92fd4cec2115ba49cfec52573d12d3565c803f6dbc50ec6e8a699794a66",
+  "training_source_hashes": {
+    "/workspace/cx/common.py": "00f22461b8a2b4f8ec3e6592739dd49b099c2765d58230c39419db92838f1cb2",
+    "/workspace/cx/train.py": "400e96d3d80cf493a727cea8e48aa7c95e7af4395030b946990b2c1308682415",
+    "/workspace/cx/handoff/literature_nov09/rdrop/method.py": "5e0a0b11867c812dcf70b30b9e6a0fbd9433a5fe2215a0853df8200ff76ce8e9",
+    "/workspace/cx/handoff/literature_nov09/rdrop/train_rdrop.py": "698ef92fd4cec2115ba49cfec52573d12d3565c803f6dbc50ec6e8a699794a66"
+  },
+  "actual_transformed_source_sha256": "03ace505a5aa08594ae5fe27675ac37538e35f9f872039b18595dae5fff63dc9",
+  "numerical_and_stress_checks": [
+    {
+      "path": "/workspace/cx/handoff/literature_nov09/rdrop/diagnostics/pool_parity.json",
+      "sha256": "726308b209254b678a876e10e973e80d59da1e3be06c5956d6601570efb8dd3d"
+    },
+    {
+      "path": "/workspace/cx/handoff/literature_nov09/rdrop/diagnostics/lifetime_parity.json",
+      "sha256": "c98e42471e7fbb050e7409c5d0ef0fbd6245e0815aa88b38d9a54181914b6628"
+    },
+    {
+      "path": "/workspace/cx/handoff/literature_nov09/rdrop/diagnostics/private_async_churn/result.json",
+      "sha256": "3537b12dfadbc31baeb2e4a322b81744d425c23c08eb69875f082513902ebfda"
+    }
+  ],
+  "statistical_recipe_unchanged": true,
+  "limitation": "Crash not reproduced; no causal attribution. Private asynchronous30000 updates; private+clearing40 updates.",
+  "preserved_completed_model": "LITRD1_s300",
+  "failed_attempt_to_archive": "LITRD0_s300",
+  "workers": 1
+}

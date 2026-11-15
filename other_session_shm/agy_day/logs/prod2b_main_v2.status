@@ -1,0 +1,35 @@
+[18:07:04] VERIFIED RG6_r3_soup3 and GLA6_r3_s96
+[18:07:04] START PROD7_C6_r0_st1_s96
+[18:07:04] START PROD7_GLA6_r3_s197
+[18:17:47] DONE  PROD7_C6_r0_st1_s96 (rc=0)
+[18:17:47] START PROD7_C6_r0_st1_s197
+[18:28:28] DONE  PROD7_C6_r0_st1_s197 (rc=0)
+SOUP /dev/shm/agy_day/prod7/PROD7_C6_r0_st1_soup2.pt (2 nets) max|w0-w1|=0.11386
+[18:28:29] START PROD7_MC4_r1_st1_s96
+[18:37:38] DONE  PROD7_MC4_r1_st1_s96 (rc=0)
+[18:37:38] START PROD7_MC4_r1_st1_s197
+[18:46:49] DONE  PROD7_MC4_r1_st1_s197 (rc=0)
+SOUP /dev/shm/agy_day/prod7/PROD7_MC4_r1_st1_soup2.pt (2 nets) max|w0-w1|=0.12504
+[18:47:05] DONE  PROD7_GLA6_r3_s197 (rc=0)
+SOUP /dev/shm/agy_day/prod7/PROD7_GLA6_r3_soup3.pt (2 nets) max|w0-w1|=0.16752
+[18:47:07] START PROD7_C6_r0_s96
+[18:47:07] START PROD7_C6_r0_s197
+[18:57:35] DONE  PROD7_C6_r0_s197 (rc=0)
+[18:57:36] DONE  PROD7_C6_r0_s96 (rc=0)
+SOUP /dev/shm/agy_day/prod7/PROD7_C6_r0_soup3.pt (2 nets) max|w0-w1|=0.10602
+[18:57:37] START PROD7_C4_r1_st1_s197
+[18:57:37] START PROD7_C4_r1_st1_s300
+[19:05:47] DONE  PROD7_C4_r1_st1_s300 (rc=0)
+[19:05:47] DONE  PROD7_C4_r1_st1_s197 (rc=0)
+SOUP /dev/shm/agy_day/prod7/PROD7_C4_r1_st1_soup2.pt (2 nets) max|w0-w1|=0.12211
+[19:05:48] START PROD7_MC4_r1_s96
+[19:05:48] START PROD7_MC4_r1_s197
+[19:14:27] DONE  PROD7_MC4_r1_s197 (rc=0)
+[19:14:27] DONE  PROD7_MC4_r1_s96 (rc=0)
+SOUP /dev/shm/agy_day/prod7/PROD7_MC4_r1_soup3.pt (2 nets) max|w0-w1|=0.09890
+[19:14:29] START PROD7_C4_r1_s197
+[19:14:29] START PROD7_C4_r1_s300
+[19:22:37] DONE  PROD7_C4_r1_s197 (rc=0)
+[19:22:37] DONE  PROD7_C4_r1_s300 (rc=0)
+SOUP /dev/shm/agy_day/prod7/PROD7_C4_r1_soup3.pt (2 nets) max|w0-w1|=0.09622
+[19:22:39] ALL DONE

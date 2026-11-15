@@ -1,0 +1,285 @@
+{
+  "split": "V1tune312",
+  "fixed_epoch": 3,
+  "scores": {
+    "head": {
+      "mean": 0.6989024552587781,
+      "targets": [
+        0.6970189469727198,
+        0.7007859635448366
+      ]
+    },
+    "shared": {
+      "mean": 0.699107360886344,
+      "targets": [
+        0.6973774750256487,
+        0.7008372467470392
+      ]
+    },
+    "regime": {
+      "mean": 0.6988496787091578,
+      "targets": [
+        0.6970675487845279,
+        0.7006318086337878
+      ]
+    },
+    "head_historical": {
+      "mean": 0.6989021529550505,
+      "targets": [
+        0.697020146262396,
+        0.700784159647705
+      ]
+    },
+    "full_ft": {
+      "mean": 0.6987332571758885,
+      "targets": [
+        0.6969739037785703,
+        0.7004926105732068
+      ]
+    },
+    "l2sp_001": {
+      "mean": 0.6995382980829675,
+      "targets": [
+        0.6979828530209476,
+        0.7010937431449874
+      ]
+    }
+  },
+  "comparisons": {
+    "shared - head": {
+      "delta": 0.0002049056275658101,
+      "CI95": [
+        -0.0010461242427489553,
+        0.0014204637704032022
+      ]
+    },
+    "shared - head_historical": {
+      "delta": 0.0002052079312934163,
+      "CI95": [
+        -0.001045177406163711,
+        0.0014228006923629746
+      ]
+    },
+    "shared - full_ft": {
+      "delta": 0.0003741037104554312,
+      "CI95": [
+        -0.0011513606959844547,
+        0.001980287480191204
+      ]
+    },
+    "shared - l2sp_001": {
+      "delta": -0.0004309371966235709,
+      "CI95": [
+        -0.0013098755925334271,
+        0.000489428604119924
+      ]
+    },
+    "regime - head": {
+      "delta": -5.277654962032585e-05,
+      "CI95": [
+        -0.0007524698236744676,
+        0.000621989567773712
+      ]
+    },
+    "regime - head_historical": {
+      "delta": -5.247424589271965e-05,
+      "CI95": [
+        -0.0007537179864363364,
+        0.000623174108694072
+      ]
+    },
+    "regime - full_ft": {
+      "delta": 0.00011642153326929527,
+      "CI95": [
+        -0.0015907907568371792,
+        0.0019111028571523392
+      ]
+    },
+    "regime - l2sp_001": {
+      "delta": -0.0006886193738097068,
+      "CI95": [
+        -0.001742415998133362,
+        0.0003171852745304099
+      ]
+    },
+    "regime - shared": {
+      "delta": -0.00025768217718613595,
+      "CI95": [
+        -0.0009216147726307938,
+        0.00040168284849775306
+      ]
+    },
+    "head - head_historical": {
+      "delta": 3.023037276062013e-07,
+      "CI95": [
+        -5.637731778454502e-06,
+        5.962062384839984e-06
+      ]
+    }
+  },
+  "by_causal_regime": {
+    "0": {
+      "sequences": 72,
+      "scores": {
+        "head": [
+          0.7888368372394806,
+          0.8091790930756655
+        ],
+        "shared": [
+          0.789621571323252,
+          0.8100421107339232
+        ],
+        "regime": [
+          0.7897342815092143,
+          0.8100934084943018
+        ],
+        "head_historical": [
+          0.7888351950767207,
+          0.8091794597703666
+        ],
+        "full_ft": [
+          0.7909755822563197,
+          0.8108095579160164
+        ],
+        "l2sp_001": [
+          0.7904542983527193,
+          0.8103389786000761
+        ]
+      }
+    },
+    "1": {
+      "sequences": 59,
+      "scores": {
+        "head": [
+          0.7805272467397066,
+          0.766257628989682
+        ],
+        "shared": [
+          0.7812584668599207,
+          0.7670321558778812
+        ],
+        "regime": [
+          0.7804904281953063,
+          0.7660984219753252
+        ],
+        "head_historical": [
+          0.7805267264130592,
+          0.7662635410618986
+        ],
+        "full_ft": [
+          0.7832925263418951,
+          0.7682191073925805
+        ],
+        "l2sp_001": [
+          0.7829085267651984,
+          0.7678058585085165
+        ]
+      }
+    },
+    "2": {
+      "sequences": 66,
+      "scores": {
+        "head": [
+          0.7383433220985339,
+          0.7443760881249573
+        ],
+        "shared": [
+          0.7381646774417576,
+          0.7457432439273789
+        ],
+        "regime": [
+          0.7387116469517171,
+          0.7451962267851815
+        ],
+        "head_historical": [
+          0.7383445037734493,
+          0.7443840945683096
+        ],
+        "full_ft": [
+          0.7370862387705465,
+          0.7433639421195847
+        ],
+        "l2sp_001": [
+          0.7391969088109908,
+          0.7453292375649138
+        ]
+      }
+    },
+    "3": {
+      "sequences": 115,
+      "scores": {
+        "head": [
+          0.4812853821194016,
+          0.44514757980213354
+        ],
+        "shared": [
+          0.48131049563647776,
+          0.4435203260457889
+        ],
+        "regime": [
+          0.48036939985278543,
+          0.4432902104383454
+        ],
+        "head_historical": [
+          0.4812872036220376,
+          0.44513870621044627
+        ],
+        "full_ft": [
+          0.4773337284660596,
+          0.441319230461945
+        ],
+        "l2sp_001": [
+          0.48148053560049936,
+          0.44384025921155745
+        ]
+      }
+    }
+  },
+  "candidate": "shared",
+  "control": "head",
+  "advance_threshold": 0.0002,
+  "criterion_met": true,
+  "regime_specific_evidence": false,
+  "beats_existing_l2sp": false,
+  "l2sp_comparison_status": "Additional practical comparator requested after shared result; original criterion versus head-only remains unchanged.",
+  "bootstrap": "4000 paired whole-sequence draws; descriptive on selection split, conditional on fitted models",
+  "v2_reads": 0,
+  "protocol_sha256": "6b1b512176869e234588873df9cd61669648a73733aac35490a13446e49b1011",
+  "moment_sha256": {
+    "/workspace/cx/research_round3/adapters/head/epoch3_v1_moments.npy": "5a4a5cf45003434ebcc5e3020516f4615558df978a3cdffd73acd583875de2b3",
+    "/workspace/cx/research_round3/adapters/shared/epoch3_v1_moments.npy": "2bef6ade5cb1a0318e4f992a7ebfe3e464103f31582b2e108f9bd9ab2dc06aec",
+    "/workspace/cx/research_round3/adapters/regime/epoch3_v1_moments.npy": "49722c67043644947683231eb9db05df2b4d36fc79c9e00c57959447a671aa45",
+    "/workspace/cx/research_round3/finetune/headonly_LE8TM_s700/lambda_0_s81103/epoch3_v1_moments.npy": "2e55649815bd5ec76ddaedd39b1db718833015fa88278a2c1f842cf8a4361ef7",
+    "/workspace/cx/research_round3/finetune/lambda_0_s81103/epoch3_v1_moments.npy": "b9d238ca67287265d3529c557be05c6d218543aadd88d817ea5420347feeff12",
+    "/workspace/cx/research_round3/finetune/lambda_0.01_s81103/epoch3_v1_moments.npy": "0654294752517aec4bf84db64954e672078fc65e1c71d6244e23ba776daef62c"
+  },
+  "runs": {
+    "head": {
+      "kind": "head",
+      "epoch": 3,
+      "mean": 0.6989024552587781,
+      "seconds": 239.581684589386,
+      "peak_bytes": 302690304,
+      "frozen_body_unchanged": true,
+      "checkpoint_sha256": "061a668f7233012cd57719a009df01a28901c1e89ee543b56da331b69661688d"
+    },
+    "shared": {
+      "kind": "shared",
+      "epoch": 3,
+      "mean": 0.699107360886344,
+      "seconds": 274.07970094680786,
+      "peak_bytes": 303118336,
+      "frozen_body_unchanged": true,
+      "checkpoint_sha256": "0cbb6a64f94ccf16b417b958ab58c1352c156bdbdfa32f32d974a38066f45263"
+    },
+    "regime": {
+      "kind": "regime",
+      "epoch": 3,
+      "mean": 0.6988496787091578,
+      "seconds": 125.66258406639099,
+      "peak_bytes": 303118336,
+      "frozen_body_unchanged": true,
+      "checkpoint_sha256": "aff02a326a42489bc4d7fd5cc54431e7657e2d270c246f6265bca733491e772f"
+    }
+  }
+}

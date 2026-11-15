@@ -1,0 +1,38 @@
+- [Connectome challenge](connectome-challenge.md) — Wunder Fund competition: layout in /workspace/cx, constraints, findings
+- [No routine train+valid versions](no-routine-train-valid.md) — keep validation out of training; B versions only for few final candidates on request
+- [Model observatory](model-observatory.md) — faithful debugging page of the model (artifact), viz/ scripts, bugs/oddities it found (slow-EMA start ramp, chunk inconsistency)
+- [Times in GMT+2](times-gmt-plus-2.md) — always report clock times/ETAs to the user in GMT+2, not UTC
+- [Libro nero](libro-nero.md) — keep /workspace/cx/LIBRO_NERO.md (key verified discoveries); read before proposing, update on confirmation
+- [Mai team merge](no-team-merge.md) — l'utente non farà MAI merge: non nominarlo, niente controlli sulla scadenza
+- [Watch for stalls](watch-for-stalls.md) — waiters must also wake on stall/death; queue blocked 3h on self-matching grep
+- [Period-decay judge](period-decay-judge.md) — eval_hv.py hold->valid judge; REFUTED on site: RT77 .66755 (-.001), RT78 timeout; site time ±25%
+- [int8 kernel](int8-kernel.md) — hybrid int8 kernel -27% time at equal score; RT80/RT81 packages; final re-score is a re-run
+- [Machine CPU quota](machine-cpu-quota.md) — ~6 cores real (not 32), LightGBM 1–4 threads; disk ~95% full
+- [Exact quote decoder](exact-quote-decoder.md) — 11-10: exact i0/i1 quote decode, i0~i1 co-move (model already uses it), XP and TD distillation closed
+- [Eval OOM with 3 jobs](eval-oom-three-jobs.md) — set CX_EVAL_BS=16; no other GPU process while graph-mode trainings run (CUDA illegal access); check nvidia-smi after launches
+- [Near/far mixture, RT84](near-far-mixture-rt84.md) — 11-10 lever: site RT84xa .66864 (+.0001, record), B side −.0002; do not invest further
+- [Second instance s2](second-instance-s2.md) — ssh port 35988, use cx_lit_dae_nov09_env python, same rules as main
+- [Exact volume decode](exact-volume-decode.md) — 11-10: per-regime quantile map + orthogonal un-mixing, integer sources; members +.0017 (small ticks); CX_QTD, kernel q9, build_rt85
+- [Exact price/trade decode](exact-price-trade-decode.md) — 11-10: price block = 10 level distances + mid echo (exact r0/r1), traded volumes exact; runs/qpx.pt, CX_QTD 4/5/6; RT85 site .66943
+- [Bid/ask mirror](bid-ask-mirror.md) — 11-10/11: mirror family (RT86–RT91) confirmed locally (+.0015 students) but ZERO on site (RT86b .66934, RT91ab .66947 vs RT85 .66943); B side has no local judge; diagnostics RT85dB/dA next; closed: mcond flag, amplitude probes
+- [Timing on a quiet machine](timing-quiet-machine.md) — time packages sequentially on one core next to RT85; parallel timing hid RT93's +27% site slowdown
+- [WLOB2 kernel and long quiets](wlob-kernel-quiet.md) — 11-12: RT96 .67025 record (bf16 gate fix); RT97 exact router + RT97s reserve ready; research day closed without a jump (stale2 negative, teacher-driven effects, top-9 step at .675)
+- [Third instance r1](third-instance-r1.md) — Fable session's rented 4090 (ssh -p 39559 root@154.68.174.226, $0.397/h): data/code layout, parallel-stream transfer trick, billed until destroyed
+- [Student-level judge 11-12/13](student-level-judge-nov12.md) — honest per-cell student judge on r1, public-test noise per regime; closed: mirror in WL students, r0 KD weight, input precision, smoothing, r0 specialists, price-level memory, WL5 episode features (tiny trade signal on r1/r2); binary-target information harness; corrector noise floor; CT2 chain; within-sequence online learning closed; RT101s package; WL5 members -> CT3
+- [CT teacher and RT99](ct-teacher-rt99.md) — RT99 site .67160 = RT98: cell-conditional teacher ZERO on site; only deployed-model changes transfer; honest equal-teacher student judge is the one that predicts; Zen4 box 60372465
+- [Score only, no probes](score-only-no-probes.md) — user wants only score-raising work toward 0.676: no probes/variants, no lamenting
+- [WL5 kernel VNNI self-test](wl5-kernel-vnni-selftest.md) — 11-13: WL5 packages crashed on VNNI CPUs; fix wlob5_c.fb_fix.c, safe zip RT102sk; run every package on the Zen-4 box before upload; WL5 pair = 61 min
+- [Data forensics 11-13](data-forensics-nov13.md) — site record RT102 r3pair .67274; exact time gaps, r3 zig-zag, order-by-order book: closed in score units; fp16/float32 trap for WL6 change flags
+- [r0 gate and research round 11-13](r0-gate-research-round-nov13.md) — only real lever: age-gated WL5 partner on r0 (+.00035 honest); packages RT103/RT105; what five research agents closed; we are 11th (.67274), nine teams above .675
+- [Top-9 lever hunt 11-13](top9-lever-hunt-nov13.md) — user refuses 'cannot reach .676'; baselinemax +.005 in one submission (10-28), five teams +.004 in early Nov; hypotheses ranked, checks closed; target = +.0035 honest V2
+- [Handoff 11-13](handoff-fable-nov13.md) — task handed to another session; full brief in /workspace/cx/HANDOFF_FABLE_1113.md; pending uploads RT105s and RT110; organisers asked about test-time learning
+- [Hold judge 11-13](hold-judge-nov13.md) — 400 train hold pieces = clean judge for honest nets only; in-sample use REFUTED by the site (RT124s .67192); chain structure of the data; line not crossed
+- [Label-only partner 11-13](label-only-partner-nov13.md) — labels-only WL5 next to a TQU student = hold +.0027; hurts next to CT4 students; RT126/RT129 not to upload
+- [Two clean judges 11-14](two-clean-judges-nov14.md) — same-class nets on hold + V2; label partner closed; r3 lever = labels-only WL5 in the teacher (CT4 pair); F ok with clean teacher; RT134/RT111F/RT137/RT138
+- [Site search 11-14](site-search-nov14.md) — RT146f .67370, then RT117 .67382 record (kernel v4 proven); fastk confirmed; hold with same-class twins predicts single-block site results; RT150f superseded by RT160f; agy edits kernel files in place
+- [Regime specialists 11-14](regime-specialists-nov14.md) — per-regime fine-tuned copies of WL5 nets (zero time cost): strong on r3, mild on r0-r2; RT160f delivered; train_wlob5_vr.py, fx_pspec_lib.sh, fx_repack_v2.py
+- [Night 11-14/15](night-nov14-15.md) — site RT174f .67421 = record (11th); base for 11-15 = RT174f; train-only r3 specialists, packages RT175f–RT178f; leaderboard API lags hours (never infer results from it); r1 queues fx_n1/fx_n2
+- [State-dependent r3 readout 11-15](state-readout-r3-nov15.md) — w15 of r3 chosen per sequence by a state classifier on its own rows (updated to 3000 rows); gains on both judges; RT190f; tools in scratchpad pr/
+- [Net router r3 11-15](net-router-r3-nov15.md) — GLA kd 7.5 / kd 30 chosen per sequence state via in-place pool weights; RT197f / RT198f; direct readout regression closed; carbon fastkv5 packages
+- [Next-period judge 11-15](next-period-judge-nov15.md) — site RT190f .67356; the 'kd 1000 / more epochs' gains were TEACHER LEAK (clean check: +2 +- 10); do not upload RT200f–RT206f; clean judge needs clean teacher and base
+- [Final uploads 11-15](final-uploads-nov15.md) — 4 uploads done, 1 left at 21:34 UTC; last-slot advice RT125v6 / RT122v6 (other session's Gen-7, verified by me, evidence theirs); builder packs zero-weight nets DEAD (run deadnet.py + fx_e2e.py); notes files overwritten at 21:28 UTC and restored

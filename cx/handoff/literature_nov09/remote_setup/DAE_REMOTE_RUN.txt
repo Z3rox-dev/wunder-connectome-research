@@ -1,0 +1,81 @@
+DAE REMOTO — LOGISTICA E OPERAZIONI, 9 NOVEMBRE 2026 UTC
+
+Campagna avviata alle 18:46:31 UTC sulla seconda istanza esistente già accesa.
+Nessun noleggio nuovo; nessuna modifica del vecchio /workspace/cx remoto.
+Root isolata: /workspace/cx_lit_dae_nov09.
+Interprete: /workspace/cx_lit_dae_nov09_env/bin/python.
+Supervisor separato: env/supervisor/supervisord.conf e socket Unix, permessi 0600.
+La coda locale cx_literature_dae è STOPPED e non deve essere avviata in parallelo.
+
+Protocollo scientifico immutato: 8 modelli in serie, alpha0/alpha1 per ciascun
+seme 300/400/500/600, 8 epoche, stessa loss/statistiche/rumore/decoder/precisione,
+stesso criterio V1. Nessun risultato parziale decide semi, ricetta o miscela.
+La valutazione finale sarà eseguita qui dall'evaluator originale congelato,
+bs 4/chunk 1000 own/export, bootstrap 5000, dopo rilascio GPU di R-Drop.
+
+Lock scientifico originale, copiato senza modificarlo:
+79cf6af23228ecbe8e43413be8707529ac16cc3bd3d1f740aa4a67af7ba38490
+Manifest logistico remoto:
+b6ef341244d3817c89bae52324670a4456b593b8676f224125ec9fd3c572822f
+Payload trasferito:
+db1836312171398dc7d76d331d87a8a6ea866039134fb422a83783f64444e56d
+
+common.py, train.py, linscan.py, method.py, source_transform.py e statistiche
+sono byte-identici. La rilocazione cambia solo i percorsi dei wrapper, la
+provenienza e il guard. Lo shim imposta common.D sui nove symlink verificati
+e mappa i quattro file pnl alle copie isolate. Un audit hook nega scritture
+nei dati condivisi e nel vecchio workspace. I file originali non sono stati
+resi chmod/read-only perché questo avrebbe modificato la vecchia istanza;
+la protezione è nel processo, più verifica delle stat e dei contenuti.
+
+Due manifest, senza fingere che path/inode remoti siano locali: il lock
+scientifico resta l'identificatore compatibile con l'evaluator; il guard
+remoto verifica separatamente tutti i file effettivi, dati e ambiente.
+Research/status aggiungono remote_logistics con hash del manifest reale.
+
+Prove già passate:
+- 9/9 file dati identici, SHA256 integrale su 58,369,006,056 byte.
+- Ambiente clonato byte-identico, 33 package, Python 3.12.14/Torch 2.14 cu130.
+- Shim: forward CPU esatto e blocco scritture tramite audit sintetico.
+- prepare e review_cpu sul remoto PASS, senza inizializzare CUDA.
+- Smoke privato remoto PASS interno eager/graph, poi confronto ESATTO con
+  golden locale: 40 update per alpha, loss, hash pesi/gradienti/RNG, stato
+  finale ed eval; verifiche AMP 0/1 e rumore identiche. Nessuna tolleranza
+  stimata dai risultati. Ignorati soltanto tempi, picchi allocator e path.
+- Root ha letto tutto il diff; pipeline_audit ha revisionato indipendentemente
+  trainer/lock/path e importer senza rilevare blocker.
+
+Le copie locali dei report remoti sono in remote_reports/. I report QA,
+operational_launch.json e remote_logistics_manifest.json non sono risultati
+predittivi e non sostituiscono l'evaluator canonico finale.
+
+Nota su revision1: soltanto staging locale, mai trasferito né eseguito sul
+remoto. La seconda preparazione ha conservato nel guard anche gli assert
+originali retain_last_o=False, zero warning e lifetime PASS, aggiunto controllo
+delle variabili ambiente e incluso i nuovi helper nel diff. Nessuna funzione
+matematica, dato, seed, ricetta o criterio numerico è cambiato fra revisioni.
+
+Gestione remota (usare sempre env e Python espliciti):
+  env PYTHONNOUSERSITE=1 LD_LIBRARY_PATH=/workspace/cx_lit_dae_nov09_env/lib
+    /workspace/cx_lit_dae_nov09_env/bin/python -m supervisor.supervisorctl
+    -c /workspace/cx_lit_dae_nov09_env/supervisor/supervisord.conf status
+Le righe sono una lista di argomenti da unire, non una shell queue.
+Programma lungo cx_literature_dae, smoke completato cx_lit_dae_smoke.
+Runner/log/status restano nella root isolata sotto handoff/literature_nov09/dae.
+Runner ha watchdog di 4 h/job e 20 min senza log, PID/gruppo propri e fail-closed.
+
+Importazione di ciascun modello, solo dopo state=complete ed exit_code=0:
+  /venv/main/bin/python handoff/literature_nov09/remote_setup/import_dae_result.py
+    --name LITDAE0_s300
+Nomi ammessi: solo gli otto prefissati. Lo script legge lo stato remoto,
+trasferisce a staging con rsync, verifica hash dei cinque output e log/stato,
+verifica entrambi i lock e il PASS golden, strict-load CPU del Net e del
+decoder separato, rifiuta collisioni. Promuove atomicamente gli artefatti,
+scrive una ricevuta imports/<name>.import.json, poi pubblica lo stato COMPLETE
+PER ULTIMO. Gli status e sidecar mantengono byte/path/provenienza originali;
+la ricevuta separata mappa le destinazioni locali. Non esegue il journal.
+
+Importare anche i log non autorizza una scelta anticipata. Dopo tutti gli 8
+completamenti e fine processo remoto: mantenere la macchina accesa, non
+cancellare cache; attendere slot GPU locale libero. Quindi evaluator locale
+evaluate_dae.py --predict e --report. Root gestisce i registri ufficiali.

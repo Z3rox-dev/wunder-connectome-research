@@ -1,0 +1,10 @@
+86 0.37887850403785706
+173 0.36049190163612366
+260 0.3119286298751831
+347 0.37975674867630005
+MQ64: V2 AUC 0.9422  mean p 0.0957 vs scored share 0.0944
+p<0.005: rows 0.417  scored-weight there 0.0034  all-row weight there 0.392
+p<0.01: rows 0.515  scored-weight there 0.0084  all-row weight there 0.487
+p<0.02: rows 0.608  scored-weight there 0.0197  all-row weight there 0.578
+p<0.03: rows 0.659  scored-weight there 0.0312  all-row weight there 0.629
+p<0.05: rows 0.717  scored-weight there 0.0530  all-row weight there 0.687

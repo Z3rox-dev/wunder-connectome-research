@@ -1,0 +1,5 @@
+KDYc02_s96                   valid 0.6917 | train-mix valid 0.6469 | train-holdout 0.6230 | regimes[0.806 0.778 0.736 0.442]
+KDY_s197                     valid 0.6921 | train-mix valid 0.6472 | train-holdout 0.6227 | regimes[0.807 0.778 0.735 0.443]
+UT10_s96                     valid 0.6926 | train-mix valid 0.6479 | train-holdout 0.6229 | regimes[0.807 0.779 0.737 0.443]
+UT10_s197                    valid 0.6921 | train-mix valid 0.6474 | train-holdout 0.6233 | regimes[0.806 0.778 0.736 0.443]
+ENSEMBLE of all              valid 0.6928 | train-mix valid 0.6480 | train-holdout 0.6237 | regimes[0.807 0.779 0.737 0.444]

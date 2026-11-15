@@ -1,0 +1,22 @@
+{"alpha": 0.001, "epoch": 1, "exact_refresh_complete": true, "seconds": 16.905625581741333}
+{"alpha": 0.001, "epoch": 1, "batch": 0, "pseudo_loss": 2.6548672139644625, "seconds": 17.45071816444397}
+{"alpha": 0.001, "epoch": 1, "batch": 16, "pseudo_loss": 2.611026418910307, "seconds": 22.68443250656128}
+{"alpha": 0.001, "epoch": 1, "batch": 32, "pseudo_loss": 2.69059289170034, "seconds": 27.577686548233032}
+{"alpha": 0.001, "epoch": 1, "batch": 48, "pseudo_loss": 2.6844233465437988, "seconds": 32.46468758583069}
+{"alpha": 0.001, "epoch": 1, "batch": 64, "pseudo_loss": 2.652664512854356, "seconds": 37.60926032066345}
+{"completed": {"epoch": 1, "score": [0.6951572610224103, 0.6973916560317791], "mean": 0.6962744585270947, "seconds": 47.64423108100891}, "alpha": 0.001}
+{"alpha": 0.001, "epoch": 2, "exact_refresh_complete": true, "seconds": 57.7748761177063}
+{"alpha": 0.001, "epoch": 2, "batch": 0, "pseudo_loss": 2.667549562454224, "seconds": 58.0915253162384}
+{"alpha": 0.001, "epoch": 2, "batch": 16, "pseudo_loss": 2.714461899504942, "seconds": 63.40790104866028}
+{"alpha": 0.001, "epoch": 2, "batch": 32, "pseudo_loss": 2.7026364667849108, "seconds": 68.40261268615723}
+{"alpha": 0.001, "epoch": 2, "batch": 48, "pseudo_loss": 2.6789970567031784, "seconds": 73.05770611763}
+{"alpha": 0.001, "epoch": 2, "batch": 64, "pseudo_loss": 2.673498529470884, "seconds": 78.00074076652527}
+{"completed": {"epoch": 2, "score": [0.6981265776397557, 0.7009639541406889], "mean": 0.6995452658902224, "seconds": 87.88208985328674}, "alpha": 0.001}
+{"alpha": 0.001, "epoch": 3, "exact_refresh_complete": true, "seconds": 97.76640152931213}
+{"alpha": 0.001, "epoch": 3, "batch": 0, "pseudo_loss": 2.836412525177002, "seconds": 98.0752055644989}
+{"alpha": 0.001, "epoch": 3, "batch": 16, "pseudo_loss": 2.5579284299822413, "seconds": 103.20012283325195}
+{"alpha": 0.001, "epoch": 3, "batch": 32, "pseudo_loss": 2.6183707538879277, "seconds": 108.24705600738525}
+{"alpha": 0.001, "epoch": 3, "batch": 48, "pseudo_loss": 2.641042789391109, "seconds": 113.26071643829346}
+{"alpha": 0.001, "epoch": 3, "batch": 64, "pseudo_loss": 2.634519242323362, "seconds": 118.30737590789795}
+{"completed": {"epoch": 3, "score": [0.6981936565598073, 0.7012667596491637], "mean": 0.6997302081044855, "seconds": 127.96889472007751}, "alpha": 0.001}
+{"done": 0.001, "selection": {"epoch": 3, "source": "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0.01_s81103_LE8TM_s700_last/epoch3.pt", "mean": 0.6997302081044855, "fixed_without_second_stage_selection": true}, "seconds": 127.97353649139404, "peak_bytes": 329453056}

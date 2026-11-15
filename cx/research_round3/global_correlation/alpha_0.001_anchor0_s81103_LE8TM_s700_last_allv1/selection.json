@@ -1,0 +1,6 @@
+{
+  "epoch": 3,
+  "source": "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0_s81103_LE8TM_s700_last_allv1/epoch3.pt",
+  "mean": 0.7123489400824252,
+  "fixed_without_second_stage_selection": true
+}

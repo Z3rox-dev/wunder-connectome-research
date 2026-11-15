@@ -1,0 +1,32 @@
+R-DROP — CONFRONTO FISSATO PRIMA DELLE PREDIZIONI
+Media delle previsioni dei quattro semi, poi metrica globale. Nessuna selezione di semi o blend.
+IC95%: bootstrap appaiato per sequenza, 5000 repliche; non corretto per ricerca multipla.
+
+OWN — BF16
+alpha0: ALL 0.693034087, V2 0.689835254, clean737 0.691488428
+alpha1: ALL 0.693209873, V2 0.690245975, clean737 0.691976270
+alpha1_vs_alpha0, V2: delta +0.000410721, IC95% [-0.000362888; +0.001274134]
+alpha1_vs_homogeneous_LE8T4, V2: delta +0.000053148, IC95% [-0.000797802; +0.000865484]
+alpha0_vs_homogeneous_LE8T4, V2: delta -0.000357572, IC95% [-0.001284488; +0.000513740]
+alpha1_vs_legacy_LE8T8, V2: delta -0.000092685, IC95% [-0.000911674; +0.000728417]
+alpha0_vs_legacy_LE8T8, V2: delta -0.000503406, IC95% [-0.001381252; +0.000380884]
+Delta per seme alpha1-alpha0 V2: 300: -0.0000458, 400: +0.0007175, 500: -0.0003214, 600: +0.0017541
+
+EXPORT — FP32, TF32 disabilitato
+alpha0: ALL 0.693195862, V2 0.689608733, clean737 0.691386819
+alpha1: ALL 0.693375727, V2 0.690034869, clean737 0.691888039
+alpha1_vs_alpha0, V2: delta +0.000426136, IC95% [-0.000388300; +0.001316004]
+alpha1_vs_homogeneous_LE8T4, V2: delta -0.000124887, IC95% [-0.000993033; +0.000744225]
+alpha0_vs_homogeneous_LE8T4, V2: delta -0.000551023, IC95% [-0.001540092; +0.000367328]
+alpha1_vs_legacy_LE8T8, V2: delta -0.000303791, IC95% [-0.001202860; +0.000637254]
+alpha0_vs_legacy_LE8T8, V2: delta -0.000729927, IC95% [-0.001670470; +0.000214348]
+Delta per seme alpha1-alpha0 V2: 300: -0.0000540, 400: +0.0008892, 500: -0.0004271, 600: +0.0017806
+
+LIMITI
+Historically reused V2; bootstrap is conditional on fitted models and fixed choices.
+Whole-sequence resampling does not measure training-seed uncertainty or correct all historical multiple testing.
+Legacy8 is BF16 with historical shape and float16 cache storage; export comparisons to it are mixed precision.
+V2_clean737 is descriptive, not a newly untouched holdout.
+No seed, precision, blend or slice is selected using these results.
+
+Report dettagliato: rdrop_final.json; include regimi, bootstrap per slice e provenienza completa.

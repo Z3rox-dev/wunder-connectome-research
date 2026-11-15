@@ -1,0 +1,12 @@
+t.125   prossimo cambio  (quota peso/AUC direzione): <5 0.59/0.988 | 5-19 0.22/0.955 | 20-99 0.15/0.809 | 100+ 0.05/0.667
+t.125   eta              (quota peso/AUC direzione): 0-4 0.52/0.975 | 5-19 0.23/0.939 | 20-99 0.19/0.907 | 100+ 0.06/0.871
+t.125   spread           (quota peso/AUC direzione): 1 0.46/0.904 | 2 0.19/0.962 | 3+ 0.35/0.987
+t.241   prossimo cambio  (quota peso/AUC direzione): <5 0.46/0.987 | 5-19 0.32/0.967 | 20-99 0.17/0.777 | 100+ 0.05/0.571
+t.241   eta              (quota peso/AUC direzione): 0-4 0.35/0.971 | 5-19 0.32/0.933 | 20-99 0.27/0.905 | 100+ 0.06/0.848
+t.241   spread           (quota peso/AUC direzione): 1 0.74/0.916 | 2 0.19/0.971 | 3+ 0.07/0.995
+t.469   prossimo cambio  (quota peso/AUC direzione): <5 0.43/0.988 | 5-19 0.29/0.971 | 20-99 0.18/0.771 | 100+ 0.10/0.592
+t.469   eta              (quota peso/AUC direzione): 0-4 0.22/0.959 | 5-19 0.24/0.926 | 20-99 0.37/0.919 | 100+ 0.17/0.908
+t.469   spread           (quota peso/AUC direzione): 1 0.86/0.910 | 2 0.12/0.995
+grande  prossimo cambio  (quota peso/AUC direzione): <5 0.23/0.976 | 5-19 0.19/0.971 | 20-99 0.29/0.734 | 100+ 0.29/0.579
+grande  eta              (quota peso/AUC direzione): 0-4 0.16/0.920 | 5-19 0.14/0.812 | 20-99 0.36/0.820 | 100+ 0.34/0.760
+grande  spread           (quota peso/AUC direzione): 1 0.99/0.810 | 2 0.01/0.990

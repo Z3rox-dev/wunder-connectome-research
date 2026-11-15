@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/cx/train.py", line 24, in <module>
+    if a.subset: fit = np.sort(np.load(a.subset)); print('subset', a.subset, len(fit))      # explicit training-sequence subset (period-shift proxy)
+                               ^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'data/subset_v1.npy'

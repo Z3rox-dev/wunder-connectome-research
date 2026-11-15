@@ -1,0 +1,12 @@
+v2: SMK_RT190f against SMK_RT183y040f (valid readout) / SMK_RT183y100f (train readout): r3 sequences 346; sequences of other regimes that differ from the references: 0
+  rows [99,400): valid readout 310 (0.896)  train readout 36 (0.104)  neither/ambiguous 0
+  rows [400,1000): valid readout 320 (0.925)  train readout 26 (0.075)  neither/ambiguous 0
+  rows [1000,3000): valid readout 326 (0.942)  train readout 20 (0.058)  neither/ambiguous 0
+  rows [3000,20000): valid readout 334 (0.965)  train readout 12 (0.035)  neither/ambiguous 0
+  worst distance of an unmatched segment to its nearest reference: 0.0000 | PRCHECK OK
+hold: HP_RT190f against HP_RT183y040f (valid readout) / HP_RT183y100f (train readout): r3 sequences 191; sequences of other regimes that differ from the references: 0
+  rows [99,400): valid readout 29 (0.152)  train readout 162 (0.848)  neither/ambiguous 0
+  rows [400,1000): valid readout 20 (0.105)  train readout 171 (0.895)  neither/ambiguous 0
+  rows [1000,3000): valid readout 20 (0.105)  train readout 171 (0.895)  neither/ambiguous 0
+  rows [3000,20000): valid readout 11 (0.058)  train readout 180 (0.942)  neither/ambiguous 0
+  worst distance of an unmatched segment to its nearest reference: 0.0000 | PRCHECK OK

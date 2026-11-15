@@ -1,0 +1,413 @@
+{
+  "base_tune": 0.701922153293256,
+  "selections": {
+    "ordinary": {
+      "epoch": 20,
+      "alpha": 0.25,
+      "score": 0.7026437076809207
+    },
+    "tilted": {
+      "epoch": 20,
+      "alpha": 0.25,
+      "score": 0.702636708394921
+    }
+  },
+  "history": {
+    "ordinary": [
+      {
+        "epoch": 0,
+        "alpha": 0.0,
+        "score": 0.701922153293256
+      },
+      {
+        "epoch": 0,
+        "alpha": 0.1,
+        "score": 0.701922153652449
+      },
+      {
+        "epoch": 0,
+        "alpha": 0.25,
+        "score": 0.701922153293256
+      },
+      {
+        "epoch": 0,
+        "alpha": 0.5,
+        "score": 0.701922153293256
+      },
+      {
+        "epoch": 0,
+        "alpha": 1.0,
+        "score": 0.701922153293256
+      },
+      {
+        "epoch": 1,
+        "alpha": 0.0,
+        "score": 0.701922153293256
+      },
+      {
+        "epoch": 1,
+        "alpha": 0.1,
+        "score": 0.7021183345796501
+      },
+      {
+        "epoch": 1,
+        "alpha": 0.25,
+        "score": 0.7023397292785625
+      },
+      {
+        "epoch": 1,
+        "alpha": 0.5,
+        "score": 0.702508764075562
+      },
+      {
+        "epoch": 1,
+        "alpha": 1.0,
+        "score": 0.7020603241252861
+      },
+      {
+        "epoch": 2,
+        "alpha": 0.0,
+        "score": 0.701922153293256
+      },
+      {
+        "epoch": 2,
+        "alpha": 0.1,
+        "score": 0.7021511870537986
+      },
+      {
+        "epoch": 2,
+        "alpha": 0.25,
+        "score": 0.702373646291089
+      },
+      {
+        "epoch": 2,
+        "alpha": 0.5,
+        "score": 0.7024083503870266
+      },
+      {
+        "epoch": 2,
+        "alpha": 1.0,
+        "score": 0.7011317692701251
+      },
+      {
+        "epoch": 4,
+        "alpha": 0.0,
+        "score": 0.701922153293256
+      },
+      {
+        "epoch": 4,
+        "alpha": 0.1,
+        "score": 0.7022261833308753
+      },
+      {
+        "epoch": 4,
+        "alpha": 0.25,
+        "score": 0.7025118565410299
+      },
+      {
+        "epoch": 4,
+        "alpha": 0.5,
+        "score": 0.7025144235902681
+      },
+      {
+        "epoch": 4,
+        "alpha": 1.0,
+        "score": 0.7006225151815026
+      },
+      {
+        "epoch": 8,
+        "alpha": 0.0,
+        "score": 0.701922153293256
+      },
+      {
+        "epoch": 8,
+        "alpha": 0.1,
+        "score": 0.7022712251246737
+      },
+      {
+        "epoch": 8,
+        "alpha": 0.25,
+        "score": 0.7025530412558805
+      },
+      {
+        "epoch": 8,
+        "alpha": 0.5,
+        "score": 0.7023497732113375
+      },
+      {
+        "epoch": 8,
+        "alpha": 1.0,
+        "score": 0.6992503457170198
+      },
+      {
+        "epoch": 12,
+        "alpha": 0.0,
+        "score": 0.701922153293256
+      },
+      {
+        "epoch": 12,
+        "alpha": 0.1,
+        "score": 0.7022991345479759
+      },
+      {
+        "epoch": 12,
+        "alpha": 0.25,
+        "score": 0.7025984321460821
+      },
+      {
+        "epoch": 12,
+        "alpha": 0.5,
+        "score": 0.7023523912533052
+      },
+      {
+        "epoch": 12,
+        "alpha": 1.0,
+        "score": 0.698854504963607
+      },
+      {
+        "epoch": 20,
+        "alpha": 0.0,
+        "score": 0.701922153293256
+      },
+      {
+        "epoch": 20,
+        "alpha": 0.1,
+        "score": 0.7023276242093168
+      },
+      {
+        "epoch": 20,
+        "alpha": 0.25,
+        "score": 0.7026437076809207
+      },
+      {
+        "epoch": 20,
+        "alpha": 0.5,
+        "score": 0.7023516221429863
+      },
+      {
+        "epoch": 20,
+        "alpha": 1.0,
+        "score": 0.6984567740592005
+      }
+    ],
+    "tilted": [
+      {
+        "epoch": 0,
+        "alpha": 0.0,
+        "score": 0.701922153293256
+      },
+      {
+        "epoch": 0,
+        "alpha": 0.1,
+        "score": 0.7019221536754867
+      },
+      {
+        "epoch": 0,
+        "alpha": 0.25,
+        "score": 0.7019221533820772
+      },
+      {
+        "epoch": 0,
+        "alpha": 0.5,
+        "score": 0.7019221533051279
+      },
+      {
+        "epoch": 0,
+        "alpha": 1.0,
+        "score": 0.7019221532581091
+      },
+      {
+        "epoch": 1,
+        "alpha": 0.0,
+        "score": 0.701922153293256
+      },
+      {
+        "epoch": 1,
+        "alpha": 0.1,
+        "score": 0.7020904859902807
+      },
+      {
+        "epoch": 1,
+        "alpha": 0.25,
+        "score": 0.7022760655567419
+      },
+      {
+        "epoch": 1,
+        "alpha": 0.5,
+        "score": 0.7024010540960393
+      },
+      {
+        "epoch": 1,
+        "alpha": 1.0,
+        "score": 0.701920848964572
+      },
+      {
+        "epoch": 2,
+        "alpha": 0.0,
+        "score": 0.701922153293256
+      },
+      {
+        "epoch": 2,
+        "alpha": 0.1,
+        "score": 0.7021317741570299
+      },
+      {
+        "epoch": 2,
+        "alpha": 0.25,
+        "score": 0.7023302650954781
+      },
+      {
+        "epoch": 2,
+        "alpha": 0.5,
+        "score": 0.7023382778493652
+      },
+      {
+        "epoch": 2,
+        "alpha": 1.0,
+        "score": 0.7010535685294532
+      },
+      {
+        "epoch": 4,
+        "alpha": 0.0,
+        "score": 0.701922153293256
+      },
+      {
+        "epoch": 4,
+        "alpha": 0.1,
+        "score": 0.702217512327894
+      },
+      {
+        "epoch": 4,
+        "alpha": 0.25,
+        "score": 0.7024967908567998
+      },
+      {
+        "epoch": 4,
+        "alpha": 0.5,
+        "score": 0.7025054343460004
+      },
+      {
+        "epoch": 4,
+        "alpha": 1.0,
+        "score": 0.7006800907994404
+      },
+      {
+        "epoch": 8,
+        "alpha": 0.0,
+        "score": 0.701922153293256
+      },
+      {
+        "epoch": 8,
+        "alpha": 0.1,
+        "score": 0.7022653878355274
+      },
+      {
+        "epoch": 8,
+        "alpha": 0.25,
+        "score": 0.7025452242406158
+      },
+      {
+        "epoch": 8,
+        "alpha": 0.5,
+        "score": 0.7023560330771892
+      },
+      {
+        "epoch": 8,
+        "alpha": 1.0,
+        "score": 0.6993428499107437
+      },
+      {
+        "epoch": 12,
+        "alpha": 0.0,
+        "score": 0.701922153293256
+      },
+      {
+        "epoch": 12,
+        "alpha": 0.1,
+        "score": 0.7022998894184133
+      },
+      {
+        "epoch": 12,
+        "alpha": 0.25,
+        "score": 0.7026070275743607
+      },
+      {
+        "epoch": 12,
+        "alpha": 0.5,
+        "score": 0.702391847029542
+      },
+      {
+        "epoch": 12,
+        "alpha": 1.0,
+        "score": 0.6990191976068212
+      },
+      {
+        "epoch": 20,
+        "alpha": 0.0,
+        "score": 0.701922153293256
+      },
+      {
+        "epoch": 20,
+        "alpha": 0.1,
+        "score": 0.7023234208232235
+      },
+      {
+        "epoch": 20,
+        "alpha": 0.25,
+        "score": 0.702636708394921
+      },
+      {
+        "epoch": 20,
+        "alpha": 0.5,
+        "score": 0.7023498725383897
+      },
+      {
+        "epoch": 20,
+        "alpha": 1.0,
+        "score": 0.6985056460586666
+      }
+    ]
+  },
+  "manifest": {
+    "backbone": "/workspace/cx/runs/LE8TM_s700_last.pt",
+    "backbone_sha256": "2265af09cf51e778c96de25c396e0903904a950b2dbb25789acee970c0d9c6f5",
+    "cache": "/workspace/cx/research_round2/joint_head",
+    "fit_train_sequences": 512,
+    "fit_v1_sequences": 624,
+    "tune_v1_sequences": 312,
+    "variants": [
+      "ordinary CE + weighted-ratio decoder",
+      "per-target abs(y) CE + plain mean of tilted q"
+    ],
+    "capacity": "identical residual4x192x30 +4x30=23160 parameters",
+    "epochs": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      12,
+      20
+    ],
+    "alphas": [
+      0.0,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "seeds": [
+      701,
+      1701
+    ],
+    "optimizer": "AdamW lr.001 wd.1, batch4096, same per-seed permutations",
+    "objective": "1-WP+.1 weightedMSE+.35 sum(2 normalized CE)+.001 sum(W^2)/4",
+    "init_parity_max_abs": 7.152557373046875e-07,
+    "epsilon": "qinit softmax(oldlogits+log(m0+1e-4)); centers m1/(m0+1e-4); matches old ratio exactly. True abs(y) weights, zeros remain zero.",
+    "selection": "V1inner tune only. No V2 opened/scored until selected weights saved. Full V2 only if tilted selected positive.",
+    "note": "Exploratory research after older V2 experiments; V1inner disjoint from backbone train.",
+    "source_sha256": "641cdf847a295467520bd842332275a8bfdd9d0c89cb1b62339f4047097cf34b"
+  },
+  "seconds": 17.9005925655365,
+  "gpu_peak_bytes": 246228992
+}

@@ -1,0 +1,15 @@
+{
+  "frozen_blend_batch_row_max_error": {
+    "delta": 0.0,
+    "mingru": 0.0,
+    "mingru256": 0.0
+  },
+  "identical_training_ids_all3": true,
+  "identical_v1_checkpoint_selection_ids_all3": true,
+  "frozen_checkpoint_and_static_hashes_verified": true,
+  "parameter_counts": {
+    "delta": 525050,
+    "mingru": 449390,
+    "mingru256": 523374
+  }
+}

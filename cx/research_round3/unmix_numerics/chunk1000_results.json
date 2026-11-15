@@ -1,0 +1,20 @@
+{
+  "original": {
+    "max_abs": 0.019417256116867065,
+    "rmse": 0.0002626167273581165,
+    "p999": 0.0027110036611556407,
+    "rows_gt_01": 12,
+    "finite": true
+  },
+  "stable": {
+    "max_abs": 0.0007387250661849976,
+    "rmse": 0.00011461602714610036,
+    "p999": 0.000499189108610151,
+    "rows_gt_01": 0,
+    "finite": true
+  },
+  "scope": "80k Train36..39 inputs, no labels/Valid; fixed1000-row chunk; no tolerance change or selection",
+  "source_sha256": "3bb1bbc65da6f261cfc6583de0d7c0ca1db58e8f38d4bf8804e0f29205a64bb9",
+  "script_sha256": "989aced7bf9000aec82ecfb4012a251b37768530e6c3d0fd1ac6251d08cfef45",
+  "probe_sha256": "020a3fcd95b925fb2484b8e72cf8293051f074995ee7a19c2fa942800a08ea32"
+}

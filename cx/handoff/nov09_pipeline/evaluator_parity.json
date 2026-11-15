@@ -1,0 +1,20 @@
+{
+  "ids": [
+    0,
+    2,
+    14,
+    35,
+    86,
+    210,
+    404,
+    777,
+    1059,
+    1624
+  ],
+  "scored_rows": 17042,
+  "new_evaluator": 0.780047931088125,
+  "common_score": 0.7800479310881243,
+  "official_weighted_pearson": 0.7800479310881243,
+  "official_GlobalAccumulator": 0.7800479310881243,
+  "max_abs_difference": 6.661338147750939e-16
+}

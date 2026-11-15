@@ -1,0 +1,40 @@
+W1_MAIN_START 2026-11-14T17:12:15Z
+OK AGY_SPC6_r3_w85_s96 2026-11-14T17:33:54Z
+OK AGY_SPC6_r3_w85_s97 2026-11-14T17:34:13Z
+OK AGY_SPC6_r3_w85_s98 2026-11-14T17:34:25Z
+OK AGY_SPC6_r3_w85_akd_s96 2026-11-14T18:10:27Z
+OK AGY_SPC4_s197_r3_w85 2026-11-14T18:11:15Z
+OK AGY_SPG4_r3_w85_s96 2026-11-14T18:22:06Z
+OK AGY_SPG4_r3_w85_s300 2026-11-14T18:22:30Z
+OK AGY_SPG4_r3_w85_s197 2026-11-14T18:22:33Z
+SOUP /dev/shm/agy_spec/runs/AGY_SPC6_r3_w85_soup3.pt (3 nets) max|w0-w1|=0.27941
+SOUP /dev/shm/agy_spec/runs/AGY_SPG4_r3_w85_soup3.pt (3 nets) max|w0-w1|=0.41122
+R1_SPC4_r0: w15=[0.55, 0.0, 0.35, 0.85]
+R1_SPC4_r0: done (29.6s)
+R1_SPC4M_r1: w15=[0.55, 0.0, 0.35, 0.85]
+R1_SPC4M_r1: done (23.3s)
+R1_SPC4_r1: w15=[0.55, 0.0, 0.35, 0.85]
+R1_SPC4_r1: done (23.4s)
+R1_SPC4M_r2: w15=[0.55, 0.0, 0.35, 0.85]
+R1_SPC4M_r2: done (23.3s)
+R1_SPC6_r3b: w15=[0.55, 0.0, 0.35, 0.85]
+R1_SPC6_r3b: done (23.4s)
+R1_SPG4_r3b: w15=[0.55, 0.0, 0.35, 0.85]
+R1_SPG4_r3b: done (26.8s)
+R1_SPC6_r3b_s97: w15=[0.55, 0.0, 0.35, 0.85]
+R1_SPC6_r3b_s97: done (23.3s)
+R1_SPC6_r3c: w15=[0.55, 0.0, 0.35, 0.85]
+R1_SPC6_r3c: done (23.3s)
+AGY_SPC6_r3_w85_s96: w15=[0.55, 0.0, 0.35, 0.85]
+AGY_SPC6_r3_w85_s96: done (25.5s)
+AGY_SPC6_r3_w85_soup3: w15=[0.55, 0.0, 0.35, 0.85]
+AGY_SPC6_r3_w85_soup3: done (23.5s)
+AGY_SPG4_r3_w85_s197: w15=[0.55, 0.0, 0.35, 0.85]
+AGY_SPG4_r3_w85_s197: done (27.0s)
+AGY_SPG4_r3_w85_soup3: w15=[0.55, 0.0, 0.35, 0.85]
+AGY_SPG4_r3_w85_soup3: done (27.0s)
+AGY_SPC6_r3_w85_akd_s96: w15=[0.55, 0.0, 0.35, 0.85]
+AGY_SPC6_r3_w85_akd_s96: done (23.2s)
+AGY_SPC4_s197_r3_w85: w15=[0.55, 0.0, 0.35, 0.85]
+AGY_SPC4_s197_r3_w85: done (23.3s)
+W1_MAIN_DONE 2026-11-14T18:28:25Z

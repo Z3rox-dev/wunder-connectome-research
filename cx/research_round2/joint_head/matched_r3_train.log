@@ -1,0 +1,33 @@
+BASE TUNE 0.701922153293256 support {'0': {'classes': 96, 'unique_quantized_pairs': 529, 'exact_pair_fit_mass': 0.6747864734870133, 'fit_rows': 30240}, '1': {'classes': 96, 'unique_quantized_pairs': 152, 'exact_pair_fit_mass': 0.9891083901010471, 'fit_rows': 30720}, '2': {'classes': 39, 'unique_quantized_pairs': 39, 'exact_pair_fit_mass': 1.0, 'fit_rows': 46720}, '3': {'classes': 21, 'unique_quantized_pairs': 21, 'exact_pair_fit_mass': 1.0, 'fit_rows': 74080}}
+HEAD independent seed 701 epoch 0 tune 0.7019268139276151 elapsed 2.1
+HEAD independent seed 701 epoch 1 tune 0.7013793790992804 elapsed 2.6
+HEAD independent seed 701 epoch 2 tune 0.7005760138000634 elapsed 2.9
+HEAD independent seed 701 epoch 4 tune 0.7002589501651817 elapsed 3.3
+HEAD independent seed 701 epoch 8 tune 0.7000610565329725 elapsed 4.0
+HEAD independent seed 701 epoch 12 tune 0.6999679779780899 elapsed 4.8
+HEAD independent seed 701 epoch 20 tune 0.6994463231704255 elapsed 5.9
+HEAD independent seed 1701 epoch 0 tune 0.7019268139276151 elapsed 6.0
+HEAD independent seed 1701 epoch 1 tune 0.701552190991059 elapsed 6.1
+HEAD independent seed 1701 epoch 2 tune 0.700894192560226 elapsed 6.3
+HEAD independent seed 1701 epoch 4 tune 0.7000359314349704 elapsed 6.6
+HEAD independent seed 1701 epoch 8 tune 0.6999737544377611 elapsed 7.2
+HEAD independent seed 1701 epoch 12 tune 0.7001487199225835 elapsed 7.8
+HEAD independent seed 1701 epoch 20 tune 0.6994636772097951 elapsed 8.9
+SELECTED independent {'epoch': 20, 'alpha': 0.25, 'tune_score': 0.7021368891943038}
+HEAD sparse_joint seed 701 epoch 0 tune 0.6771600541088982 elapsed 9.2
+HEAD sparse_joint seed 701 epoch 1 tune 0.6923407027656142 elapsed 9.4
+HEAD sparse_joint seed 701 epoch 2 tune 0.6970224124869124 elapsed 9.7
+HEAD sparse_joint seed 701 epoch 4 tune 0.6990980525041584 elapsed 10.0
+HEAD sparse_joint seed 701 epoch 8 tune 0.6993164932866619 elapsed 10.6
+HEAD sparse_joint seed 701 epoch 12 tune 0.6993373101635085 elapsed 11.2
+HEAD sparse_joint seed 701 epoch 20 tune 0.698729988618056 elapsed 12.4
+HEAD sparse_joint seed 1701 epoch 0 tune 0.6771600541088982 elapsed 12.4
+HEAD sparse_joint seed 1701 epoch 1 tune 0.692631745532647 elapsed 12.6
+HEAD sparse_joint seed 1701 epoch 2 tune 0.6973697917474349 elapsed 12.8
+HEAD sparse_joint seed 1701 epoch 4 tune 0.6990627552045643 elapsed 13.2
+HEAD sparse_joint seed 1701 epoch 8 tune 0.6996340804510517 elapsed 13.9
+HEAD sparse_joint seed 1701 epoch 12 tune 0.699499776049243 elapsed 14.7
+HEAD sparse_joint seed 1701 epoch 20 tune 0.6986062245057253 elapsed 16.0
+SELECTED sparse_joint {'epoch': 20, 'alpha': 0.25, 'tune_score': 0.7020895944905146}
+RESULT {"original": {"global": 0.6840771776063518, "regimes": {"0": 0.8143569738138552, "1": 0.7722582622930909, "2": 0.724818436454539, "3": 0.41755137593556324}, "delta_original": 0.0, "paired_sequence_bootstrap95": [0.0, 0.0]}, "independent": {"global": 0.6839591893565152, "regimes": {"0": 0.8143569738138552, "1": 0.7722582622930909, "2": 0.724818436454539, "3": 0.41669563985722446}, "delta_original": -0.00011798824983655365, "paired_sequence_bootstrap95": [-0.0006510036491342575, 0.00043365447086792495]}, "independent_pure": {"global": 0.6805207887142255, "regimes": {"0": 0.8143569738138552, "1": 0.7722582622930909, "2": 0.724818436454539, "3": 0.40336966065979674}, "delta_original": -0.003556388892126283, "paired_sequence_bootstrap95": [-0.005898230005293159, -0.0012856739491882985]}, "sparse_joint": {"global": 0.6837603156365042, "regimes": {"0": 0.8143569738138552, "1": 0.7722582622930909, "2": 0.724818436454539, "3": 0.4163561987711327}, "delta_original": -0.00031686196984759274, "paired_sequence_bootstrap95": [-0.0008575043538383953, 0.00027983505847075095]}, "sparse_joint_pure": {"global": 0.6791067311114608, "regimes": {"0": 0.8143569738138552, "1": 0.7722582622930909, "2": 0.724818436454539, "3": 0.40115552862224224}, "delta_original": -0.004970446494890979, "paired_sequence_bootstrap95": [-0.0073357742516593685, -0.002747355980222491]}}
+FINISHED 34.9

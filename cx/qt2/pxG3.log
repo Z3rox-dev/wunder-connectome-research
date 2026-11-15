@@ -1,0 +1,60 @@
+r0: echo-pattern transitions 154288 (1s)
+r1: echo-pattern transitions 134217 (2s)
+r2: echo-pattern transitions 37334 (3s)
+r3: echo-pattern transitions 77253 (4s)
+  A0 r0: inliers 0.997 of 154288 | residual quantiles 50/90/99% over inliers [0.0089 0.0177 0.0355] | |k| counts {np.int64(1): np.int64(125485), np.int64(2): np.int64(19387), np.int64(3): np.int64(5689), np.int64(4): np.int64(2347), np.int64(5): np.int64(800), np.int64(6): np.int64(47), np.int64(7): np.int64(6)} | plateaus 2
+  A0 r1: inliers 0.227 of 134217 | residual quantiles 50/90/99% over inliers [0.0049 0.0097 0.0146] | |k| counts {np.int64(1): np.int64(23129), np.int64(2): np.int64(6914), np.int64(3): np.int64(262), np.int64(4): np.int64(70), np.int64(5): np.int64(12), np.int64(6): np.int64(9), np.int64(7): np.int64(4), np.int64(8): np.int64(2)} | plateaus 18
+   w bid [-0.7267  0.0977  0.1636 -0.5668  0.6858 -0.9311  0.7197 -0.1303 -0.8086  1.     -0.4533] 
+   w ask [ 0.6472  0.8306  1.2019  0.9157  0.0494  0.0627 -0.6286 -0.1938  0.4973  0.6967 -0.2316]
+  A1 r0: inliers 1.000 of 154288 | residual quantiles 50/90/99% over inliers [0. 0. 0.] | |k| counts {np.int64(1): np.int64(125485), np.int64(2): np.int64(19387), np.int64(3): np.int64(5689), np.int64(4): np.int64(2347), np.int64(5): np.int64(800), np.int64(6): np.int64(328), np.int64(7): np.int64(107), np.int64(8): np.int64(48), np.int64(9): np.int64(20), np.int64(10): np.int64(12), np.int64(11): np.int64(6), np.int64(12): np.int64(3), np.int64(13): np.int64(1), np.int64(14): np.int64(2)} | plateaus 7
+  A1 r1: inliers 0.227 of 134217 | residual quantiles 50/90/99% over inliers [0. 0. 0.] | |k| counts {np.int64(1): np.int64(23129), np.int64(2): np.int64(6914), np.int64(3): np.int64(262), np.int64(4): np.int64(70), np.int64(5): np.int64(12), np.int64(6): np.int64(9), np.int64(7): np.int64(4), np.int64(8): np.int64(2)} | plateaus 24
+   w bid [-0.7267  0.0977  0.1636 -0.5668  0.6858 -0.9311  0.7197 -0.1303 -0.8086  1.     -0.4533] 
+   w ask [ 0.6472  0.8306  1.2019  0.9157  0.0494  0.0627 -0.6286 -0.1938  0.4973  0.6967 -0.2316]
+  A2 r0: inliers 1.000 of 154288 | residual quantiles 50/90/99% over inliers [0. 0. 0.] | |k| counts {np.int64(1): np.int64(125485), np.int64(2): np.int64(19387), np.int64(3): np.int64(5689), np.int64(4): np.int64(2347), np.int64(5): np.int64(800), np.int64(6): np.int64(328), np.int64(7): np.int64(107), np.int64(8): np.int64(48), np.int64(9): np.int64(20), np.int64(10): np.int64(12), np.int64(11): np.int64(6), np.int64(12): np.int64(3), np.int64(13): np.int64(1), np.int64(14): np.int64(2)} | plateaus 8
+  A2 r1: inliers 0.227 of 134217 | residual quantiles 50/90/99% over inliers [0. 0. 0.] | |k| counts {np.int64(1): np.int64(23129), np.int64(2): np.int64(6914), np.int64(3): np.int64(262), np.int64(4): np.int64(70), np.int64(5): np.int64(12), np.int64(6): np.int64(9), np.int64(7): np.int64(4), np.int64(8): np.int64(2)} | plateaus 24
+   w bid [-0.7267  0.0977  0.1636 -0.5668  0.6858 -0.9311  0.7197 -0.1303 -0.8086  1.     -0.4533] 
+   w ask [ 0.6472  0.8306  1.2019  0.9157  0.0494  0.0627 -0.6286 -0.1938  0.4973  0.6967 -0.2316]
+  A3 r0: inliers 1.000 of 154288 | residual quantiles 50/90/99% over inliers [0. 0. 0.] | |k| counts {np.int64(1): np.int64(125485), np.int64(2): np.int64(19387), np.int64(3): np.int64(5689), np.int64(4): np.int64(2347), np.int64(5): np.int64(800), np.int64(6): np.int64(328), np.int64(7): np.int64(107), np.int64(8): np.int64(48), np.int64(9): np.int64(20), np.int64(10): np.int64(12), np.int64(11): np.int64(6), np.int64(12): np.int64(3), np.int64(13): np.int64(1), np.int64(14): np.int64(2)} | plateaus 8
+  A3 r1: inliers 0.227 of 134217 | residual quantiles 50/90/99% over inliers [0. 0. 0.] | |k| counts {np.int64(1): np.int64(23129), np.int64(2): np.int64(6914), np.int64(3): np.int64(262), np.int64(4): np.int64(70), np.int64(5): np.int64(12), np.int64(6): np.int64(9), np.int64(7): np.int64(4), np.int64(8): np.int64(2)} | plateaus 24
+   w bid [-0.7267  0.0977  0.1636 -0.5668  0.6858 -0.9311  0.7197 -0.1303 -0.8086  1.     -0.4533] 
+   w ask [ 0.6472  0.8306  1.2019  0.9157  0.0494  0.0627 -0.6286 -0.1938  0.4973  0.6967 -0.2316]
+  A4 r0: inliers 1.000 of 154288 | residual quantiles 50/90/99% over inliers [0. 0. 0.] | |k| counts {np.int64(1): np.int64(125485), np.int64(2): np.int64(19387), np.int64(3): np.int64(5689), np.int64(4): np.int64(2347), np.int64(5): np.int64(800), np.int64(6): np.int64(328), np.int64(7): np.int64(107), np.int64(8): np.int64(48), np.int64(9): np.int64(20), np.int64(10): np.int64(12), np.int64(11): np.int64(6), np.int64(12): np.int64(3), np.int64(13): np.int64(1), np.int64(14): np.int64(2)} | plateaus 7
+  A4 r1: inliers 0.227 of 134217 | residual quantiles 50/90/99% over inliers [0. 0. 0.] | |k| counts {np.int64(1): np.int64(23129), np.int64(2): np.int64(6914), np.int64(3): np.int64(262), np.int64(4): np.int64(70), np.int64(5): np.int64(12), np.int64(6): np.int64(9), np.int64(7): np.int64(4), np.int64(8): np.int64(2)} | plateaus 24
+   w bid [-0.7267  0.0977  0.1636 -0.5668  0.6858 -0.9311  0.7197 -0.1303 -0.8086  1.     -0.4533] 
+   w ask [ 0.6472  0.8306  1.2019  0.9157  0.0494  0.0627 -0.6286 -0.1938  0.4973  0.6967 -0.2316]
+  A5 r0: inliers 1.000 of 154288 | residual quantiles 50/90/99% over inliers [0. 0. 0.] | |k| counts {np.int64(1): np.int64(125485), np.int64(2): np.int64(19387), np.int64(3): np.int64(5689), np.int64(4): np.int64(2347), np.int64(5): np.int64(800), np.int64(6): np.int64(328), np.int64(7): np.int64(107), np.int64(8): np.int64(48), np.int64(9): np.int64(20), np.int64(10): np.int64(12), np.int64(11): np.int64(6), np.int64(12): np.int64(3), np.int64(13): np.int64(1), np.int64(14): np.int64(2)} | plateaus 8
+  A5 r1: inliers 0.227 of 134217 | residual quantiles 50/90/99% over inliers [0. 0. 0.] | |k| counts {np.int64(1): np.int64(23129), np.int64(2): np.int64(6914), np.int64(3): np.int64(262), np.int64(4): np.int64(70), np.int64(5): np.int64(12), np.int64(6): np.int64(9), np.int64(7): np.int64(4), np.int64(8): np.int64(2)} | plateaus 24
+   w bid [-0.7267  0.0977  0.1636 -0.5668  0.6858 -0.9311  0.7197 -0.1303 -0.8086  1.     -0.4533] 
+   w ask [ 0.6472  0.8306  1.2019  0.9157  0.0494  0.0627 -0.6286 -0.1938  0.4973  0.6967 -0.2316]
+  A-final r0: inliers 1.000 of 154288 | residual quantiles 50/90/99% over inliers [0. 0. 0.] | |k| counts {np.int64(1): np.int64(125485), np.int64(2): np.int64(19387), np.int64(3): np.int64(5689), np.int64(4): np.int64(2347), np.int64(5): np.int64(800), np.int64(6): np.int64(328), np.int64(7): np.int64(107), np.int64(8): np.int64(48), np.int64(9): np.int64(20), np.int64(10): np.int64(12), np.int64(11): np.int64(6), np.int64(12): np.int64(3), np.int64(13): np.int64(1), np.int64(14): np.int64(2)} | plateaus 8
+  A-final r1: inliers 0.227 of 134217 | residual quantiles 50/90/99% over inliers [0. 0. 0.] | |k| counts {np.int64(1): np.int64(23129), np.int64(2): np.int64(6914), np.int64(3): np.int64(262), np.int64(4): np.int64(70), np.int64(5): np.int64(12), np.int64(6): np.int64(9), np.int64(7): np.int64(4), np.int64(8): np.int64(2)} | plateaus 24
+  B-init r2: inliers 1.000 of 37334 | residual quantiles 50/90/99% over inliers [0. 0. 0.] | |k| counts {np.int64(1): np.int64(26217), np.int64(2): np.int64(11089), np.int64(3): np.int64(26)} | plateaus 74
+  B1 r2: inliers 1.000 of 37334 | residual quantiles 50/90/99% over inliers [0. 0. 0.] | |k| counts {np.int64(1): np.int64(26217), np.int64(2): np.int64(11089), np.int64(3): np.int64(26)} | plateaus 54
+  B2 r2: inliers 1.000 of 37334 | residual quantiles 50/90/99% over inliers [0. 0. 0.] | |k| counts {np.int64(1): np.int64(26217), np.int64(2): np.int64(11089), np.int64(3): np.int64(26)} | plateaus 55
+  B3 r2: inliers 1.000 of 37334 | residual quantiles 50/90/99% over inliers [0. 0. 0.] | |k| counts {np.int64(1): np.int64(26217), np.int64(2): np.int64(11089), np.int64(3): np.int64(26)} | plateaus 55
+  B4 r2: inliers 1.000 of 37334 | residual quantiles 50/90/99% over inliers [0. 0. 0.] | |k| counts {np.int64(1): np.int64(26217), np.int64(2): np.int64(11089), np.int64(3): np.int64(26)} | plateaus 54
+  B5 r2: inliers 1.000 of 37334 | residual quantiles 50/90/99% over inliers [0. 0. 0.] | |k| counts {np.int64(1): np.int64(26217), np.int64(2): np.int64(11089), np.int64(3): np.int64(26)} | plateaus 54
+  B-final r2: inliers 1.000 of 37334 | residual quantiles 50/90/99% over inliers [0. 0. 0.] | |k| counts {np.int64(1): np.int64(26217), np.int64(2): np.int64(11089), np.int64(3): np.int64(26)} | plateaus 55
+Traceback (most recent call last):
+  File "/workspace/cx/qt2/pxG3.py", line 55, in <module>
+    d = D[R]; dU = Gq(d['dq'], d['Pa']) - Gq(d['dq'], d['Pb']); k = np.round(dU[:, 9]); sg = np.sign(d['Pa'][:, 9] - d['Pb'][:, 9]); d['k'] = k; d['inl'] = (k != 0) & (np.abs(dU[:, 9] - k) < .02) & (np.abs(dU[:, 6] - k * d['w0'][6]) < .02) & (np.sign(k) == sg); d['res'] = np.abs(dU[:, 9] - k); report(R, 'B-init')
+                                                                                                                                                                                                                                                                                                       ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/qt2/pxG3.py", line 47, in report
+    d = D[R]; print(f'  {tag} r{R}: inliers {d["inl"].mean():.3f} of {len(d["inl"])} | residual quantiles 50/90/99% over inliers {np.quantile(d["res"][d["inl"]], [.5, .9, .99])} | |k| counts {dict(zip(*np.unique(np.abs(d["k"][d["inl"]]).astype(int), return_counts=True)))} | plateaus {(d["dq"] < 1e-6).sum()}', flush=True)
+                                                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 4508, in quantile
+    return _quantile_unchecked(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 4522, in _quantile_unchecked
+    return _ureduce(a,
+           ^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 3892, in _ureduce
+    r = func(a, **kwargs)
+        ^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 4681, in _quantile_ureduce_func
+    result = _quantile(arr,
+             ^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py", line 4805, in _quantile
+    slices_having_nans = np.isnan(arr[-1, ...])
+                                  ~~~^^^^^^^^^
+IndexError: index -1 is out of bounds for axis 0 with size 0

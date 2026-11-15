@@ -1,0 +1,48 @@
+{
+  "metric_parity": [
+    {
+      "name": "random",
+      "difference": 4.683753385137379e-17
+    },
+    {
+      "name": "constant_prediction",
+      "difference": 0.0
+    },
+    {
+      "name": "zero_targets",
+      "difference": 0.0
+    },
+    {
+      "name": "sparse_weight",
+      "difference": 0.0
+    }
+  ],
+  "window_indexing": "passed for horizons 1,10,20",
+  "split_disjoint": "passed",
+  "float32_witnesses": [
+    {
+      "horizon": 10,
+      "row_group": 52,
+      "seq_ix": 51634707,
+      "step": 1054,
+      "targets": [
+        0.4685360789299011,
+        -1.4056081771850586
+      ],
+      "all_52_i0_columns_unchanged_in_original_float32": true,
+      "a6_quote_event_within_horizon": false
+    },
+    {
+      "horizon": 100,
+      "row_group": 300,
+      "seq_ix": 314109820,
+      "step": 15728,
+      "targets": [
+        0.9370721578598022,
+        -1.4056081771850586
+      ],
+      "all_52_i0_columns_unchanged_in_original_float32": true,
+      "a6_quote_event_within_horizon": false
+    }
+  ]
+}

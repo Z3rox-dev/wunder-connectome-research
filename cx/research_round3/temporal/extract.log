@@ -1,0 +1,13 @@
+EXTRACT train 0 512 sec 2.0 gpu_peak 144030208
+EXTRACT train 128 512 sec 4.9 gpu_peak 144706048
+EXTRACT train 256 512 sec 7.4 gpu_peak 144706048
+EXTRACT train 384 512 sec 11.1 gpu_peak 144706048
+EXTRACT valid 0 936 sec 13.8 gpu_peak 144706048
+EXTRACT valid 128 936 sec 16.4 gpu_peak 144706048
+EXTRACT valid 256 936 sec 19.1 gpu_peak 144706048
+EXTRACT valid 384 936 sec 21.8 gpu_peak 144706048
+EXTRACT valid 512 936 sec 24.0 gpu_peak 144706048
+EXTRACT valid 640 936 sec 26.4 gpu_peak 144706048
+EXTRACT valid 768 936 sec 32.2 gpu_peak 144706048
+EXTRACT valid 896 936 sec 35.3 gpu_peak 144706048
+DONE {"source_indices": "omitted", "source_backbone_sha256": "2265af09cf51e778c96de25c396e0903904a950b2dbb25789acee970c0d9c6f5", "part_counts": {"train": 512, "valid": 936}, "PCA_fit_sequences": 512, "source_rows_per_sequence": 160, "bytes": 248360960, "seconds": 36.70192098617554, "future_event_count": 0, "projected_current_hidden_max_error_vs_original_cache": 0.00188446044921875, "peak_gpu_bytes": 144706048, "train_hold_disjoint": true, "V2_new_features_extracted": 0}

@@ -1,0 +1,67 @@
+{
+  "first_stage": [
+    {
+      "lambda": 0.0,
+      "epoch": 3,
+      "source": "/workspace/cx/research_round3/finetune/lambda_0_s81103/epoch3.pt",
+      "mean": 0.6987332571758885,
+      "checkpoint_sha256": "82347ec8882e7f1a0c02727f9f0b7ee53746a6cebaf5dbe55e5d3b384c7bc5ce"
+    },
+    {
+      "lambda": 0.01,
+      "epoch": 3,
+      "source": "/workspace/cx/research_round3/finetune/lambda_0.01_s81103/epoch3.pt",
+      "mean": 0.6995382980829675,
+      "checkpoint_sha256": "15206f955e489e6fc329db1e3e86802ae41b73cbc9867936a8b1d71e2292bee9"
+    },
+    {
+      "lambda": 0.1,
+      "epoch": 3,
+      "source": "/workspace/cx/research_round3/finetune/lambda_0.1_s81103/epoch3.pt",
+      "mean": 0.699518733675188,
+      "checkpoint_sha256": "d8c0dd0736aff65752537bf161d32774c7b6f3f66c664c6b7061d1bf8a40ff48"
+    },
+    {
+      "lambda": 1.0,
+      "epoch": 3,
+      "source": "/workspace/cx/research_round3/finetune/lambda_1_s81103/epoch3.pt",
+      "mean": 0.6991107394044845,
+      "checkpoint_sha256": "6dd656a8b4d4dc718a13d1ad43f81dabb30daf3054814f98f8ef6d9dedf7452d"
+    }
+  ],
+  "selected_lambda": 0.01,
+  "selected_epoch": 3,
+  "selected": {
+    "lambda": 0.01,
+    "epoch": 3,
+    "source": "/workspace/cx/research_round3/finetune/lambda_0.01_s81103/epoch3.pt",
+    "mean": 0.6995382980829675,
+    "checkpoint_sha256": "15206f955e489e6fc329db1e3e86802ae41b73cbc9867936a8b1d71e2292bee9"
+  },
+  "control": {
+    "lambda": 0.0,
+    "epoch": 3,
+    "source": "/workspace/cx/research_round3/finetune/lambda_0_s81103/epoch3.pt",
+    "mean": 0.6987332571758885,
+    "checkpoint_sha256": "82347ec8882e7f1a0c02727f9f0b7ee53746a6cebaf5dbe55e5d3b384c7bc5ce"
+  },
+  "v1_delta_vs_fullFT": 0.0008050409070790021,
+  "v1_conditional_sequence_ci95": [
+    -0.00012477463397073395,
+    0.0017945974758258446
+  ],
+  "v1_bootstrap_caveat": "descriptive only: same V1-tune selected lambda and epoch",
+  "next_replication": {
+    "source": "/workspace/cx/runs/LE8TM_s800_last.pt",
+    "seed": 91103,
+    "lambda": 0.01,
+    "epoch": 3,
+    "same_split": true,
+    "control_lambda": 0.0
+  },
+  "v2_read": false,
+  "selection_lock_sha_inputs": {
+    "protocol": "53cb31f9d4d513188c32b99d36be3e50274b1f92e63d572eb9d74f59ed1a7a31",
+    "source": "2265af09cf51e778c96de25c396e0903904a950b2dbb25789acee970c0d9c6f5"
+  }
+}

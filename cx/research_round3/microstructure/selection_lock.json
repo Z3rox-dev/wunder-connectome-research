@@ -1,0 +1,55 @@
+{
+  "selection": {
+    "hidden": {
+      "kind": "hidden",
+      "method": "ridge",
+      "lambda": 0.01,
+      "alpha": 0.25,
+      "v1_global": 0.7021420095998803,
+      "v1_r3": 0.47241339965072204,
+      "delta": 0.0002198563066253545
+    },
+    "ordinary": {
+      "kind": "ordinary",
+      "method": "ridge",
+      "lambda": 0.01,
+      "alpha": 0.25,
+      "v1_global": 0.7021945219449259,
+      "v1_r3": 0.47261963461238177,
+      "delta": 0.00027236865167101776
+    },
+    "conditional": {
+      "kind": "conditional",
+      "method": "lgb",
+      "rounds": 100,
+      "alpha": 0.25,
+      "v1_global": 0.7022788228099004,
+      "v1_r3": 0.4728360488011872,
+      "delta": 0.0003566695166454803
+    }
+  },
+  "matched_gbm_control": {
+    "kind": "ordinary",
+    "method": "lgb",
+    "rounds": 100,
+    "alpha": 0.25
+  },
+  "fit_status": "Keep current Train512+V1fit624 models; no refit on V1select after selecting.",
+  "route": "r3 only, inferred from first99rows at inference",
+  "strong_ensemble_transfer": "Exactly the same residual at the same alpha, no new weight selection.",
+  "sha256": {
+    "hidden_target0.txt": "fc1706ad66e28862d0f532134904926ee7704ae79be31c4ead06bc4741fa5baa",
+    "hidden_target1.txt": "7630fafb0a72902089a2fa8b6fa68f59ffc1f918f9d5e77f056d8a0587d16ecf",
+    "ordinary_target0.txt": "f4447ac6edaf4561522159266940d79926f0c130bbe1d2ffde9fbaca5f37f748",
+    "ordinary_target1.txt": "4ec481b988d0c3e9f0216341645bcc85f6c71dcb8a411abd2c25ed9c639144d2",
+    "conditional_target0.txt": "d36f58a329a76001258a6ef7a915e59868fe89cda0478cf51f7683ab2c9f3409",
+    "conditional_target1.txt": "462825cd053e998112cf4a233b40e775235d7cfcc7f2ec73287e95daa795f9af",
+    "hidden_ridge_selected.npz": "d94f0189111d57a00c5e1dedaa440b41b8233cc646a378910f2dfe2d3d8384f9",
+    "ordinary_ridge_selected.npz": "e55f4b4bcf7024946319ad0bb09dc150c4342cf1d1420c5b058e687c066395ea",
+    "conditional_ridge_selected.npz": "0b799056beac6bb5cd43b04ecc1f92d10aadd97c2a6bc2e58cf9f3d0d38a6785",
+    "run.py": "b3aa6672df2e41f3e31e0ea728f5ce1033bbfdde5bc6d4d22981f681de3d082d",
+    "marked_flow.py": "03713939d876990bfb07f1acbef4addbcfa36faa147fb16e51f81768925c9bd7",
+    "protocol.json": "701530cf1fd44aea979f22422e34b64933b06d47c636f35fdbb346e7e38923bb"
+  },
+  "v2_used": false
+}

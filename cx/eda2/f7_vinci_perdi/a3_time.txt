@@ -1,0 +1,39 @@
+### corr(previsione alla riga t+d, etichetta alla riga t), metrica per regime
+   d      t.125    t.241    t.469   grande
+   -50    0.3847   0.4103   0.2483   0.1282
+   -20    0.5843   0.6113   0.4693   0.2223
+   -10    0.6891   0.6937   0.6036   0.3082
+    -5    0.7490   0.7375   0.6779   0.3491
+    -2    0.7868   0.7632   0.7202   0.4099
+    -1    0.7989   0.7709   0.7303   0.4299
+    +0    0.8094   0.7797   0.7401   0.4437
+    +1    0.8028   0.7734   0.7314   0.4350
+    +2    0.7973   0.7690   0.7239   0.4016
+    +5    0.7834   0.7607   0.7038   0.3590
+   +10    0.7598   0.7487   0.6754   0.3341
+   +20    0.7037   0.7135   0.6157   0.3166
+   +50    0.5451   0.5618   0.4350   0.2670
+
+### per righe alla distanza nxt dal PROSSIMO cambio quota (descrittivo) e eta dall ultimo
+  t.125   0: 0.853 (21%) | 1: 0.889 (17%) | 2-4: 0.889 (22%) | 5-19: 0.831 (21%) | 20-99: 0.599 (14%) | 100+: 0.398 (6%)
+  t.241   0: 0.851 (12%) | 1: 0.884 (12%) | 2-4: 0.885 (22%) | 5-19: 0.843 (31%) | 20-99: 0.531 (17%) | 100+: 0.217 (5%)
+  t.469   0: 0.790 (8%) | 1: 0.885 (14%) | 2-4: 0.884 (23%) | 5-19: 0.840 (29%) | 20-99: 0.471 (18%) | 100+: 0.163 (9%)
+  grande  0: 0.490 (4%) | 1: 0.744 (8%) | 2-4: 0.765 (11%) | 5-19: 0.749 (18%) | 20-99: 0.372 (29%) | 100+: 0.118 (29%)
+
+### corse: accuratezza di direzione per righe dall inizio dell episodio di corsa
+  t.125   acc/D*lato  0: 0.65/+0.59 | 1-4: 0.65/+0.59 | 5-19: 0.83/+1.21 | 20-99: 0.92/+1.64 | 100-499: 0.92/+1.73 | 500-1999: 0.91/+1.80
+  t.241   acc/D*lato  0: 0.76/+1.10 | 1-4: 0.74/+0.98 | 5-19: 0.75/+0.91 | 20-99: 0.90/+1.50 | 100-499: 0.94/+1.87 | 500-1999: 0.94/+1.99
+  t.469   acc/D*lato  0: 0.95/+1.82 | 1-4: 0.92/+1.65 | 5-19: 0.85/+1.42 | 20-99: 0.87/+1.66 | 100-499: 0.90/+1.80 | 500-1999: 0.89/+1.76
+  grande  acc/D*lato  0: 0.94/+0.88 | 1-4: 0.91/+0.81 | 5-19: 0.72/+0.55 | 20-99: 0.74/+0.74 | 100-499: 0.73/+0.75 | 500-1999: 0.72/+0.70 | 2000+: 0.81/+0.82
+
+### corse: direzione dell ULTIMO cambio di quota osservato rispetto al lato della corsa (concorde/opposto) -> accuratezza e quota peso
+  t.125   concorde: acc 0.93 peso 0.61 | opposto: acc 0.79 peso 0.36 | nessuno: acc 0.93 peso 0.02
+  t.241   concorde: acc 0.95 peso 0.66 | opposto: acc 0.74 peso 0.32 | nessuno: acc 0.91 peso 0.02
+  t.469   concorde: acc 0.90 peso 0.57 | opposto: acc 0.86 peso 0.43
+  grande  concorde: acc 0.75 peso 0.51 | opposto: acc 0.74 peso 0.49 | nessuno: acc 0.63 peso 0.00
+
+### corse: k grande vs piccolo e lunghezza episodio -> accuratezza di direzione
+  t.125   k1-1: acc 0.78 | k2-2: acc 0.83 | k3-4: acc 0.87 | k5-99: acc 0.91
+  t.241   k1-1: acc 0.84 | k2-2: acc 0.88 | k3-4: acc 0.90 | k5-99: acc 0.91
+  t.469   k1-1: acc 0.88 | k2-2: acc 0.89 | k3-4: acc 0.88 | k5-99: acc 0.87
+  grande  k1-1: acc 0.75 | k2-2: acc 0.74 | k3-4: acc 0.71 | k5-99: acc 0.76

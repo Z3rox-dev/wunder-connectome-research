@@ -1,0 +1,22 @@
+{"lambda": 0.0, "seed": 81103, "epoch": 1, "batch": 0, "loss": 3.3710899472236635, "seconds": 8.040172576904297}
+{"lambda": 0.0, "seed": 81103, "epoch": 1, "batch": 16, "loss": 3.3298866731279038, "seconds": 12.099331855773926}
+{"lambda": 0.0, "seed": 81103, "epoch": 1, "batch": 32, "loss": 3.4016731563842657, "seconds": 16.933265924453735}
+{"lambda": 0.0, "seed": 81103, "epoch": 1, "batch": 48, "loss": 3.398289202184093, "seconds": 21.17898392677307}
+{"lambda": 0.0, "seed": 81103, "epoch": 1, "batch": 64, "loss": 3.359603351904796, "seconds": 25.41018033027649}
+/workspace/cx/research_round3/finetune/experiment.py:169: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  anchor=float(sum((p-reference[n]).square().sum() for n,p in body))
+{"completed": {"epoch": 1, "score": [0.6947290772928075, 0.6973983153837497], "mean": 0.6960636963382787, "seconds": 36.04442620277405, "anchor_squared": 14.695987701416016}, "lambda": 0.0, "seed": 81103}
+{"lambda": 0.0, "seed": 81103, "epoch": 2, "batch": 0, "loss": 3.5296481370925905, "seconds": 36.33865761756897}
+{"lambda": 0.0, "seed": 81103, "epoch": 2, "batch": 16, "loss": 3.4075605392456056, "seconds": 40.34267568588257}
+{"lambda": 0.0, "seed": 81103, "epoch": 2, "batch": 32, "loss": 3.3921746290091312, "seconds": 44.64340901374817}
+{"lambda": 0.0, "seed": 81103, "epoch": 2, "batch": 48, "loss": 3.3635824648701416, "seconds": 49.19077181816101}
+{"lambda": 0.0, "seed": 81103, "epoch": 2, "batch": 64, "loss": 3.359483554363251, "seconds": 53.78232288360596}
+{"completed": {"epoch": 2, "score": [0.6965827262415117, 0.7005878366478454], "mean": 0.6985852814446786, "seconds": 64.28682494163513, "anchor_squared": 27.894258499145508}, "lambda": 0.0, "seed": 81103}
+{"lambda": 0.0, "seed": 81103, "epoch": 3, "batch": 0, "loss": 3.4872575998306274, "seconds": 64.55012106895447}
+{"lambda": 0.0, "seed": 81103, "epoch": 3, "batch": 16, "loss": 3.2320307819282306, "seconds": 68.27783250808716}
+{"lambda": 0.0, "seed": 81103, "epoch": 3, "batch": 32, "loss": 3.2911420179135873, "seconds": 72.08786463737488}
+{"lambda": 0.0, "seed": 81103, "epoch": 3, "batch": 48, "loss": 3.316494700860004, "seconds": 75.7338593006134}
+{"lambda": 0.0, "seed": 81103, "epoch": 3, "batch": 64, "loss": 3.309463740128737, "seconds": 79.4706163406372}
+{"completed": {"epoch": 3, "score": [0.6969739037785703, 0.7004926105732068], "mean": 0.6987332571758885, "seconds": 88.12295722961426, "anchor_squared": 30.845123291015625}, "lambda": 0.0, "seed": 81103}
+{"done": 0.0, "seed": 81103, "selection": {"epoch": 3, "source": "/workspace/cx/research_round3/finetune/lambda_0_s81103/epoch3.pt", "mean": 0.6987332571758885}, "peak_bytes": 329324032, "seconds": 88.12784814834595}

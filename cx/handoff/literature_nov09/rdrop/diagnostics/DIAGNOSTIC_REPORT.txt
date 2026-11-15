@@ -1,0 +1,71 @@
+R-DROP CUDA ILLEGAL ADDRESS: BOUNDED DIAGNOSTIC REVIEW
+
+Conclusion: Original illegal-address cause remains unidentified. Private pools are a bounded, numerically neutral hardening measure, not a proven fix.
+
+Failure evidence
+LITRD0_s300 last printed batch 880; the stack points to float(tl) in the next print, an asynchronous synchronization point. The originating operation can be in batches 881-900. First evaluation was scheduled after 1392 batches, so evaluation is not a plausible trigger for this failure. The failed run supplies no predictive evidence.
+
+Completed tests
+1. Original shared pools, original seed/data/LR, fresh model, synchronization after load/replay/optimizer plus deterministic 1–16 MiB allocator churn: PASS, 30000 updates / 1500 full batches, 572.5s, peakallocated1.046GB. All 45 printed losses through 880 agree with the failed run at four decimals. Synchronization can hide a race.
+2. Shared vs private pools over 40 updates (two full batches, new sequences after 20): pass=True. All losses, parameter arrays, gradients and final recurrent state agree exactly; final CUDA RNG state is identical. Peakallocated shared/private=0.981/0.996GB, peakreserved=1.281/2.112GB. These peakreserved values include process caching/JIT history, not isolated steady-state estimates. Timing includes unequal first-use overhead, so is not a performance comparison.
+3. Private pools, original seed/data/LR, fresh model, no added chunk synchronization, same allocator churn: PASS, 30000 updates / 1500 full batches, 211.9s, peakallocated1.044GB. Printed loss comparison: {"printed_batches": 75, "first": 0, "last": 1480, "maximum_rounded_loss_difference": 0.0, "printed_lr_identical": true, "limitation": "Loss comparison is at four decimal places, not an all-parameter comparison."}.
+
+Static review and limits
+- No evident out-of-bounds index in linscan forward/backward for B16,T1000,H192; final64-row tile is masked. This is code review, not a memory-sanitizer proof.
+- Graph state crosses graph boundaries through preallocated, detached copies. Per-graph gradient references remain live and the eager optimizer consumes them before another replay.
+- The baseline also shares graph pools, and previous campaigns completed. PyTorch documentation permits independent shared-pool graphs when outputs are consumed or cloned before the next replay. Therefore shared pool use alone does not establish misuse.
+- model.last_o retains an unused autograd reference for this graph-supported recipe. The AccumulateGrad stream warning occurs in successful runs too. Neither its presence nor removal establishes the original illegal-address cause.
+- Two-process slowdown is consistent with CUDA context overhead but does not establish that concurrency caused memory corruption.
+
+- The original reproduction adds synchronization after load, graph replay and optimizer and may mask an asynchronous race.
+- The private-pool stress has no added per-chunk synchronization, but changes pool ownership, includes allocator churn, omits validation/checkpointing, and uses one diagnostic process. It is not a reproduction of all original runtime conditions.
+- The 40-update parity starts from an existing checkpoint with a fixed data/RNG stream; it proves only those tested updates. Long stress uses a fresh model with the original seed/data/LR schedule.
+- No test here estimates predictive performance; the failed run must not be treated as an ensemble member or scored result.
+- Successful bounded stress cannot rule out a rare driver/runtime/kernel/lifetime defect.
+
+Recommendation
+If parent elects to resume, use one worker and isolated per-graph pools in the R-Drop wrapper, preserving all failed artifacts. This keeps the objective and tested numerics unchanged and avoids unnecessary pool coupling. Do not claim identified root cause. Clearing this unused reference in the isolated R-Drop body is also supported by exact 40-update parity and warning removal; auxiliary-head recipes are outside this validation.
+
+Sources
+https://docs.pytorch.org/docs/2.15/notes/cuda.html#graph-memory-management
+CUDA graph virtual-address lifetime and shared-pool safety conditions; independent-output exception.
+https://github.com/pytorch/pytorch/blob/main/torch/csrc/autograd/input_buffer.cpp
+Meaning of stale autograd capture-stream warning; latest source does not guarantee identical behavior in installed torch2.14.0+cu130.
+
+Unused last_o lifetime control
+Clearing model.last_o immediately after ns=detach(ns) and before loss.backward removes the unused strong autograd reference. Under forced repeated warnings, AccumulateGrad warnings fell from 120 to 0, with exact 40-update parity. This establishes the warning mechanism in this probe, not the illegal-address cause. The combined private-pool+clear_last_o variant has 40-update coverage; the 30000-update async stress tested private pools without clearing.
+{
+  "update_count": 40,
+  "new_sequences_after_updates": 20,
+  "alpha": 0,
+  "seed": 12345,
+  "max_loss_difference": 0.0,
+  "max_weight_difference": 0.0,
+  "max_gradient_difference": 0.0,
+  "final_state_difference": 0.0,
+  "final_rng_identical": true,
+  "arms": {
+    "original_lifetime": {
+      "elapsed_s": 1.8846307559870183,
+      "peak_allocated_gb": 0.978960896,
+      "peak_reserved_gb": 2.078277632,
+      "source_sha256": "20e6fc06df852b30cb01b6cbb1f89e83db7347056cfce9f47696f509251fd4ae",
+      "stream_warning_count": 120,
+      "warning_count": 120,
+      "warnings": [
+        "The AccumulateGrad node's stream does not match the stream of the node that produced the incoming gradient. This may incur unnecessary synchronization and break CUDA graph capture if the AccumulateGrad node's stream is the default stream. This mismatch is caused by an AccumulateGrad node created prior to the current iteration being kept alive. This can happen if the autograd graph is still being kept alive by tensors such as the loss, or if you are using DDP, which will stash a reference to the node. To resolve the mismatch, delete all references to the autograd graph or ensure that DDP initialization is performed under the same stream as subsequent forwards. If the mismatch is intentional, you can use torch.autograd.graph.set_warn_on_accumulate_grad_stream_mismatch(False) to suppress this warning. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/input_buffer.cpp:310.)"
+      ]
+    },
+    "clear_last_o": {
+      "elapsed_s": 0.6210348119493574,
+      "peak_allocated_gb": 0.996000256,
+      "peak_reserved_gb": 2.111832064,
+      "source_sha256": "e8b1686fe4b2fd9c6ec9751c43b511cfb437b7af41a69df730e073eda69f5bae",
+      "stream_warning_count": 0,
+      "warning_count": 0,
+      "warnings": []
+    }
+  },
+  "note": "Both arms use private pools; only clear_last_o drops the unused strong autograd reference before backward. Equality and warning removal do not prove the cause of the crash.",
+  "pass": true
+}

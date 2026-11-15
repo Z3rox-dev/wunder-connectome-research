@@ -1,0 +1,18 @@
+[08:32:46] START OOS_MC6_hz_kd12_r3_s96
+[08:32:46] START OOS_MC4_hz_kd12_r3_s96
+[08:48:21] DONE  OOS_MC6_hz_kd12_r3_s96 (rc=0)
+[08:48:21] DONE  OOS_MC4_hz_kd12_r3_s96 (rc=0)
+[08:48:21] START OOS_G4_hz_kd7_r3_s300
+[08:48:21] START OOS_G4_hz_kd10_r3_s197
+[09:11:29] DONE  OOS_G4_hz_kd7_r3_s300 (rc=0)
+[09:11:30] DONE  OOS_G4_hz_kd10_r3_s197 (rc=0)
+[09:11:30] START OOS INFER
+[09:13:17] DONE  OOS INFER
+[09:13:17] START PROD_C4s300_kd12_hz_r3_s96
+[09:13:17] START PROD_C4s300_kd12_hz_r3_s197
+[09:29:55] DONE  PROD_C4s300_kd12_hz_r3_s197 (rc=0)
+[09:29:56] DONE  PROD_C4s300_kd12_hz_r3_s96 (rc=0)
+[09:29:56] START PROD_C4s300_kd12_hz_r3_s300
+[09:37:19] DONE  PROD_C4s300_kd12_hz_r3_s300 (rc=0)
+SOUP /dev/shm/agy_day/prod_runs/PROD_C4s300_kd12_hz_r3_soup3.pt (3 nets) max|w0-w1|=0.51263
+[09:37:20] ALL DONE

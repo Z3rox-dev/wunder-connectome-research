@@ -1,0 +1,42 @@
+{
+  "stage": "V1 selection+replication only; no V2",
+  "lambda_fixed": 0.01,
+  "epoch_fixed": 3,
+  "results": {
+    "700": {
+      "control": 0.6987332571758885,
+      "anchor": 0.6995382980829675,
+      "delta": 0.0008050409070790021,
+      "paired_sequence_ci95": [
+        -7.64462699801488e-05,
+        0.0017830847529037798
+      ],
+      "regime_deltas": {
+        "0": -0.0004959316097703503,
+        "1": -0.00039862423038034,
+        "2": 0.0020379827428866903,
+        "3": 0.0033339179420261156
+      },
+      "control_sha256": "82347ec8882e7f1a0c02727f9f0b7ee53746a6cebaf5dbe55e5d3b384c7bc5ce",
+      "anchor_sha256": "15206f955e489e6fc329db1e3e86802ae41b73cbc9867936a8b1d71e2292bee9"
+    },
+    "800": {
+      "control": 0.6964621737047656,
+      "anchor": 0.697462051449024,
+      "delta": 0.0009998777442584705,
+      "paired_sequence_ci95": [
+        -0.00021015090013153798,
+        0.002263197536162272
+      ],
+      "regime_deltas": {
+        "0": -0.0005189406708016597,
+        "1": -0.0010023000521840464,
+        "2": 0.0004546106118951676,
+        "3": 0.004703646678483248
+      },
+      "control_sha256": "3d185aa111a24db4240f2104a273af980ac5f512d4506f8c0ccb17fa765fd09a",
+      "anchor_sha256": "24868d3b81ae72cd8ecb5c6408862f077cb0f5c5b57330964ab85718199370d2"
+    }
+  },
+  "caveat": "Both source-model replications use same312V1-tune sequences; interval does not account for tuning or historical dataset reuse; scores are individual models, not a prediction ensemble."
+}

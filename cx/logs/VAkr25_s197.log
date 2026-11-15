@@ -1,0 +1,60 @@
+bin m1 [[-3.89 -2.29 -1.49 -0.7  -0.34 -0.08 -0.02  0.    0.02  0.08  0.33  0.81
+   1.63  2.58  3.96]
+ [-3.89 -2.3  -1.5  -0.71 -0.34 -0.08 -0.02  0.    0.02  0.07  0.33  0.81
+   1.65  2.55  3.96]] m0 [[1.97 1.5  1.22 0.83 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.27 1.59
+  1.99]
+ [1.97 1.51 1.22 0.84 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.28 1.58
+  1.99]]
+Namespace(name='VAkr25_s197', hid=192, layers=2, cell='mingru-H192', proj=0, drop=0.0, epochs=14.0, bs=16, nb=15, fold='', sam=0.0, rw3=1.0, ema=0.0, stdz=0, yclip=0.0, odrop=0.0, innoise=0.0, chunk=1000, lr=0.001, wd=0.01, mse=0.1, maskw='data/train_pm.npy', maskfloor=0.1, nodiff=False, seed=197, teacher='/dev/shm/train_tch12.npy', kd=30.0, addvalid='v1', ple=0, knots=16, evals=0, enc='', f32=-1, nseq=0, aux=0.0, ssl=0.0, dist=1.0, slow='', init='', regime=0.0, mirror='', td=0.0, validonly='', shift=0, aug='', swap=0.0, i1aux=0.0, swapw=1.0, flags=0, unmix=1, fdrop=0.0, taps=0, wpow=1.0, center='', zero='', cew=0.0, evt=0, joint=0, nolabel=False, headmlp=0, fut=0.0, hind2='', hid1=256, hw=1.0, feedh=1, laghack=0, hind=0.0, occ=0.0, b1=0.9, b2=0.999, pmirror=0.5, chrono=0.0, kdanneal=0, gdiag=0, kdext=0.0, seqw='', seqwpow=1.0, tsoft='', tsw=1.0, mh=1, wcw=1.0, plr=0, hawk=0, look='', rblab='', rba=1.0, vrep=3, qimb=0, hier=128, siam=0, sside=48, hskip=0, reset=0, gmom=0.0, hlg=0.0, kdcorr=0.0, qage=0, senc=0, kdyw=0.0, kdws='y', subset='', vkd=1.0, kdreg='0.25,0.25,0.25,2', sx='') 449390
+b 0/9750 loss 9.5938 lr 4.00e-05 t 1s
+b 20/9750 loss 5.8799 lr 4.44e-05 t 7s
+b 40/9750 loss 5.1588 lr 5.67e-05 t 14s
+b 60/9750 loss 4.7831 lr 7.66e-05 t 20s
+b 80/9750 loss 4.5777 lr 1.04e-04 t 26s
+b 100/9750 loss 4.4962 lr 1.38e-04 t 32s
+b 120/9750 loss 4.5103 lr 1.79e-04 t 38s
+b 140/9750 loss 4.5073 lr 2.25e-04 t 45s
+b 160/9750 loss 4.4292 lr 2.76e-04 t 51s
+b 180/9750 loss 4.3782 lr 3.31e-04 t 57s
+b 200/9750 loss 3.9876 lr 3.89e-04 t 63s
+b 220/9750 loss 4.0163 lr 4.50e-04 t 70s
+b 240/9750 loss 3.9658 lr 5.12e-04 t 76s
+b 260/9750 loss 4.0288 lr 5.73e-04 t 82s
+b 280/9750 loss 4.1484 lr 6.34e-04 t 88s
+b 300/9750 loss 4.2812 lr 6.93e-04 t 94s
+b 320/9750 loss 3.8966 lr 7.49e-04 t 100s
+b 340/9750 loss 4.0480 lr 8.02e-04 t 106s
+EVAL {"v1": 0.6825898564721147, "v1_t": [0.6782, 0.687], "v1_all": 0.5074228259415067, "v2": 0.6755795254571069, "v2_t": [0.6685, 0.6826], "v2_all": 0.49964546491603773, "b": 347, "t": 150.78677129745483}
+b 360/9750 loss 3.8488 lr 8.49e-04 t 158s
+b 380/9750 loss 3.8104 lr 8.91e-04 t 170s
+b 400/9750 loss 3.9581 lr 9.27e-04 t 181s
+b 420/9750 loss 4.2165 lr 9.57e-04 t 192s
+b 440/9750 loss 4.0996 lr 9.79e-04 t 204s
+b 460/9750 loss 3.8943 lr 9.93e-04 t 215s
+b 480/9750 loss 3.8441 lr 1.00e-03 t 227s
+b 500/9750 loss 4.1206 lr 1.00e-03 t 239s
+b 520/9750 loss 3.6638 lr 1.00e-03 t 250s
+b 540/9750 loss 3.8461 lr 1.00e-03 t 262s
+b 560/9750 loss 3.5854 lr 1.00e-03 t 273s
+b 580/9750 loss 3.8197 lr 1.00e-03 t 285s
+b 600/9750 loss 4.0700 lr 1.00e-03 t 297s
+b 620/9750 loss 3.4574 lr 9.99e-04 t 309s
+b 640/9750 loss 3.7200 lr 9.99e-04 t 321s
+b 660/9750 loss 4.0880 lr 9.99e-04 t 341s
+b 680/9750 loss 3.7648 lr 9.99e-04 t 357s
+EVAL {"v1": 0.6932051565605891, "v1_t": [0.69, 0.6964], "v1_all": 0.5204426863038702, "v2": 0.6825407417675924, "v2_t": [0.6755, 0.6895], "v2_all": 0.5090482707286683, "b": 695, "t": 412.65961718559265}
+b 700/9750 loss 3.8928 lr 9.99e-04 t 416s
+b 720/9750 loss 3.6844 lr 9.98e-04 t 425s
+b 740/9750 loss 3.8255 lr 9.98e-04 t 434s
+b 760/9750 loss 4.1490 lr 9.98e-04 t 442s
+b 780/9750 loss 3.6551 lr 9.98e-04 t 451s
+b 800/9750 loss 3.6673 lr 9.97e-04 t 459s
+b 820/9750 loss 4.1369 lr 9.97e-04 t 467s
+b 840/9750 loss 4.0080 lr 9.96e-04 t 476s
+b 860/9750 loss 3.7291 lr 9.96e-04 t 484s
+b 880/9750 loss 3.5611 lr 9.96e-04 t 492s
+b 900/9750 loss 3.8617 lr 9.95e-04 t 501s
+b 920/9750 loss 3.7561 lr 9.95e-04 t 509s
+b 940/9750 loss 3.7642 lr 9.94e-04 t 518s
+b 960/9750 loss 3.8153 lr 9.94e-04 t 526s
+b 980/9750 loss 3.4850 lr 9.93e-04 t 534s

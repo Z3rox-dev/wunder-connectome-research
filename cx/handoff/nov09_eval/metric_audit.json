@@ -1,0 +1,86 @@
+{
+  "ids": [
+    0,
+    149,
+    311,
+    527,
+    844,
+    1001,
+    1357,
+    1872
+  ],
+  "local": [
+    0.7404424470735829,
+    0.7390522542202748
+  ],
+  "official": [
+    0.740442447073583,
+    0.739052254220275
+  ],
+  "stream": {
+    "t0": 0.7404424470735829,
+    "t1": 0.739052254220275,
+    "weighted_pearson": 0.739747350646929,
+    "blocks": 8,
+    "blocks_with_scored_rows": 8,
+    "selected_rows": 11289,
+    "effective_scored_rows": 11289,
+    "metric_clip": [
+      -2.0,
+      2.0
+    ],
+    "metric_specification": "global_wp",
+    "aggregation": "mean of two target-wise global clipped Weighted Pearson correlations over all masked rows"
+  },
+  "max_diff": 2.220446049250313e-16,
+  "parquet_alignment": [
+    {
+      "seq": 0,
+      "x_equal_rounded": true,
+      "y_equal": true,
+      "m_equal": true
+    },
+    {
+      "seq": 149,
+      "x_equal_rounded": true,
+      "y_equal": true,
+      "m_equal": true
+    },
+    {
+      "seq": 311,
+      "x_equal_rounded": true,
+      "y_equal": true,
+      "m_equal": true
+    },
+    {
+      "seq": 527,
+      "x_equal_rounded": true,
+      "y_equal": true,
+      "m_equal": true
+    },
+    {
+      "seq": 844,
+      "x_equal_rounded": true,
+      "y_equal": true,
+      "m_equal": true
+    },
+    {
+      "seq": 1001,
+      "x_equal_rounded": true,
+      "y_equal": true,
+      "m_equal": true
+    },
+    {
+      "seq": 1357,
+      "x_equal_rounded": true,
+      "y_equal": true,
+      "m_equal": true
+    },
+    {
+      "seq": 1872,
+      "x_equal_rounded": true,
+      "y_equal": true,
+      "m_equal": true
+    }
+  ]
+}

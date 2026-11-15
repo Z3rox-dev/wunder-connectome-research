@@ -1,0 +1,16 @@
+== VR51 vs VR3 (V2)
+== scored rows
+  seed pair 0: ALL +0.0015 r0 -0.0023 r1 -0.0015 r2 -0.0036 r3 +0.0094 r3noc1 +0.0020
+  seed pair 1: ALL +0.0003 r0 -0.0009 r1 -0.0020 r2 -0.0002 r3 +0.0033 r3noc1 +0.0007
+  seed pair 2: ALL +0.0003 r0 -0.0018 r1 +0.0000 r2 -0.0040 r3 +0.0043 r3noc1 +0.0015
+  seed pair 3: ALL -0.0001 r0 -0.0026 r1 -0.0010 r2 -0.0031 r3 +0.0032 r3noc1 -0.0026
+  ENSEMBLE ref ALL 0.6905 r0 0.8205 r1 0.7788 r2 0.7366 r3 0.4273 r3noc1 0.4555
+  ENSEMBLE new ALL 0.6916 r0 0.8205 r1 0.7791 r2 0.7356 r3 0.4316 r3noc1 0.4552
+== VR31 vs VR3 (V2)
+== scored rows
+  seed pair 0: ALL +0.0036 r0 -0.0009 r1 -0.0002 r2 +0.0000 r3 +0.0138 r3noc1 +0.0060
+  seed pair 1: ALL +0.0017 r0 -0.0004 r1 -0.0003 r2 +0.0017 r3 +0.0065 r3noc1 +0.0036
+  seed pair 2: ALL +0.0015 r0 -0.0012 r1 +0.0015 r2 -0.0007 r3 +0.0064 r3noc1 -0.0002
+  seed pair 3: ALL +0.0024 r0 -0.0007 r1 +0.0015 r2 +0.0001 r3 +0.0082 r3noc1 +0.0008
+  ENSEMBLE ref ALL 0.6905 r0 0.8205 r1 0.7788 r2 0.7366 r3 0.4273 r3noc1 0.4555
+  ENSEMBLE new ALL 0.6925 r0 0.8198 r1 0.7796 r2 0.7370 r3 0.4348 r3noc1 0.4569

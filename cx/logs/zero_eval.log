@@ -1,0 +1,3 @@
+VAz_s96                      valid 0.7001 | train-mix valid 0.6564 | train-holdout 0.6240 | regimes[0.812 0.786 0.743 0.459]
+VAz_s197                     valid 0.7004 | train-mix valid 0.6570 | train-holdout 0.6242 | regimes[0.811 0.786 0.743 0.461]
+ENSEMBLE of all              valid 0.7006 | train-mix valid 0.6571 | train-holdout 0.6246 | regimes[0.812 0.786 0.743 0.461]

@@ -1,0 +1,18 @@
+== cluster c0  (weight share 0.322)
+  age     0-10      w 0.199  minGRU 0.4485  LRU 0.4403  diff -0.0082
+  age    10-64      w 0.344  minGRU 0.4885  LRU 0.4841  diff -0.0044
+  age    64-200     w 0.261  minGRU 0.4581  LRU 0.4514  diff -0.0066
+  age   200-1000    w 0.175  minGRU 0.3673  LRU 0.3551  diff -0.0123
+  age  1000-10000000 w 0.020  minGRU 0.4359  LRU 0.3674  diff -0.0685
+== cluster c1  (weight share 0.257)
+  age     0-10      w 0.166  minGRU 0.4297  LRU 0.4300  diff +0.0003
+  age    10-64      w 0.294  minGRU 0.4547  LRU 0.4599  diff +0.0052
+  age    64-200     w 0.284  minGRU 0.4266  LRU 0.4308  diff +0.0041
+  age   200-1000    w 0.237  minGRU 0.3241  LRU 0.3527  diff +0.0285
+  age  1000-10000000 w 0.019  minGRU 0.1617  LRU 0.2153  diff +0.0536
+== cluster c2  (weight share 0.421)
+  age     0-10      w 0.252  minGRU 0.4519  LRU 0.4456  diff -0.0062
+  age    10-64      w 0.380  minGRU 0.4943  LRU 0.4913  diff -0.0030
+  age    64-200     w 0.242  minGRU 0.4451  LRU 0.4385  diff -0.0066
+  age   200-1000    w 0.115  minGRU 0.4178  LRU 0.4216  diff +0.0038
+  age  1000-10000000 w 0.011  minGRU 0.4076  LRU 0.4501  diff +0.0425

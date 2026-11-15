@@ -1,0 +1,61 @@
+{
+  "review_date_utc": "2026-11-09T18:15:39.568670+00:00",
+  "scope": "Two supplemental external cases. Primary sources only. Static code audit; no external code execution or GPU use.",
+  "challenges": [
+    {
+      "id": "numerai_classic_continuous",
+      "kind": "ongoing tournament, no single final winner",
+      "metric": "Versioned ranking-based correlation and contribution metrics; not Connectome weighted Pearson.",
+      "version_caution": "Historical v4/v5 era schema differs from current v6 date/numerai_ticker. Current documentation announces a scoring transition; per-round configuration remains authoritative.",
+      "evidence_level": "Official schema, metric definitions and historical benchmark procedure; no participant winner ablation claimed.",
+      "local_overlap": {
+        "script": "/workspace/cx/plots/neutral_test.py",
+        "registry": "/workspace/cx/PLAN.md:162",
+        "method": "Train-fitted partial feature neutralization on large-tick rows, alpha 0/.25/.5/1.",
+        "registered_result": "Negative -.002 to -.064; source logs not rediscovered and not rerun in this audit.",
+        "limitation": "Does not test every possible neutralizer selection or live per-era transform."
+      },
+      "decision": "No new training. Preserve whole-sequence validation, chronology caveat and source-versioned metrics. Do not impose arbitrary era purge on seq_ix.",
+      "cpu_inference": "Fixed linear correction O(D) would be causal but already negative in tested form; full era neutralization requires unavailable batch context.",
+      "urls": [
+        "https://github.com/numerai/docs/blob/master/numerai-tournament/data.md",
+        "https://docs.numer.ai/numerai-tournament/data",
+        "https://docs.numer.ai/numerai-tournament/scoring/correlation-corr",
+        "https://docs.numer.ai/numerai-tournament/scoring",
+        "https://docs.numer.ai/numerai-tournament/scoring/feature-neutral-correlation",
+        "https://docs.numer.ai/numerai-tournament/models"
+      ]
+    },
+    {
+      "id": "jpx_tokyo_stock_exchange_2022",
+      "kind": "completed competition",
+      "metric": "Sharpe of daily ranked long-short portfolio spread; full daily cross-section.",
+      "evidence_level": "Organizer winner list plus primary first-place README and notebook, read statically.",
+      "rank": 1,
+      "organizer_private_score": 0.381,
+      "repo_commit": "7f88951692364be603be5cd042ff42b8a64697f8",
+      "model": "sklearn LinearRegression",
+      "static_observation": "Train-wide zscore before split, daily-batch zscore at inference, ungrouped ffill/bfill; no execution and no causal claim about effect on rank.",
+      "decision": "No architecture or preprocessing transfer proposed. Current-sequence full normalization would violate our causal information boundary.",
+      "cpu_inference": "Source reports runtimes, but neither those nor simple model size certify Connectome full pipeline runtime.",
+      "primary_files": [
+        {
+          "file": "supplement_sources/jpx1_README.md",
+          "sha256": "e10f64fa71b894858415df10a72aee5b474c37a951cd8149007952e655273562"
+        },
+        {
+          "file": "supplement_sources/jpx1_jpx-regression.ipynb",
+          "sha256": "2965759e753ad7225b193177db621765245d869764ae5450f35b553886d0d7d8"
+        }
+      ],
+      "urls": [
+        "https://www.kaggle.com/competitions/jpx-tokyo-stock-exchange-prediction/overview/evaluation",
+        "https://github.com/J-Quants/JPXTokyoStockExchangePrediction",
+        "https://raw.githubusercontent.com/J-Quants/JPXTokyoStockExchangePrediction/7f88951692364be603be5cd042ff42b8a64697f8/winner-models/1st/README.md",
+        "https://raw.githubusercontent.com/J-Quants/JPXTokyoStockExchangePrediction/7f88951692364be603be5cd042ff42b8a64697f8/winner-models/1st/jpx-regression.ipynb"
+      ]
+    }
+  ],
+  "cross_case_caution": "Known cross-sectional dates differ from anonymous independent sequences. Winner placement is not isolated component causality.",
+  "no_training_authorized_by_this_file": true
+}

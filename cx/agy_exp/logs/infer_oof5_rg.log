@@ -1,0 +1,47 @@
+Loaded /workspace/cx/agy_exp/runs/OOF5R_f0.pt | w15=[0.0, 0.0, 0.0, 0.85]
+Loaded /workspace/cx/agy_exp/runs/OOF5R_f1.pt | w15=[0.0, 0.0, 0.0, 0.85]
+[rg:v2(f0+f1)] 384/937 t=24.3s
+[rg:v2(f0+f1)] 768/937 t=47.4s
+[rg:v2(f0+f1)] 937/937 t=58.2s
+Loaded /workspace/cx/agy_exp/runs/OOF5R_f2.pt | w15=[0.0, 0.0, 0.0, 0.85]
+Loaded /workspace/cx/agy_exp/runs/OOF5R_f3.pt | w15=[0.0, 0.0, 0.0, 0.85]
+[rg:v1(f2+f3)] 384/936 t=81.2s
+[rg:v1(f2+f3)] 768/936 t=104.0s
+[rg:v1(f2+f3)] 936/936 t=114.0s
+[VALID OOF rg] ALL=0.69853 V1=0.70319 V2=0.69396 V2_r=[0.81761, 0.78382, 0.74244, 0.44022]
+SAVED /dev/shm/agy_ct5/valid_oof5_rg.npy t=115.5s
+Loaded /workspace/cx/agy_exp/runs/OOF5R_f0.pt | w15=[0.0, 0.0, 0.0, 0.85]
+[rg:tr_val_0] 384/2654 t=127.6s
+[rg:tr_val_0] 768/2654 t=139.8s
+[rg:tr_val_0] 1152/2654 t=151.7s
+[rg:tr_val_0] 1536/2654 t=163.8s
+[rg:tr_val_0] 1920/2654 t=175.9s
+[rg:tr_val_0] 2304/2654 t=187.8s
+[rg:tr_val_0] 2654/2654 t=198.8s
+Loaded /workspace/cx/agy_exp/runs/OOF5R_f1.pt | w15=[0.0, 0.0, 0.0, 0.85]
+[rg:tr_val_1] 384/2651 t=210.9s
+[rg:tr_val_1] 768/2651 t=223.1s
+[rg:tr_val_1] 1152/2651 t=234.9s
+[rg:tr_val_1] 1536/2651 t=247.0s
+[rg:tr_val_1] 1920/2651 t=259.2s
+[rg:tr_val_1] 2304/2651 t=271.1s
+[rg:tr_val_1] 2651/2651 t=282.1s
+Loaded /workspace/cx/agy_exp/runs/OOF5R_f2.pt | w15=[0.0, 0.0, 0.0, 0.85]
+[rg:tr_val_2] 384/2651 t=294.4s
+[rg:tr_val_2] 768/2651 t=306.2s
+[rg:tr_val_2] 1152/2651 t=318.2s
+[rg:tr_val_2] 1536/2651 t=330.4s
+[rg:tr_val_2] 1920/2651 t=342.4s
+[rg:tr_val_2] 2304/2651 t=354.5s
+[rg:tr_val_2] 2651/2651 t=365.4s
+Loaded /workspace/cx/agy_exp/runs/OOF5R_f3.pt | w15=[0.0, 0.0, 0.0, 0.85]
+[rg:tr_val_3] 384/2651 t=377.6s
+[rg:tr_val_3] 768/2651 t=389.6s
+[rg:tr_val_3] 1152/2651 t=401.5s
+[rg:tr_val_3] 1536/2651 t=413.5s
+[rg:tr_val_3] 1920/2651 t=425.6s
+[rg:tr_val_3] 2304/2651 t=437.6s
+[rg:tr_val_3] 2651/2651 t=448.4s
+[HOLD OOF rg] ALL=0.63391 r=[0.7287, 0.6738, 0.6374, 0.5074]
+SAVED /dev/shm/agy_ct5/train_oof5_rg.npy t=450.8s
+INFER_CT5_OOF_DONE rg

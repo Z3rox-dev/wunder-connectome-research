@@ -1,0 +1,3 @@
+VAkrDC20_s96                 valid 0.7017 | train-mix valid 0.6576 | train-holdout 0.6257 | regimes[0.816 0.789 0.749 0.457]
+VAlxDC20_s96                 valid 0.7022 | train-mix valid 0.6583 | train-holdout 0.6243 | regimes[0.816 0.790 0.749 0.459]
+ENSEMBLE of all              valid 0.7025 | train-mix valid 0.6585 | train-holdout 0.6256 | regimes[0.817 0.790 0.750 0.459]

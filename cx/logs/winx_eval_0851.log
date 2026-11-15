@@ -1,0 +1,4 @@
+L3BG80_s96                   valid 0.7052 | train-mix valid 0.6617 | train-holdout 0.6226 | regimes[0.819 0.791 0.748 0.467]
+L3BG80_s600                  valid 0.7038 | train-mix valid 0.6600 | train-holdout 0.6218 | regimes[0.818 0.790 0.744 0.465]
+L3BG80_s700                  valid 0.7055 | train-mix valid 0.6620 | train-holdout 0.6217 | regimes[0.819 0.791 0.748 0.467]
+ENSEMBLE of all              valid 0.7064 | train-mix valid 0.6629 | train-holdout 0.6239 | regimes[0.820 0.792 0.750 0.468]

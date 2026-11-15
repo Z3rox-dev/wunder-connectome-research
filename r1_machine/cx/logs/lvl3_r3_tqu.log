@@ -1,0 +1,53 @@
+r3 TQU.npy split v2: rows 861995, seqs 346, base 0.4353
+reference (correction by model direction bin only): -0.00277
+   n_q        bins 8: alone +0.00081   x direction -0.00222  (over reference +0.00055)
+   age        bins 8: alone -0.00072   x direction -0.00244  (over reference +0.00033)
+   mv3        bins 3: alone -0.00145   x direction -0.00250  (over reference +0.00027)
+   spread     bins 2: alone -0.00120   x direction -0.00277  (over reference +0.00000)
+   a_wasbid   bins 8: alone -0.00096   x direction -0.00301  (over reference -0.00024)
+   a_held     bins 8: alone -0.00137   x direction -0.00320  (over reference -0.00042)
+   mv1        bins 3: alone -0.00139   x direction -0.00348  (over reference -0.00071)
+   zig        bins 3: alone -0.00189   x direction -0.00359  (over reference -0.00081)
+   mv4        bins 3: alone -0.00136   x direction -0.00412  (over reference -0.00135)
+   mv2        bins 4: alone -0.00268   x direction -0.00450  (over reference -0.00172)
+   last_q     bins 4: alone -0.00160   x direction -0.00472  (over reference -0.00195)
+   lvb        bins 8: alone -0.00300   x direction -0.00484  (over reference -0.00207)
+   hi100      bins 5: alone -0.00085   x direction -0.00509  (over reference -0.00231)
+   b_lost     bins 8: alone -0.00204   x direction -0.00525  (over reference -0.00247)
+   a_lost     bins 8: alone -0.00017   x direction -0.00535  (over reference -0.00258)
+   b_vis      bins 8: alone -0.00072   x direction -0.00568  (over reference -0.00290)
+   dva_mem    bins 8: alone -0.00359   x direction -0.00568  (over reference -0.00291)
+   imb        bins 8: alone -0.00334   x direction -0.00578  (over reference -0.00301)
+   hi20       bins 6: alone -0.00278   x direction -0.00708  (over reference -0.00431)
+   lo100      bins 5: alone -0.00280   x direction -0.00723  (over reference -0.00446)
+   a_since    bins 6: alone -0.00324   x direction -0.00743  (over reference -0.00466)
+   nstay      bins 8: alone -0.00387   x direction -0.00751  (over reference -0.00474)
+   net32      bins 6: alone -0.00332   x direction -0.00783  (over reference -0.00506)
+   lo20       bins 6: alone -0.00375   x direction -0.00807  (over reference -0.00530)
+   dvb_mem    bins 8: alone -0.00315   x direction -0.00838  (over reference -0.00560)
+   lva        bins 8: alone -0.00416   x direction -0.00838  (over reference -0.00561)
+   b_held     bins 8: alone -0.00284   x direction -0.00856  (over reference -0.00579)
+   net8       bins 6: alone -0.00370   x direction -0.00896  (over reference -0.00618)
+   b_wasask   bins 8: alone -0.00369   x direction -0.00922  (over reference -0.00645)
+   loall      bins 8: alone -0.00293   x direction -0.00922  (over reference -0.00645)
+   b_since    bins 6: alone -0.00473   x direction -0.00934  (over reference -0.00657)
+   a_lastvol  bins 8: alone -0.00376   x direction -0.00948  (over reference -0.00670)
+   a_vis      bins 8: alone -0.00600   x direction -0.00976  (over reference -0.00699)
+   a_maxvol   bins 8: alone -0.00597   x direction -0.01032  (over reference -0.00755)
+   pup_a      bins 8: alone -0.00426   x direction -0.01049  (over reference -0.00772)
+   pup_q      bins 8: alone -0.00708   x direction -0.01084  (over reference -0.00807)
+   lastdur_q  bins 8: alone -0.00359   x direction -0.01125  (over reference -0.00848)
+   b_lastvol  bins 8: alone -0.00478   x direction -0.01141  (over reference -0.00864)
+   mlogdur_q  bins 8: alone -0.00454   x direction -0.01200  (over reference -0.00922)
+   pup_b      bins 8: alone -0.00714   x direction -0.01207  (over reference -0.00929)
+   since_q    bins 8: alone -0.00666   x direction -0.01236  (over reference -0.00958)
+   hiall      bins 8: alone -0.00494   x direction -0.01373  (over reference -0.01096)
+   b_maxvol   bins 8: alone -0.00788   x direction -0.01424  (over reference -0.01146)
+   mlogdur    bins 8: alone -0.00728   x direction -0.01434  (over reference -0.01156)
+GBM ctrl  (14 feat, 30s): 50 rounds -0.00169  150 rounds -0.00535  400 rounds -0.01163
+      top gain: age 0.140, mv4 0.131, mv2 0.118, mv1 0.114, lvb 0.101, mv3 0.098, lva 0.077, p0 0.057, p1 0.047, imb 0.043, net8 0.038, net32 0.033, zig 0.000, spread 0.000
+GBM lvl   (44 feat, 49s): 50 rounds -0.00306  150 rounds -0.00918  400 rounds -0.01885
+      top gain: age 0.071, a_maxvol 0.068, mv4 0.056, b_lastvol 0.050, b_maxvol 0.047, since_q 0.045, mlogdur_q 0.044, mv3 0.042, mv2 0.041, lvb 0.030, hiall 0.027, a_since 0.026, b_wasask 0.026, a_wasbid 0.026
+50 rounds, per fold lvl - ctrl: +0.0024 -0.0035 -0.0054 -0.0019 +0.0014
+150 rounds, per fold lvl - ctrl: +0.0023 -0.0085 -0.0132 -0.0067 +0.0075
+400 rounds, per fold lvl - ctrl: -0.0018 -0.0095 -0.0205 -0.0141 +0.0096

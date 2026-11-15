@@ -1,0 +1,6 @@
+r3 halves 2175 2191
+INFER_TRAIN_DONE /dev/shm/cln/OA_R (2191, 20000, 2) 124s
+INFER_TRAIN_DONE /dev/shm/cln/OB_R (2175, 20000, 2) 133s
+INFER_TRAIN_DONE /dev/shm/cln/OA_G (2191, 20000, 2) 160s
+INFER_TRAIN_DONE /dev/shm/cln/OB_G (2175, 20000, 2) 159s
+OQ2r teacher written on 4366 fit r3 sequences (cross-fitted members + TQU)

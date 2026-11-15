@@ -1,0 +1,12 @@
+{
+  "stream_vs_batch_max_error": 0.0,
+  "future_perturbation_unchanged": true,
+  "reset_equivalence": true,
+  "metric_max_error": 0.0,
+  "all_memory_finite": true,
+  "cache_bytes": 248360960,
+  "new_V2_extraction_in_fit": 0,
+  "V1_causal_regime_mismatches": 0,
+  "projected_anchor_max_error_vs_oldcache": 0.00188446044921875,
+  "PCA_note": "0.001884 max coordinate error versus NumPy projection of earlier BF16 hidden cache; current residual h/logits reuse old cache exactly for fit. Both memory variants use same numerical extraction."
+}

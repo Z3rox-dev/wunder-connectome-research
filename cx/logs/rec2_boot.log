@@ -1,0 +1,6 @@
+V2       VAk10_s96            - VA_s96              : diff -0.00045  95% CI [-0.00196, +0.00097]  P(diff>0) 0.26
+V2       VAk60_s96            - VA_s96              : diff +0.00027  95% CI [-0.00049, +0.00104]  P(diff>0) 0.77
+valid    VAk10_s96            - VA_s96              : diff +0.00582  95% CI [+0.00464, +0.00703]  P(diff>0) 1.00
+valid    VAk60_s96            - VA_s96              : diff -0.00331  95% CI [-0.00398, -0.00265]  P(diff>0) 0.00
+holdout  VAk10_s96            - VA_s96              : diff +0.00081  95% CI [-0.00091, +0.00258]  P(diff>0) 0.81
+holdout  VAk60_s96            - VA_s96              : diff +0.00103  95% CI [-0.00004, +0.00220]  P(diff>0) 0.97

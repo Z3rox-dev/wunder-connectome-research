@@ -1,0 +1,22 @@
+Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.
+Have fun!
+Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.
+Have fun!
+== RT118  md5 176d0654f1ffaffbf7d329a8efed4b11  files: mgu16x.c mgu16x_avx2.so solution.py weights.npz wlob5_c.c 
+shipped .so has_vnni = 1 NO_VNNI env = None
+   side a: finite True  max err 0.00000  mean err 0.000000  rows>5e-3 0/300  ref rms 0.8549  first bad row -1
+   side b: finite True  max err 0.00000  mean err 0.000000  rows>5e-3 0/300  ref rms 0.8631  first bad row -1
+shipped .so has_vnni = 0 NO_VNNI env = 1
+   side a: finite True  max err 0.00000  mean err 0.000000  rows>5e-3 0/300  ref rms 0.8549  first bad row -1
+   side b: finite True  max err 0.00000  mean err 0.000000  rows>5e-3 0/300  ref rms 0.8631  first bad row -1
+   without the shipped .so (gcc 11 fallback): STARTS OK
+orig r0  35.7 r1  49.1 r2  49.7 r3  47.9 us/row | valid-mix average 46.0
+RT118 r0  84.6 r1  83.9 r2  85.8 r3  58.1 us/row | valid-mix average 74.9
+orig r0  35.4 r1  48.8 r2  48.2 r3  47.8 us/row | valid-mix average 45.5
+RT118 r0  53.2 r1  51.8 r2  53.1 r3  55.0 us/row | valid-mix average 53.6
+   predictions finite: True  max |p| 1.968
+ZCHECK_DONE RT118
+=== WLOB_NO_VNNI=1 AVX2 run 1 ===
+RT118 r0  60.5 r1  62.9 r2  71.2 r3  88.5 us/row | valid-mix average 73.9
+=== WLOB_NO_VNNI=1 AVX2 run 2 ===
+RT118 r0  92.5 r1  91.7 r2  88.9 r3  45.5 us/row | valid-mix average 74.0

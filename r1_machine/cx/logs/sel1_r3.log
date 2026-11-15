@@ -1,0 +1,5 @@
+r3: 351 V1 sequences, rows 2080545 (854184 scored); AUC of pm for the mask (weighted) 0.9473
+--- direction: logloss causal on scored rows 0.44715, on unscored rows 0.38383; change when the model may see the mask bit (negative = the mask carries label information): all rows -0.00005+-0.00008   SCORED rows +0.00017+-0.00018   unscored rows -0.00008+-0.00009
+    P(target) by belief bin, scored vs unscored: 0.129/0.128  0.180/0.061  0.409/0.439  0.747/0.744  0.835/0.969  0.872/0.860
+--- run: logloss causal on scored rows 0.54030, on unscored rows 0.32586; change when the model may see the mask bit (negative = the mask carries label information): all rows +0.00013+-0.00008   SCORED rows -0.00012+-0.00017   unscored rows +0.00017+-0.00009
+    P(target) by belief bin, scored vs unscored: 0.394/0.317  0.233/0.078  0.296/0.209  0.262/0.229  0.265/0.042  0.417/0.342

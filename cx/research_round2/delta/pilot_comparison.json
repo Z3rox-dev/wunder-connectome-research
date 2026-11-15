@@ -1,0 +1,17 @@
+{
+  "scope": "pilot V1 checkpoint-selection subset, NOT independent confirmation",
+  "mingru": [
+    0.6689403065756473,
+    0.6777503001093824
+  ],
+  "delta": [
+    0.6714531924938002,
+    0.6777827190706537
+  ],
+  "difference": 0.0012726524397120853,
+  "conditional_sequence_bootstrap_ci95": [
+    -0.0027263676976113137,
+    0.004900128833397664
+  ],
+  "sequences": 192
+}

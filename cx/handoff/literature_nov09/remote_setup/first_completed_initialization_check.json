@@ -1,0 +1,12 @@
+{
+  "name": "LITDAE0_s300",
+  "state": "complete",
+  "exit_code": 0,
+  "seconds": 542.6118640848435,
+  "end": "2026-11-09T18:55:33.140445+00:00",
+  "dscale_bit_identical_to_local_reference": true,
+  "dscale_max_abs": 0.0,
+  "m1_bit_identical": true,
+  "m0_bit_identical": true,
+  "gpu_initialized": false
+}

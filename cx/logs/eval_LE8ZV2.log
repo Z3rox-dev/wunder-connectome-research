@@ -1,0 +1,5 @@
+LE8ZV2_s700                  valid 0.6890 | train-mix valid 0.6431 | train-holdout 0.6238 | regimes[0.807 0.777 0.734 0.434]
+LE8ZV2_s800                  valid 0.6900 | train-mix valid 0.6449 | train-holdout 0.6221 | regimes[0.806 0.776 0.738 0.438]
+LE8ZV2_s900                  valid 0.6906 | train-mix valid 0.6451 | train-holdout 0.6225 | regimes[0.807 0.777 0.734 0.439]
+LE8ZV2_s1000                 valid 0.6903 | train-mix valid 0.6448 | train-holdout 0.6227 | regimes[0.807 0.777 0.735 0.438]
+ENSEMBLE of all              valid 0.6922 | train-mix valid 0.6470 | train-holdout 0.6259 | regimes[0.809 0.779 0.738 0.441]

@@ -1,0 +1,38 @@
+{
+  "stage": "V1 only; fixed epoch3",
+  "results": [
+    {
+      "parent_seed": 700,
+      "scores": {
+        "full": 0.6987332571758885,
+        "anchor": 0.6995382980829675,
+        "head": 0.6989021529550505
+      },
+      "anchor_minus_head": 0.0006361451279169872,
+      "head_minus_full": 0.00016889577916201493,
+      "head_body_bitwise_unchanged": true,
+      "head_checkpoint_sha256": "39c7cddfb7e3bdb74ca1259976226eb6735a07a063eaa7904da0effd0c6008c2",
+      "anchor_minus_head_conditional_ci95": [
+        -0.000839677945181494,
+        0.0020793062648094334
+      ]
+    },
+    {
+      "parent_seed": 800,
+      "scores": {
+        "full": 0.6964621737047656,
+        "anchor": 0.697462051449024,
+        "head": 0.6969182203156912
+      },
+      "anchor_minus_head": 0.0005438311333327839,
+      "head_minus_full": 0.00045604661092557564,
+      "head_body_bitwise_unchanged": true,
+      "head_checkpoint_sha256": "e92b7340d3c9169727c88929c178794007d75992d47152b2aee34fd27d43c6e8",
+      "anchor_minus_head_conditional_ci95": [
+        -0.0012479405289197456,
+        0.002247214931389892
+      ]
+    }
+  ],
+  "caveat": "Both models share V1-tune used in first-stage selection; bootstrap conditional, not untouched confirmation."
+}

@@ -1,0 +1,122 @@
+{
+  "LITRP0_s300:2026-11-09T17:45:51.419320+00:00": {
+    "name": "LITRP0_s300",
+    "status": "/workspace/cx/handoff/literature_nov09/methods/results/LITRP0_s300.status.json",
+    "checkpoint_sha256": "ec887f9ff44c37bd3cd0d4d3ac614ce24722ae3d1ea7cfda3818a5fc88063f95"
+  },
+  "LITRP1_s300:2026-11-09T17:47:36.427105+00:00": {
+    "name": "LITRP1_s300",
+    "status": "/workspace/cx/handoff/literature_nov09/methods/results/LITRP1_s300.status.json",
+    "checkpoint_sha256": "1bf2e9e9a38c485f856ffc723522ae0cfc0319dd1116105e6bc811e475bcf687"
+  },
+  "LITRD1_s300:2026-11-09T17:33:58.310150+00:00": {
+    "name": "LITRD1_s300",
+    "status": "/workspace/cx/handoff/literature_nov09/rdrop/results/LITRD1_s300.status.json",
+    "checkpoint_sha256": "1795af85a8c0d3fc7e826509ba5f6b7993f3411b5d89144ab3cbc5ef2b91fe86"
+  },
+  "LITRP0_s400:2026-11-09T17:49:16.435524+00:00": {
+    "name": "LITRP0_s400",
+    "status": "/workspace/cx/handoff/literature_nov09/methods/results/LITRP0_s400.status.json",
+    "checkpoint_sha256": "6ee5b5d1668675c36e41f71b5a703743e384f38cb5263e3649a98e846c40c7dc"
+  },
+  "LITRP1_s400:2026-11-09T17:51:01.444291+00:00": {
+    "name": "LITRP1_s400",
+    "status": "/workspace/cx/handoff/literature_nov09/methods/results/LITRP1_s400.status.json",
+    "checkpoint_sha256": "86f2039be45ce83be3e3eae6f8d05b019cbd2cc5e463c66de0d0f460bdf0ede4"
+  },
+  "LITRP0_s500:2026-11-09T17:52:41.452701+00:00": {
+    "name": "LITRP0_s500",
+    "status": "/workspace/cx/handoff/literature_nov09/methods/results/LITRP0_s500.status.json",
+    "checkpoint_sha256": "2dab43ab8950006b8c6bb1a4968bf57d9a78e66e2a8673869c0960c8a757279c"
+  },
+  "LITRP1_s500:2026-11-09T17:54:26.461254+00:00": {
+    "name": "LITRP1_s500",
+    "status": "/workspace/cx/handoff/literature_nov09/methods/results/LITRP1_s500.status.json",
+    "checkpoint_sha256": "454d003b18d1b59b6fd761dd0c0a1a13d18dc7a4218cbe27937570d0ecab0d7b"
+  },
+  "LITRP0_s600:2026-11-09T17:56:06.469247+00:00": {
+    "name": "LITRP0_s600",
+    "status": "/workspace/cx/handoff/literature_nov09/methods/results/LITRP0_s600.status.json",
+    "checkpoint_sha256": "fe4e3b825d6cf2e9af9c8ccfd66ff70d93b1ce522585c2e32b5771b6d5cd9ddc"
+  },
+  "LITRP1_s600:2026-11-09T17:57:51.477388+00:00": {
+    "name": "LITRP1_s600",
+    "status": "/workspace/cx/handoff/literature_nov09/methods/results/LITRP1_s600.status.json",
+    "checkpoint_sha256": "2c39a0fce9d5935adeb95acb77ee21bc33ddb29ff5e8661e61e643aaca774ee9"
+  },
+  "LITRD0_s300:2026-11-09T18:12:07.968416+00:00": {
+    "name": "LITRD0_s300",
+    "status": "/workspace/cx/handoff/literature_nov09/rdrop/results/LITRD0_s300.status.json",
+    "checkpoint_sha256": "60540f5096e141be710f55631f7125213d6497298afbd9c6388fbea0b0ab76e2"
+  },
+  "LITRD0_s400:2026-11-09T18:25:47.989922+00:00": {
+    "name": "LITRD0_s400",
+    "status": "/workspace/cx/handoff/literature_nov09/rdrop/results/LITRD0_s400.status.json",
+    "checkpoint_sha256": "dec26f169c45a4fa4588443f3d88ad865cf308350c27a7d5bd9648154aaf3ac3"
+  },
+  "LITRD1_s400:2026-11-09T18:39:28.005109+00:00": {
+    "name": "LITRD1_s400",
+    "status": "/workspace/cx/handoff/literature_nov09/rdrop/results/LITRD1_s400.status.json",
+    "checkpoint_sha256": "bf9005a1d641e3633814a40d3c6bfa1af8c8ece2ebf1e879aa3ac242c56f4b6c"
+  },
+  "LITRD0_s500:2026-11-09T18:53:28.027809+00:00": {
+    "name": "LITRD0_s500",
+    "status": "/workspace/cx/handoff/literature_nov09/rdrop/results/LITRD0_s500.status.json",
+    "checkpoint_sha256": "56e1a2784e223fc36711bb4e40b33af79c171884f8cabf5f0c2f9d9e2bfdd6bb"
+  },
+  "LITDAE0_s300:2026-11-09T18:55:33.140445+00:00": {
+    "name": "LITDAE0_s300",
+    "status": "/workspace/cx/handoff/literature_nov09/dae/results/LITDAE0_s300.status.json",
+    "checkpoint_sha256": "940aad1421f11c7ea6c9a9d2ed3763129b92f1b54cede6a2e03c89df0321629e"
+  },
+  "LITDAE1_s300:2026-11-09T19:04:19.509814+00:00": {
+    "name": "LITDAE1_s300",
+    "status": "/workspace/cx/handoff/literature_nov09/dae/results/LITDAE1_s300.status.json",
+    "checkpoint_sha256": "6d2de2289409a00d65333cd187540e0bdb6ba72a9a1409b4a8345b430ebf2f1c"
+  },
+  "LITRD1_s500:2026-11-09T19:07:08.048133+00:00": {
+    "name": "LITRD1_s500",
+    "status": "/workspace/cx/handoff/literature_nov09/rdrop/results/LITRD1_s500.status.json",
+    "checkpoint_sha256": "6159e49ae9c54c3dcaa58d945280a8b35ffe617ec6cf563c8ee319fc382ed34d"
+  },
+  "LITDAE0_s400:2026-11-09T19:12:50.826459+00:00": {
+    "name": "LITDAE0_s400",
+    "status": "/workspace/cx/handoff/literature_nov09/dae/results/LITDAE0_s400.status.json",
+    "checkpoint_sha256": "23677746fe2fd38f983982269b4340d0b51d4cefe59d248a45b2949479f306ea"
+  },
+  "LITRD0_s600:2026-11-09T19:20:48.063791+00:00": {
+    "name": "LITRD0_s600",
+    "status": "/workspace/cx/handoff/literature_nov09/rdrop/results/LITRD0_s600.status.json",
+    "checkpoint_sha256": "26af3029e92cc07b9995eb659eef7cae49321f67aacebb0bb05b50174fdeb464"
+  },
+  "LITDAE1_s400:2026-11-09T19:21:37.259467+00:00": {
+    "name": "LITDAE1_s400",
+    "status": "/workspace/cx/handoff/literature_nov09/dae/results/LITDAE1_s400.status.json",
+    "checkpoint_sha256": "9b5e324811ad104369637a6649a40a81b91064ae00ce1e3c8f903a97082dd86a"
+  },
+  "LITDAE0_s500:2026-11-09T19:30:18.624484+00:00": {
+    "name": "LITDAE0_s500",
+    "status": "/workspace/cx/handoff/literature_nov09/dae/results/LITDAE0_s500.status.json",
+    "checkpoint_sha256": "b104998c81b866303e8a1de8941bcf49bb544bae2d73a1d9782c56bd72e4f862"
+  },
+  "LITRD1_s600:2026-11-09T19:34:28.085920+00:00": {
+    "name": "LITRD1_s600",
+    "status": "/workspace/cx/handoff/literature_nov09/rdrop/results/LITRD1_s600.status.json",
+    "checkpoint_sha256": "c5f6700d700e4ddf860c4e8c570da243ccf4656eb4448f69d158706594dc2f41"
+  },
+  "LITDAE1_s500:2026-11-09T19:38:45.127653+00:00": {
+    "name": "LITDAE1_s500",
+    "status": "/workspace/cx/handoff/literature_nov09/dae/results/LITDAE1_s500.status.json",
+    "checkpoint_sha256": "949505e2f16b0fc6e6504d15bbba853d52c8c8659c73124db45992ca0893f1c0"
+  },
+  "LITDAE0_s600:2026-11-09T19:46:56.584715+00:00": {
+    "name": "LITDAE0_s600",
+    "status": "/workspace/cx/handoff/literature_nov09/dae/results/LITDAE0_s600.status.json",
+    "checkpoint_sha256": "5f6105174197a444f853951269a38f0888ef45d5f2bdd9fe103ef3ff29685a66"
+  },
+  "LITDAE1_s600:2026-11-09T19:55:03.080767+00:00": {
+    "name": "LITDAE1_s600",
+    "status": "/workspace/cx/handoff/literature_nov09/dae/results/LITDAE1_s600.status.json",
+    "checkpoint_sha256": "a22f1e6f7dc174fabf542e0c8f799db568c885b91456c34916a44d61a29b0743"
+  }
+}

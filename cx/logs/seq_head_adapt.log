@@ -1,0 +1,7 @@
+STETT_s96_last base ALLV 0.6931
+delay 200 lam 10 w q F p: ALLV 0.6936 | r0 0.8083 r1 0.7797 r2 0.7383 r3 0.4451
+delay 200 lam 10 w q F all: ALLV 0.6822 | r0 0.8029 r1 0.7722 r2 0.7264 r3 0.4201
+delay 200 lam 100 w q F all: ALLV 0.6936 | r0 0.8084 r1 0.7795 r2 0.7382 r3 0.4453
+delay 200 lam 1 w q F all: ALLV 0.6544 | r0 0.7912 r1 0.7527 r2 0.7040 r3 0.3655
+delay 200 lam 10 w 1 F all: ALLV 0.6868 | r0 0.8009 r1 0.7715 r2 0.7190 r3 0.4392
+delay 1000 lam 10 w q F all: ALLV 0.6800 | r0 0.8039 r1 0.7718 r2 0.7270 r3 0.4113

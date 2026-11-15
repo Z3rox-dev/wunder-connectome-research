@@ -1,0 +1,38 @@
+LE8VR31b_s700                valid 0.7000 | train-mix valid 0.6551 | train-holdout 0.6221 | regimes[0.817 0.789 0.750 0.450]
+LE8VR31b_s800                valid 0.6998 | train-mix valid 0.6548 | train-holdout 0.6234 | regimes[0.818 0.789 0.749 0.449]
+Traceback (most recent call last):
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 786, in _savez
+    format.write_array(fid, val,
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_format_impl.py", line 777, in write_array
+    fp.write(chunk.tobytes('C'))
+  File "/venv/main/lib/python3.12/zipfile/__init__.py", line 1237, in write
+    self._fileobj.write(data)
+OSError: [Errno 28] No space left on device
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/venv/main/lib/python3.12/zipfile/__init__.py", line 1995, in close
+    self._write_end_record()
+  File "/venv/main/lib/python3.12/zipfile/__init__.py", line 2093, in _write_end_record
+    self.fp.flush()
+OSError: [Errno 28] No space left on device
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/cx/eval_mix.py", line 20, in <module>
+    v,h=get(n); rep(n,v,h); acc=(v,h) if acc is None else (acc[0]+v,acc[1]+h)
+        ^^^^^^
+  File "/workspace/cx/eval_mix.py", line 14, in get
+    v=predict(m,VX,np.arange(1873),bs=32); h=predict(m,X,idh,bs=32); np.savez(f,v=v.astype(np.float16),h=h.astype(np.float16)); return v,h
+                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 673, in savez
+    _savez(file, args, kwds, False, allow_pickle=allow_pickle)
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 790, in _savez
+    zipf.close()
+  File "/venv/main/lib/python3.12/zipfile/__init__.py", line 1999, in close
+    self._fpclose(fp)
+  File "/venv/main/lib/python3.12/zipfile/__init__.py", line 2099, in _fpclose
+    fp.close()
+OSError: [Errno 28] No space left on device

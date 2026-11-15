@@ -1,0 +1,22 @@
+{
+  "lane": "um",
+  "state": "complete",
+  "start": "2026-11-09T10:57:34.837465+00:00",
+  "upstream": {
+    "supervisor_program": "cx_nov09_precision",
+    "runner_pid": 1378189,
+    "runner_start_ticks": 144722156,
+    "model_prefix": "N9UM",
+    "status_directory": "/workspace/cx/handoff/nov09/results",
+    "seeds": [
+      300,
+      400
+    ]
+  },
+  "dependency_complete": "2026-11-09T11:27:55.269943+00:00",
+  "models": [
+    "N9IL_s300",
+    "N9IL_s400"
+  ],
+  "end": "2026-11-09T12:11:55.328613+00:00"
+}

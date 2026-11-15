@@ -1,0 +1,50 @@
+{
+  "source_checkpoint": "/workspace/cx/runs/LE8TM_s700_last.pt",
+  "source_sha256": "2265af09cf51e778c96de25c396e0903904a950b2dbb25789acee970c0d9c6f5",
+  "source_log": "/workspace/cx/logs/LE8TM_s700.log",
+  "source_training": "Train fit only, kd=0,vrep=0, fixed _last checkpoint",
+  "legacy_auxiliary_caveat": "Original Unmix and train mask model retained; their provenance is unchanged from round2.",
+  "split_seed": 91339,
+  "seed": 81103,
+  "lambdas": [
+    0.01
+  ],
+  "epochs": 3,
+  "batch_size": 8,
+  "chunk_length": 1000,
+  "full_sequence_length": 20000,
+  "warmup_zero_weight": 99,
+  "optimizer": "AdamW lr2e-4 wd.01 fused, OneCycle max2e-4 pct_start.05 final_div50",
+  "loss": "wcorr_loss + .1 weightedMSE + sum_target_CE; rr=.1+trueMask; w=abs(clipped_y)*rr; y clip\u00b12, p clipped in wcorr_loss but unclipped in MSE, as common recipe",
+  "anchor": "Original old body parameters anchor .01/2 sumdistance\u00b2, excluding head, unchanged. New W also .01/2 sumdistance\u00b2; spline delta .01/2 sumdelta\u00b2 in log-slope units.",
+  "decoder": "m1,m0 buffers fixed from source; no recalibration",
+  "checkpoint_candidates": [
+    3
+  ],
+  "selection": "epoch3 fixed; select best candidate only if greater than existing L2-SP control + .0002; tie chooses w",
+  "v2_policy": "Do not read V2 until choice lock written; historical V2 reuse acknowledged",
+  "new_rentals": 0,
+  "source_hashes": {
+    "/workspace/cx/research_round3/finetune/unmix_screen.py": "344b7069275965712d469461b5efad0aaf72647ca6a754c3e2dfbda0219ca6fa",
+    "/workspace/cx/research_round3/finetune/unmix_adapt.py": "75f037ad81a42fb4b9114e00714dcc6a8c164611d2c5abf1bdf9ebf20d487097",
+    "/workspace/cx/research_round3/finetune/experiment.py": "ecb71a8ad28278909a82fe154b4035c40302974c5628d99c1dcb7f1b3386f4e6",
+    "/workspace/cx/research_round3/finetune/recovered_common.py": "59665459a0bc8c1a289f476410036e757d510465538a9f63d75089f46b1901f1"
+  },
+  "created_utc": "2026-11-03T23:15:14.228874+00:00",
+  "stage": "new representation screen; source700, same624/312 split, no V2",
+  "modes": [
+    "w",
+    "w_spline"
+  ],
+  "control_path": "/workspace/cx/research_round3/finetune/lambda_0.01_s81103/epoch3.pt",
+  "control_sha256": "15206f955e489e6fc329db1e3e86802ae41b73cbc9867936a8b1d71e2292bee9",
+  "control_score": 0.6995382980829675,
+  "advance_threshold": 0.6997382980829675,
+  "new_representation": "W0..W3 trainable484weights; w_spline adds one K-vector of log-slope deltas per block, shared over11 columns",
+  "spline": "sl=sl0*exp(delta); cum=cum0+[0,cumsum(sl-sl0)]*(b-a)/K; delta starts0; positive slopes, original continuity rounding retained",
+  "optimizer_new_params": "same AdamW2e-4 wd.01 for all new parameters; same global gradclip1 includes new parameters",
+  "fixed_buffers": "all other buffers, including sl/cum source baseline, mu/sd/dsd, decoder and scale; effective sl/cum materialized only for output checkpoint",
+  "export": "only original state keys/cfg; no inference operation or architecture change; ordinary loader reads W/sl/cum as buffers",
+  "hard_features": "argmax and sign remain hard; gradients through s,ds,dominance only; no STE",
+  "preflight_sha256": "529c3d2b9e98cb775b1af158dbf26eedc1add3cde21103c816f45a49118fcaef"
+}

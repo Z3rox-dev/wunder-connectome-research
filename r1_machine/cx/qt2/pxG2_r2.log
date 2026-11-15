@@ -1,0 +1,22 @@
+r2: 60 seqs, echo-pattern transitions 123454, sign combos (bid+a, ask+e): {(1, 1): 61638, (0, 0): 61816}, load 1s
+it  0: kept 1.000 | relative residual quantiles 50/90/99% (kept): [0.3686 0.7901 0.7901] | all: [0.3686 0.7901]
+it  5: kept 1.000 | relative residual quantiles 50/90/99% (kept): [0.0769 0.1152 0.2301] | all: [0.0769 0.1152]
+it 10: kept 1.000 | relative residual quantiles 50/90/99% (kept): [0.0416 0.0486 0.105 ] | all: [0.0416 0.0486]
+it 15: kept 0.598 | relative residual quantiles 50/90/99% (kept): [0.0103 0.0124 0.048 ] | all: [0.0124 0.1335]
+it 20: kept 0.599 | relative residual quantiles 50/90/99% (kept): [0.0087 0.0102 0.0461] | all: [0.0102 0.1296]
+it 25: kept 0.599 | relative residual quantiles 50/90/99% (kept): [0.0079 0.009  0.0439] | all: [0.009 0.124]
+it 30: kept 0.599 | relative residual quantiles 50/90/99% (kept): [0.0072 0.008  0.0421] | all: [0.008  0.1189]
+it 35: kept 0.575 | relative residual quantiles 50/90/99% (kept): [0.0037 0.0046 0.0046] | all: [0.0046 0.1796]
+exact it 0: inliers 0.259 | residual/|w| quantiles over inliers 50/90/99%: [0.003  0.0192 0.0192] | |k| counts {np.int64(1): np.int64(20871), np.int64(2): np.int64(11089)}
+exact it 1: inliers 0.472 | residual/|w| quantiles over inliers 50/90/99%: [0. 0. 0.] | |k| counts {np.int64(1): np.int64(47136), np.int64(2): np.int64(11145)}
+exact it 2: inliers 0.643 | residual/|w| quantiles over inliers 50/90/99%: [0. 0. 0.] | |k| counts {np.int64(1): np.int64(67953), np.int64(2): np.int64(11314), np.int64(3): np.int64(132)}
+exact it 3: inliers 0.643 | residual/|w| quantiles over inliers 50/90/99%: [0. 0. 0.] | |k| counts {np.int64(1): np.int64(67953), np.int64(2): np.int64(11314), np.int64(3): np.int64(132)}
+exact it 4: inliers 0.643 | residual/|w| quantiles over inliers 50/90/99%: [0. 0. 0.] | |k| counts {np.int64(1): np.int64(67953), np.int64(2): np.int64(11314), np.int64(3): np.int64(132)}
+exact it 5: inliers 0.643 | residual/|w| quantiles over inliers 50/90/99%: [0. 0. 0.] | |k| counts {np.int64(1): np.int64(67953), np.int64(2): np.int64(11314), np.int64(3): np.int64(132)}
+exact it 6: inliers 0.643 | residual/|w| quantiles over inliers 50/90/99%: [0. 0. 0.] | |k| counts {np.int64(1): np.int64(67953), np.int64(2): np.int64(11314), np.int64(3): np.int64(132)}
+exact it 7: inliers 0.643 | residual/|w| quantiles over inliers 50/90/99%: [0. 0. 0.] | |k| counts {np.int64(1): np.int64(67953), np.int64(2): np.int64(11314), np.int64(3): np.int64(132)}
+FINAL: share of echo-pattern transitions with residual < 1e-3 / 1e-2 / 5e-2: [np.float64(0.6495), np.float64(0.6496), np.float64(0.6496)] | per-column abs error over those <1e-2 (quantile 99%): 3.086471256352752e-07
+knots visited: 93 | dq < -1e-3: 9 | dq ~ 0 (plateaus, <1e-3): 90 | dq max: 0.0003004998657954979
+w bid: [-0.      0.      0.     -0.      0.0001 -0.      0.7197 -0.     -0.      1.     -0.    ] 
+w ask: [ 0.      0.0002  0.      0.      0.      0.     -0.0001 -0.      0.      0.     -0.    ] 
+|w|^2 bid, ask: 1.518027771085421 4.0946941856255614e-08

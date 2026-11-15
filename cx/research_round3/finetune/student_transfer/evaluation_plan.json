@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-11-03T22:46:34.323678+00:00",
+  "training_protocol": "/workspace/cx/research_round3/finetune/student_transfer_protocol.json",
+  "training_protocol_sha256": "68e60fe0619979fbb2b6ba76aab29a467860911a97566cb32232ac4655920c3d",
+  "source_seeds": [
+    96,
+    197
+  ],
+  "models": [
+    "original",
+    "fullft",
+    "combined"
+  ],
+  "pair_weights": [
+    0.5,
+    0.5
+  ],
+  "primary": "combined_pair minus fullft_pair",
+  "secondary": [
+    "combined_pair minus original_pair",
+    "fullft_pair minus original_pair"
+  ],
+  "epochs": 3,
+  "selection": "none; all methods and epoch fixed in training protocol",
+  "metric": "Global clipped y/p\u00b12, abs(clipped y), true valid_m after99 warmup, mean2targets",
+  "bootstrap_count": 3000,
+  "bootstrap_seed": 112103,
+  "regime_diagnostics": "causal classifier from first99 feature rows, never target labels or routing",
+  "conditioning": "Additional transfer endpoint, execution triggered by positive but inconclusive clean-parent V2; CIs descriptive, not pristine independent confirmation",
+  "no_train_hold400": "Both original STETT students saw all Train, including hold400",
+  "script_sha256": "7ab9dd7ffa3fbc74e92414429d880322467bb4c3236bd88174268a973c9c9332"
+}

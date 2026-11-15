@@ -1,0 +1,33 @@
+[32mActivated conda/uv virtual environment at [36m/venv/main[0m
+rs/rs_run.sh: line 19: logs/RS09.log: No space left on device
+grep: logs/RS09.log: No such file or directory
+rs/rs_run.sh: line 19: logs/RS11.log: No space left on device
+rs/rs_run.sh: line 19: logs/RS13.log: No space left on device
+grep: logs/RS11.log: No such file or directory
+grep: logs/RS13.log: No such file or directory
+rs/rs_run.sh: line 19: logs/RS15.log: No space left on device
+rs/rs_run.sh: line 19: logs/RS17.log: No space left on device
+grep: logs/RS15.log: No such file or directory
+grep: logs/RS17.log: No such file or directory
+rs/rs_run.sh: line 19: logs/RS19.log: No space left on device
+rs/rs_run.sh: line 19: logs/RS21.log: No space left on device
+grep: logs/RS19.log: No such file or directory
+grep: logs/RS21.log: No such file or directory
+rs/rs_run.sh: line 19: logs/RS23.log: No space left on device
+rs/rs_run.sh: line 19: logs/RS25.log: No space left on device
+grep: logs/RS23.log: No such file or directory
+grep: logs/RS25.log: No such file or directory
+rs/rs_run.sh: line 19: logs/RS27.log: No space left on device
+rs/rs_run.sh: line 19: logs/RS29.log: No space left on device
+grep: logs/RS27.log: No such file or directory
+grep: logs/RS29.log: No such file or directory
+rs/rs_run.sh: line 19: logs/RS31.log: No space left on device
+rs/rs_run.sh: line 19: logs/RS33.log: No space left on device
+grep: logs/RS31.log: No such file or directory
+grep: logs/RS33.log: No such file or directory
+rs/rs_run.sh: line 19: logs/RS35.log: No space left on device
+rs/rs_run.sh: line 19: logs/RS37.log: No space left on device
+grep: logs/RS35.log: No such file or directory
+grep: logs/RS37.log: No such file or directory
+rs/rs_run.sh: line 19: logs/RS39.log: No space left on device
+grep: logs/RS39.log: No such file or directory

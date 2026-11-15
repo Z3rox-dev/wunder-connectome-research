@@ -1,0 +1,21 @@
+== scored rows
+  seed pair 0: ALL +0.0003 r0 -0.0029 r1 -0.0022 r2 -0.0006 r3 +0.0055 r3noc1 +0.0017
+  seed pair 1: ALL +0.0002 r0 -0.0021 r1 -0.0009 r2 -0.0012 r3 +0.0038 r3noc1 +0.0026
+  seed pair 2: ALL -0.0014 r0 -0.0031 r1 +0.0006 r2 -0.0007 r3 -0.0022 r3noc1 -0.0025
+  seed pair 3: ALL +0.0000 r0 -0.0010 r1 +0.0003 r2 -0.0028 r3 +0.0016 r3noc1 +0.0024
+  ENSEMBLE ref ALL 0.6932 r0 0.8091 r1 0.7791 r2 0.7392 r3 0.4432 r3noc1 0.4563
+  ENSEMBLE new ALL 0.6930 r0 0.8071 r1 0.7789 r2 0.7381 r3 0.4451 r3noc1 0.4571
+== unscored rows
+  seed pair 0: ALL +0.0011 r0 -0.0024 r1 -0.0008 r2 +0.0063 r3 +0.0071 r3noc1 +0.0063
+  seed pair 1: ALL -0.0000 r0 -0.0037 r1 -0.0016 r2 +0.0009 r3 +0.0056 r3noc1 +0.0066
+  seed pair 2: ALL -0.0001 r0 -0.0019 r1 +0.0017 r2 -0.0000 r3 -0.0022 r3noc1 -0.0042
+  seed pair 3: ALL +0.0004 r0 +0.0001 r1 +0.0006 r2 +0.0013 r3 +0.0004 r3noc1 +0.0048
+  ENSEMBLE ref ALL 0.5024 r0 0.5545 r1 0.4929 r2 0.3795 r3 0.2206 r3noc1 0.2249
+  ENSEMBLE new ALL 0.5029 r0 0.5525 r1 0.4933 r2 0.3821 r3 0.2230 r3noc1 0.2279
+== all rows
+  seed pair 0: ALL +0.0010 r0 -0.0025 r1 -0.0010 r2 +0.0057 r3 +0.0063 r3noc1 +0.0046
+  seed pair 1: ALL +0.0000 r0 -0.0033 r1 -0.0015 r2 +0.0007 r3 +0.0049 r3noc1 +0.0052
+  seed pair 2: ALL -0.0003 r0 -0.0022 r1 +0.0015 r2 -0.0001 r3 -0.0021 r3noc1 -0.0035
+  seed pair 3: ALL +0.0004 r0 -0.0002 r1 +0.0006 r2 +0.0010 r3 +0.0008 r3noc1 +0.0040
+  ENSEMBLE ref ALL 0.5317 r0 0.6064 r1 0.5292 r2 0.3992 r3 0.2810 r3noc1 0.2839
+  ENSEMBLE new ALL 0.5321 r0 0.6044 r1 0.5295 r2 0.4014 r3 0.2832 r3noc1 0.2862

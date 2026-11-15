@@ -1,0 +1,94 @@
+RICERCA SCIENTIFICA E CHALLENGE — CONFRONTI COMPLETI
+
+VERDETTO: nessun miglioramento robusto sulla ricetta forte e nessuna leva
+dell'ordine +0.002. Replay non supera il gate dello screen; R-Drop recupera
+parte del danno del proprio controllo dropout ma resta circa alla baseline;
+il denoising produce risultati peggiori nella ricetta provata. Nessun nuovo
+teacher, trasferimento di produzione o pacchetto promosso. RT80/RT70a restano
+i riferimenti di produzione, con i punteggi pubblici storici invariati.
+
+23 lavori accademici citati con diversa profondità di lettura; 14 schede
+di challenge/torneo (13 esterne + Connectome). Non una revisione esaustiva
+o una replica di tutti i lavori. Fonti e decisioni: RESEARCH_SYNTHESIS.txt.
+
+24 training completati: 8 adattamenti replay di una epoca, 8 training
+R-Drop e 8 training denoising con epochs=8. Un tentativo R-Drop fallito
+prima della prima valutazione per errore CUDA è archiviato separatamente.
+La causa resta non identificata; guardie runtime e prove di parità sono
+documentate. Nessun nuovo punteggio pubblico è prodotto da questi confronti.
+
+REPLAY DEL GRADIENTE — V1 SOLTANTO
+Ensemble controllo 0.696199195, gradiente 0.696284233, parent 0.696292745.
+ensemble_gradient_vs_control: +0.000085038, IC95 [-0.000136247, +0.000303984].
+ensemble_gradient_vs_parent: -0.000008511, IC95 [-0.000254826, +0.000224808].
+Gate preregistrato superato: False.
+Il risultato riguarda adattamento di una epoca, non ogni possibile training da zero.
+
+RDROP — QUATTRO SEMI PER BRACCIO
+BF16, bs4/chunk1000:
+  alpha0: ALL 0.693034087, V2 0.689835254, clean737 0.691488428
+  alpha1: ALL 0.693209873, V2 0.690245975, clean737 0.691976270
+  alpha1_vs_alpha0, V2: +0.000410721, IC95 [-0.000362888, +0.001274134]
+  alpha1_vs_homogeneous_LE8T4, V2: +0.000053148, IC95 [-0.000797802, +0.000865484]
+  alpha0_vs_homogeneous_LE8T4, V2: -0.000357572, IC95 [-0.001284488, +0.000513740]
+  alpha1_vs_legacy_LE8T8, V2: -0.000092685, IC95 [-0.000911674, +0.000728417]
+  alpha0_vs_legacy_LE8T8, V2: -0.000503406, IC95 [-0.001381252, +0.000380884]
+  Delta candidato-controllo V2 per seme: 300: -0.000045767, 400: +0.000717536, 500: -0.000321396, 600: +0.001754084
+FP32 senza TF32, bs4/chunk1000:
+  alpha0: ALL 0.693195862, V2 0.689608733, clean737 0.691386819
+  alpha1: ALL 0.693375727, V2 0.690034869, clean737 0.691888039
+  alpha1_vs_alpha0, V2: +0.000426136, IC95 [-0.000388300, +0.001316004]
+  alpha1_vs_homogeneous_LE8T4, V2: -0.000124887, IC95 [-0.000993033, +0.000744225]
+  alpha0_vs_homogeneous_LE8T4, V2: -0.000551023, IC95 [-0.001540092, +0.000367328]
+  alpha1_vs_legacy_LE8T8, V2: -0.000303791, IC95 [-0.001202860, +0.000637254]
+  alpha0_vs_legacy_LE8T8, V2: -0.000729927, IC95 [-0.001670470, +0.000214348]
+  Delta candidato-controllo V2 per seme: 300: -0.000054034, 400: +0.000889185, 500: -0.000427124, 600: +0.001780599
+
+DAE — QUATTRO SEMI PER BRACCIO
+BF16, bs4/chunk1000:
+  alpha0: ALL 0.692883186, V2 0.689920656, clean737 0.691548616
+  alpha1: ALL 0.691878399, V2 0.688732310, clean737 0.690533930
+  alpha1_vs_alpha0, V2: -0.001188346, IC95 [-0.002686407, +0.000397180]
+  alpha1_vs_homogeneous_LE8T4, V2: -0.001460516, IC95 [-0.002964997, +0.000107274]
+  alpha0_vs_homogeneous_LE8T4, V2: -0.000272170, IC95 [-0.001115556, +0.000556519]
+  alpha1_vs_legacy_LE8T8, V2: -0.001606350, IC95 [-0.003065810, -0.000051655]
+  alpha0_vs_legacy_LE8T8, V2: -0.000418004, IC95 [-0.001161963, +0.000322092]
+  Delta candidato-controllo V2 per seme: 300: -0.000330543, 400: -0.000673587, 500: -0.001601171, 600: -0.000907419
+FP32 senza TF32, bs4/chunk1000:
+  alpha0: ALL 0.693065019, V2 0.689680855, clean737 0.691396513
+  alpha1: ALL 0.691798001, V2 0.688703843, clean737 0.690585678
+  alpha1_vs_alpha0, V2: -0.000977012, IC95 [-0.002340497, +0.000471495]
+  alpha1_vs_homogeneous_LE8T4, V2: -0.001455913, IC95 [-0.002880673, +0.000077356]
+  alpha0_vs_homogeneous_LE8T4, V2: -0.000478901, IC95 [-0.001309388, +0.000307773]
+  alpha1_vs_legacy_LE8T8, V2: -0.001634817, IC95 [-0.003039164, -0.000145730]
+  alpha0_vs_legacy_LE8T8, V2: -0.000657805, IC95 [-0.001492930, +0.000173251]
+  Delta candidato-controllo V2 per seme: 300: -0.000425277, 400: -0.000394398, 500: -0.001491494, 600: -0.000447188
+
+COME INTERPRETARE I NUMERI
+Alpha1-alpha0 isola la loss aggiuntiva; il confronto con LE8T misura utilità
+rispetto alla ricetta precedente. Sono due domande diverse. Entrambe le
+precisioni, tutti i semi e i confronti prefissati sono riportati.
+LE8T4 è il controllo con inferenza omogenea. Legacy8 usa otto membri e
+cache BF16 storiche con shape/storage diversi: riferimento supplementare.
+IC95: resampling appaiato di sequenze intere, condizionato ai modelli.
+V2 è storicamente riutilizzata; gli intervalli non correggono tutta la
+ricerca precedente né misurano tutta la variabilità fra training.
+clean737 e i regimi sono diagnostici. Non sono nuovi test finali intatti.
+I report JSON separati includono tutti i regimi e la provenienza delle cache.
+
+ESECUZIONE E CORREZIONI
+R-Drop eseguito sulla box principale; DAE sulla seconda RTX4090 già accesa,
+con ambiente copiato, dati SHA256 identici e smoke GPU locale/remoto al bit.
+Nessun nuovo noleggio. Import dei checkpoint verificato; inferenza finale
+sulla box principale. Dettagli: remote_setup/ e campaign_manifest.json.
+Il brief RT80 è stato corretto: i cinque pesi effettivi usano floor .1 nel
+passo F, non zero. validonly=v1 usa pesi uniformi; validonly=true usa la
+vera maschera su V1. Alcuni vecchi teacher OOF hanno antenati V2 e non
+costituiscono un giudice V2 pulito. Queste scoperte non sono nuovi score.
+
+ARTEFATTI
+summary.json: risultati strutturati e tutti i confronti fissati.
+campaign_manifest.json: 24 run, tempi, hash e tentativo fallito distinto.
+RESEARCH_SYNTHESIS.txt: fonti, metodi, ragioni delle selezioni e dei rifiuti.
+READOUT_GUIDE.txt: metrica, controlli, incertezza e limiti della promozione.
+PRODUCTION_TRANSFER_PLAN.txt: passi condizionati a una leva confermata.

@@ -1,0 +1,11 @@
+r3 STW4T_s96.npy split v2: scored rows 861995, seq 346; rows with age >= 150: 0.203, >= 300: 0.097
+    baselines for direction: LOGISTIC on (p0, p1) AUC 0.8266 logloss 0.50654 | GBM on (p0, p1, pd, ps) AUC 0.8617 logloss 0.45553
+--- direction: base rate 0.527; belief+ctrl logloss 0.45371 AUC 0.8637  | AUC by age all 0.8637 age<20 0.9421 20-150 0.8146 150-500 0.7658 >=500 0.7092
+  + BK0        (30 feat, 16s) AUC 0.8615 | logloss change (negative = information): all +0.00365+-0.00141  age<20 +0.00352+-0.00051  20-150 +0.00370+-0.00144  150-500 +0.00606+-0.00399  >=500 -0.00403+-0.01254  | top: pd 0.35, p1 0.17, ps 0.16, bk_im00 0.06, imb 0.03, p0 0.03
+  + XB         (50 feat, 22s) AUC 0.8629 | logloss change (negative = information): all +0.00109+-0.00064  age<20 +0.00168+-0.00029  20-150 +0.00185+-0.00075  150-500 +0.00057+-0.00200  >=500 -0.00860+-0.00570  | top: pd 0.38, ps 0.20, p1 0.19, imb 0.10, lva 0.02, p0 0.02
+  + ALLBK      (80 feat, 26s) AUC 0.8615 | logloss change (negative = information): all +0.00356+-0.00137  age<20 +0.00367+-0.00052  20-150 +0.00389+-0.00140  150-500 +0.00556+-0.00402  >=500 -0.00697+-0.01274  | top: pd 0.35, p1 0.17, ps 0.16, bk_im00 0.05, imb 0.04, p0 0.03
+    baselines for run: LOGISTIC on (p0, p1) AUC 0.6104 logloss 0.58807 | GBM on (p0, p1, pd, ps) AUC 0.6710 logloss 0.55182
+--- run: base rate 0.299; belief+ctrl logloss 0.55170 AUC 0.6788  | AUC by age all 0.6788 age<20 0.7755 20-150 0.5814 150-500 0.5411 >=500 0.5832
+  + BK0        (30 feat, 16s) AUC 0.6689 | logloss change (negative = information): all +0.00489+-0.00148  age<20 +0.00315+-0.00048  20-150 +0.00321+-0.00142  150-500 +0.00821+-0.00528  >=500 +0.02294+-0.01231  | top: age 0.27, ps 0.13, p0 0.06, p1 0.06, bk_a09 0.03, lva 0.02
+  + XB         (50 feat, 21s) AUC 0.6784 | logloss change (negative = information): all +0.00051+-0.00062  age<20 +0.00151+-0.00030  20-150 +0.00024+-0.00073  150-500 -0.00359+-0.00196  >=500 +0.00848+-0.00630  | top: age 0.35, ps 0.18, p0 0.07, p1 0.07, lva 0.03, net32 0.03
+  + ALLBK      (80 feat, 23s) AUC 0.6676 | logloss change (negative = information): all +0.00548+-0.00145  age<20 +0.00363+-0.00047  20-150 +0.00330+-0.00137  150-500 +0.00996+-0.00526  >=500 +0.02489+-0.01215  | top: age 0.28, ps 0.12, p0 0.06, p1 0.06, bk_a09 0.03, lva 0.03

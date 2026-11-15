@@ -1,0 +1,22 @@
+r3: 60 seqs, echo-pattern transitions 194407, sign combos (bid+a, ask+e): {(0, 0): 97722, (1, 1): 96685}, load 2s
+it  0: kept 1.000 | relative residual quantiles 50/90/99% (kept): [0.3445 0.7136 0.7856] | all: [0.3445 0.7136]
+it  5: kept 1.000 | relative residual quantiles 50/90/99% (kept): [0.0517 0.1333 0.1882] | all: [0.0517 0.1333]
+it 10: kept 1.000 | relative residual quantiles 50/90/99% (kept): [0.0221 0.0423 0.0764] | all: [0.0221 0.0423]
+it 15: kept 0.639 | relative residual quantiles 50/90/99% (kept): [0.0096 0.0226 0.0702] | all: [0.0224 0.0914]
+it 20: kept 0.639 | relative residual quantiles 50/90/99% (kept): [0.0045 0.0154 0.0537] | all: [0.0135 0.0817]
+it 25: kept 0.639 | relative residual quantiles 50/90/99% (kept): [0.0038 0.0138 0.0476] | all: [0.0115 0.0768]
+it 30: kept 0.639 | relative residual quantiles 50/90/99% (kept): [0.0036 0.0132 0.0447] | all: [0.0111 0.0741]
+it 35: kept 0.353 | relative residual quantiles 50/90/99% (kept): [0. 0. 0.] | all: [0.7443 0.833 ]
+exact it 0: inliers 0.353 | residual/|w| quantiles over inliers 50/90/99%: [0. 0. 0.] | |k| counts {np.int64(1): np.int64(68667)}
+exact it 1: inliers 0.389 | residual/|w| quantiles over inliers 50/90/99%: [0.     0.     0.0032] | |k| counts {np.int64(1): np.int64(75543)}
+exact it 2: inliers 0.389 | residual/|w| quantiles over inliers 50/90/99%: [0. 0. 0.] | |k| counts {np.int64(1): np.int64(75543)}
+exact it 3: inliers 0.389 | residual/|w| quantiles over inliers 50/90/99%: [0. 0. 0.] | |k| counts {np.int64(1): np.int64(75543)}
+exact it 4: inliers 0.389 | residual/|w| quantiles over inliers 50/90/99%: [0. 0. 0.] | |k| counts {np.int64(1): np.int64(75543)}
+exact it 5: inliers 0.389 | residual/|w| quantiles over inliers 50/90/99%: [0. 0. 0.] | |k| counts {np.int64(1): np.int64(75543)}
+exact it 6: inliers 0.389 | residual/|w| quantiles over inliers 50/90/99%: [0. 0. 0.] | |k| counts {np.int64(1): np.int64(75543)}
+exact it 7: inliers 0.389 | residual/|w| quantiles over inliers 50/90/99%: [0. 0. 0.] | |k| counts {np.int64(1): np.int64(75543)}
+FINAL: share of echo-pattern transitions with residual < 1e-3 / 1e-2 / 5e-2: [np.float64(0.5676), np.float64(0.5677), np.float64(0.5677)] | per-column abs error over those <1e-2 (quantile 99%): 5.776753110531274e-06
+knots visited: 87 | dq < -1e-3: 0 | dq ~ 0 (plateaus, <1e-3): 94 | dq max: 0.20000545182948243
+w bid: [ 0.     -0.      0.      0.     -0.0008 -0.      0.3     0.0008 -0.      1.      0.    ] 
+w ask: [ 0. -0. -0.  0.  0. -0.  0. -0. -0. -0. -0.] 
+|w|^2 bid, ask: 1.08999476805477 8.841337287233872e-20

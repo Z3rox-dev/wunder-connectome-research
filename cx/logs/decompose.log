@@ -1,0 +1,26 @@
+(A) base score on 240 valid seqs: all 0.6685 | large tick 0.4406 | other regimes 0.7926
+   swap i0 bid prices   : all -0.0132 | large tick -0.0087 | other -0.0193
+   swap i0 ask prices   : all -0.0154 | large tick -0.0148 | other -0.0185
+   swap i0 bid volumes  : all -0.0493 | large tick -0.1057 | other -0.0234
+   swap i0 ask volumes  : all -0.0574 | large tick -0.1398 | other -0.0255
+   swap i0 trade price  : all -0.0116 | large tick -0.0220 | other -0.0090
+   swap i0 trade volume : all -0.0069 | large tick -0.0098 | other -0.0070
+   swap i1 prices       : all -0.0043 | large tick -0.0049 | other -0.0047
+   swap i1 volumes      : all -0.0030 | large tick -0.0054 | other -0.0020
+   swap i1 trades       : all -0.0125 | large tick -0.0024 | other -0.0225
+   swap a0              : all -0.0032 | large tick -0.0076 | other -0.0015
+   swap a1              : all -0.0003 | large tick -0.0009 | other -0.0001
+   swap a2              : all -0.0024 | large tick -0.0061 | other -0.0008
+   swap a3              : all -0.0023 | large tick -0.0066 | other -0.0003
+   swap a4              : all -0.0047 | large tick -0.0123 | other -0.0014
+   swap a5              : all -0.0007 | large tick -0.0018 | other -0.0002
+   swap a6              : all -0.0174 | large tick -0.0386 | other -0.0098
+   swap a7              : all -0.0016 | large tick -0.0028 | other -0.0013
+(B) share of the output sensitivity coming from inputs k rows back (|grad x input std|, 48 seqs x 3 anchor rows)
+   large tick   : lag 0 0.127 | 1-5 0.196 | 6-20 0.115 | 21-100 0.165 | 101-500 0.207 | 501-2047 0.191
+   other regimes: lag 0 0.078 | 1-5 0.176 | 6-20 0.096 | 21-100 0.157 | 101-500 0.244 | 501-2047 0.250
+Traceback (most recent call last):
+  File "/workspace/cx/plots/decompose.py", line 87, in <module>
+    P_ = np.stack([P0[np.searchsorted(ALL, s)][r] for s, r in META])
+                   ~~^^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: index 240 is out of bounds for axis 0 with size 240

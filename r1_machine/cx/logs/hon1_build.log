@@ -1,0 +1,15 @@
+Replaced A_mg: ['runs_h/STQU_s96.pt', 'runs_h/STQU_s197.pt'] [[0.65, 0.65, 0.65], [0.35, 0.35, 0.35]] qtd: [0, 1]
+BUILT /workspace/out/submission_HON1.zip (9.50 MB) tags=('a', 'b') selftest=True
+-rw-rw-r-- 1 root root 9956627 Nov 13 02:14 /workspace/out/submission_HON1.zip
+
+/workspace/out/HON1:
+total 9900
+drwxrwxr-x 3 root root     146 Nov 13 02:14 .
+drwxrwxr-x 5 root root    4096 Nov 13 02:14 ..
+drwxrwxr-x 2 root root      46 Nov 13 02:14 __pycache__
+-rw-rw-r-- 1 root root   23352 Nov 13 02:14 mgu16x.c
+-rwxrwxr-x 1 root root  165552 Nov 13 02:14 mgu16x_avx2.so
+-rw-rw-r-- 1 root root   15712 Nov 13 02:14 solution.py
+-rw-rw-r-- 1 root root 9844279 Nov 13 02:14 weights.npz
+-rw-rw-r-- 1 root root   74236 Nov 13 02:14 wlob4_c.c
+BUILD_DONE

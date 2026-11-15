@@ -1,0 +1,17 @@
+saved runs_x/IP2_n15_y10.pt | w15 = [0.55, 0.45, 0.35, 1.0]
+IP2_n15_y10: done (42s)
+INFER_HOLD_DONE
+INFER_DONE IP2_n15_y10 amp 78s
+saved runs_x/SPV_kd15_y10.pt | w15 = [0.55, 0.45, 0.35, 1.0]
+SPV_kd15_y10: done (29s)
+INFER_HOLD_DONE
+INFER_DONE SPV_kd15_y10 amp 60s
+saved runs_x/SPVG_kd15_y10.pt | w15 = [0.55, 0.45, 0.35, 1.0]
+SPVG_kd15_y10: done (33s)
+INFER_HOLD_DONE
+INFER_DONE SPVG_kd15_y10 amp 67s
+saved runs_x/IP2_n_y10.pt | w15 = [0.55, 0.45, 0.35, 1.0]
+IP2_n_y10: done (28s)
+INFER_HOLD_DONE
+INFER_DONE IP2_n_y10 amp 66s
+RO9_DONE

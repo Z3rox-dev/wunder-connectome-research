@@ -1,0 +1,121 @@
+AUDIT E TEST COMPLETATI — 9 NOVEMBRE 2026
+
+Esito: nessuna delle quattro varianti conferma una leva da +0.002.
+Nessun nuovo pacchetto o invio sul sito; RT80/RT70a restano i riferimenti di produzione.
+Sedici training completati senza errori, con massimo tre training contemporanei.
+
+Giudice: membri KD0 addestrati solo su train; checkpoint scelto su V1.
+Quattro semi per variante (300/400/500/600), ricetta LE8T a 8 epoche.
+Le metriche sono locali: non sono risultati del leaderboard.
+
+Variante                    ALL valid     V2           V2 esclusa sonda737
+ensemble8                   0.69357955   0.69033866   0.69198743
+first4_s300_s600            0.69320610   0.69007618   0.69173500
+last4_s700_s1000            0.69325564   0.68990700   0.69155034
+FP32 completo               0.69337528   0.69020216   0.69233318
+Solo Unmix FP32             0.69291487   0.68949230   0.69110353
+Pesi selezione CYF          0.69359289   0.69068036   0.69224868
+Interleaving 8 coorti       0.69322879   0.69036208   0.69238279
+
+Riferimento supplementare graph1/fast1, noto debole:
+PCTL4                       0.69257140   0.68932740   0.69118590
+PCTL4 perde .001008 rispetto LE8T8; il vecchio -.0007 era rispetto ai gruppi LE8T4.
+
+CONFRONTO A INFERENZA FP32 IDENTICA, QUATTRO MEMBRI
+Variante                    ALL valid     V2           V2 esclusa sonda737
+LE8T4 export FP32            0.69342405   0.69015976   0.69194659
+FP32 completo               0.69337528   0.69020216   0.69233318
+Solo Unmix FP32             0.69291120   0.68948686   0.69109721
+Pesi selezione CYF          0.69384817   0.69072648   0.69231459
+Interleaving 8 coorti       0.69335863   0.69013933   0.69211613
+
+COMPLEMENTARITA: CONFRONTI PREFISSATI SENZA OTTIMIZZARE I PESI
+own.new16: ALL 0.69392189; V2 0.69083488; delta V2 vs LE8T8 +0.00049622
+own.all24: ALL 0.69397507; V2 0.69083843; delta V2 vs LE8T8 +0.00049977
+export.new16: ALL 0.69392470; V2 0.69069517; delta V2 vs LE8T8 +0.00035651
+export.all24: ALL 0.69402048; V2 0.69079158; delta V2 vs LE8T8 +0.00045292
+Il piccolo vantaggio aumenta il numero di membri: non isola una leva strutturale a pari dimensione.
+export.all24 combina sedici predizioni FP32 e otto cache storiche BF16.
+Dettagli e intervalli: handoff/nov09_data/combined_final.json.
+
+DETTAGLIO DELLE DIFFERENZE
+
+FP32 completo
+Fonte: /workspace/cx/handoff/nov09/results/fp32_final.json
+  vs_legacy8: ALL -0.00020426; V2 -0.00013650; clean737 +0.00034575
+  vs_legacy4_s300_s600: ALL +0.00016919; V2 +0.00012597; clean737 +0.00059819
+  vs_legacy4_s700_s1000: ALL +0.00011964; V2 +0.00029516; clean737 +0.00078285
+  IC95% delta vs 8, bootstrap sequenze all_valid: [-0.00087930, +0.00042557]
+  IC95% delta vs 8, bootstrap sequenze V2: [-0.00109342, +0.00077587]
+  IC95% delta vs 8, bootstrap sequenze V2_clean737: [-0.00053690, +0.00125700]
+  Regimi vs 8: r0 -0.00023609; r1 +0.00010527; r2 -0.00137212; r3 -0.00002956; r3_noc1 -0.00020731
+  Inferenza FP32: V2 0.69020216; delta vs propria precisione +0.00000000
+  Miscela peso 0.25 con legacy8: ALL +0.00022914; V2 +0.00024619; clean737 +0.00036669
+  Miscela peso 0.5 con legacy8: ALL +0.00027080; V2 +0.00030488; clean737 +0.00054598
+
+Solo Unmix FP32
+Fonte: /workspace/cx/handoff/nov09/results/unmix_final.json
+  vs_legacy8: ALL -0.00066468; V2 -0.00084636; clean737 -0.00088390
+  vs_legacy4_s300_s600: ALL -0.00029123; V2 -0.00058389; clean737 -0.00063146
+  vs_legacy4_s700_s1000: ALL -0.00034077; V2 -0.00041470; clean737 -0.00044680
+  IC95% delta vs 8, bootstrap sequenze all_valid: [-0.00132815, -0.00004051]
+  IC95% delta vs 8, bootstrap sequenze V2: [-0.00181094, +0.00003363]
+  IC95% delta vs 8, bootstrap sequenze V2_clean737: [-0.00205430, +0.00013132]
+  Regimi vs 8: r0 -0.00041236; r1 +0.00029867; r2 -0.00114600; r3 -0.00167958; r3_noc1 -0.00185155
+  Inferenza FP32: V2 0.68948686; delta vs propria precisione -0.00000544
+  Miscela peso 0.25 con legacy8: ALL +0.00012192; V2 +0.00008157; clean737 +0.00007199
+  Miscela peso 0.5 con legacy8: ALL +0.00005115; V2 -0.00003293; clean737 -0.00005193
+
+Pesi selezione CYF
+Fonte: /workspace/cx/handoff/nov09/results/mask_final.json
+  vs_legacy8: ALL +0.00001335; V2 +0.00034170; clean737 +0.00026125
+  vs_legacy4_s300_s600: ALL +0.00038680; V2 +0.00060418; clean737 +0.00051369
+  vs_legacy4_s700_s1000: ALL +0.00033725; V2 +0.00077337; clean737 +0.00069835
+  IC95% delta vs 8, bootstrap sequenze all_valid: [-0.00069578, +0.00064518]
+  IC95% delta vs 8, bootstrap sequenze V2: [-0.00071789, +0.00124948]
+  IC95% delta vs 8, bootstrap sequenze V2_clean737: [-0.00098662, +0.00128736]
+  Regimi vs 8: r0 -0.00001019; r1 +0.00090178; r2 -0.00100126; r3 +0.00004805; r3_noc1 -0.00066670
+  Inferenza FP32: V2 0.69072648; delta vs propria precisione +0.00004611
+  Miscela peso 0.25 con legacy8: ALL +0.00023368; V2 +0.00032353; clean737 +0.00030910
+  Miscela peso 0.5 con legacy8: ALL +0.00031373; V2 +0.00048835; clean737 +0.00045570
+
+Interleaving 8 coorti
+Fonte: /workspace/cx/handoff/nov09/results/interleave_final.json
+  vs_legacy8: ALL -0.00035076; V2 +0.00002342; clean737 +0.00039536
+  vs_legacy4_s300_s600: ALL +0.00002269; V2 +0.00028590; clean737 +0.00064780
+  vs_legacy4_s700_s1000: ALL -0.00002685; V2 +0.00045509; clean737 +0.00083246
+  IC95% delta vs 8, bootstrap sequenze all_valid: [-0.00113175, +0.00034578]
+  IC95% delta vs 8, bootstrap sequenze V2: [-0.00082622, +0.00097605]
+  IC95% delta vs 8, bootstrap sequenze V2_clean737: [-0.00063423, +0.00136271]
+  Regimi vs 8: r0 -0.00019559; r1 -0.00005353; r2 -0.00112489; r3 -0.00094052; r3_noc1 -0.00097150
+  Inferenza FP32: V2 0.69013933; delta vs propria precisione -0.00022276
+  Miscela peso 0.25 con legacy8: ALL +0.00016106; V2 +0.00025226; clean737 +0.00034512
+  Miscela peso 0.5 con legacy8: ALL +0.00015614; V2 +0.00034013; clean737 +0.00052595
+
+LIMITI DI INTERPRETAZIONE
+- Il bootstrap ricampiona sequenze intere, non l’incertezza dei semi di training.
+- V1 è usato per scegliere il checkpoint; V2 è il confronto meno selezionato.
+- 200 sequenze V2 sono state usate per la sonda di selezione: clean737 le esclude.
+- clean737 significa esclusione da quella sonda, non un holdout mai consultato nella ricerca precedente.
+- Le due baseline a quattro semi controllano il diverso numero di membri.
+- Il confronto con checkpoint storici non isola perfettamente ogni modifica: non esiste un controllo contemporaneo identico per ogni corsia.
+- Cache storiche: chunk5000; nuove predizioni: chunk1000. La numerica BF16 di Unmix dipende dalla dimensione delle operazioni.
+- La seconda tabella ricalcola quattro checkpoint LE8T con identica inferenza FP32. Non sono disponibili gli altri quattro checkpoint per rifare LE8T8.
+- Il risultato dipende dal periodo: nessun delta locale viene presentato come score sul sito.
+- Sono conservate tutte le varianti e tutti i semi, senza selezione dei soli risultati positivi.
+
+ERRORI TROVATI E CORREZIONI
+- CUDA Graph ignorava --amp 0. Corretto train.py; predict ora accetta amp=True e la valutazione rispetta il flag.
+- Test GPU: comportamento predefinito, predizioni e quattro update AdamW identici al bit; AMP0 usa realmente float32.
+- Backup: handoff/nov09/core_before_amp_fix. Prova: handoff/nov09_pipeline/amp_fix_gpu_check.json.
+- La maschera di produzione viene dal GRU causale maskmodel.py, non dal BiGRU target/futuro indicato nel vecchio brief.
+- Provenienza corretta: runs/mask.pt, generato da maskmodel.py; fingerprint numerico verificato.
+- Unmix sotto BF16 dipende dalla dimensione delle operazioni: cache numericamente diverse possono avere metriche quasi uguali.
+- Quaranta cache canoniche bs4/chunk1000 verificate prima della patch; snapshot con hash effettivi conservato.
+- Guardia cache integrata nell’evaluator: checkpoint, precisione, batch, chunk, dtype e layout devono coincidere.
+- Lo scoring senza --predict conserva la provenienza storica; --predict richiede anche hash del codice corrente identici.
+- Verifica della guardia: 40 cache storiche accettate; batch/chunk errati e codice diverso per nuova inferenza rifiutati.
+- Il vecchio accordo tra modelli e le sonde nulle non dimostrano un limite generale dell’informazione causale.
+
+Registri aggiornati: LIBRO_NERO.md, PLAN.md e /workspace/PROMPT_NUOVO_AGENTE_11-09.md.
+Tutte le code di training sono terminate; nessuno spegnimento dell’istanza.

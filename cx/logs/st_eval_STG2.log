@@ -1,0 +1,3 @@
+STG2_s96                     valid 0.7120 | train-mix valid 0.6698 | train-holdout 0.6253 | regimes[0.823 0.794 0.755 0.482]
+STG2_s197                    valid 0.7120 | train-mix valid 0.6698 | train-holdout 0.6256 | regimes[0.823 0.794 0.757 0.482]
+ENSEMBLE of all              valid 0.7125 | train-mix valid 0.6703 | train-holdout 0.6260 | regimes[0.824 0.795 0.757 0.483]

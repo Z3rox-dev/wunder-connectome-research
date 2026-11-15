@@ -1,0 +1,25 @@
+w15[2] 0.350 -> 1.0
+w15[3] 0.400 -> 1.0
+saved runs_x/L5_w10.pt | w15 = [1.0, 1.0, 1.0, 1.0]
+saved runs_x/L5_w05.pt | w15 = [0.5, 0.5, 0.5, 0.5]
+saved runs_x/L5_w00.pt | w15 = [0.0, 0.0, 0.0, 0.0]
+L5_w10: done (29s)
+L5_w05: done (26s)
+L5_w00: done (26s)
+INFER_HOLD_DONE
+=== label-only net alone, readout variants
+== global hold: T_WLOB5ST_s300 0.63131  T_L5_w10 0.63046  T_L5_w05 0.63122  T_L5_w00 0.63136
+paired bootstrap over hold pieces: difference to T_WLOB5ST_s300 in 1e-4 (sd; P>0)
+  r0     T_L5_w10   -2.5 ( 2.8; 0.20)  T_L5_w05   -0.1 ( 0.3; 0.39)  T_L5_w00   -5.1 ( 3.6; 0.09)
+  r1     T_L5_w10  -17.1 ( 7.1; 0.00)  T_L5_w05   -1.3 ( 0.7; 0.01)  T_L5_w00   +9.4 ( 5.9; 0.96)
+  r2     T_L5_w10  -50.3 ( 4.5; 0.00)  T_L5_w05   -6.9 ( 1.0; 0.00)  T_L5_w00   +5.1 ( 2.6; 0.99)
+  r3     T_L5_w10   -0.7 ( 1.8; 0.36)  T_L5_w05   +0.0 ( 0.3; 0.57)  T_L5_w00   -0.8 ( 1.2; 0.25)
+  global T_L5_w10   -8.5 ( 1.7; 0.00)  T_L5_w05   -0.9 ( 0.2; 0.00)  T_L5_w00   +0.5 ( 1.3; 0.62)
+=== r3: student (w15=1) + label net variants; reference = student w15=1 alone
+== global hold: T_RO_W3_1.0 0.63070  P_def 0.63326  P_w10 0.63289  P_w05 0.63320  P_w00 0.63336
+  r3     P_def  +30.8 (11.3; 1.00)  P_w10  +30.6 (11.0; 1.00)  P_w05  +30.8 (11.2; 1.00)  P_w00  +30.6 (11.5; 1.00)
+=== r1: student (w15=0) + label net variants; reference = student w15=0 alone
+  r1     P_def  +38.1 (17.5; 1.00)  P_w10  +30.8 (14.9; 0.99)  P_w05  +37.5 (17.3; 1.00)  P_w00  +42.8 (20.0; 1.00)
+=== r2: student (w15=0) + label net variants; reference = student w15=0 alone
+  r2     P_def  +30.4 (15.1; 0.99)  P_w10  +15.0 (15.5; 0.82)  P_w05  +28.1 (15.2; 0.97)  P_w00  +32.9 (15.1; 0.99)
+LAB1_DONE

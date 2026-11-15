@@ -1,0 +1,124 @@
+bin m1 [[-3.89 -2.29 -1.49 -0.7  -0.34 -0.08 -0.02  0.    0.02  0.08  0.33  0.81
+   1.63  2.58  3.96]
+ [-3.89 -2.3  -1.5  -0.71 -0.34 -0.08 -0.02  0.    0.02  0.07  0.33  0.81
+   1.65  2.55  3.96]] m0 [[1.97 1.5  1.22 0.83 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.27 1.59
+  1.99]
+ [1.97 1.51 1.22 0.84 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.28 1.58
+  1.99]]
+Namespace(name='XP_s300', hid=192, layers=2, cell='mingru-H192', proj=0, drop=0.0, epochs=8.0, bs=16, nb=15, fold='', sam=0.0, rw3=1.0, ema=0.0, stdz=0, yclip=0.0, odrop=0.0, innoise=0.0, chunk=1000, lr=0.001, wd=0.01, mse=0.1, maskw='data/train_pm.npy', maskfloor=0.1, nodiff=False, seed=300, teacher='', kd=0.0, swap2=0.0, swap2reg='', swap2anneal=0, addvalid='v1', ple=0, knots=16, evals=4, enc='', f32=-1, nseq=0, aux=0.0, ssl=0.0, dist=1.0, slow='', init='', regime=0.0, mirror='', td=0.0, validonly='', shift=0, aug='', swap=0.0, i1aux=0.0, swapw=1.0, flags=0, unmix=1, fdrop=0.0, taps=0, wpow=1.0, center='', zero='', cew=0.0, evt=0, joint=0, nolabel=False, headmlp=0, fut=0.0, hind2='', hid1=256, hw=1.0, feedh=1, laghack=0, hind=0.0, occ=0.0, b1=0.9, b2=0.999, pmirror=0.5, chrono=0.0, kdanneal=0, gdiag=0, kdext=0.0, seqw='', seqwpow=1.0, tsoft='', tsw=1.0, mh=1, wcw=1.0, plr=0, hawk=0, look='', rblab='', rba=1.0, vrep=0, qimb=0, hier=128, siam=0, sside=48, hskip=0, reset=0, gmom=0.0, hlg=0.0, kdcorr=0.0, qage=0, senc=0, kdyw=0.0, kdws='y', subset='', vkd=1.0, kdreg='', sx='', jit=0.0, seqcorr=0.0, dclip=5.0, sxev=0, kdc1=1.0, aux4=0.0, auxfs=0.0, fast=1, graph=1, evd=0, swa=0.0, swalr=0.0, period=0, rcond=0, opt='adamw', amp=1, zdiff=0, curric=0.0, curmode='small', vfloor=-1.0, kdmf=-1.0, kdaux='', kdauxw=1.0, smear=0.0, mixup=0.0, trainp='', qdw=0.0, vgroup='', tw=0.0, twp=0.5, dro=0.0, tick=0, crps=0.0, vrepsl='', dann=0.0, lablarge=1.0, winset='', winmode='rand', compile=0, win=0, burn=300, wbs=64) 452862
+fast: fused AdamW, compiled losses, Triton minGRU scan, no per-chunk sync
+/venv/main/lib/python3.12/site-packages/torch/autograd/graph.py:1072: UserWarning: The AccumulateGrad node's stream does not match the stream of the node that produced the incoming gradient. This may incur unnecessary synchronization and break CUDA graph capture if the AccumulateGrad node's stream is the default stream. This mismatch is caused by an AccumulateGrad node created prior to the current iteration being kept alive. This can happen if the autograd graph is still being kept alive by tensors such as the loss, or if you are using DDP, which will stash a reference to the node. To resolve the mismatch, delete all references to the autograd graph or ensure that DDP initialization is performed under the same stream as subsequent forwards. If the mismatch is intentional, you can use torch.autograd.graph.set_warn_on_accumulate_grad_stream_mismatch(False) to suppress this warning. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/input_buffer.cpp:310.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+graph: captured first-chunk and continuing-chunk steps
+b 0/5571 loss 6.0750 lr 4.00e-05 t 3s
+b 20/5571 loss 4.6074 lr 5.34e-05 t 8s
+b 40/5571 loss 4.3557 lr 9.04e-05 t 14s
+b 60/5571 loss 4.4088 lr 1.49e-04 t 19s
+b 80/5571 loss 3.9164 lr 2.27e-04 t 25s
+b 100/5571 loss 4.3722 lr 3.19e-04 t 30s
+b 120/5571 loss 4.1918 lr 4.22e-04 t 36s
+b 140/5571 loss 3.9879 lr 5.29e-04 t 42s
+b 160/5571 loss 4.1710 lr 6.37e-04 t 47s
+b 180/5571 loss 3.7444 lr 7.38e-04 t 53s
+b 200/5571 loss 3.8237 lr 8.28e-04 t 58s
+b 220/5571 loss 3.9845 lr 9.03e-04 t 64s
+b 240/5571 loss 4.1033 lr 9.58e-04 t 69s
+b 260/5571 loss 3.9887 lr 9.91e-04 t 75s
+b 280/5571 loss 3.9530 lr 1.00e-03 t 81s
+b 300/5571 loss 3.9182 lr 1.00e-03 t 86s
+b 320/5571 loss 4.1744 lr 1.00e-03 t 92s
+b 340/5571 loss 3.9316 lr 1.00e-03 t 97s
+b 360/5571 loss 3.6873 lr 9.99e-04 t 103s
+b 380/5571 loss 3.8770 lr 9.99e-04 t 108s
+b 400/5571 loss 3.7951 lr 9.99e-04 t 114s
+b 420/5571 loss 4.0454 lr 9.98e-04 t 119s
+b 440/5571 loss 3.7277 lr 9.98e-04 t 125s
+b 460/5571 loss 3.7608 lr 9.97e-04 t 130s
+b 480/5571 loss 3.8474 lr 9.96e-04 t 136s
+b 500/5571 loss 4.0620 lr 9.96e-04 t 142s
+b 520/5571 loss 3.6989 lr 9.95e-04 t 147s
+b 540/5571 loss 3.7838 lr 9.94e-04 t 153s
+b 560/5571 loss 3.9165 lr 9.93e-04 t 159s
+b 580/5571 loss 4.0749 lr 9.92e-04 t 164s
+b 600/5571 loss 3.8732 lr 9.91e-04 t 170s
+b 620/5571 loss 3.7981 lr 9.90e-04 t 176s
+b 640/5571 loss 3.6852 lr 9.88e-04 t 181s
+b 660/5571 loss 3.8176 lr 9.87e-04 t 187s
+b 680/5571 loss 3.9784 lr 9.86e-04 t 192s
+b 700/5571 loss 4.0396 lr 9.84e-04 t 198s
+b 720/5571 loss 4.0770 lr 9.83e-04 t 203s
+b 740/5571 loss 3.5454 lr 9.81e-04 t 209s
+b 760/5571 loss 3.7810 lr 9.80e-04 t 215s
+b 780/5571 loss 3.5882 lr 9.78e-04 t 220s
+b 800/5571 loss 3.6821 lr 9.76e-04 t 226s
+b 820/5571 loss 3.4808 lr 9.74e-04 t 231s
+b 840/5571 loss 3.8782 lr 9.72e-04 t 237s
+b 860/5571 loss 3.9229 lr 9.70e-04 t 243s
+b 880/5571 loss 3.7684 lr 9.68e-04 t 248s
+b 900/5571 loss 3.7757 lr 9.66e-04 t 254s
+b 920/5571 loss 3.7605 lr 9.64e-04 t 259s
+b 940/5571 loss 3.8061 lr 9.62e-04 t 265s
+b 960/5571 loss 3.8532 lr 9.60e-04 t 270s
+b 980/5571 loss 3.5979 lr 9.57e-04 t 276s
+b 1000/5571 loss 3.7199 lr 9.55e-04 t 282s
+b 1020/5571 loss 3.5992 lr 9.52e-04 t 287s
+b 1040/5571 loss 3.9400 lr 9.50e-04 t 293s
+b 1060/5571 loss 3.8411 lr 9.47e-04 t 298s
+b 1080/5571 loss 3.8746 lr 9.44e-04 t 304s
+b 1100/5571 loss 3.8105 lr 9.42e-04 t 309s
+b 1120/5571 loss 3.7847 lr 9.39e-04 t 315s
+b 1140/5571 loss 3.6289 lr 9.36e-04 t 321s
+b 1160/5571 loss 3.7897 lr 9.33e-04 t 326s
+b 1180/5571 loss 3.7146 lr 9.30e-04 t 332s
+b 1200/5571 loss 3.7961 lr 9.27e-04 t 337s
+b 1220/5571 loss 3.3211 lr 9.24e-04 t 343s
+b 1240/5571 loss 3.7938 lr 9.21e-04 t 348s
+b 1260/5571 loss 3.5931 lr 9.17e-04 t 354s
+b 1280/5571 loss 3.9367 lr 9.14e-04 t 359s
+b 1300/5571 loss 3.6742 lr 9.11e-04 t 365s
+b 1320/5571 loss 3.8339 lr 9.07e-04 t 371s
+b 1340/5571 loss 3.9088 lr 9.04e-04 t 376s
+b 1360/5571 loss 3.9948 lr 9.00e-04 t 382s
+b 1380/5571 loss 3.6848 lr 8.97e-04 t 387s
+[W1109 23:16:52.968712143 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 656408576 bytes (free: 233832448, total: 25250627584).
+[W1109 23:16:53.863436429 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 656408576 bytes (free: 61865984, total: 25250627584).
+[W1109 23:16:54.296567778 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 247463936 bytes (free: 126877696, total: 25250627584).
+[W1109 23:16:54.296697841 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 247463936 bytes (free: 126877696, total: 25250627584).
+Traceback (most recent call last):
+  File "/workspace/cx/train.py", line 655, in <module>
+    e = evaluate(); e['b'] = b; e['t'] = time.time() - t0; hist.append(e); print('EVAL', json.dumps(e), flush=True)
+        ^^^^^^^^^^
+  File "/workspace/cx/train.py", line 309, in evaluate
+    idx = sp[k]; P = predict(mdl, VX, idx, ridx=(np.argmin(np.abs(VUNIT[idx][:, None] - UNITS[None]), 1) if a.tick else None), amp=bool(a.amp)); y = np.asarray(VY[idx]); m = np.asarray(VM[idx])
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/common.py", line 1071, in predict
+    o, st = Net.forward(model, x[:, t:t + ch], st)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/common.py", line 903, in forward
+    o, h = self.rnn(f, h)
+           ^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/common.py", line 684, in forward
+    y, hT = (self.cells[i](u, hp, dt, ev) if self.evu else self.cells[i](u, hp, dt) if self.wcd else self.cells[i](u, hp))
+                                                                                                     ^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/common.py", line 521, in forward
+    h = linscan.minrec(k, hx, h0); return self.out(h).to(u.dtype), h[:, -1]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/linscan.py", line 106, in minrec
+    z = torch.sigmoid(k); g = torch.where(hx >= 0, hx + 0.5, torch.sigmoid(hx))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 236.00 MiB. GPU 0 has a total capacity of 23.52 GiB of which 121.00 MiB is free. Process 3515191 has 7.35 GiB memory in use. Process 3515190 has 7.29 GiB memory in use. Process 3515192 has 8.74 GiB memory in use. Of the allocated memory 5.60 GiB is allocated by PyTorch, with 524.29 MiB allocated in private pools (e.g., CUDA Graphs), and 1.19 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

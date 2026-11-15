@@ -1,0 +1,6 @@
+V2       KDY_s96              - UT10_s96            : diff -0.00058  95% CI [-0.00143, +0.00014]  P(diff>0) 0.06
+V2       KDT_s96              - UT10_s96            : diff -0.00115  95% CI [-0.00277, -0.00000]  P(diff>0) 0.03
+valid    KDY_s96              - UT10_s96            : diff -0.00035  95% CI [-0.00090, +0.00018]  P(diff>0) 0.09
+valid    KDT_s96              - UT10_s96            : diff -0.00060  95% CI [-0.00155, +0.00013]  P(diff>0) 0.06
+holdout  KDY_s96              - UT10_s96            : diff +0.00088  95% CI [-0.00021, +0.00196]  P(diff>0) 0.93
+holdout  KDT_s96              - UT10_s96            : diff -0.00003  95% CI [-0.00124, +0.00128]  P(diff>0) 0.44

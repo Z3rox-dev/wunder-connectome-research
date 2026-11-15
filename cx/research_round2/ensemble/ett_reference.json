@@ -1,0 +1,10 @@
+{
+  "teacher": "/dev/shm/valid_tchETT.npy",
+  "provenance": "job_ett.sh, teacher of LE8T_s300/400/500/600+LE8TF2_s900/1000, all train-only",
+  "v2": [
+    0.6858994976421356,
+    0.6943605824847022
+  ],
+  "mean": 0.6901300400634189,
+  "purpose": "descriptive only; not used for selection"
+}

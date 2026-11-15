@@ -1,0 +1,29 @@
+[    37s] pass1 8 / 160
+[    64s] pass1 16 / 160
+[    78s] pass1 24 / 160
+[    88s] pass1 32 / 160
+[    99s] pass1 40 / 160
+[   110s] pass1 48 / 160
+[   122s] pass1 56 / 160
+[   142s] pass1 64 / 160
+[   160s] pass1 72 / 160
+[   171s] pass1 80 / 160
+[   184s] pass1 88 / 160
+[   196s] pass1 96 / 160
+[   208s] pass1 104 / 160
+[   225s] pass1 112 / 160
+[   239s] pass1 120 / 160
+[   249s] pass1 128 / 160
+[   259s] pass1 136 / 160
+[   270s] pass1 144 / 160
+[   280s] pass1 152 / 160
+[   290s] pass1 160 / 160
+[   290s] stats done
+[   333s] mind map saved
+[   336s] windows + tracks saved [(194, 0, 'casuale'), (807, 0, 'peggiore'), (1534, 1, 'casuale'), (1133, 1, 'peggiore'), (706, 2, 'casuale'), (733, 2, 'peggiore'), (1235, 3, 'casuale'), (966, 3, 'peggiore')]
+[   341s] chunk check 0.028530538082122803 13
+[   353s] saliency 0
+[   366s] saliency 1
+[   378s] saliency 2
+[   391s] saliency 3
+[   391s] done

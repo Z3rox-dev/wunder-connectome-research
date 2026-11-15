@@ -1,0 +1,5 @@
+FS0_s96                      valid 0.7008 | train-mix valid 0.6564 | train-holdout 0.6242 | regimes[0.817 0.787 0.747 0.455]
+FA_s96                       valid 0.7029 | train-mix valid 0.6588 | train-holdout 0.6247 | regimes[0.818 0.790 0.750 0.459]
+FS3_s96                      valid 0.6992 | train-mix valid 0.6556 | train-holdout 0.6215 | regimes[0.810 0.786 0.744 0.459]
+FAx_s96                      valid 0.7031 | train-mix valid 0.6596 | train-holdout 0.6250 | regimes[0.815 0.791 0.751 0.462]
+ENSEMBLE of all              valid 0.7029 | train-mix valid 0.6590 | train-holdout 0.6253 | regimes[0.817 0.790 0.751 0.460]

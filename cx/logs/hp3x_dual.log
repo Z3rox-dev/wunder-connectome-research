@@ -1,0 +1,50 @@
+V2 large seqs per cluster [121, 63, 162] | holdout [103, 50, 38]
+VAlx_s96,VAlx_s197                       V2 c0 0.4547 c1 0.3790 c2 0.4508 | holdout c0 0.5155 c1 0.4979 c2 0.3972
+HPLL_s96                                 V2 c0 0.4536 c1 0.3743 c2 0.4507 | holdout c0 0.5160 c1 0.5001 c2 0.4060
+HPLL_s197                                V2 c0 0.4557 c1 0.3779 c2 0.4499 | holdout c0 0.5147 c1 0.4995 c2 0.3982
+HPLL_s300                                V2 c0 0.4544 c1 0.3725 c2 0.4517 | holdout c0 0.5153 c1 0.4980 c2 0.3987
+HPLL_s96         V2 0.4305 | holdout 0.4992
+HPLL_s197        V2 0.4318 | holdout 0.4972
+HPLL_s300        V2 0.4306 | holdout 0.4975
+V2 large seqs per cluster [121, 63, 162] | holdout [103, 50, 38]
+VAlx_s96,VAlx_s197                       V2 c0 0.4547 c1 0.3790 c2 0.4508 | holdout c0 0.5155 c1 0.4979 c2 0.3972
+LGK6_s96                                 V2 c0 0.4539 c1 0.3718 c2 0.4504 | holdout c0 0.5140 c1 0.4950 c2 0.4032
+LGK6_s197                                V2 c0 0.4538 c1 0.3750 c2 0.4506 | holdout c0 0.5142 c1 0.4967 c2 0.4048
+LGK6_s300                                V2 c0 0.4523 c1 0.3749 c2 0.4494 | holdout c0 0.5148 c1 0.4975 c2 0.4007
+LGK6_s96         V2 0.4297 | holdout 0.4966
+LGK6_s197        V2 0.4306 | holdout 0.4972
+LGK6_s300        V2 0.4297 | holdout 0.4973
+V2 large seqs per cluster [121, 63, 162] | holdout [103, 50, 38]
+VAlx_s96,VAlx_s197                       V2 c0 0.4547 c1 0.3790 c2 0.4508 | holdout c0 0.5155 c1 0.4979 c2 0.3972
+PXH160_s96                               V2 c0 0.4553 c1 0.3758 c2 0.4481 | holdout c0 0.5133 c1 0.4969 c2 0.4015
+PXH160_s197                              V2 c0 0.4543 c1 0.3751 c2 0.4528 | holdout c0 0.5144 c1 0.4966 c2 0.3992
+PXM2_s96                                 V2 c0 0.4550 c1 0.3762 c2 0.4522 | holdout c0 0.5154 c1 0.4996 c2 0.3955
+PXH160_s96       V2 0.4304 | holdout 0.4963
+PXH160_s197      V2 0.4317 | holdout 0.4967
+PXM2_s96         V2 0.4320 | holdout 0.4975
+V2 large seqs per cluster [121, 63, 162] | holdout [103, 50, 38]
+VAlx_s96,VAlx_s197                       V2 c0 0.4547 c1 0.3790 c2 0.4508 | holdout c0 0.5155 c1 0.4979 c2 0.3972
+PXM2_s197                                V2 c0 0.4531 c1 0.3734 c2 0.4508 | holdout c0 0.5137 c1 0.4982 c2 0.4011
+PXWD3_s96                                V2 c0 0.4525 c1 0.3712 c2 0.4510 | holdout c0 0.5144 c1 0.4999 c2 0.3964
+PXWD3_s197                               V2 c0 0.4538 c1 0.3774 c2 0.4516 | holdout c0 0.5127 c1 0.4962 c2 0.3946
+PXM2_s197        V2 0.4300 | holdout 0.4967
+PXWD3_s96        V2 0.4293 | holdout 0.4970
+PXWD3_s197       V2 0.4316 | holdout 0.4949
+V2 large seqs per cluster [121, 63, 162] | holdout [103, 50, 38]
+VAlx_s96,VAlx_s197                       V2 c0 0.4547 c1 0.3790 c2 0.4508 | holdout c0 0.5155 c1 0.4979 c2 0.3972
+Traceback (most recent call last):
+  File "/workspace/cx/plots/cluster_dual.py", line 11, in <module>
+    zs = [np.load(f'/dev/shm/q_{n}.npz') for n in spec.split(',')]; v = sum(z['v'].astype(np.float32) for z in zs)[v2] / len(zs); h = sum(z['h'].astype(np.float32) for z in zs) / len(zs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/dev/shm/q_PXK15_s96.npz'
+V2 large seqs per cluster [121, 63, 162] | holdout [103, 50, 38]
+VAlx_s96,VAlx_s197                       V2 c0 0.4547 c1 0.3790 c2 0.4508 | holdout c0 0.5155 c1 0.4979 c2 0.3972
+VAlxDA_s96                               V2 c0 0.4522 c1 0.3766 c2 0.4507 | holdout c0 0.5150 c1 0.4977 c2 0.3997
+VAlxDA_s197                              V2 c0 0.4527 c1 0.3737 c2 0.4502 | holdout c0 0.5148 c1 0.4953 c2 0.3978
+VAlxDA_s300                              V2 c0 0.4554 c1 0.3766 c2 0.4500 | holdout c0 0.5140 c1 0.4967 c2 0.4000
+VAlxDA_s96       V2 0.4306 | holdout 0.4974
+VAlxDA_s197      V2 0.4297 | holdout 0.4965
+VAlxDA_s300      V2 0.4314 | holdout 0.4966

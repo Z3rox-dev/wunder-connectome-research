@@ -1,0 +1,4 @@
+LE5F_s700                    valid 0.6989 | train-mix valid 0.6548 | train-holdout 0.6205 | regimes[0.813 0.784 0.745 0.455]
+LE5F_s800                    valid 0.6988 | train-mix valid 0.6546 | train-holdout 0.6209 | regimes[0.813 0.784 0.745 0.454]
+LE5F_s900                    valid 0.6984 | train-mix valid 0.6541 | train-holdout 0.6201 | regimes[0.813 0.784 0.743 0.453]
+ENSEMBLE of all              valid 0.7001 | train-mix valid 0.6560 | train-holdout 0.6224 | regimes[0.814 0.786 0.746 0.456]

@@ -1,0 +1,43 @@
+{
+  "experiment": "fit-only sparse joint tick-pair support on frozen train-only backbone; matched independent control",
+  "backbone": "/workspace/cx/runs/LE8TM_s700_last.pt",
+  "backbone_sha256": "2265af09cf51e778c96de25c396e0903904a950b2dbb25789acee970c0d9c6f5",
+  "backbone_training_evidence": "logs/LE8TM_s700.log vrep=0,kd=0,look empty, checkpoint _last; common train pool repeats valid zero times",
+  "new_head_target_partitions": [
+    "512 Train sequences",
+    "624 V1-inner-fit sequences"
+  ],
+  "selection_target_partitions": [
+    "312 V1-inner-tune sequences"
+  ],
+  "final_evaluation": [
+    "937 V2 sequences,1759996 scored rows"
+  ],
+  "checks": {
+    "partitions_disjoint": true,
+    "non_r3_outputs_equal_original": true,
+    "no_teacher_KD": true,
+    "all_results_finite": true
+  },
+  "limitations": [
+    "Frozen backbone chosen from existing research; V2 had historical evaluations before this experiment.",
+    "Existing feature Unmix and mask-prediction assets reused; no newly claimed fully isolated end-to-end lineage.",
+    "160 samples/sequence used for head fitting and inner selection; outer validation uses every scored row.",
+    "One frozen backbone, two head optimization seeds; does not test end-to-end joint training."
+  ],
+  "protocol_change": "Before inspecting outer results narrowed to r3 because fit-only support covered100%r3 but67.5%r0 under cap96. After initial result corrected independent CE mean tosum to match joint likelihood; reran same fixed protocol, no new hyperparameter search.",
+  "source_sha256": {
+    "experiment.py": "e82dc2aa796cfd171653232a86eefa3b1005997176fa1a89ed19f9cf5f740c7c",
+    "train_heads.py": "f1fb9b1d10476152fd6314151707649dfc4125fb17b4de944afc17712f139dd9",
+    "train_r3_heads.py": "30c2c662e77fd32b0843823150bafec7e1cc8302c0d87fb931fea305e7af44e5",
+    "evaluate_full_v2.py": "0cf0dec583b777b82406081efae7deda03cb1ab2bdfb4607c8aded92bfed64e6",
+    "train_r3_heads_matched.py": "b2fa1e364be4e3712e920f0fede13a3c8c469ba14fac9e129b1bf3b4eb5d3a55",
+    "evaluate_full_v2_matched.py": "96323a86bf597e88b1722bab0ba7a277a9859d66d4f88715891e2af6bef79715"
+  },
+  "artifact_sha256": {
+    "matched_r3_heads_selected.pt": "4c14e1232d3daf447b8bcba0a2910805b52fdb54d7685d00ca52b442d924e887",
+    "fit_tables.npz": "41ceed915d3433e3fd2560800d7b0fdfd7f12aa6c90d169cba37114d7b1a0077",
+    "matched_r3_selection.json": "ec7a562e179b36f24182fb0dfebd4b123b9cba12069044b6f91f66696ca1ba5f",
+    "matched_full_v2_results.json": "31b6c72c843573526f903a7cabb673d42c59a1e432e840b18efe9cf911fcb41b"
+  }
+}

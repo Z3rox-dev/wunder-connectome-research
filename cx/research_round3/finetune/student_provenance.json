@@ -1,0 +1,210 @@
+{
+  "students": {
+    "96": {
+      "checkpoint": "/workspace/cx/runs/STETT_s96_last.pt",
+      "checkpoint_sha256": "3bb1bbc65da6f261cfc6583de0d7c0ca1db58e8f38d4bf8804e0f29205a64bb9",
+      "log": "/workspace/cx/logs/STETT_s96.log",
+      "log_sha256": "ffa40bd8e1852d1bf02484114627fde5481f60d39fa923e15d152b1b003bbd5d",
+      "training_fields": {
+        "teacher": "/dev/shm/train_tchETT.npy",
+        "kd": 30.0,
+        "addvalid": "all",
+        "vrep": 0,
+        "subset": "data/subset_all.npy",
+        "init": "",
+        "validonly": "",
+        "look": "",
+        "epochs": 14.0,
+        "maskw": "data/train_pm.npy",
+        "maskfloor": 0.1,
+        "sx": "256,2048",
+        "hskip": 0,
+        "tick": null
+      },
+      "cfg": {
+        "hid": 192,
+        "layers": 2,
+        "use_diff": true,
+        "drop": 0.0,
+        "cell": "mingru-H192",
+        "proj": 0,
+        "heads": 2,
+        "ple": 0,
+        "knots": 16,
+        "enc": "",
+        "dist": 15,
+        "slow": "",
+        "hind": "",
+        "hid1": 256,
+        "feedh": 1,
+        "headmlp": 0,
+        "flags": 0,
+        "unmix": 1,
+        "fdrop": 0.0,
+        "taps": 0,
+        "evt": 0,
+        "joint": 0,
+        "center": "",
+        "zero": "",
+        "stdz": 0,
+        "mh": 1,
+        "plr": 0,
+        "hawk": 0,
+        "qimb": 0,
+        "qage": 0,
+        "senc": 0,
+        "reset": 0,
+        "hskip": 0,
+        "sside": 48,
+        "siam": 0,
+        "hier": 128,
+        "sx": "256,2048",
+        "dclip": 5.0,
+        "sxev": 0,
+        "evd": 0,
+        "period": 0
+      },
+      "bins": [
+        2,
+        15
+      ],
+      "has_regime_decoder_buffers": false
+    },
+    "197": {
+      "checkpoint": "/workspace/cx/runs/STETT_s197_last.pt",
+      "checkpoint_sha256": "01814019e6988d86b1e3feee84fff9d5b179788dcd83b808f9184978a0ea06bc",
+      "log": "/workspace/cx/logs/STETT_s197.log",
+      "log_sha256": "a20df2343dd6a0a447476e00845a546d35233500bf59545a7ecb0f22169bf52d",
+      "training_fields": {
+        "teacher": "/dev/shm/train_tchETT.npy",
+        "kd": 30.0,
+        "addvalid": "all",
+        "vrep": 0,
+        "subset": "data/subset_all.npy",
+        "init": "",
+        "validonly": "",
+        "look": "",
+        "epochs": 14.0,
+        "maskw": "data/train_pm.npy",
+        "maskfloor": 0.1,
+        "sx": "256,2048",
+        "hskip": 0,
+        "tick": null
+      },
+      "cfg": {
+        "hid": 192,
+        "layers": 2,
+        "use_diff": true,
+        "drop": 0.0,
+        "cell": "mingru-H192",
+        "proj": 0,
+        "heads": 2,
+        "ple": 0,
+        "knots": 16,
+        "enc": "",
+        "dist": 15,
+        "slow": "",
+        "hind": "",
+        "hid1": 256,
+        "feedh": 1,
+        "headmlp": 0,
+        "flags": 0,
+        "unmix": 1,
+        "fdrop": 0.0,
+        "taps": 0,
+        "evt": 0,
+        "joint": 0,
+        "center": "",
+        "zero": "",
+        "stdz": 0,
+        "mh": 1,
+        "plr": 0,
+        "hawk": 0,
+        "qimb": 0,
+        "qage": 0,
+        "senc": 0,
+        "reset": 0,
+        "hskip": 0,
+        "sside": 48,
+        "siam": 0,
+        "hier": 128,
+        "sx": "256,2048",
+        "dclip": 5.0,
+        "sxev": 0,
+        "evd": 0,
+        "period": 0
+      },
+      "bins": [
+        2,
+        15
+      ],
+      "has_regime_decoder_buffers": false
+    }
+  },
+  "teacher_recipe": {
+    "source": "/workspace/cx/job_ett.sh",
+    "source_sha256": "ab5f3206995a0707319cd1a89ac6fa6f3b8da80115024f0ede3c39c46d1222b6",
+    "builder": "/workspace/cx/teacher.py",
+    "builder_sha256": "15cbdb20ed4c98fa57fb2df83983470050d487e77ce91f92cb74942e78e5b023",
+    "member_checkpoints": [
+      {
+        "name": "LE8T_s300",
+        "checkpoint": "/workspace/cx/runs/LE8T_s300.pt",
+        "checkpoint_exists": true,
+        "checkpoint_sha256": "b0a164c5940f994aacefcb6e0bdd33c1c67ab52d28ff33f94f911d45136836ae",
+        "original_log_exists": false
+      },
+      {
+        "name": "LE8T_s400",
+        "checkpoint": "/workspace/cx/runs/LE8T_s400.pt",
+        "checkpoint_exists": true,
+        "checkpoint_sha256": "a276aa17ec3ed71da03839535748b1c7892aba82fb8d200adb092856d76824f7",
+        "original_log_exists": false
+      },
+      {
+        "name": "LE8T_s500",
+        "checkpoint": "/workspace/cx/runs/LE8T_s500.pt",
+        "checkpoint_exists": true,
+        "checkpoint_sha256": "d8c413982e253083ad3227bdeafc06b0b189ed8237ecd90039c514f39894fbfc",
+        "original_log_exists": false
+      },
+      {
+        "name": "LE8T_s600",
+        "checkpoint": "/workspace/cx/runs/LE8T_s600.pt",
+        "checkpoint_exists": true,
+        "checkpoint_sha256": "3731d7be9c6f9ffe4ea53cdaa5bca4ba8b314b6a60f266d413bd1de03b0a0cde",
+        "original_log_exists": false
+      },
+      {
+        "name": "LE8TF2_s900",
+        "checkpoint": "/workspace/cx/runs/LE8TF2_s900.pt",
+        "checkpoint_exists": true,
+        "checkpoint_sha256": "9b3a233d27f06a533412d7192d8ad5ed13e1983d91c8f7eb1b46e89d13602b29",
+        "original_log_exists": true
+      },
+      {
+        "name": "LE8TF2_s1000",
+        "checkpoint": "/workspace/cx/runs/LE8TF2_s1000.pt",
+        "checkpoint_exists": true,
+        "checkpoint_sha256": "9eea7f696899a786b354a69a268a055ec739a1970104c3860732ec1ac855dc6f",
+        "original_log_exists": true
+      }
+    ],
+    "aggregation": "equal prediction average; teacher.py loads named best .pt checkpoints, not _last"
+  },
+  "train_subset": {
+    "count": 10607,
+    "unique": 10607,
+    "intersection_hold400": 400
+  },
+  "v2_assessment": "Recipe excludes Valid labels and KD on Valid during original student training because vrep0; teacher members are documented Train-only recipes. Suitable for a newly fixed V2 comparison with historical selection caveats.",
+  "limitations": [
+    "Some original member training logs unavailable; recipe-level genealogy is not an immutable manifest from original training.",
+    "Teacher members use best checkpoints selected on V1; V1 internal selection is historically influenced.",
+    "train_pm auxiliary mask model trained using V1; retained legacy auxiliary.",
+    "Student trained on all10607Train including hold400; hold400 is not a student holdout.",
+    "Current checkpoint hashes do not prove historical teacher arrays were never overwritten."
+  ],
+  "transfer_readiness": "15-bin mingru-H192x2, sx256/2048,hskip0, no architecture changes needed; labels-only F-step can load existing trainer math but current provenance guard rejects kd30 sources intentionally. Separate explicit student protocol required before training.",
+  "student_training_started": false
+}

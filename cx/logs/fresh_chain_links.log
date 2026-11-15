@@ -1,0 +1,3 @@
+pairs sharing >= 3 identical i0 states: 306; of which in valid_chain_pos links: 114; file links total 573; file links with >=1 shared state 159
+pairs sharing >= 10 identical i0 states: 169; of which in valid_chain_pos links: 55; file links total 573; file links with >=1 shared state 159
+pairs sharing >= 20 identical i0 states: 59; of which in valid_chain_pos links: 23; file links total 573; file links with >=1 shared state 159

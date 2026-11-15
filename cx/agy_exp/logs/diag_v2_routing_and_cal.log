@@ -1,0 +1,40 @@
+Predicting STQU_3s...
+Predicting STW7R0_s96...
+Predicting STW5T_s96...
+Predicting STW6T_s96...
+Predicting STW7T_s96...
+Predicting STW5GT_s96...
+Predicting STW4T_s96...
+Loaded 7 models in 302.3s: ['STQU_3s', 'STW7R0_s96', 'STW5T_s96', 'STW6T_s96', 'STW7T_s96', 'STW5GT_s96', 'STW4T_s96']
+
+=== 1. SINGLE-MODEL V2 SUMMARY (ALL, r0..r3) Unweighted / QuietW ===
+STQU_3s      | Unw 0.69493 [0.82429, 0.78378, 0.7398, 0.43604] | QW 0.66474 [0.82286, 0.78166, 0.73531, 0.41169]
+STW7R0_s96   | Unw 0.69285 [0.82083, 0.78304, 0.74181, 0.43221] | QW 0.66186 [0.81943, 0.78041, 0.73762, 0.40569]
+STW5T_s96    | Unw 0.69478 [0.81996, 0.78459, 0.74431, 0.43847] | QW 0.66543 [0.81857, 0.78244, 0.74003, 0.41595]
+STW6T_s96    | Unw 0.69405 [0.81775, 0.78369, 0.74272, 0.43931] | QW 0.66503 [0.81631, 0.78099, 0.73712, 0.41821]
+STW7T_s96    | Unw 0.69288 [0.81884, 0.78239, 0.74196, 0.43476] | QW 0.66158 [0.81706, 0.77956, 0.73712, 0.40715]
+STW5GT_s96   | Unw 0.69344 [0.81842, 0.7843, 0.74244, 0.43601] | QW 0.66282 [0.81691, 0.78199, 0.73829, 0.40985]
+STW4T_s96    | Unw 0.69487 [0.8213, 0.78349, 0.74272, 0.43841] | QW 0.66453 [0.82001, 0.78082, 0.73774, 0.41325]
+
+=== 2. PER-REGIME SIMPLEX BLEND (V2_even <-> V2_odd CV) ===
+  r0: Unw_CV=0.82062 [STQU_3s:0.52, STW5T_s96:0.17, STW6T_s96:0.05, STW7T_s96:0.08, STW5GT_s96:0.05, STW4T_s96:0.12] | QW_CV=0.81912 [STQU_3s:0.51, STW5T_s96:0.18, STW6T_s96:0.03, STW7T_s96:0.03, STW5GT_s96:0.06, STW4T_s96:0.17]
+  r1: Unw_CV=0.78518 [STQU_3s:0.18, STW7R0_s96:0.02, STW5T_s96:0.31, STW6T_s96:0.19, STW7T_s96:0.11, STW5GT_s96:0.17, STW4T_s96:0.03] | QW_CV=0.78307 [STQU_3s:0.24, STW7R0_s96:0.02, STW5T_s96:0.38, STW6T_s96:0.13, STW7T_s96:0.03, STW5GT_s96:0.18, STW4T_s96:0.02]
+  r2: Unw_CV=0.74412 [STW5T_s96:0.55, STW6T_s96:0.15, STW7T_s96:0.12, STW4T_s96:0.16] | QW_CV=0.73911 [STW7R0_s96:0.02, STW5T_s96:0.60, STW7T_s96:0.17, STW5GT_s96:0.13, STW4T_s96:0.06]
+  r3: Unw_CV=0.43848 [STQU_3s:0.19, STW5T_s96:0.26, STW6T_s96:0.45, STW4T_s96:0.10] | QW_CV=0.41550 [STQU_3s:0.18, STW5T_s96:0.30, STW6T_s96:0.53]
+  ==> Combined Per-Regime CV ALL: Unw=0.69502 | QW(from QW weights)=0.66538 | Unw(from QW weights)=0.69496
+
+=== 3. r0 AGE-GATED qmix CV (V2_even <-> V2_odd) ===
+  STQU_3s -> STW5T_s96       | Const_CV: Unw=0.82211 QW=0.82069 (w=0.65/0.00) | Gate_CV: Unw=0.82435 QW=0.82294 (ev=(50, 600, 1.0), od=(50, 250, 0.4))
+  STW7R0_s96 -> STW5T_s96    | Const_CV: Unw=0.82019 QW=0.81878 (w=0.75/0.10) | Gate_CV: Unw=0.82084 QW=0.81943 (ev=(50, 600, 1.0), od=(50, 250, 0.25))
+  STQU_3s -> STW7R0_s96      | Const_CV: Unw=0.82351 QW=0.82209 (w=0.40/0.00) | Gate_CV: Unw=0.82430 QW=0.82285 (ev=(50, 250, 0.25), od=(100, 250, 1.0))
+  50QU+50R0 -> STW5T_s96     | Const_CV: Unw=0.82144 QW=0.82003 (w=0.65/0.00) | Gate_CV: Unw=0.82335 QW=0.82193 (ev=(50, 600, 1.0), od=(50, 250, 0.25))
+  50QU+50R0 -> 50W5+50W6     | Const_CV: Unw=0.82082 QW=0.81945 (w=0.75/0.00) | Gate_CV: Unw=0.82339 QW=0.82200 (ev=(50, 250, 0.55), od=(50, 250, 0.85))
+
+=== 4. PER-REGIME SCALE CALIBRATION alpha_r (V2_even <-> V2_odd CV) ===
+Traceback (most recent call last):
+  File "/workspace/cx/agy_exp/diag_v2_routing_and_cal.py", line 324, in <module>
+    main()
+  File "/workspace/cx/agy_exp/diag_v2_routing_and_cal.py", line 312, in main
+    ym_w = (mr * yr).sum() / mr.sum()
+            ~~~^~~~
+ValueError: operands could not be broadcast together with shapes (198,19901) (198,19901,2) 

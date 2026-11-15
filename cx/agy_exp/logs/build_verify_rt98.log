@@ -1,0 +1,86 @@
+Command exited with code 0.
+
+Command output:
+Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.
+Have fun!
+build_wlob3_sub.py                              0%    0     0.0KB/s   --:-- ETAbuild_wlob3_sub.py                            100%   25KB  94.9KB/s   00:00    
+verify_rt97_s2.py                               0%    0     0.0KB/s   --:-- ETAverify_rt97_s2.py                             100%   10KB  64.7KB/s   00:00    
+Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.
+Have fun!
+
+>>> BUILDING: /opt/conda/bin/python /workspace/cx/agy_exp/build_wlob3_sub.py /tmp/agy_build_submission_RT98_wlob3hz_ab_fast_int8 /dev/shm/agy_r2/submission_RT98_wlob3hz_ab_fast_int8.zip --base_zip /dev/shm/agy_r2/submission_RT91ab_teachAB_F2_int8.zip --A_mg /dev/shm/agy_r2/MA15WF_s96.pt:0.65,0.65,0.65 /dev/shm/agy_r2/MA25WF_s197.pt:0.35,0.35,0.35 --WA /dev/shm/agy_r2/PW3AF_s96.pt:0.55,0.55,0.55 /dev/shm/agy_r2/PW2RF_s197.pt:0.45,0.45,0.45 --WB /dev/shm/agy_r2/PW3BF_s300.pt:0.55 /dev/shm/agy_r2/PW2RF_s300.pt:0.45 --mix_a 0.0,1.0,1.0 --mix_b 1.0
+/workspace/cx/common.py:104: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  d = torch.load(f); C = d['W'].shape[0]
+Replaced A_mg: ['/dev/shm/agy_r2/MA15WF_s96.pt', '/dev/shm/agy_r2/MA25WF_s197.pt'] [[0.65, 0.65, 0.65], [0.35, 0.35, 0.35]] qtd: [0, 1]
+BUILT /dev/shm/agy_r2/submission_RT98_wlob3hz_ab_fast_int8.zip (9.54 MB) tags=('a', 'b') selftest=True
+
+>>> BUILDING: /opt/conda/bin/python /workspace/cx/agy_exp/build_wlob3_sub.py /tmp/agy_build_submission_RT98h_wlob3hz_r1hyb_int8 /dev/shm/agy_r2/submission_RT98h_wlob3hz_r1hyb_int8.zip --base_zip /dev/shm/agy_r2/submission_RT91ab_teachAB_F2_int8.zip --A_mg /dev/shm/agy_r2/MA15WF_s96.pt:0.65,0.65,0.65 /dev/shm/agy_r2/MA25WF_s197.pt:0.35,0.35,0.35 --WA /dev/shm/agy_r2/PW3AF_s96.pt:0.55,0.55,0.55 /dev/shm/agy_r2/PW2RF_s197.pt:0.45,0.45,0.45 --WB /dev/shm/agy_r2/PW3BF_s300.pt:0.55 /dev/shm/agy_r2/PW2RF_s300.pt:0.45 --mix_a 0.0,0.55,1.0 --mix_b 1.0
+/workspace/cx/common.py:104: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  d = torch.load(f); C = d['W'].shape[0]
+Replaced A_mg: ['/dev/shm/agy_r2/MA15WF_s96.pt', '/dev/shm/agy_r2/MA25WF_s197.pt'] [[0.65, 0.65, 0.65], [0.35, 0.35, 0.35]] qtd: [0, 1]
+BUILT /dev/shm/agy_r2/submission_RT98h_wlob3hz_r1hyb_int8.zip (9.54 MB) tags=('a', 'b') selftest=True
+
+>>> BUILDING: /opt/conda/bin/python /workspace/cx/agy_exp/build_wlob3_sub.py /tmp/agy_build_submission_RT98s_wlob3hz_safe_int8 /dev/shm/agy_r2/submission_RT98s_wlob3hz_safe_int8.zip --base_zip /dev/shm/agy_r2/submission_RT91ab_teachAB_F2_int8.zip --A_mg /dev/shm/agy_r2/MA15WF_s96.pt:0.65,0.65,0.65 /dev/shm/agy_r2/MA25WF_s197.pt:0.35,0.35,0.35 --WA /dev/shm/agy_r2/PW3AF_s96.pt:1.0,1.0,1.0 --WB /dev/shm/agy_r2/PW3BF_s300.pt:0.55 /dev/shm/agy_r2/PW2RF_s300.pt:0.45 --mix_a 0.0,1.0,1.0 --mix_b 1.0
+/workspace/cx/common.py:104: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  d = torch.load(f); C = d['W'].shape[0]
+Replaced A_mg: ['/dev/shm/agy_r2/MA15WF_s96.pt', '/dev/shm/agy_r2/MA25WF_s197.pt'] [[0.65, 0.65, 0.65], [0.35, 0.35, 0.35]] qtd: [0, 1]
+BUILT /dev/shm/agy_r2/submission_RT98s_wlob3hz_safe_int8.zip (7.64 MB) tags=('a', 'b') selftest=True
+
+=== VERIFYING /dev/shm/agy_r2/submission_RT98_wlob3hz_ab_fast_int8.zip ===
+1) Zip size: 9.54 MB (< 20.0 MB: True)
+2) Clean GCC fallback compile + _selftest: PASS
+3) Prebuilt .so load + _selftest: PASS
+/opt/conda/lib/python3.11/site-packages/numpy/_core/getlimits.py:555: UserWarning: The value of the smallest subnormal for <class 'numpy.float64'> type is zero.
+  setattr(self, word, getattr(machar, word).flat[0])
+/opt/conda/lib/python3.11/site-packages/numpy/_core/getlimits.py:89: UserWarning: The value of the smallest subnormal for <class 'numpy.float64'> type is zero.
+  return self._float_to_str(self.smallest_subnormal)
+4) Sequence-reset determinism max diff: 0.000000e+00  finite=True
+/workspace/cx/common.py:104: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  d = torch.load(f); C = d['W'].shape[0]
+5) C (.so int8) vs PyTorch GPU (bf16 amp=True) Parity per Regime & Quiet Stretch:
+   r0: corr_all=0.999558  corr_age>=300=0.999694 (n=650)  corr_age>=1000=0.999896 (n=345)  rmse=0.02492
+   r1: corr_all=0.999997  corr_age>=300=nan (n=0)  corr_age>=1000=nan (n=0)  rmse=0.00258
+   r2: corr_all=0.999992  corr_age>=300=0.999989 (n=266)  corr_age>=1000=0.999986 (n=116)  rmse=0.00329
+   r3: corr_all=0.999988  corr_age>=300=0.999984 (n=1878)  corr_age>=1000=0.999985 (n=1390)  rmse=0.00331
+
+=== VERIFYING /dev/shm/agy_r2/submission_RT98h_wlob3hz_r1hyb_int8.zip ===
+1) Zip size: 9.54 MB (< 20.0 MB: True)
+2) Clean GCC fallback compile + _selftest: PASS
+3) Prebuilt .so load + _selftest: PASS
+4) Sequence-reset determinism max diff: 0.000000e+00  finite=True
+/workspace/cx/common.py:104: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  d = torch.load(f); C = d['W'].shape[0]
+5) C (.so int8) vs PyTorch GPU (bf16 amp=True) Parity per Regime & Quiet Stretch:
+   r0: corr_all=0.999558  corr_age>=300=0.999694 (n=650)  corr_age>=1000=0.999896 (n=345)  rmse=0.02492
+   r1: corr_all=0.999998  corr_age>=300=nan (n=0)  corr_age>=1000=nan (n=0)  rmse=0.00189
+   r2: corr_all=0.999992  corr_age>=300=0.999989 (n=266)  corr_age>=1000=0.999986 (n=116)  rmse=0.00329
+   r3: corr_all=0.999988  corr_age>=300=0.999984 (n=1878)  corr_age>=1000=0.999985 (n=1390)  rmse=0.00331
+
+=== VERIFYING /dev/shm/agy_r2/submission_RT98s_wlob3hz_safe_int8.zip ===
+1) Zip size: 7.64 MB (< 20.0 MB: True)
+2) Clean GCC fallback compile + _selftest: PASS
+3) Prebuilt .so load + _selftest: PASS
+4) Sequence-reset determinism max diff: 0.000000e+00  finite=True
+/workspace/cx/common.py:104: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  d = torch.load(f); C = d['W'].shape[0]
+5) C (.so int8) vs PyTorch GPU (bf16 amp=True) Parity per Regime & Quiet Stretch:
+   r0: corr_all=0.999558  corr_age>=300=0.999694 (n=650)  corr_age>=1000=0.999896 (n=345)  rmse=0.02492
+   r1: corr_all=0.999995  corr_age>=300=nan (n=0)  corr_age>=1000=nan (n=0)  rmse=0.00326
+   r2: corr_all=0.999988  corr_age>=300=0.999969 (n=266)  corr_age>=1000=0.999957 (n=116)  rmse=0.00409
+   r3: corr_all=0.999988  corr_age>=300=0.999984 (n=1878)  corr_age>=1000=0.999985 (n=1390)  rmse=0.00331
+
+=== BACK-TO-BACK SINGLE-CORE UNLOADED CPU BENCHMARK (40 stratified seqs = 400,000 rows) ===
+  submission_RT85_qtdA_int8.zip                 :  68.35 us/row  (54.68s / 40 seqs)
+  submission_RT96_wlobAB_bf16fix_fast_int8.zip  :  77.18 us/row  (61.74s / 40 seqs)
+  submission_RT98_wlob3hz_ab_fast_int8.zip      :  86.60 us/row  (69.28s / 40 seqs)
+  submission_RT98h_wlob3hz_r1hyb_int8.zip       :  97.51 us/row  (78.01s / 40 seqs)
+  submission_RT98s_wlob3hz_safe_int8.zip        :  69.64 us/row  (55.71s / 40 seqs)
+
+--- Calibrated Expected Site Runtime ---
+  submission_RT85_qtdA_int8.zip                 :  68.35 us/row  -> est site= 35.8 min  (vs RT85= 37.5m, vs RT96= 34.1m)
+  submission_RT96_wlobAB_bf16fix_fast_int8.zip  :  77.18 us/row  -> est site= 40.4 min  (vs RT85= 42.3m, vs RT96= 38.5m)
+  submission_RT98_wlob3hz_ab_fast_int8.zip      :  86.60 us/row  -> est site= 45.3 min  (vs RT85= 47.4m, vs RT96= 43.1m)
+  submission_RT98h_wlob3hz_r1hyb_int8.zip       :  97.51 us/row  -> est site= 51.0 min  (vs RT85= 53.4m, vs RT96= 48.6m)
+  submission_RT98s_wlob3hz_safe_int8.zip        :  69.64 us/row  -> est site= 36.4 min  (vs RT85= 38.2m, vs RT96= 34.7m)
+
+ALL RT97 PACKAGES BUILT, VERIFIED, AND BENCHMARKED SUCCESSFULLY!

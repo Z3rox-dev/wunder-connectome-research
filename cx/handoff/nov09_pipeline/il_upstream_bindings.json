@@ -1,0 +1,24 @@
+{
+  "um": {
+    "supervisor_program": "cx_nov09_precision",
+    "runner_pid": 1378189,
+    "runner_start_ticks": 144722156,
+    "model_prefix": "N9UM",
+    "status_directory": "/workspace/cx/handoff/nov09/results",
+    "seeds": [
+      300,
+      400
+    ]
+  },
+  "mask": {
+    "supervisor_program": "cx_nov09_mask",
+    "runner_pid": 1378854,
+    "runner_start_ticks": 144750939,
+    "model_prefix": "N9MASK",
+    "status_directory": "/workspace/cx/handoff/nov09_eval",
+    "seeds": [
+      500,
+      600
+    ]
+  }
+}

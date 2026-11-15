@@ -1,0 +1,376 @@
+TRASFERIMENTO CONDIZIONATO VERSO RT80 — 9 novembre 2026, UTC
+
+Questo è un piano eseguibile dopo un risultato positivo, non un candidato già
+positivo. In questa revisione sono stati letti codice, log, checkpoint e ZIP;
+non sono stati creati teacher, modelli, cache GPU o pacchetti. RT80 resta il
+riferimento. I quattro esperimenti nov09 non hanno superato il gate +0.002.
+R-Drop e DAE hanno protocolli distinti e vanno giudicati prima del trasferimento.
+
+1. Condizione iniziale e oggetto che deve attraversare la pipeline
+
+Il gate iniziale richiesto è almeno +0.002 rispetto a LE8T4 omogeneo, a pari
+numero di membri, nella valutazione canonica V2; non si usa un singolo seme.
+Per attribuire un risultato a R-Drop o DAE serve anche il confronto alpha1
+contro alpha0 con rumore/dropout identico. Si conservano tutti gli intervalli
+e gli slice prefissati; un miglioramento del solo controllo regolarizzato
+non prova l'utilità della loss aggiuntiva. Nessuna ricerca di blend su V2.
+
+Giudici già pronti:
+  handoff/literature_nov09/rdrop/evaluation/evaluate_rdrop.py
+  handoff/literature_nov09/dae/evaluation/evaluate_dae.py
+  handoff/nov09_pipeline/evaluate_precision.py
+
+Per R-Drop/DAE: --prepare è CPU; --predict crea le 16 cache own/export;
+--report usa bootstrap appaiato per sequenza, 5000 repliche, seed 9110901.
+Shape canonica bs4/chunk1000, own BF16 ed export FP32 senza TF32. Il report
+principale è V2; clean737 esclude la vecchia sonda maschera, ma non è un test
+storicamente intatto. La valutazione export non è ancora il kernel C int8.
+Metrica: media delle previsioni dei membri, poi clipping di y/p a ±2,
+pesi |y clippato|, Pearson globale per target, infine media dei due target.
+Non mediare score delle sequenze, dei regimi o dei singoli membri. Il
+bootstrap ricampiona sequenze intere e non misura l'incertezza tra semi.
+Il confronto legacy8 è supplementare: shape/precisione storiche diverse e
+checkpoint 700–1000 non disponibili per rifare otto previsioni omogenee.
+
+Il metodo vincente si applica inizialmente ai membri KD0, lasciando invariati
+studenti, KD30, teste tick, readout e runtime. DAE porta soltanto il Net nel
+teacher: il decoder ausiliario non entra in inferenza né nel checkpoint Net.
+R-Drop non porta dropout o secondo forward in inferenza. Non aggiungere il
+metodo anche agli studenti nella stessa prova: sarebbe una seconda ipotesi.
+
+2. Baseline di produzione verificata, inclusi i pesi reali del passo F
+
+ZIP corretto di base: /workspace/submission_RT70a_spr_regw.zip.
+Non confonderlo con submission_RT70a_spr_crps_regw.zip, che è diverso.
+Runtime di riferimento: /workspace/submission_RT80_RT70a_int8kernel.zip.
+I parametri A/B dei due ZIP sono identici; cambiano codice/kernel e riferimenti
+di autotest. Risultati sito registrati: RT70a .66854, RT80 .66853 in 35m32s.
+
+Posizione  Checkpoint                         Tick/bin  Contesto   Maestro F storico
+A0         PARF2TK15E_s96.pt                  3/15      nessuno    E8ARTK originale
+A1         PARF2TK25_s197.pt                  1/25      nessuno    E8ARTK originale
+B0         QBRF2TK15E_s96.pt                  3/15      256,2048   LTARTK originale
+B1         QBRF2TK25_s197.pt                  1/25      256,2048   LTARTK originale
+B2         LX_s96FTK15E.pt                    3/15      256,2048   12R2
+
+Tutti i checkpoint sono sotto /workspace/cx/runs. Pesi A confermati leggendo
+le tabelle del ZIP: r0 .65/.35, r1 .5/.5, r2 .4/.6. B ha tre membri mediati
+equamente. A usa m10s dipendente dallo spread corrente in r0/r2; r1 conserva
+il readout per regime. Routing sui primi 99 passi, stato azzerato per seq_ix.
+
+Evidenza riproducibile completa:
+  handoff/literature_nov09/rt80_fstep_weight_audit.py
+  handoff/literature_nov09/rt80_fstep_weight_audit.json
+  handoff/literature_nov09/rt80_fstep_weight_audit.txt
+Il JSON contiene SHA256 di cinque checkpoint, cfg, log, Namespace e sorgenti;
+confronta al bit tutte le matrici apprese, i front-end e i bias con il ZIP.
+Per A0 non rigenera le tabelle spread, perché quel calcolo invoca CUDA.
+
+Correzione rispetto al vecchio brief: questi cinque passi F NON usano floor0.
+Tutti i log, riga 1: validonly=all, maskw attivo, maskfloor=.1, vfloor=-1,
+kdmf=-1, kd=30, graph=1; i log confermano la cattura effettiva dei CUDA Graph.
+train.py:254 seleziona VM; 458 non applica override; 459 aggiunge .1.
+train.py:369–372 applica la stessa massa a CE e KD. Dopo il warm-up:
+  non-scored: massa .1; scored: massa 1.1;
+  correlazione/MSE: |clip(y)| * massa;
+  CE: massa, normalizzata sulla somma dei pesi;
+  KD: 30 * massa * kdreg, prima della media globale.
+Con kdreg=.5,.5,.5,2 i coefficienti KD sono 1.5/16.5 nei tre regimi piccoli
+e 6/66 in r3. Warm-up: label e CE zero, KD ancora attivo. vkd=1, kdc1=1,
+qdw=0 e gli altri flag verificati non cambiano questa conclusione. I backup
+storici contengono gli stessi rami; il codice esatto di allora non è salvato
+nei checkpoint, quindi il report distingue log storico da sorgente corrente.
+Per un trasferimento isolato si conserva .1: azzerarlo sarebbe un'altra prova.
+
+3. Genealogia: che cosa può e non può essere chiamato V2 fuori campione
+
+Conservare in un manifest, per ogni artefatto: hash, genitori, lista/hash dei
+seq_ix di training, init, teacher, readout/calibrazione, criterio checkpoint,
+precisione/bs/chunk, input dtype e codice. L'unione ricorsiva delle sequenze
+dei genitori deve escludere V2 prima di usare V2 come giudice.
+
+Trappola 1, verificata eseguendo le espressioni AST su CPU:
+  --validonly true -> sole V1, vera maschera VM;
+  --validonly v1   -> sole V1, matrice di ones, pesi uniformi;
+  --validonly all  -> tutta valid, vera maschera VM;
+  --validonly pred -> sole V1, probabilità del mask predictor V2.
+Riferimenti train.py:217 e 254. Il vecchio test_fstep_teachers_v2.py:95–96
+usa v1, quindi non riproduce la selezione del passo F di RT80.
+
+Trappola 2: OOF sulla riga predetta non significa assenza di V2 negli antenati.
+queue_rt51b.sh:2–4, 13–20 documenta V1 predetta da Train+V2 e V2 predetta da
+Train+V1. Usare la metà V1 di quel teacher per fare F su V1 trasferisce V2
+negli studenti. Le varianti recency OOF e i teacher G2 mescolati richiedono
+lo stesso audit. Non usare test_fstep_teachers_v2.py come giudice pulito.
+
+Trappola 3: i nomi E8ARTK/LTARTK non identificano contenuti immutabili.
+build_tchg2.py:145–151 salva le copie .orig, poi 208–209 sovrascrive i nomi
+precedenti. Per riprodurre il F-step di produzione:
+  train_tchE8AO -> train_tchE8ATK;
+  valid_tchE8AO -> valid_tchE8ARTK.orig;
+  train_tchLTAO -> train_tchLTA;
+  valid_tchLTAO -> valid_tchLTARTK.orig.
+Verificare realpath e hash al lancio; non basarsi solo sul suffisso O/orig.
+Questi teacher finali possono essere usati nel refit produzione, non nel
+giudizio V2 se hanno antenati V2. Nessuna sovrascrittura dei link esistenti.
+
+teacher_oof.py incrocia fold del TRAIN, non automaticamente V1/V2. Il suo
+nome non risolve la genealogia. eval_hv.py richiede che ogni antenato escluda
+anche i 400 hold: gli studenti con subset_all non soddisfano tale requisito.
+
+4. Prima prova di trasferimento: solo lato A, giudice pulito Train+V1 -> V2
+
+Scopo: verificare che il guadagno dei membri sopravviva al refit recente,
+alla distillazione e al F-step, mantenendo V2 fuori da tutti gli antenati.
+Questa fase si avvia solo dopo il gate iniziale e con un nuovo manifest.
+
+a) Rifare quattro membri per braccio, semi 300/400/500/600, stessa loss del
+   confronto alpha0/alpha1, 8 epoche, addvalid v1, vrep3. Il resto della
+   ricetta dei membri resta bloccato. Usare l'ultima epoca 8 prefissata nel
+   refit in-periodo, senza scegliere su V2 o riscegliere il numero di epoche.
+   R-Drop ha già l'adattatore train_rdrop.py ma serve un runner nuovo con
+   source lock e namespace; non riavviare le code storiche. DAE rifiuta
+   esplicitamente vrep3: clonare l'adattatore in transfer/, modificare solo
+   la guardia del pool/dataset e il manifest, poi smoke matematico/graph.
+   Non modificare il protocollo o il source lock della campagna DAE attuale.
+
+b) Creare teacher separati TCTRL_V1 e TMETHOD_V1 dai quattro membri di a).
+   teacher.py è il motore esistente, per esempio:
+
+     /venv/main/bin/python teacher.py TCTRL_V1 C300 C400 C500 C600
+     /venv/main/bin/python teacher.py TMETHOD_V1 M300 M400 M500 M600
+
+   C300...M600 sono alias nuovi, verificati, degli ultimi checkpoint del
+   punto a), non nomi già presenti. Il comando produce data/train_tch*.npy
+   e data/valid_tch*.npy. Esiste un overwrite w+: il nuovo runner deve
+   rifiutare output esistenti, scrivere suffisso .partial e rinominare solo
+   dopo flush/verifica. Non lanciare letteralmente con nomi di esempio.
+
+   Rischio numerico esplicito: teacher.py:15 chiama predict bs64, che per
+   default usa chunk5000 e AMP=True (common.py:1032). CX_EVAL_BS non cambia
+   quell'argomento. Per la nuova prova clonare solo il loop di generazione:
+   bs4/chunk1000, AMP BF16, FP32 accumulo e media, output FP16 come storico.
+   Stesse shape e dtype nei due bracci; metadati obbligatori. L'export FP32
+   resta una valutazione separata. Processare blocchi e non allocare tutte
+   le previsioni train in RAM; misurare il primo blocco per stimare il costo.
+
+c) Distillare quattro studenti A per braccio: TK15E semi 96/300 e TK25
+   semi 197/400, stessi semi nei due bracci. Ricetta principale esistente
+   in job_e8bs.sh:14–18 e job_rt81.sh:4–6, con le sole modifiche dichiarate
+   teacher nuovo e addvalid v1. I comandi base per un modello sono:
+
+     /venv/main/bin/python train.py --name TRANS_C15_s96
+       --cell mingru-H192 --layers 2 --hid 192 --bs 16 --chunk 1000
+       --maskw data/train_pm.npy --maskfloor .1 --kd 30 --dist 1
+       --unmix 1 --sside 48 --hier 128 --kdreg .5,.5,.5,2
+       --compile 1 --fast 1 --graph 1 --amp 1
+       --epochs 14 --lr .001 --addvalid v1 --vrep 3
+       --subset data/subset_all.npy --evals 1
+       --teacher data/train_tchTCTRL_V1.npy --tick 3 --nb 15 --seed 96
+
+   Per TK25 cambiare solo tick1/nb25 e il seme prefissato; per il braccio M
+   cambiare solo nome/teacher. Una lista argv nel runner evita ambiguità
+   delle continuazioni di riga qui usate per leggibilità. Usare _last.pt
+   dell'epoca14 per F. Non aggiungere DAE/R-Drop agli studenti.
+
+d) F-step tre epoche su V1 usando --validonly true, .1, KD30, LR .0002,
+   seed7, evals1, e un teacher F COMUNE ai due bracci. Per rendere il
+   giudice pulito, tale teacher viene dai quattro LE8T train-only già
+   verificati, non dagli OOF recency con antenati V2. Predire soltanto valid
+   costa un file FP16 da 150 MB; entrambi gli F-step usano le stesse V1.
+   Il file train associato al suffisso F può essere un hardlink a uno dei
+   train teacher già generati: nel pool validonly non se ne usa alcuna riga.
+   Conservare nel manifest questo fatto e verificare ntr=0 nel producer.
+
+     /venv/main/bin/python train.py --name TRANS_CF15_s96
+       [gli stessi flag strutturali di c)]
+       --epochs 3 --lr .0002 --validonly true --vrep 1 --evals 1
+       --teacher data/train_tchTRANS_FCLEAN.npy
+       --tick 3 --nb 15 --init runs/TRANS_C15_s96_last.pt --seed 7
+
+   In questo comando non includere --addvalid/--subset del punto c).
+   Questo F comune isola quanto la nuova linea di maestro conserva dopo
+   il fine-tuning. È un analogo pulito, non una riproduzione numerica di
+   RT80: il F-teacher storico incrociato usa l'altro mezzo valid e non può
+   essere riciclato come giudice V2. Non nascondere questa differenza.
+
+e) Valutare prima e dopo F con bs4/chunk1000, own/export e gli stessi readout
+   per regime/spread di produzione. La media TK15 usa due semi e la media
+   TK25 due semi, poi pesi A .65/.35, .5/.5, .4/.6. Confrontare M-C con
+   bootstrap5000, seed fissato, V2 e regimi; nessuna scelta del seme migliore.
+   Confrontare anche media4 uguale come diagnostica. Per il punteggio globale
+   di uno pseudo-pacchetto pulito, B deve essere un riferimento V2-clean
+   comune; NON si possono inserire i B di RT80, addestrati su tutta valid.
+   Il giudizio A sul sottoinsieme r0/r1/r2 non ha bisogno di tale pseudo-B.
+   common.predict assegna di default il regime dalla tabella _ridx, mentre
+   il pacchetto lo stima dai primi 99 passi: il confronto di trasferimento
+   va riportato sia per regime noto sia con routing causale reale. Non
+   scambiare la versione con regime noto per parità con il pacchetto.
+
+   Passaggio alla produzione solo se il beneficio non si annulla nella
+   distillazione/F o nell'export e non nasce da un singolo regime o seme.
+   Preregistrare prima della fase il requisito quantitativo del trasferimento;
+   il +.002 iniziale non è una promessa che resti +.002 dopo KD. Se il delta
+   post-F è indistinguibile da zero, fermare questa linea, senza sweep V2.
+
+5. Refit finale condizionato, poi pacchetto a costo invariato
+
+Dopo il trasferimento pulito positivo, replicare il ramo A in produzione:
+sei membri per braccio, semi 96/197/300/400/500/600, 8 epoche, addvalid all,
+vrep3, stessa loss vincente/controllo e scelta dell'epoca bloccata. Sei membri
+preservano la cardinalità del maestro E8A, non sono una ricerca di diversità.
+Conservare il controllo contemporaneo fino alla fine: un refit all-valid non
+può essere selezionato in base al suo score valid in-sample.
+
+Generare i due teacher in un namespace nuovo, poi due studenti A per braccio:
+TK15E seed96 e TK25 seed197, 14 epoche, addvalid all, vrep3, subset_all.
+Fare F con lo stesso teacher storico originale E8AO nei due bracci,
+validonly all, tre epoche, floor .1, LR .0002, seed7. La ricetta è quella
+di job_e8bs.sh/job_rt81.sh; non si rigenera o mescola anche il teacher F.
+Questo conserva un'unica modifica, il metodo dei membri/maestro principale.
+Una prova successiva con nuovo F-teacher richiederebbe nuovo protocollo e
+cross-fit completo; non è inclusa nel primo trasferimento.
+
+I nomi dei teacher di stage1 nei log originali non sono tutti intercambiabili:
+PATK15E_s96 usa E8A, PATK25_s197 usa E8ATK; il log QBTK15E_s96 manca.
+Perciò il nuovo controllo è necessario e non va descritto come riproduzione
+bitwise di tutta la genealogia storica. Le cinque uscite finali sono invece
+legate al ZIP al bit dall'audit. La prima sostituzione è SOLO A: B e il vecchio
+lignaggio LX restano invariati. Sul lato B i giudici locali hanno ripetutamente
+fallito il trasferimento (RT56b/65/67/77): un guadagno c1 non è prova sufficiente.
+
+Builder esistente, da usare soltanto nella fase futura con slot GPU:
+
+  /venv/main/bin/python handoff/build_rt82.py sub/TRANS_METHOD_A
+    --A runs/TRANS_MF15_s96.pt:.65,.5,.4
+        runs/TRANS_MF25_s197.pt:.35,.5,.6
+
+Stesso comando con checkpoint C per il controllo. Il builder parte da RT70a
+spr_regw, importa il kernel int8 RT80 e conserva B/routing. --Bswap sostituisce
+un indice B con dimensioni identiche; --b4 aumenta i membri e non appartiene
+a questo piano. Nessuna scelta dei pesi per regime usando V2.
+
+ATTENZIONE: build_rt82.py importa make_csub6_tkspr.pack16x_tk; il percorso A
+15-bin chiama get_m1rs_15 (linee152–181), che alloca tensori CUDA. Non è un
+comando CPU-only. Le tabelle sono stimate sui primi800 train per regime, mai
+su V2. Il builder compila gcc AVX2/FMA/F16C, genera ref_a/ref_b con lo stesso
+kernel C e non crea lo ZIP. Il selftest <5e-3 prova autoconsistenza, non parità
+con torch; serve il controllo indipendente del punto seguente.
+
+6. QA finale e artefatto reviewable
+
+Prima di usare il candidato: confrontare il builder con sostituzione nulla
+contro RT80, poi torch export FP32 -> C fp16 -> C int8 su sequenze prefissate
+dei quattro regimi, con readout identico e ingressi originali float32 parquet.
+Separare l'effetto input FP16 cached dall'effetto kernel. Riportare max/MAE,
+correlazione e delta della metrica, senza fissare tolleranze dopo i risultati.
+Usare RT80 come controllo contemporaneo del normale errore di quantizzazione.
+
+Verifiche streaming: due sequenze A/B in entrambi gli ordini; ripetizione
+della stessa sequenza in una nuova istanza; cambio seq_ix; warm-up99; righe
+need_prediction=False che devono comunque avanzare lo stato; alternanza dei
+regimi; fallback ricompilazione .so in una copia isolata. Stato e cache q8
+devono azzerarsi correttamente. Non eliminare mg_q8_reset dopo l'autotest:
+la cache C è indicizzata dai puntatori e può riusare memoria di engine morti.
+
+Comandi esistenti, con output nuovo e thread/worker espliciti:
+
+  ref311/bin/python check_submission.py sub/TRANS_METHOD_A 40
+  /venv/main/bin/python run_pkg_valid.py sub/TRANS_METHOD_A
+    handoff/transfer/results/package_method.npy v2 1
+
+Il primo usa scorer ufficiale e parquet float32; crea /dev/shm/valid_sub_40_1.parquet
+se manca. Controllare prima il cache e lo spazio; se necessario clonare solo
+la destinazione temporanea su disco, senza cambiare scorer. Il secondo usa
+valid_x FP16 e salva l'intero array (anche con v2), non è il test float32
+ufficiale. Default24 processi: passare1, soprattutto per misurare il runtime.
+check_submission.py non contiene il confronto torch promesso dal docstring.
+Lo score delle40 sequenze dei refit finali è in-sample: API/tempo, non qualità.
+
+Timing alternato candidato/RT80, 1 CPU e medesima affinity, include init,
+wrapper/scorer e fallback. Riferimenti storici: RT80 ~35.5 min sul sito;
+RT78 ha fatto timeout61m56 pur sembrando più veloce in locale. Tenere margine
+conservativo ~45 min previsti sul sito; 1 CPU/60 min è il limite, non un target
+da rasentare. Non aumentare il numero di modelli per recuperare un delta nullo.
+
+Solo dopo QA: ZIP con esattamente i file del builder alla radice
+solution.py, weights.npz, mgu16x_avx2.so, mgu16x.c. Esempio:
+
+  /venv/main/bin/python - <<'PY'
+  from pathlib import Path
+  import zipfile
+  folder = Path('/workspace/cx/sub/TRANS_METHOD_A')
+  target = Path('/workspace/submission_TRANS_METHOD_A_int8.zip')
+  with zipfile.ZipFile(target, 'x', zipfile.ZIP_DEFLATED) as archive:
+      for name in ('solution.py', 'weights.npz', 'mgu16x_avx2.so', 'mgu16x.c'):
+          archive.write(folder / name, name)
+  PY
+
+Il modo x impedisce sovrascritture. Salvare manifest, hashZIP, nomi dei cinque
+checkpoint, provenance dei teacher, report qualità pulito, QA e timing.
+L'eventuale invio è una fase separata gestita da root; nessun run_trial o
+strumento di submission è stato chiamato in questo lavoro.
+
+7. Budget di spazio, costo e gestione processi
+
+Snapshot durante questo audit: /workspace 5.6 GiB liberi su100 GiB;
+/dev/shm476 MiB liberi su18 GiB. Ricontrollare al lancio: non è una riserva.
+Array NPY inclusa intestazione128 byte:
+  teacher train FP16 (10607,20000,2): 848,560,128 byte;
+  teacher valid FP16 (1873,20000,2): 149,840,128 byte;
+  una coppia: 998,400,256 byte, ~0.93 GiB;
+  cache valid completa FP32: 299,680,128 byte;
+  cache scored FP32 per modello: 28,226,312 byte.
+
+La fase pulita richiede due coppie teacher (~1.86 GiB), un teacher F valid
+(~.14 GiB), checkpoint e cache scored. Sedici cache own/export costano
+~.42 GiB, trentadue ~.84 GiB. I refit finali aggiungono altre due coppie
+teacher (~1.86 GiB): tenere tutte le fasi contemporaneamente è vicino al
+limite con le code già presenti. Per i grandi output partial+rename non
+duplicare il file nello stesso filesystem. Un hardlink non duplica i dati.
+Non cancellare cache o checkpoint altrui; se il budget completo non entra,
+archiviare artefatti propri con verifica hash secondo la gestione di root
+oppure ottenere spazio prima del refit. /dev/shm non contiene una coppia.
+
+Conteggio massimo della prima linea A, dopo il gate iniziale:
+  prova pulita: 8 membri recency +8 studenti14ep +8 F-step3ep;
+  refit finale: 12 membri all-valid +4 studenti14ep +4 F-step3ep;
+  teacher: due coppie per fase, un valid-only comune per F pulito;
+  packaging/QA solo dopo i due gate, numero modelli inference invariato2A+3B.
+Si interrompe prima della fase successiva se il guadagno scompare.
+
+Tempi osservati, non preventivi garantiti: primi R-Drop della macchina
+attuale830/1490 s per modello8ep; vecchi log PATK14ep ~944 s, ma hardware,
+compilazione e concorrenza possono essere diversi. Non sommare i valori dei
+vecchi log per promettere un costo. Per ogni nuovo loop misurare un blocco
+e il primo modello, poi ETA = tempo osservato * unità rimanenti. Generazione
+teacher bs4 può costare più dello storico bs64: è un costo dichiarato della
+comparabilità. Nessun prezzo Vast supposto; il budget monetario dipende dalla
+tariffa reale dell'istanza già gestita da root.
+
+Un solo owner GPU, code seriali tramite supervisor, PID diretto e timeout
+runtime/log-stall come dae/run_queue.py o rdrop/run_remaining.py. Non eseguire
+intere code legacy: alcune avviano più job, usano host obsoleti, pgrep, link
+globali o rimuovono checkpoint. Nuovo manifest per ciascuna fase; nessuna
+mutazione dei sorgenti mentre inferenze/training sono attivi. CPU1–2 thread.
+
+8. Lavoro da implementare solo dopo il gate
+
+Il materiale esistente copre modello, training, teacher, scorer e builder;
+mancano volutamente i seguenti adattatori, che non sono stati finti pronti:
+  - runner seriale di trasferimento e guardie dataset/lineage per entrambi
+    i bracci; clone DAE con pool recency esplicitamente autorizzato dal piano;
+  - clone streaming di teacher.py con bs4/chunk1000, output atomicamente
+    completato, valid-only opzionale e manifest di tutti i genitori;
+  - evaluator degli studenti con readout spread uguale al pacchetto e
+    bootstrap su4 membri per braccio, senza V2 negli antenati;
+  - confronto indipendente torch/C e test reset/routing/fallback del package.
+Sono modifiche circoscritte da realizzare in handoff/transfer/, con smoke e
+source lock propri. Non richiedono cambiare Net, train.py o il protocollo DAE
+attuale. I comandi sopra definiscono i parametri scientifici; i wrapper
+aggiungono sorveglianza, provenance e protezione dalle sovrascritture.
+
+Una vittoria locale autorizza il trasferimento controllato, non dimostra una
+vittoria sul periodo futuro. Sul lato A il giudice in-periodo ha trasferito
+meglio; sul lato B i fallimenti storici restano un limite concreto. Se nessun
+metodo passa il gate iniziale, non si crea alcun nuovo teacher o pacchetto.

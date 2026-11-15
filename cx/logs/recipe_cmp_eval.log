@@ -1,0 +1,5 @@
+STE8lx_s96                   valid 0.7104 | train-mix valid 0.6680 | train-holdout 0.6257 | regimes[0.821 0.794 0.755 0.479]
+STE8lx_s197                  valid 0.7102 | train-mix valid 0.6682 | train-holdout 0.6254 | regimes[0.819 0.794 0.756 0.480]
+VAkr_s96                     valid 0.7020 | train-mix valid 0.6577 | train-holdout 0.6248 | regimes[0.818 0.789 0.749 0.457]
+VAkr_s197                    valid 0.7018 | train-mix valid 0.6577 | train-holdout 0.6251 | regimes[0.816 0.789 0.749 0.458]
+ENSEMBLE of all              valid 0.7078 | train-mix valid 0.6648 | train-holdout 0.6269 | regimes[0.820 0.793 0.754 0.471]

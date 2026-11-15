@@ -1,0 +1,65 @@
+Wed Nov 11 06:31:05 UTC 2026
+Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.
+Have fun!
+START 03:38
+JUDGE_TEACHERS_DONE 03:43
+JUDGE_DONE 04:11
+MEMBERS_LOCAL_DONE 3 05:08
+MIX_DONE LQ3M_s96,LQ3M_s197,LQ3M_s300,LQ3M_s400,LQ3M_s500,LQ3M_s600 | LQ3_s96,LQ3_s197,LQ3_s300 05:20
+STUDENTS1_DONE 05:53
+F1_DONE 05:57
+STUDENTS2_DONE 06:07
+PROD_S_DONE 06:08
+-rw-r--r-- 1 root root 1818165 11-11_05:55 runs/MA15SF_s96.pt
+-rw-r--r-- 1 root root 1818459 11-11_05:55 runs/MA15SF_s96_last.pt
+-rw-r--r-- 1 root root 1818375 11-11_05:48 runs/MA15S_s96.pt
+-rw-r--r-- 1 root root 1818605 11-11_05:48 runs/MA15S_s96_last.pt
+-rw-r--r-- 1 root root 1834595 11-11_05:56 runs/MA25SF_s197.pt
+-rw-r--r-- 1 root root 1834889 11-11_05:56 runs/MA25SF_s197_last.pt
+-rw-r--r-- 1 root root 1834805 11-11_05:51 runs/MA25S_s197.pt
+-rw-r--r-- 1 root root 1835035 11-11_05:51 runs/MA25S_s197_last.pt
+-rw-r--r-- 1 root root 1897013 11-11_05:57 runs/MB15SF_s96.pt
+-rw-r--r-- 1 root root 1897437 11-11_05:57 runs/MB15SF_s96_last.pt
+-rw-r--r-- 1 root root 1897133 11-11_05:53 runs/MB15S_s96.pt
+-rw-r--r-- 1 root root 1897493 11-11_05:53 runs/MB15S_s96_last.pt
+-rw-r--r-- 1 root root 1913469 11-11_06:08 runs/MB25SF_s197.pt
+-rw-r--r-- 1 root root 1913829 11-11_06:08 runs/MB25SF_s197_last.pt
+-rw-r--r-- 1 root root 1913589 11-11_06:07 runs/MB25S_s197.pt
+-rw-r--r-- 1 root root 1913949 11-11_06:07 runs/MB25S_s197_last.pt
+MA15S_s96 0.7152/0.7081 0.7268/0.7211 
+MA25S_s197 0.7161/0.7076 0.7271/0.7204 
+MB15S_s96 0.7124/0.7064 0.7252/0.7190 
+MB25S_s197 0.7131/0.7058 0.7244/0.7190 
+MA15SF_s96 0.7274/0.7216 
+MA25SF_s197 0.7279/0.7215 
+MB15SF_s96 0.7269/0.7204 
+MB25SF_s197 0.7267/0.7211 
+Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.
+Have fun!
+11-11_05:55 runs/MA15SF_s96.pt
+11-11_05:56 runs/MA25SF_s197.pt
+11-11_05:57 runs/MB15SF_s96.pt
+11-11_06:08 runs/MB25SF_s197.pt
+A models ['runs/MA15SF_s96.pt', 'runs/MA25SF_s197.pt'] [[0.65, 0.5, 0.4], [0.35, 0.5, 0.6]] exact decode: [0, 1]
+a_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 0], [192, 192, 2, 25, 1, 0, 0, 48, 128, 0]] b_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 2], [192, 192, 2, 25, 1, 0, 0, 48, 128, 2], [192, 192, 2, 15, 1, 0, 0, 48, 128, 2]] selftest True
+4423234 /workspace/submission_RT89a_teach3A_int8.zip
+{'t0': 0.7814651720211284, 't1': 0.7563158499998732, 'weighted_pearson': 0.7688905110105009, 'selected_rows': 73744}
+us/row incl. scorer overhead: 44.2  -> full test (39.4M rows) est. 29.0 min here
+A models ['runs/MA15SF_s96.pt', 'runs/MA25SF_s197.pt'] [[0.65, 0.5, 0.4], [0.35, 0.5, 0.6]] exact decode: [0, 1]
+B swap 0 runs/MB15SF_s96.pt
+B swap 1 runs/MB25SF_s197.pt
+a_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 0], [192, 192, 2, 25, 1, 0, 0, 48, 128, 0]] b_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 2], [192, 192, 2, 25, 1, 0, 0, 48, 128, 2], [192, 192, 2, 15, 1, 0, 0, 48, 128, 2]] selftest True
+4423627 /workspace/submission_RT89ab_teach3AB_int8.zip
+{'t0': 0.7809942842298281, 't1': 0.7558954556315821, 'weighted_pearson': 0.7684448699307052, 'selected_rows': 73744}
+us/row incl. scorer overhead: 42.8  -> full test (39.4M rows) est. 28.1 min here
+A models ['runs/MA15QF_s96.pt', 'runs/MA25QF_s197.pt'] [[0.65, 0.5, 0.4], [0.35, 0.5, 0.6]] exact decode: [0, 1]
+B swap 0 runs/MB15SF_s96.pt
+B swap 1 runs/MB25SF_s197.pt
+a_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 0], [192, 192, 2, 25, 1, 0, 0, 48, 128, 0]] b_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 2], [192, 192, 2, 25, 1, 0, 0, 48, 128, 2], [192, 192, 2, 15, 1, 0, 0, 48, 128, 2]] selftest True
+4423799 /workspace/submission_RT89b_teach3B_int8.zip
+{'t0': 0.7816127866828314, 't1': 0.7547890799861986, 'weighted_pearson': 0.768200933334515, 'selected_rows': 73744}
+us/row incl. scorer overhead: 43.0  -> full test (39.4M rows) est. 28.2 min here
+-rw-rw-r-- 1 root root 4423234 Nov 11 06:31 /workspace/submission_RT89a_teach3A_int8.zip
+-rw-rw-r-- 1 root root 4423627 Nov 11 06:32 /workspace/submission_RT89ab_teach3AB_int8.zip
+-rw-rw-r-- 1 root root 4423799 Nov 11 06:33 /workspace/submission_RT89b_teach3B_int8.zip
+Wed Nov 11 06:34:09 UTC 2026

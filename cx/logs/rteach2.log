@@ -1,0 +1,6 @@
+fold weight 0.0: V1 0.6975 V2 0.6892 mean 0.6933
+fold weight 0.3: V1 0.6979 V2 0.6897 mean 0.6938
+fold weight 0.5: V1 0.6981 V2 0.6900 mean 0.6940
+fold weight 0.7: V1 0.6982 V2 0.6902 mean 0.6942
+fold weight 1.0: V1 0.6984 V2 0.6905 mean 0.6944
+chosen fold weight 1.0

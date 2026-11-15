@@ -1,0 +1,22 @@
+2026-11-09T17:09:08.269748+00:00 START LITRD0_s300 pid 1400561
+2026-11-09T17:09:08.269821+00:00 START LITRD1_s300 pid 1400562
+2026-11-09T17:17:48.286749+00:00 failed LITRD0_s300 520
+2026-11-09T17:33:58.315928+00:00 complete LITRD1_s300 1490
+Traceback (most recent call last):
+  File "/workspace/cx/handoff/literature_nov09/rdrop/run_queue.py", line 83, in <module>
+    done = [j.result() for j in jobs]
+            ^^^^^^^^^^
+  File "/venv/main/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/venv/main/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/handoff/literature_nov09/rdrop/run_queue.py", line 72, in lane
+    return [run(alpha,s,expected) for s in (300,400,500,600)]
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/handoff/literature_nov09/rdrop/run_queue.py", line 68, in run
+    raise RuntimeError(f'{name} failed. Inspect {logfile}.')
+RuntimeError: LITRD0_s300 failed. Inspect /workspace/cx/handoff/literature_nov09/rdrop/logs/LITRD0_s300.log.

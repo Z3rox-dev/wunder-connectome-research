@@ -1,0 +1,5 @@
+SOUP /dev/shm/agy_v5/runs/OOS_G2_RG_r3_kd20_soup2.pt (2 nets) max|w0-w1|=0.31964
+SOUP /dev/shm/agy_v5/runs/OOS_G2_RG_r3_soup3.pt (3 nets) max|w0-w1|=0.31964
+SOUP /dev/shm/agy_v5/runs/OOS_G2_GLA_r3_kd20_soup2.pt (2 nets) max|w0-w1|=0.40636
+SOUP /dev/shm/agy_v5/runs/OOS_G2_GLA_r3_soup3.pt (3 nets) max|w0-w1|=0.40636
+SOUP /dev/shm/agy_v5/runs/OOS_G2_M_r2_soup2.pt (2 nets) max|w0-w1|=0.14192

@@ -1,0 +1,21 @@
+{
+  "args": {
+    "batches": 1500,
+    "sync": 1,
+    "churn_mb": 16,
+    "variant": "original",
+    "tag": "original_sync_churn"
+  },
+  "source_hashes": {
+    "/workspace/cx/train.py": "400e96d3d80cf493a727cea8e48aa7c95e7af4395030b946990b2c1308682415",
+    "/workspace/cx/common.py": "00f22461b8a2b4f8ec3e6592739dd49b099c2765d58230c39419db92838f1cb2",
+    "/workspace/cx/linscan.py": "5423700feaa569c5d02cd3deeda40ed5dda4ae8e735292c809a64d3068516859",
+    "/workspace/cx/handoff/literature_nov09/rdrop/method.py": "5e0a0b11867c812dcf70b30b9e6a0fbd9433a5fe2215a0853df8200ff76ce8e9",
+    "/workspace/cx/handoff/literature_nov09/rdrop/train_rdrop.py": "13caf4e78bddfbefd4ea5d32cddc12decb23ff3b2fb0440631d6b22b015aa68e"
+  },
+  "pid": 1402197,
+  "no_validation": true,
+  "no_checkpoints": true,
+  "new_sequence_every_20_steps": true,
+  "transformed_sha256": "a90b1f0954004f566ff6ce52884c44e542a9b0909f4b7cd30bd88abd9f2f2ff6"
+}

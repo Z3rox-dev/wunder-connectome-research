@@ -1,0 +1,569 @@
+{
+  "purpose": "contract checks and small-sample local runtime; no generalization claim",
+  "created_utc": "2026-11-03T20:43:46Z",
+  "python": "3.12.14",
+  "numpy": "2.5.3",
+  "official_sources": [
+    "https://wundernn.io/connectome/docs/data_overview",
+    "https://wundernn.io/connectome/docs/faq"
+  ],
+  "source_sha256": {
+    "/workspace/cx/common.py": "59665459a0bc8c1a289f476410036e757d510465538a9f63d75089f46b1901f1",
+    "/workspace/wnn_connectome_starterpack/utils.py": "24022b8f80d0cd87c7d979c1b65630dbaa32e78354e8e4926afb42b601c50125",
+    "/workspace/cx/research_20261103/audit_contract.py": "982ed622cd779c8457c9da349e35bb4cd12d6bffa407c0f78afff7b3937c4d3e"
+  },
+  "cpu_affinity": [
+    31
+  ],
+  "arrays": {
+    "train_x": {
+      "shape": [
+        10607,
+        20000,
+        112
+      ],
+      "dtype": "float16",
+      "bytes": 47519360128
+    },
+    "train_y": {
+      "shape": [
+        10607,
+        20000,
+        2
+      ],
+      "dtype": "float32",
+      "bytes": 1697120128
+    },
+    "train_pm": {
+      "shape": [
+        10607,
+        20000
+      ],
+      "dtype": "float16",
+      "bytes": 424280128
+    },
+    "valid_x": {
+      "shape": [
+        1873,
+        20000,
+        112
+      ],
+      "dtype": "float16",
+      "bytes": 8391040128
+    },
+    "valid_y": {
+      "shape": [
+        1873,
+        20000,
+        2
+      ],
+      "dtype": "float32",
+      "bytes": 299680128
+    },
+    "valid_m": {
+      "shape": [
+        1873,
+        20000
+      ],
+      "dtype": "bool",
+      "bytes": 37460128
+    }
+  },
+  "splits": {
+    "fit": {
+      "count": 10207,
+      "sha256": "c5799cdf9455f71be28997d1b3e98b65277b12bc0d30d2c309caaae6c095baa3",
+      "first_10_array_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    "hold": {
+      "count": 400,
+      "sha256": "456a026a8c5056fccf24e70ae3120d53d81c40cdb9c5e947995d194d10b62b18",
+      "first_10_array_indices": [
+        9,
+        39,
+        42,
+        119,
+        124,
+        133,
+        159,
+        176,
+        188,
+        220
+      ]
+    },
+    "v1": {
+      "count": 936,
+      "sha256": "2e559e5ed383d6f7896892db8cc7b9445de1a64532a8d2047194544371b051d1",
+      "first_10_array_indices": [
+        1,
+        9,
+        11,
+        12,
+        14,
+        15,
+        16,
+        18,
+        19,
+        21
+      ]
+    },
+    "v2": {
+      "count": 937,
+      "sha256": "0575e035b98102d52ea70fe42a37b52fbd2da77807588d90a1817b26f4faf763",
+      "first_10_array_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        13
+      ]
+    }
+  },
+  "split_semantics": "RandomState(0), train permutation then valid permutation; not chronological",
+  "valid_regime_counts": [
+    398,
+    347,
+    431,
+    697
+  ],
+  "sample_indices": [
+    0,
+    4,
+    2,
+    6,
+    1,
+    7,
+    3,
+    5
+  ],
+  "sample_regimes": [
+    0,
+    0,
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+  ],
+  "packages": {
+    "RT52": {
+      "sha256": {
+        "solution.py": "e14a3d3d02e9bb5e86bb590e082871535927c31f4ff4adb56db0a5cbf0964120",
+        "weights.npz": "12ab069b886d2d330807fa1f862d6b9da438d9fba0b24a104ef1ccabf0fe290c",
+        "mgu16x.c": "5cf3f4d250a6cc72df41281e428c2a67ac36edbe6391d1f83180388674888d04",
+        "mgu16x_avx2.so": "f82408ea40a49eec72d33c60d08da3c643cffcde6e292f91198c137f9c17f6e8"
+      },
+      "dimensions": {
+        "a": [
+          [
+            192,
+            192,
+            2,
+            15,
+            1,
+            0,
+            0,
+            48,
+            128,
+            0
+          ],
+          [
+            192,
+            192,
+            2,
+            15,
+            1,
+            0,
+            0,
+            48,
+            128,
+            0
+          ]
+        ],
+        "b": [
+          [
+            192,
+            192,
+            2,
+            15,
+            1,
+            0,
+            0,
+            48,
+            128,
+            2
+          ],
+          [
+            192,
+            192,
+            2,
+            15,
+            1,
+            0,
+            0,
+            48,
+            128,
+            2
+          ],
+          [
+            192,
+            192,
+            2,
+            15,
+            1,
+            0,
+            0,
+            48,
+            128,
+            2
+          ]
+        ]
+      },
+      "initialization_seconds": 0.04329899000003934,
+      "checks": {
+        "warmup_none": true,
+        "output_shape_and_finite": true,
+        "sequence_reset_replay_exact": true,
+        "all_sample_inputs_unchanged": true,
+        "scorer_parity_atol_1e-12": true,
+        "reversed_sequence_order_exact": true
+      },
+      "diagnostic_in_sample_score": {
+        "t0": 0.7324383188118646,
+        "t1": 0.7584860735998269,
+        "weighted_pearson": 0.7454621962058458,
+        "blocks": 8,
+        "blocks_with_scored_rows": 8,
+        "selected_rows": 12392,
+        "effective_scored_rows": 12392,
+        "metric_clip": [
+          -2.0,
+          2.0
+        ],
+        "metric_specification": "global_wp",
+        "aggregation": "mean of two target-wise global clipped Weighted Pearson correlations over all masked rows"
+      },
+      "common_score": 0.7454621962058456,
+      "timings": [
+        [
+          {
+            "index": 0,
+            "regime": 0,
+            "microseconds_per_row": 43.714875902514905
+          },
+          {
+            "index": 4,
+            "regime": 0,
+            "microseconds_per_row": 45.955307997064665
+          },
+          {
+            "index": 2,
+            "regime": 1,
+            "microseconds_per_row": 46.24773720279336
+          },
+          {
+            "index": 6,
+            "regime": 1,
+            "microseconds_per_row": 45.38964554667473
+          },
+          {
+            "index": 1,
+            "regime": 2,
+            "microseconds_per_row": 46.48275829968043
+          },
+          {
+            "index": 7,
+            "regime": 2,
+            "microseconds_per_row": 43.98111689952202
+          },
+          {
+            "index": 3,
+            "regime": 3,
+            "microseconds_per_row": 67.01769945211709
+          },
+          {
+            "index": 5,
+            "regime": 3,
+            "microseconds_per_row": 68.72502855258062
+          }
+        ],
+        [
+          {
+            "index": 5,
+            "regime": 3,
+            "microseconds_per_row": 69.36302349786274
+          },
+          {
+            "index": 3,
+            "regime": 3,
+            "microseconds_per_row": 71.08458739821799
+          },
+          {
+            "index": 7,
+            "regime": 2,
+            "microseconds_per_row": 46.54328394681215
+          },
+          {
+            "index": 1,
+            "regime": 2,
+            "microseconds_per_row": 46.717940899543464
+          },
+          {
+            "index": 6,
+            "regime": 1,
+            "microseconds_per_row": 54.504037549486384
+          },
+          {
+            "index": 2,
+            "regime": 1,
+            "microseconds_per_row": 51.299922802718356
+          },
+          {
+            "index": 4,
+            "regime": 0,
+            "microseconds_per_row": 51.611841103294864
+          },
+          {
+            "index": 0,
+            "regime": 0,
+            "microseconds_per_row": 52.27973245200701
+          }
+        ]
+      ],
+      "median_us_by_regime": {
+        "0": 48.783574550179765,
+        "1": 48.77383000275586,
+        "2": 46.51302112324629,
+        "3": 69.04402602522168
+      },
+      "validation_mix_us_per_row": 55.79881469600987,
+      "local_39_4M_rows_minutes_excluding_io": 36.64122165037982,
+      "timing_limitations": "Python callback + shape/copy checks; excludes parquet I/O and startup. Small sample, occupied host, local CPU only; not a server deadline guarantee.",
+      "parity_scope": "Scorer parity only; does not certify every specialized C readout against PyTorch."
+    },
+    "RT72_SUPER": {
+      "sha256": {
+        "solution.py": "80dfd81a61849599fbe4d32f1878bdb1047ca284a7eefb33ab89679b9f47aeb7",
+        "weights.npz": "01fd893bd9b703576868d09f2ec20b02a546421d75b8a6e75931298ef856d2e6",
+        "mgu16x.c": "5577a75d41f7ef7101a105dd5f13a1ddac719fbfe2185050214325e1cf627cbe",
+        "mgu16x_avx2.so": "83128f6024b83a32d97514bf5426bc1dcbc917b25f5e965485b7d4fb9e27ff7b"
+      },
+      "dimensions": {
+        "a": [
+          [
+            192,
+            192,
+            2,
+            40,
+            1,
+            0,
+            2,
+            48,
+            128,
+            2
+          ],
+          [
+            192,
+            192,
+            2,
+            40,
+            1,
+            0,
+            2,
+            48,
+            128,
+            2
+          ],
+          [
+            192,
+            192,
+            2,
+            15,
+            1,
+            0,
+            2,
+            48,
+            128,
+            0
+          ]
+        ],
+        "b": [
+          [
+            192,
+            192,
+            2,
+            40,
+            1,
+            0,
+            3,
+            48,
+            128,
+            2
+          ],
+          [
+            192,
+            192,
+            2,
+            40,
+            1,
+            0,
+            3,
+            48,
+            128,
+            2
+          ],
+          [
+            192,
+            192,
+            2,
+            15,
+            1,
+            0,
+            3,
+            48,
+            128,
+            2
+          ]
+        ]
+      },
+      "initialization_seconds": 0.060131912934593856,
+      "checks": {
+        "warmup_none": true,
+        "output_shape_and_finite": true,
+        "sequence_reset_replay_exact": true,
+        "all_sample_inputs_unchanged": true,
+        "scorer_parity_atol_1e-12": true,
+        "reversed_sequence_order_exact": true
+      },
+      "diagnostic_in_sample_score": {
+        "t0": 0.7385825178025964,
+        "t1": 0.7627997519813312,
+        "weighted_pearson": 0.7506911348919638,
+        "blocks": 8,
+        "blocks_with_scored_rows": 8,
+        "selected_rows": 12392,
+        "effective_scored_rows": 12392,
+        "metric_clip": [
+          -2.0,
+          2.0
+        ],
+        "metric_specification": "global_wp",
+        "aggregation": "mean of two target-wise global clipped Weighted Pearson correlations over all masked rows"
+      },
+      "common_score": 0.7506911348919638,
+      "timings": [
+        [
+          {
+            "index": 0,
+            "regime": 0,
+            "microseconds_per_row": 69.09763144794852
+          },
+          {
+            "index": 4,
+            "regime": 0,
+            "microseconds_per_row": 67.15149559895508
+          },
+          {
+            "index": 2,
+            "regime": 1,
+            "microseconds_per_row": 64.20217654667795
+          },
+          {
+            "index": 6,
+            "regime": 1,
+            "microseconds_per_row": 56.70083279837854
+          },
+          {
+            "index": 1,
+            "regime": 2,
+            "microseconds_per_row": 61.98123100330122
+          },
+          {
+            "index": 7,
+            "regime": 2,
+            "microseconds_per_row": 65.19810404861346
+          },
+          {
+            "index": 3,
+            "regime": 3,
+            "microseconds_per_row": 65.55535410298035
+          },
+          {
+            "index": 5,
+            "regime": 3,
+            "microseconds_per_row": 65.92127389740199
+          }
+        ],
+        [
+          {
+            "index": 5,
+            "regime": 3,
+            "microseconds_per_row": 64.48186280322261
+          },
+          {
+            "index": 3,
+            "regime": 3,
+            "microseconds_per_row": 64.47689220076427
+          },
+          {
+            "index": 7,
+            "regime": 2,
+            "microseconds_per_row": 60.005253250710666
+          },
+          {
+            "index": 1,
+            "regime": 2,
+            "microseconds_per_row": 60.511054494418204
+          },
+          {
+            "index": 6,
+            "regime": 1,
+            "microseconds_per_row": 58.84610814973712
+          },
+          {
+            "index": 2,
+            "regime": 1,
+            "microseconds_per_row": 58.619016205193475
+          },
+          {
+            "index": 4,
+            "regime": 0,
+            "microseconds_per_row": 61.799096700269736
+          },
+          {
+            "index": 0,
+            "regime": 0,
+            "microseconds_per_row": 58.698476949939504
+          }
+        ]
+      ],
+      "median_us_by_regime": {
+        "0": 64.4752961496124,
+        "1": 58.7325621774653,
+        "2": 61.24614274885971,
+        "3": 65.01860845310148
+      },
+      "validation_mix_us_per_row": 62.87048828600986,
+      "local_39_4M_rows_minutes_excluding_io": 41.284953974479805,
+      "timing_limitations": "Python callback + shape/copy checks; excludes parquet I/O and startup. Small sample, occupied host, local CPU only; not a server deadline guarantee.",
+      "parity_scope": "Scorer parity only; does not certify every specialized C readout against PyTorch."
+    }
+  }
+}

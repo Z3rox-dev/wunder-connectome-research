@@ -1,0 +1,3 @@
+UT11_s300                    valid 0.6926 | train-mix valid 0.6479 | train-holdout 0.6226 | regimes[0.807 0.779 0.737 0.444]
+UT10_s300                    valid 0.6926 | train-mix valid 0.6479 | train-holdout 0.6234 | regimes[0.807 0.778 0.736 0.444]
+ENSEMBLE of all              valid 0.6929 | train-mix valid 0.6482 | train-holdout 0.6234 | regimes[0.807 0.779 0.737 0.444]

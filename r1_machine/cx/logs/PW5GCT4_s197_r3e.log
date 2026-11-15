@@ -1,0 +1,26 @@
+subset data/all_r3.npy 4557
+Namespace(name='PW5GCT4_s197_r3e', outdir='/workspace/cx/runs_x', hid=192, layers=3, cell='gla-H6-k8-d32-c1536-g60', s_hid=48, rk_hid=8, inst_hid=128, um_var=3, odrop=0.03, hz=5, hzt='4,16,64,256', hzg=1.0, hzm=0.5, tdb=1.0, ema=0.98, epochs=8.0, bs=16, chunk=1000, lr=0.0004, wd=0.01, mse=0.1, wcw=1.0, dist=1.0, maskw='data/train_pm.npy', maskfloor=0.1, addvalid='', vrep=0, validonly='', subset='data/all_r3.npy', nseq=0, teacher='/workspace/tch_oof/sp6/train_tchSP6.npy', kd=1000.0, kdreg='1.0,0.75,0.75,2.0', mirror='', pmirror=0.5, mirreg='', init='audit_wl5/PW5GCT4_s197.pt', seed=197, evals=1, save_all_evals=0, amp=1, fast=1, graph=1, max_batches=0) params: 1598531 (decay=1580224, nodecay=18307) nb_steps: 2278
+graph: captured first-chunk and continuing-chunk steps
+b 0/2278 loss 6.6142 lr 1.61e-05 vram 2.82G t 4.2s
+b 25/2278 loss 6.8628 lr 6.33e-05 vram 3.03G t 62.9s
+b 50/2278 loss 6.7721 lr 1.77e-04 vram 3.03G t 121.7s
+b 75/2278 loss 6.8873 lr 3.04e-04 vram 3.03G t 173.4s
+b 100/2278 loss 6.6389 lr 3.88e-04 vram 3.03G t 220.1s
+b 125/2278 loss 6.1688 lr 4.00e-04 vram 3.03G t 266.8s
+b 150/2278 loss 6.2837 lr 4.00e-04 vram 3.03G t 313.4s
+b 175/2278 loss 6.5016 lr 3.99e-04 vram 3.03G t 358.3s
+b 200/2278 loss 6.4030 lr 3.98e-04 vram 3.03G t 401.8s
+b 225/2278 loss 6.4374 lr 3.97e-04 vram 3.03G t 442.8s
+b 250/2278 loss 6.8309 lr 3.96e-04 vram 3.03G t 488.3s
+b 275/2278 loss 6.2629 lr 3.94e-04 vram 3.03G t 533.7s
+b 300/2278 loss 6.6391 lr 3.93e-04 vram 3.03G t 579.0s
+b 325/2278 loss 6.7612 lr 3.91e-04 vram 3.03G t 624.4s
+b 350/2278 loss 5.7282 lr 3.88e-04 vram 3.03G t 669.7s
+b 375/2278 loss 6.4111 lr 3.86e-04 vram 3.03G t 714.9s
+b 400/2278 loss 6.3775 lr 3.83e-04 vram 3.03G t 760.3s
+b 425/2278 loss 5.9991 lr 3.80e-04 vram 3.03G t 805.6s
+b 450/2278 loss 5.9040 lr 3.77e-04 vram 3.03G t 851.1s
+b 475/2278 loss 6.6744 lr 3.73e-04 vram 3.03G t 896.4s
+b 500/2278 loss 5.9682 lr 3.69e-04 vram 3.03G t 941.8s
+b 525/2278 loss 6.4715 lr 3.65e-04 vram 3.03G t 987.2s
+b 550/2278 loss 6.4985 lr 3.61e-04 vram 3.03G t 1032.6s

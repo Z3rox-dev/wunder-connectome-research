@@ -1,0 +1,75 @@
+REVIEW CONDIZIONATA DEL TRASFERIMENTO — 9 NOVEMBRE 2026
+
+Proposta da fissare PRIMA dei report finali R-Drop/DAE: se un metodo supera il
+gate attuale, J3 primario confronta la linea completa abbinata MAIN_CTRL/F_CTRL
+contro MAIN_METHOD/F_METHOD. F comune resta una diagnostica separata, con ruolo
+e budget stabiliti prima, per localizzare un'eventuale cancellazione durante F.
+Non scegliere il ramo favorevole dopo V2 né trasformare la diagnostica in un
+secondo gate. Root deciderà se appendere questo chiarimento al piano condizionato.
+
+Nessuna modifica a piano, protocolli, criteri congelati o codice; nessun training,
+inferenza o punteggio parziale consultato in questa review.
+
+CHE COSA MISURA IL F COMUNE
+Nel GraphStep, train.py:364 aggiunge KD quadratica verso il teacher F. Durante
+F i due bracci ricevono gli stessi target supervisionati e KD, differendo solo
+nell'inizializzazione derivata dal main teacher. In una loss localmente quadratica
+con dinamica stabile, le differenze iniziali si contraggono lungo direzioni di
+curvatura positiva. È un meccanismo plausibile, non una garanzia per Adam,
+clipping, Pearson o reti non convesse; KD30 da solo non misura il rapporto fra
+gradienti KD e supervisionati.
+
+Il confronto del piano, sezioni 4d/5, è dunque valido per una domanda RISTRETTA:
+cambiare soltanto il main teacher lasciando F fissato. Un null è informativo
+per quel preciso innesto in RT80. Se il beneficio pre-F scompare, l'esito è
+compatibile con cancellazione da F, senza provarla da solo. Chiudere da questo
+risultato l'intera modifica sarebbe un possibile falso rigetto; fermare il
+solo innesto con F storico sarebbe invece una decisione coerente col test.
+
+J3 ABBINATO SENZA NUOVI TRAINING DEI TEACHER F
+I quattro membri Train-only per braccio della campagna corrente possono produrre
+F_CTRL/F_METHOD su V1. Il main teacher viene dai rispettivi quattro refit
+Train+V1 del punto 4a. Studenti, KD30, floor .1, epoche, semi, precisione e readout
+restano invariati. Si applica la stessa modifica a entrambi i teacher, senza
+aggiungere DAE/R-Drop agli studenti. Il contrasto misura l'effetto totale della
+linea; non separa il contributo dei due teacher o la loro interazione.
+
+V2 deve restare esclusa dal fitting di tutti gli antenati. Fissare hash e regola
+checkpoint dei membri esistenti, uguale nei due bracci; non scegliere fra .pt e
+_last.pt dopo il trasferimento. La selezione di un membro Train-only tramite V1
+non rende le sue predizioni V1 completamente indipendenti: è ammessa nel giudice
+Train+V1→V2, ma non va descritta come OOF incontaminata su V1.
+
+COSTO
+Il primario abbinato mantiene gli stessi otto F-step e riusa gli otto membri
+Train-only. Produce due teacher F da quattro membri invece di uno: nel formato
+valid completo, ~300 MB contro ~150 MB; quattro passaggi modello aggiuntivi sul
+blocco da predire. Predire soltanto V1 riduce il lavoro, preservando shape e
+indicizzazione richieste dal trainer.
+
+Conservare ANCHE la diagnostica F comune significa 16 F-step invece di 8:
+otto F-step aggiuntivi di tre epoche, riusando gli stessi checkpoint pre-F.
+I tre array F occupano ~450 MB totali: +300 MB rispetto al piano originario con
+solo F comune, oppure +150 MB rispetto al solo primario abbinato. Non servono
+altri studenti di 14 epoche o membri recency. Questo non è un fattoriale completo; un
+incrocio completo dei teacher sarebbe un'altra prova e non è proposto qui.
+
+TRASFERIMENTO FINALE E SIGNIFICATO DI UN NULL
+Una vittoria con F abbinato non autorizza a tornare automaticamente al F storico
+comune della sezione 5: cambierebbe l'intervento validato. Per trasferire la linea
+completa serve un protocollo finale coerente anche per F. Se si conserva il
+cross-fit storico, occorrono teacher abbinati per entrambi i fold, non predizioni
+in-sample dai membri all-valid. Il refit J3 Train+V1 potrebbe coprire un fold solo
+se ricetta, cardinalità, semi e checkpoint coincidono; resta il fold Train+V2.
+Con quattro membri per braccio mancante sarebbero otto training aggiuntivi, oltre
+alle generazioni. Questa fase può usare V2 nel fitting, perdendola come giudice.
+
+Un null con F abbinato limita la linea completa specificata a quella ricetta e
+budget; non esclude ogni possibile distillazione. Un intervallo comprendente
+zero non prova equivalenza: può lasciare incerto un effetto piccolo. Fermarsi
+per budget è distinto dal dichiarare il metodo universalmente falsificato.
+Entrambe le alternative mantengono invariato il costo di inferenza, cambiando
+soltanto i teacher. Nessuna di queste precisazioni modifica il gate iniziale.
+
+Piano letto e lasciato invariato, SHA256:
+03525d2f27602f94dfbd1f882312dbb08d4654499cdbbdd3b65c74e2085786b3.

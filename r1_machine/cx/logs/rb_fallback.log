@@ -1,0 +1,6 @@
+RT101s_ct2_wlob4_fast_int8 without .so, gcc-10 fallback: STARTS OK
+RT101s_ct2_wlob4_fast_int8 without .so, gcc-14 fallback: STARTS OK
+RT101_ct2_wlob4_vnni_int8 without .so, gcc-10 fallback: STARTS OK
+RT101_ct2_wlob4_vnni_int8 without .so, gcc-14 fallback: STARTS OK
+RT102sk_wlob5_fast_fixk_int8 without .so, gcc-10 fallback: STARTS OK
+RT102sk_wlob5_fast_fixk_int8 without .so, gcc-14 fallback: STARTS OK

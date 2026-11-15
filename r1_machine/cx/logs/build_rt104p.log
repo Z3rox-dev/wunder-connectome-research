@@ -1,0 +1,15 @@
+Replaced A_mg: ['runs/MA15CT3F_s96.pt', 'runs/MA25CT3F_s197.pt'] [[0.65, 0.65, 0.65], [0.35, 0.35, 0.35]] qtd: [0, 1]
+BUILT /workspace/out/submission_RT104_ct3_wlob5_r3pair_int8.zip (8.58 MB) tags=('a', 'b') selftest=True
+-rw-rw-r-- 1 root root 9000399 Nov 13 10:17 /workspace/out/submission_RT104_ct3_wlob5_r3pair_int8.zip
+
+/workspace/out/RT104_ct3_wlob5_r3pair_int8:
+total 9016
+drwxrwxr-x  3 root root     118 Nov 13 10:17 .
+drwxrwxr-x 22 root root    4096 Nov 13 10:17 ..
+drwxrwxr-x  2 root root      38 Nov 13 10:17 __pycache__
+-rw-rw-r--  1 root root   23352 Nov 13 10:16 mgu16x.c
+-rwxrwxr-x  1 root root  210728 Nov 13 10:17 mgu16x_avx2.so
+-rw-rw-r--  1 root root   15847 Nov 13 10:16 solution.py
+-rw-rw-r--  1 root root 8864441 Nov 13 10:17 weights.npz
+-rw-rw-r--  1 root root  105586 Nov 13 10:16 wlob5_c.c
+BUILD_DONE

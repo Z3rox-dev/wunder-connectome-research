@@ -1,0 +1,8 @@
+{
+  "same_model_configuration": true,
+  "same_dscale": true,
+  "all_checkpoint_tensors_finite": true,
+  "decode_m0_is_ones": true,
+  "decode_centres_match_formula": true,
+  "checkpoint_sha256": "e93ebcf5133c0855b83bdc39630b229c319d156e0550215858b48793132090b2"
+}

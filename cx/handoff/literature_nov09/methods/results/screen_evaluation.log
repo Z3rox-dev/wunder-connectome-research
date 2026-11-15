@@ -1,0 +1,75 @@
+{
+  "status": "complete",
+  "split": "V1 only",
+  "seeds": [
+    300,
+    400,
+    500,
+    600
+  ],
+  "single_scores": {
+    "parent": {
+      "300": 0.6935147724324802,
+      "400": 0.6942137439866042,
+      "500": 0.6949232180493701,
+      "600": 0.6939762967837748
+    },
+    "control": {
+      "300": 0.6933578096844352,
+      "400": 0.693567022029289,
+      "500": 0.694919123776282,
+      "600": 0.6939984292155505
+    },
+    "gradient": {
+      "300": 0.6934701240793744,
+      "400": 0.6937148170099052,
+      "500": 0.6949631187007673,
+      "600": 0.6941763671351948
+    }
+  },
+  "single_deltas": [
+    0.0001123143949391947,
+    0.00014779498061623375,
+    4.399492448536879e-05,
+    0.00017793791964426653
+  ],
+  "mean_single_delta": 0.00012051055492126594,
+  "ensemble_scores": {
+    "parent": 0.6962927445242746,
+    "control": 0.6961991945664201,
+    "gradient": 0.69628423305367
+  },
+  "gate_components": {
+    "at_least_3_of_4_positive": true,
+    "mean_delta_at_least_0003": false,
+    "ensemble_delta_at_least_0003": false,
+    "no_ensemble_degradation_vs_parent": false
+  },
+  "gate_passed": false,
+  "ensemble_gradient_vs_control": {
+    "delta": 8.503848724994434e-05,
+    "ci95": [
+      -0.0001362471053176939,
+      0.00030398447241688196
+    ],
+    "sd": 0.00011133237039065929,
+    "fraction_delta_nonpositive": 0.2145,
+    "replicates": 2000
+  },
+  "ensemble_gradient_vs_parent": {
+    "delta": -8.511470604544158e-06,
+    "ci95": [
+      -0.0002548259080990045,
+      0.0002248079237549352
+    ],
+    "sd": 0.0001226610863277472,
+    "fraction_delta_nonpositive": 0.567,
+    "replicates": 2000
+  },
+  "caveats": [
+    "Adaptation of trained parents; null does not exclude from-scratch benefit.",
+    "V1 is selection and historically reused; bootstrap conditional on this protocol.",
+    "Parent caches retain recorded pre-AMP-fix source provenance; default BF16 behavior was verified unchanged.",
+    "No V2 scores used or produced."
+  ]
+}

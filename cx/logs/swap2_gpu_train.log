@@ -1,0 +1,15 @@
+train 0
+train 1024
+train 2048
+train 3072
+train 4096
+train 5120
+train 6144
+train 7168
+train 8192
+train 9216
+train 10240
+i1 pseudo-labels: P(|dy|>.1 | rebuilt i1 event) 0.979  P(|dy|>.1 | no event) 0.0329
+mean P(scored): i0 view 0.0940  swapped view 0.0565
+pseudo-label std [0.953 0.969] frac 0 0.113
+GPU_DONE

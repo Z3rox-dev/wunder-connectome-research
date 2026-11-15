@@ -1,0 +1,104 @@
+SONDA TBPTT E IMPLEMENTAZIONE ISOLATA — 9 NOVEMBRE 2026
+
+Risultato: il troncamento ogni 1000 righe cambia sensibilmente il gradiente dei
+parametri, a parità esatta di output. Ripetere con gradiente le 256 righe
+precedenti recupera parte della differenza. Questo NON dimostra un guadagno
+di score: il bias può essere anche una regolarizzazione utile.
+
+Fonti primarie che motivano la sonda:
+Tallec/Ollivier, 2017, §§2–4 e §6:
+https://arxiv.org/pdf/1705.08209
+Aicher/Foti/Fox, UAI2019/PMLR2020, §§3–5, BPTT(2K,K):
+https://proceedings.mlr.press/v115/aicher20a/aicher20a.pdf
+Il nostro replay deterministico non è ARTBP e non ne eredita l'unbiasedness.
+
+Protocollo e controlli
+
+Due checkpoint LE8T_s300/400; le stesse 32 sequenze hold400, organizzate in
+8 coorti di4 con un membro di ciascun regime. Finestre a1000/5000/10000/16000;
+prefisso causale no-grad per inizializzare lo stato. Ogni variante esegue
+esattamente [744,128,128,1000] righe FP32, TF32 disattivo, stessi parametri.
+Loss originale soltanto sulle ultime1000: Pearson pesata +0.1MSE +CE15.
+Full2000 non interrompe il grafo; baseline taglia a1000; replay128 a872;
+replay256 a744. SHA dello stato invariato; zero optimizerstep. Tutti i forward
+bit-identici, tutti i gradienti finiti. Durata11.1s, CUDA243MiB allocati.
+
+Trappola identificata e corretta nella sonda: common.MinGRUNet.forward:669
+restituisce già hT.detach(). La prima esecuzione dava perciò zero differenza,
+ma NON era un confronto di orizzonti diversi. Quel JSON è conservato come
+tbptt_boundary_initial_invalid.json, marcato esplicitamente non valido.
+La sonda finale copia solo quel forward in memoria e conserva hT; i tagli
+sono poi applicati dal probe. Nessuna modifica a common.py o train.py.
+
+Mediana ||g_variant−g_full2000|| / ||g_full2000||, sulle8 coorti:
+                              seed300       seed400
+detach1000, totale              20.08%        20.87%
+replay128, totale               15.35%        16.15%
+replay256, totale                9.64%         8.81%
+detach1000, prime64righe         51.28%        48.63%
+detach1000, righe257–1000        12.15%        10.28%
+
+Coseno medio totale: detach .97626/.97679; replay256 .99353/.99475.
+Errore del gradiente medio delle coorti: detach28.60%/28.37%, replay256
+11.25%/10.51%. Non è quindi soltanto una differenza che si cancella fra batch.
+Effetto presente sia in CE sia Pearson/MSE e in tutti i quattro regimi.
+Le maggiori quote di errore quadratico sono in rnn.inp.weight, hier_lin.weight,
+sside_b, sside_lin.weight e le proiezioni lin delle due celle ricorrenti.
+Valori per ogni parametro, coorte e componente nel JSON finale.
+
+Limiti: solo2 checkpoint già allenati, non inizializzazione; full2000 non è
+full20000; hold400 del periodo train non è nuovo periodo. La componente per
+regime è contributo additivo alla stessa loss pooled, non una loss rinormalizzata
+separatamente. Gradiente grezzo della sonda, senza clipping o Adam. Stati e pesi
+sono congelati: non si misura qui la staleness degli stati nel training live.
+
+Trainer preparato: train_replay.py + replay_step.py
+
+Entrambi i bracci eseguono ciascun chunk nuovo in [744,256]. Mantengono una copia
+detached dello stato a744 e delle feature precedenti; al chunk successivo ripetono
+le ultime256 righe dai pesi correnti prima delle1000 nuove. Soltanto nel braccio
+grad il percorso del replay rimane connesso. Il braccio no-grad controlla il
+refresh dello stato. Nessuna loss sulle righe ripetute;20 update a batch in
+entrambi. I due bracci condividono anche ogni shape BF16, evitando il confondente
+Unmix identificato il9novembre. Architettura, parametri e inferenza invariati.
+
+QA eseguita (check_replay.py/replay_check.json):
+- Stessi pesi: output e loss grad/no-grad bit-identici; gradiente clippato
+  differente del15.25% nel caso verificato.
+- Eager vs CUDA Graph: tutti i pesi bit-identici dopo40update/2batch per ciascun
+  braccio, Adam e scheduler esattamente40step.
+- Stato al confine corretto1744 e19744; clone disgiunto; reset tra batch.
+- Launcher reale --bs16 --fast1 --graph1 con2batch e validazione stub, nomi
+  SMOKE_N9RPG/SMOKE_N9RPN:40update esatti e155648 righe ripetute su640000 nuove.
+  Questi checkpoint SMOKE non sono candidati né risultati di score.
+
+Benchmark steady-state bs16 (benchmark_replay.py/replay_benchmark.json):
+40step di warmup/cattura esclusi,200step temporizzati con sincronizzazione CUDA.
+Baseline7.00ms/step; replay-no-grad9.78ms; replay-grad10.93ms.
+Overhead compute1.40×/1.56×, e grad/no-grad1.12×. Picco grad669MiB allocati,
+822MiB riservati. Due altri training attivi sulla GPU: valori orientativi.
+Sono esclusi caricamento dati freschi, startup e validazione: non usare questi
+numeri come previsione diretta della durata completa.
+
+Runner preparato ma NON lanciato: run_replay.py, uno worker predefinito per non
+superare i tre training totali. Otto nomi LITRP0/1_s300/400/500/600, modalità screen1ep; sorgenti
+bloccate via SHA, flock contro doppio launcher, timeout4ore/job, logstall20min,
+resume esplicito solo su job completati e sorgenti identiche. Supervisor config
+solo proposto; root decide lancio e numero worker.
+
+Protocollo di screen approvato da root prima degli score, scritto in SCREEN_PROTOCOL.txt; runner pronto ma non avviato:
+quattro coppie da LE8T_s300/400/500/600.pt,1ep Train-only, lr1e-4, nuovo Adam e
+OneCycle uguali, un solo checkpoint finale, V1 canonico bs4/chunk1000. V2 escluso
+dalla selezione. Con addvalidv1/vrep0 si preserva il budget originale di13920
+update/696batch per membro, pur campionando soltanto Train. Stima prudente6–10min
+perjob più startup/validazione;8job in circa1–1.5ore su un solo worker, da
+misurare sul primo. Soglia di promozione fissata: almeno3/4 differenze positive,
+media e ensemble V1 sopra controllo di almeno.0003, nessun degrado del quartetto
+rispetto ai parent; nessun criterio può essere modificato dopo la lettura degli score.
+Un esito nullo in adattamento non esclude un beneficio da inizializzazione.
+
+Aggiornamento operativo: screen wrapper compilato su CPU con soloV1 bs4/chunk1000; cache scored con ordine sequenze e checkpointSHA. evaluate_replay_screen.py calcola gate e bootstrap senza GPU. Test CPU dei mapping/metriche e dei guardrail runner passati. Il launcher reale finaleV1 non è stato rieseguito su GPU dopo questa modifica, per lasciare il solo slot diagnostico all'audit del crash R-Drop. QA numerica/training precedente riguarda la medesima GraphStep.
+
+HARDENING SUCCESSIVO, PREPARATO MA NON ANCORA PROVATO GPU: private_pool_source() rimuove il pool condiviso solo dalla copia in memoria del trainer. Launcher e check_replay usano lo stesso helper. Metadata dichiarano private_per_first_continuing; check richiede poolID differenti e parità eager/graph40update. Runner bloccato finché manca QA privata passata/hash coerenti. Nessun core e nessun criterio statistico modificati. Non attribuire il crash R-Drop al pool senza evidenza.
+
+QA HARDENING ESEGUITA SU VIA LIBERA ROOT: replay_check_private.json PASS, due poolID distinti,40update perbraccio con parità bit-esatta eager/graph di pesi, gradienti finali e stati. Clearing model.last_o dopo detach(ns), prima backward, è bit-identico al riferimento che mantiene last_o dopo40update. Nessun core modificato. Processo diagnostico terminato e GPU rilasciata; nessuna campagna avviata. I nuovi hash QA corrispondono a trainer/common/replay_step/train_replay attuali.

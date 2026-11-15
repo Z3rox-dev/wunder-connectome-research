@@ -1,0 +1,2 @@
+{'t0': 0.7120672344590642, 't1': 0.7165592032180156, 'weighted_pearson': 0.7143132188385399, 'selected_rows': 567785}
+us/row incl. scorer overhead: 64.2  -> full test (39.4M rows) est. 42.2 min here

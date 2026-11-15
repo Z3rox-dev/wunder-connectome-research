@@ -1,0 +1,63 @@
+Tue Nov 10 23:57:02 UTC 2026
+Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.
+Have fun!
+START 21:06
+STQ_EVAL_DONE 21:29
+MEMBERS_LOCAL_DONE LQN_s400 LQN_s500 LQN_s600 22:22
+MIX_DONE LQN_s96,LQN_s197,LQN_s300,LQN_s400,LQN_s500,LQN_s600 22:32
+STUDENTS1_DONE 23:19
+F1_DONE 23:25
+STUDENTS2_DONE 23:54
+PROD_N_DONE 23:56
+-rw-r--r-- 1 root root 1818211 11-10_23:56 runs/MA15NF_s300.pt
+-rw-r--r-- 1 root root 1818697 11-10_23:56 runs/MA15NF_s300_last.pt
+-rw-r--r-- 1 root root 1818165 11-10_23:22 runs/MA15NF_s96.pt
+-rw-r--r-- 1 root root 1818459 11-10_23:22 runs/MA15NF_s96_last.pt
+-rw-r--r-- 1 root root 1818421 11-10_23:54 runs/MA15N_s300.pt
+-rw-r--r-- 1 root root 1818715 11-10_23:54 runs/MA15N_s300_last.pt
+-rw-r--r-- 1 root root 1818375 11-10_23:15 runs/MA15N_s96.pt
+-rw-r--r-- 1 root root 1818605 11-10_23:15 runs/MA15N_s96_last.pt
+-rw-r--r-- 1 root root 1834595 11-10_23:24 runs/MA25NF_s197.pt
+-rw-r--r-- 1 root root 1834889 11-10_23:24 runs/MA25NF_s197_last.pt
+-rw-r--r-- 1 root root 1834805 11-10_23:17 runs/MA25N_s197.pt
+-rw-r--r-- 1 root root 1835035 11-10_23:17 runs/MA25N_s197_last.pt
+-rw-r--r-- 1 root root 1897013 11-10_23:25 runs/MB15NF_s96.pt
+-rw-r--r-- 1 root root 1897437 11-10_23:25 runs/MB15NF_s96_last.pt
+-rw-r--r-- 1 root root 1897133 11-10_23:19 runs/MB15N_s96.pt
+-rw-r--r-- 1 root root 1897493 11-10_23:19 runs/MB15N_s96_last.pt
+-rw-r--r-- 1 root root 1913469 11-10_23:55 runs/MB25NF_s197.pt
+-rw-r--r-- 1 root root 1913829 11-10_23:55 runs/MB25NF_s197_last.pt
+-rw-r--r-- 1 root root 1913589 11-10_23:54 runs/MB25N_s197.pt
+-rw-r--r-- 1 root root 1913949 11-10_23:54 runs/MB25N_s197_last.pt
+Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.
+Have fun!
+runs/MA15NF_s300.pt runs/MA15NF_s96.pt runs/MA25NF_s197.pt runs/MB15NF_s96.pt runs/MB25NF_s197.pt 
+A models ['runs/MA15NF_s96.pt', 'runs/MA25NF_s197.pt'] [[0.65, 0.5, 0.4], [0.35, 0.5, 0.6]] exact decode: [0, 1]
+a_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 0], [192, 192, 2, 25, 1, 0, 0, 48, 128, 0]] b_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 2], [192, 192, 2, 25, 1, 0, 0, 48, 128, 2], [192, 192, 2, 15, 1, 0, 0, 48, 128, 2]] selftest True
+4424542 /workspace/submission_RT87a_mirror2A_int8.zip
+{'t0': 0.7728405227904226, 't1': 0.7476435065030129, 'weighted_pearson': 0.7602420146467177, 'selected_rows': 73744}
+us/row incl. scorer overhead: 45.1  -> full test (39.4M rows) est. 29.6 min here
+A models ['runs/MA15NF_s96.pt', 'runs/MA25NF_s197.pt'] [[0.65, 0.5, 0.4], [0.35, 0.5, 0.6]] exact decode: [0, 1]
+B swap 0 runs/MB15NF_s96.pt
+B swap 1 runs/MB25NF_s197.pt
+a_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 0], [192, 192, 2, 25, 1, 0, 0, 48, 128, 0]] b_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 2], [192, 192, 2, 25, 1, 0, 0, 48, 128, 2], [192, 192, 2, 15, 1, 0, 0, 48, 128, 2]] selftest True
+4426002 /workspace/submission_RT87ab_mirror2AB_int8.zip
+{'t0': 0.7700401614398343, 't1': 0.7452418657282501, 'weighted_pearson': 0.7576410135840422, 'selected_rows': 73744}
+us/row incl. scorer overhead: 43.0  -> full test (39.4M rows) est. 28.2 min here
+A models ['runs/MA15QF_s96.pt', 'runs/MA25QF_s197.pt'] [[0.65, 0.5, 0.4], [0.35, 0.5, 0.6]] exact decode: [0, 1]
+B swap 0 runs/MB15NF_s96.pt
+B swap 1 runs/MB25NF_s197.pt
+a_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 0], [192, 192, 2, 25, 1, 0, 0, 48, 128, 0]] b_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 2], [192, 192, 2, 25, 1, 0, 0, 48, 128, 2], [192, 192, 2, 15, 1, 0, 0, 48, 128, 2]] selftest True
+4424922 /workspace/submission_RT87b_mirror2B_int8.zip
+{'t0': 0.7792980502658133, 't1': 0.752813808935509, 'weighted_pearson': 0.7660559296006612, 'selected_rows': 73744}
+us/row incl. scorer overhead: 42.6  -> full test (39.4M rows) est. 27.9 min here
+A models ['runs/MA15NF_s300.pt', 'runs/MA25NF_s197.pt'] [[0.65, 0.5, 0.4], [0.35, 0.5, 0.6]] exact decode: [0, 1]
+a_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 0], [192, 192, 2, 25, 1, 0, 0, 48, 128, 0]] b_dims [[192, 192, 2, 15, 1, 0, 0, 48, 128, 2], [192, 192, 2, 25, 1, 0, 0, 48, 128, 2], [192, 192, 2, 15, 1, 0, 0, 48, 128, 2]] selftest True
+4424450 /workspace/submission_RT87a2_mirror2A_seed300_int8.zip
+{'t0': 0.773137874439332, 't1': 0.7472006083545458, 'weighted_pearson': 0.760169241396939, 'selected_rows': 73744}
+us/row incl. scorer overhead: 42.6  -> full test (39.4M rows) est. 28.0 min here
+-rw-rw-r-- 1 root root 4424450 Nov 10 23:59 /workspace/submission_RT87a2_mirror2A_seed300_int8.zip
+-rw-rw-r-- 1 root root 4424542 Nov 10 23:57 /workspace/submission_RT87a_mirror2A_int8.zip
+-rw-rw-r-- 1 root root 4426002 Nov 10 23:58 /workspace/submission_RT87ab_mirror2AB_int8.zip
+-rw-rw-r-- 1 root root 4424922 Nov 10 23:58 /workspace/submission_RT87b_mirror2B_int8.zip
+Wed Nov 11 00:00:05 UTC 2026

@@ -1,0 +1,20 @@
+EXTRACT train 0 512 seconds 1.6 gpu_peak_GB 0.143
+EXTRACT train 128 512 seconds 4.3 gpu_peak_GB 0.144
+EXTRACT train 256 512 seconds 7.2 gpu_peak_GB 0.144
+EXTRACT train 384 512 seconds 10.2 gpu_peak_GB 0.144
+EXTRACT valid 0 1873 seconds 13.3 gpu_peak_GB 0.144
+EXTRACT valid 128 1873 seconds 15.7 gpu_peak_GB 0.144
+EXTRACT valid 256 1873 seconds 18.0 gpu_peak_GB 0.144
+EXTRACT valid 384 1873 seconds 20.4 gpu_peak_GB 0.144
+EXTRACT valid 512 1873 seconds 22.7 gpu_peak_GB 0.144
+EXTRACT valid 640 1873 seconds 25.1 gpu_peak_GB 0.144
+EXTRACT valid 768 1873 seconds 27.4 gpu_peak_GB 0.144
+EXTRACT valid 896 1873 seconds 29.7 gpu_peak_GB 0.144
+EXTRACT valid 1024 1873 seconds 32.0 gpu_peak_GB 0.144
+EXTRACT valid 1152 1873 seconds 34.4 gpu_peak_GB 0.144
+EXTRACT valid 1280 1873 seconds 36.9 gpu_peak_GB 0.144
+EXTRACT valid 1408 1873 seconds 39.2 gpu_peak_GB 0.144
+EXTRACT valid 1536 1873 seconds 41.6 gpu_peak_GB 0.144
+EXTRACT valid 1664 1873 seconds 43.9 gpu_peak_GB 0.144
+EXTRACT valid 1792 1873 seconds 46.3 gpu_peak_GB 0.144
+CACHE READY 47.709611892700195

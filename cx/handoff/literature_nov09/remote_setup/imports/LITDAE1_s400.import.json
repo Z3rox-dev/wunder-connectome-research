@@ -1,0 +1,22 @@
+{
+  "name": "LITDAE1_s400",
+  "imported_utc": "2026-11-09T19:22:04.619940+00:00",
+  "remote_root": "/workspace/cx_lit_dae_nov09",
+  "host_alias": "ssh6.vast.ai:35988",
+  "original_remote_status_sha256": "13288f7d55de492c61f30616a90439ec455305d3951f0574e1910c032ab5e8b7",
+  "original_metadata_preserved": true,
+  "canonical_source_lock_sha256": "79cf6af23228ecbe8e43413be8707529ac16cc3bd3d1f740aa4a67af7ba38490",
+  "remote_logistics_sha256": "b6ef341244d3817c89bae52324670a4456b593b8676f224125ec9fd3c572822f",
+  "files": {
+    "/workspace/cx/runs/LITDAE1_s400.pt": "9b5e324811ad104369637a6649a40a81b91064ae00ce1e3c8f903a97082dd86a",
+    "/workspace/cx/runs/LITDAE1_s400_last.pt": "731671e4a3dd9b657527e8359c90b7a02055f6f519175597b942e3584da85000",
+    "/workspace/cx/runs/LITDAE1_s400.research.json": "ad0aa4f2bd1742fee886bae3b587de2da53a3661709ed29fd0dcd625b77c3466",
+    "/workspace/cx/runs/LITDAE1_s400.precision.json": "c15625a09a3e686a60d7de5a45b165aa0a3a4703ecc3b7a47e8e018e2ad8df98",
+    "/workspace/cx/handoff/literature_nov09/dae/checkpoints/LITDAE1_s400_aux_last.pt": "4b9fa36020a382f9822fcb67c15bd9dff9a415dd02b7d56850287e54dd734f88",
+    "/workspace/cx/handoff/literature_nov09/dae/logs/LITDAE1_s400.log": "3bef2c07f89a9183f1aed9cf2b8fff675ae8085a2f2534f88e45a642d7e99f6c",
+    "/workspace/cx/handoff/literature_nov09/remote_setup/imports/provenance/remote_logistics_manifest.json": "b6ef341244d3817c89bae52324670a4456b593b8676f224125ec9fd3c572822f",
+    "/workspace/cx/handoff/literature_nov09/remote_setup/imports/provenance/remote_local_smoke_comparison.json": "a5c61f85608272cfec1589e81d51c4f8ae9e7959da53b40b2c5583750a5d0594"
+  },
+  "status_publication": "LAST, after all artifacts and this record are verified",
+  "gpu_used": false
+}

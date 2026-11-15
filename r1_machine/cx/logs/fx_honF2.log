@@ -1,0 +1,26 @@
+STW5TF2_s96: done (22s)
+INFER_HOLD_DONE
+INFER_DONE STW5TF2_s96 amp 56s
+######## TRAIN PERIOD (hold, soft mask)
+== global hold: T_STW5T_s96 0.63047  T_STW5TF_s96 0.62903  T_STW5TF2_s96 0.63150
+paired bootstrap over hold pieces: difference to T_STW5T_s96 in 1e-4 (sd; P>0)
+  r0     T_STW5TF_s96  -15.4 ( 9.0; 0.05)  T_STW5TF2_s96   -5.7 ( 9.2; 0.27)
+  r1     T_STW5TF_s96  -24.9 (13.3; 0.00)  T_STW5TF2_s96   +4.8 ( 6.5; 0.78)
+  r2     T_STW5TF_s96  -12.9 ( 5.1; 0.01)  T_STW5TF2_s96  +14.2 (13.4; 0.86)
+  r3     T_STW5TF_s96  -15.2 ( 6.1; 0.00)  T_STW5TF2_s96  +24.9 ( 8.7; 1.00)
+  global T_STW5TF_s96  -14.3 ( 3.9; 0.00)  T_STW5TF2_s96  +10.4 ( 4.5; 0.99)
+######## VALID PERIOD (V2, true mask)
+                              r0        r1        r2        r3    r3noc1    global glob_noc1
+STW5T_s96                0.81996   0.78459   0.74431   0.43847   0.46167   0.69478   0.72530
+STW5TF_s96               0.81935   0.78359   0.74370   0.43717   0.46157   0.69403   0.72485
+STW5TF2_s96              0.81928   0.78329   0.74253   0.44126   0.46171   0.69468   0.72434
+
+paired bootstrap over V2 pieces: difference to STW5T_s96 in 1e-4 (sd; P>0)
+  r0        STW5TF_s96   -6.1 ( 3.2; 0.01)  STW5TF2_s96   -7.0 ( 5.9; 0.10)
+  r1        STW5TF_s96  -10.2 ( 2.6; 0.00)  STW5TF2_s96  -13.1 ( 3.1; 0.00)
+  r2        STW5TF_s96   -6.1 ( 4.6; 0.08)  STW5TF2_s96  -17.8 ( 6.1; 0.00)
+  r3        STW5TF_s96  -13.3 (12.0; 0.12)  STW5TF2_s96  +27.6 (13.8; 0.98)
+  r3noc1    STW5TF_s96   -0.9 ( 9.1; 0.46)  STW5TF2_s96   +0.6 (14.5; 0.51)
+  global    STW5TF_s96   -7.7 ( 3.5; 0.01)  STW5TF2_s96   -1.0 ( 4.5; 0.41)
+  glob_noc1 STW5TF_s96   -4.6 ( 2.4; 0.03)  STW5TF2_s96   -9.5 ( 4.1; 0.01)
+HONF2_DONE

@@ -1,0 +1,26 @@
+subset /dev/shm/agy_spec/tch/fit_r1.npy 1206
+spec: valid restricted to regime 1 184
+Namespace(name='OOS7_MC4_k500_r1_s96', outdir='/dev/shm/agy_day/oos', hid=192, layers=3, cell='rglru-H192-k4-c1536-g80', s_hid=48, rk_hid=8, inst_hid=128, um_var=3, odrop=0.03, hz=5, hzt='4,16,64,256', hzg=1.0, hzm=0.5, tdb=1.0, ema=0.98, epochs=5.0, bs=16, chunk=1000, lr=0.0004, wd=0.01, mse=0.1, wcw=1.0, dist=1.0, maskw='data/train_pm.npy', maskfloor=0.1, addvalid='v1', vrep=2, validonly='', subset='/dev/shm/agy_spec/tch/fit_r1.npy', nseq=0, teacher='/dev/shm/agy_day/tch/train_tchFIT7.npy', kd=500.0, kdreg='1.0,1.0,1.0,2.0', mirror='exact', pmirror=0.5, mirreg='1,2,3', init='/dev/shm/agy_day/oos/OOS7_F_MC4_s96.pt', seed=96, evals=1, save_all_evals=0, amp=1, fast=1, graph=1, max_batches=0, w15='', aux_kd=0.0, eval_reg=1, vrep_scale=1) params: 1628051 (decay=1607872, nodecay=20179) nb_steps: 491
+graph: captured first-chunk and continuing-chunk steps
+b 0/491 loss 7.7079 lr 1.76e-05 vram 2.77G t 2.7s
+b 25/491 loss 7.4052 lr 4.00e-04 vram 4.40G t 23.5s
+b 50/491 loss 7.4384 lr 3.97e-04 vram 4.40G t 44.2s
+b 75/491 loss 7.4115 lr 3.88e-04 vram 4.40G t 68.7s
+b 100/491 loss 7.3360 lr 3.74e-04 vram 4.40G t 92.1s
+b 125/491 loss 7.4743 lr 3.55e-04 vram 4.40G t 117.9s
+b 150/491 loss 7.2889 lr 3.32e-04 vram 4.40G t 147.0s
+b 175/491 loss 7.4606 lr 3.05e-04 vram 4.40G t 170.1s
+b 200/491 loss 7.3014 lr 2.75e-04 vram 4.40G t 191.1s
+b 225/491 loss 7.1190 lr 2.43e-04 vram 4.40G t 211.7s
+b 250/491 loss 7.3229 lr 2.09e-04 vram 4.40G t 232.4s
+b 275/491 loss 7.3961 lr 1.76e-04 vram 4.40G t 253.1s
+b 300/491 loss 7.2022 lr 1.43e-04 vram 4.40G t 273.8s
+b 325/491 loss 7.2135 lr 1.11e-04 vram 4.40G t 294.5s
+b 350/491 loss 7.3106 lr 8.27e-05 vram 4.75G t 315.3s
+b 375/491 loss 7.3523 lr 5.73e-05 vram 4.75G t 336.0s
+b 400/491 loss 7.0937 lr 3.59e-05 vram 4.75G t 356.7s
+b 425/491 loss 7.3057 lr 1.91e-05 vram 4.75G t 377.3s
+b 450/491 loss 7.4738 lr 7.51e-06 vram 4.75G t 398.0s
+b 475/491 loss 7.2711 lr 1.33e-06 vram 4.75G t 418.7s
+EVAL {"v1": 0.79752, "v1_t": [0.801, 0.7941], "v1_all": 0.56676, "v2": 0.78884, "v2_t": [0.786, 0.7917], "v2_all": 0.54962, "v2_r": [0.0, 0.78884, 0.0, 0.0], "b": 490, "t": 442.2}
+DONE best v1 0.79752

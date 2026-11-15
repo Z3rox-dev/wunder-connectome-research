@@ -1,0 +1,17 @@
+subset /dev/shm/agy_v5/tch/fit_r2_h0.npy 1686
+spec: set model.w15 = [0.55, 0.0, 0.15, 0.85]
+Namespace(name='OOS_M_r2_h0', outdir='/dev/shm/agy_v5/runs', hid=192, layers=3, cell='rglru-H192-k4-c1536-g80', s_hid=48, rk_hid=8, inst_hid=128, um_var=3, odrop=0.03, hz=5, hzt='4,16,64,256', hzg=1.0, hzm=0.5, tdb=1.0, ema=0.98, epochs=2.5, bs=16, chunk=1000, lr=0.0003, wd=0.01, mse=0.1, wcw=1.0, dist=1.0, maskw='data/train_pm.npy', maskfloor=0.1, addvalid='', vrep=0, validonly='', subset='/dev/shm/agy_v5/tch/fit_r2_h0.npy', nseq=0, teacher='/dev/shm/agy_v5/tch/train_tchCT6.npy', kd=30.0, kdreg='1.0,0.75,0.75,2.0', mirror='exact', pmirror=0.5, mirreg='1,2,3', init='/dev/shm/agy_spec/r1_cks/STW5CT4MN_s96.pt', seed=96, evals=1, save_all_evals=0, amp=1, fast=1, graph=1, max_batches=0, w15='0.55,0.00,0.15,0.85', aux_kd=0.0, eval_reg=2) params: 1628051 (decay=1607872, nodecay=20179) nb_steps: 263
+graph: captured first-chunk and continuing-chunk steps
+b 0/263 loss 6.0456 lr 1.61e-05 vram 2.77G t 4.2s
+b 25/263 loss 6.3992 lr 2.98e-04 vram 4.40G t 24.2s
+b 50/263 loss 6.4920 lr 2.83e-04 vram 4.40G t 44.2s
+b 75/263 loss 6.2784 lr 2.56e-04 vram 4.40G t 64.3s
+b 100/263 loss 6.3916 lr 2.17e-04 vram 4.40G t 84.7s
+b 125/263 loss 6.2519 lr 1.73e-04 vram 4.40G t 104.6s
+b 150/263 loss 6.1973 lr 1.26e-04 vram 4.40G t 124.8s
+b 175/263 loss 6.3178 lr 8.12e-05 vram 4.40G t 145.1s
+b 200/263 loss 6.3866 lr 4.35e-05 vram 4.40G t 165.4s
+b 225/263 loss 6.1362 lr 1.61e-05 vram 4.40G t 185.5s
+b 250/263 loss 6.0293 lr 1.93e-06 vram 4.40G t 205.6s
+EVAL {"v1": 0.75982, "v1_t": [0.7585, 0.7612], "v1_all": 0.43979, "v2": 0.74777, "v2_t": [0.7455, 0.75], "v2_all": 0.43484, "v2_r": [0.0, 0.0, 0.74777, 0.0], "oop_all": 0.75315, "oop_r": [0.0, 0.0, 0.75315, 0.0], "b": 262, "t": 242.8}
+DONE best v1 0.75982

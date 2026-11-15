@@ -1,0 +1,61 @@
+DAE: stato della preparazione, 2026-11-09 UTC
+
+Preparazione verificata su CPU e CUDA; nessuna campagna di training avviata.
+I file canonici train.py/common.py e i registri non sono stati modificati.
+
+Il wrapper aggiunge in memoria un decoder separato Linear(192,112) da last_o.
+Non registra il decoder dentro Net: formato del checkpoint, configurazione e
+inferenza restano invariati. I pesi ausiliari vengono salvati separatamente.
+Optimizer, CUDA GraphStep e clipping comprendono i parametri del decoder.
+Gli adattamenti al sorgente falliscono se i marker non corrispondono esattamente.
+Il wrapper rifiuta ricette incompatibili e checkpoint di destinazione esistenti.
+
+L'adattatore ora assegna pool CUDA privati separati ai graph del primo chunk e dei
+chunk successivi, lasciando invariato il core. La guardia CPU verifica il sorgente
+trasformato, senza eseguire CUDA. La scelta è una misura di robustezza: il confronto
+R-Drop su 40 update condiviso/privato ha dato parità bitwise di loss, pesi, gradienti,
+stato e RNG. Non dimostra che la memoria condivisa abbia causato il crash osservato.
+
+Il test contrappone alpha = 1 ad alpha = 0 con identico rumore, decoder e calcolo.
+La normalizzazione del target è fissata in train64_stats.json, senza validazione
+o hold400. PROTOCOL.txt contiene la motivazione, il confronto e un comando valido.
+
+Verifica eseguita su CPU, un thread, con checkpoint LE8T_s300 e due brevi sequenze:
+- loss ponderata corretta, ricostruzione esatta nulla, target senza gradiente;
+- righe di peso zero senza gradiente, input pulito immutato;
+- inizializzazione decoder senza spostare RNG, checkpoint strict-load invariato;
+- identità bitwise delle previsioni in eval con/senza costruzione del decoder;
+- confronto tra _body canonico e adattato: alpha 0 stessa loss, differenza massima
+  del gradiente 1.49e-8 dopo clipping; i parametri aggiuntivi hanno gradiente zero;
+- alpha 1 produce gradienti non nulli verso decoder e modello ricorrente;
+- argv del protocollo accettato dalle guardie; statistiche escludono hold400.
+Dettagli e hash: review_cpu.json. Tutti i quattro file Python compilano.
+
+La sola QA CPU confronta le vere funzioni _body usando FP32 senza autocast CUDA.
+È stato poi completato lo smoke separato su RTX 4090, Torch 2.14.0+cu130:
+- formula della loss, target e pesi esatti; alpha 0 riproduce bit per bit loss e
+  gradienti canonici, sia FP32 sia BF16, per primo chunk e chunk successivi;
+- alpha 1 raggiunge decoder e backbone; decoder nell'optimizer e in entrambi i graph;
+- input pulito immutato; stato, output eval e checkpoint Net invariati;
+- rumore diverso fra replay a pesi/input fissi; reset RNG riproduce esattamente l'output;
+- per entrambi i bracci, 40 update su 2 batch da 20 chunk danno loss, pesi, gradienti,
+  stato, RNG ed eval bit-identici fra eager e graph. L'eager riceve il medesimo stato
+  RNG registrato prima di ogni update graph: nessuna tolleranza è stata allargata.
+
+last_o viene ora rilasciato dopo il consumo da parte del decoder e prima del backward.
+Il confronto fra riferimento mantenuto e rilasciato verifica gli hash di pesi,
+gradienti e RNG a ogni update, oltre a loss, stato finale ed eval: tutto identico
+su 40 update per ciascun braccio. Warning AccumulateGrad/stream osservati: alpha 0
+da 1 a 0; alpha 1 da 0 a 0. Non si attribuisce a questo dato la causa del crash R-Drop.
+Report: smoke_review_private_cleared_trace.json e lifetime_comparison.json.
+
+Picco allocato osservato: .671 GB per alpha 0, .688 GB per alpha 1; riservato massimo
+1.342 GB. I 40 update graph, inclusa cattura e osservazioni sincronizzate, durano
+.960 s e .475 s nei due bracci. Questi tempi includono effetti di warmup/cache:
+non stimano throughput o costo relativo al LE8T canonico, che qui non è misurato.
+Sono smoke su copie scartate, senza checkpoint salvati o valutazioni di score.
+
+Il decoder costa 21.616 parametri e 43.008 FLOP forward per riga per la sola matrice
+(circa 688 MFLOP a batch 16 / chunk 1000), più backward e MSE. Nessun costo in inferenza.
+Non c'è ancora evidenza che questa loss migliori la metrica: il codice vincitore
+JS 2020 non pubblica un'ablation isolata che attribuisca il guadagno al decoder.

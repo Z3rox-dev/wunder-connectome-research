@@ -1,0 +1,32 @@
+STORAGE PREFLIGHT PASSED {'v1_rows': 237575, 'v2_rows': 1759996, 'all_artifact_upper_bytes': 443754104}
+v1 0 / 936 seconds 2 gpu_peak_gb 0.174
+v1 64 / 936 seconds 3 gpu_peak_gb 0.174
+v1 128 / 936 seconds 5 gpu_peak_gb 0.174
+v1 192 / 936 seconds 6 gpu_peak_gb 0.174
+v1 256 / 936 seconds 7 gpu_peak_gb 0.174
+v1 320 / 936 seconds 9 gpu_peak_gb 0.174
+v1 384 / 936 seconds 10 gpu_peak_gb 0.174
+v1 448 / 936 seconds 11 gpu_peak_gb 0.174
+v1 512 / 936 seconds 13 gpu_peak_gb 0.174
+v1 576 / 936 seconds 14 gpu_peak_gb 0.174
+v1 640 / 936 seconds 15 gpu_peak_gb 0.174
+v1 704 / 936 seconds 16 gpu_peak_gb 0.174
+v1 768 / 936 seconds 17 gpu_peak_gb 0.174
+v1 832 / 936 seconds 18 gpu_peak_gb 0.174
+v1 896 / 936 seconds 20 gpu_peak_gb 0.174
+v2 0 / 937 seconds 20 gpu_peak_gb 0.174
+v2 64 / 937 seconds 22 gpu_peak_gb 0.174
+v2 128 / 937 seconds 24 gpu_peak_gb 0.174
+v2 192 / 937 seconds 25 gpu_peak_gb 0.174
+v2 256 / 937 seconds 27 gpu_peak_gb 0.174
+v2 320 / 937 seconds 28 gpu_peak_gb 0.174
+v2 384 / 937 seconds 29 gpu_peak_gb 0.174
+v2 448 / 937 seconds 31 gpu_peak_gb 0.174
+v2 512 / 937 seconds 32 gpu_peak_gb 0.174
+v2 576 / 937 seconds 34 gpu_peak_gb 0.174
+v2 640 / 937 seconds 35 gpu_peak_gb 0.174
+v2 704 / 937 seconds 37 gpu_peak_gb 0.174
+v2 768 / 937 seconds 38 gpu_peak_gb 0.174
+v2 832 / 937 seconds 39 gpu_peak_gb 0.174
+v2 896 / 937 seconds 41 gpu_peak_gb 0.174
+DONE 41.620046854019165

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/cx/research_round3/finetune/student_transfer.py", line 125, in <module>
+    train(a.source_seed,a.mode)
+  File "/workspace/cx/research_round3/finetune/student_transfer.py", line 55, in train
+    assert sha(p)==h,('source changed after preregistration',p)
+           ^^^^^^^^^
+AssertionError: ('source changed after preregistration', '/workspace/cx/common.py')

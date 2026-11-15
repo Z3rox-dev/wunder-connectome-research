@@ -1,0 +1,7 @@
+ACT_softplus                 valid 0.6906 | train-mix valid 0.6459 | train-holdout 0.6214 | regimes[0.804 0.777 0.734 0.441]
+ACT_exp                      valid 0.6907 | train-mix valid 0.6457 | train-holdout 0.6204 | regimes[0.805 0.776 0.734 0.440]
+ACT_linear                   valid 0.6904 | train-mix valid 0.6454 | train-holdout 0.6203 | regimes[0.805 0.776 0.733 0.440]
+ACT_tanh                     valid 0.6906 | train-mix valid 0.6456 | train-holdout 0.6204 | regimes[0.805 0.777 0.734 0.440]
+MG8_d192L2_e14               valid 0.6912 | train-mix valid 0.6464 | train-holdout 0.6210 | regimes[0.806 0.777 0.734 0.442]
+MG8_d192L2_e14s2             valid 0.6917 | train-mix valid 0.6468 | train-holdout 0.6203 | regimes[0.806 0.777 0.734 0.442]
+ENSEMBLE of all              valid 0.6916 | train-mix valid 0.6467 | train-holdout 0.6215 | regimes[0.806 0.778 0.735 0.442]

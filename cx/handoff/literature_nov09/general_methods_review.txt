@@ -1,0 +1,59 @@
+Primary-source review, 9 November 2026. Read methods and experimental domains;
+no gain from another domain is treated as a gain on Alfa Connectome.
+
+R-Drop — Liang et al., NeurIPS 2021.
+https://proceedings.neurips.cc/paper_files/paper/2021/file/5a66b9200f29ac3fa0ae244cc2a51b39-Paper.pdf
+Two stochastic passes through one model, averaged supervised losses and
+symmetric output KL. NLP and vision experiments; STS-B regression uses MSE
+consistency rather than KL. We use KL on our existing categorical head, with
+unchanged supervised regression loss. Prior frozen-parent KL is not R-Drop.
+Choose a controlled experiment with output dropout .1, alpha1 vs alpha0 and
+four matched seeds. Domain transfer is a hypothesis, not established evidence.
+
+SOAP — Vyas et al., arXiv 2024 / ICLR 2025.
+https://arxiv.org/html/2409.11321v2
+Adam is applied in a periodically updated gradient-covariance eigenbasis.
+Read experiments on 360M/660M language models and batches 256k–2M tokens.
+The reported optimizer speed advantage is not evidence of better financial
+generalization. Official implementation, MIT, is small and inspectable;
+first optimizer step initializes the basis and intentionally skips an update.
+Not selected for full training absent a measured optimization bottleneck.
+
+Deep Imbalanced Regression (LDS/FDS) — Yang et al., ICML 2021.
+https://proceedings.mlr.press/v139/yang21m.html
+https://proceedings.mlr.press/v139/yang21m/yang21m.pdf
+LDS smooths target density; FDS smooths hidden-feature moments across nearby
+target bins. The main evaluation asks for balanced target-range performance
+after imbalanced training. Our test uses the natural distribution with |y|
+weights and global correlation. Inverse-density weighting changes that risk.
+FDS needs a tailored argument before implementation; not selected.
+
+Representation Learning of LOB — Zhong, Lin, Yang, arXiv 2505.02139.
+https://arxiv.org/html/2505.02139v1
+Compares representations, normalizations, reconstruction/imputation and price
+classification on ordered LOB data. Its stock/day split and sliding-window
+task do not establish robustness to our new-period, obfuscated-feature task.
+The associated LOBench generic preprocessing code was inspected: dataframe
+normalization and a random_split path cannot be reused unchanged here.
+
+LOB-Bench — Nagy et al., ICML 2025.
+https://proceedings.mlr.press/v267/nagy25a.html
+This is a benchmark for generative LOB simulation; distinguish it from the
+separate LOBench representation repository. Simulator fidelity metrics are
+not supervised weighted Pearson and supply no ready-made winning predictor.
+
+Global correlation / compositional optimization.
+https://arxiv.org/abs/1411.3803
+https://jmlr.org/papers/v18/16-504.html
+Nested population moments motivate tracking full moments, not just means.
+The older --gmom trainer only centers using running means; however round3
+already implemented all six moments, exact pseudo-loss gradients and refresh.
+Its blended V2 result did not beat ordinary fine-tuning. Withdrawn as new idea.
+
+Search scope and local novelty audit
+Read the main log plus research_round2 and research_round3, which contain
+additional trials absent from the short brief. These include Gated DeltaNet,
+event-history attention, flow co-occurrence, L2-SP, LoRA, target-tilted CE,
+supervised Unmix, and parent-distribution KL. Do not rerun them under new names.
+See novelty_audit.txt, lob/ and methods/ for independent reviews, and the
+challenge catalogue for competition-specific evidence and public code.

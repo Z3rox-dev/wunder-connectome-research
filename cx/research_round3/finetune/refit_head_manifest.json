@@ -1,0 +1,25 @@
+{
+  "role": "full-V1 head-only control, fixed epoch3, no selection using in-sample scores",
+  "models": [
+    {
+      "checkpoint": "/workspace/cx/research_round3/finetune/refit_headonly_LE8TM_s700/lambda_0_s81103/epoch3.pt",
+      "sha256": "6039104068a78a92b5059bc9677735eb42cfee052b58e4f10b45dd29cfa479c2",
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "source_sha256": "2265af09cf51e778c96de25c396e0903904a950b2dbb25789acee970c0d9c6f5",
+      "fit_count": 936,
+      "epoch": 3,
+      "body_bitwise_unchanged": true,
+      "finite_tensors": true
+    },
+    {
+      "checkpoint": "/workspace/cx/research_round3/finetune/refit_headonly_LE8TM_s800/lambda_0_s91103/epoch3.pt",
+      "sha256": "e9a8309a0f69af1bf3bd3f94e37eefa7a119d46c2c05fc809e2fabc6d4980be9",
+      "source": "/workspace/cx/runs/LE8TM_s800_last.pt",
+      "source_sha256": "98295bfd85a75fbc16a33683abff7d1387e920a252de0a4a814e6c4cc1130f33",
+      "fit_count": 936,
+      "epoch": 3,
+      "body_bitwise_unchanged": true,
+      "finite_tensors": true
+    }
+  ]
+}

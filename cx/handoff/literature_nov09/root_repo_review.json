@@ -1,0 +1,30 @@
+[
+  {
+    "repo": "nikhilvyas/SOAP",
+    "sha": "a1e553530fde97d0e6b307d7c82ac6d38b072340",
+    "license": "MIT",
+    "files": [
+      "soap.py",
+      "README.md"
+    ],
+    "decision": "Inspected, not executed. Optimization evidence is on Transformer language models with large batches; finance transfer unproven. A change of optimizer is weaker than a diagnosed gradient fault."
+  },
+  {
+    "repo": "dropreg/R-Drop",
+    "sha": "9dcc8302eb9b0f112c38230864bbee807bbe1aa7",
+    "license": "No repository-root license found; vendored Transformers subtree has Apache license",
+    "files": [
+      "README.md"
+    ],
+    "decision": "Two-view objective read. Implemented independently in rdrop/method.py from scientific formula, no copied framework or pretrained data. Controlled test against identical dropout without consistency."
+  },
+  {
+    "repo": "Financial-Simulation-Lab/LOBench",
+    "sha": "c8fe9e701405d553b278cba063012107bd8ec718",
+    "license": "No repository-root license found",
+    "files": [
+      "data/data_processing.py"
+    ],
+    "decision": "Not executed. Inspected generic path includes dataframe-wide normalization and random_split; must not transplant to causal streaming. This observation is specific to this code path, not a claim that every experiment in the paper used it."
+  }
+]

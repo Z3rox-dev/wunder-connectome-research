@@ -1,0 +1,10 @@
+{
+  "full_ft": [
+    "/workspace/cx/research_round3/finetune/refit_LE8TM_s700/lambda_0_s81103/epoch3.pt",
+    "/workspace/cx/research_round3/finetune/refit_LE8TM_s800/lambda_0_s91103/epoch3.pt"
+  ],
+  "b2p": [
+    "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0_s81103_LE8TM_s700_last_allv1/epoch3.pt",
+    "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0_s91103_LE8TM_s800_last_allv1/epoch3.pt"
+  ]
+}

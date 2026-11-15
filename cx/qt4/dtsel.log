@@ -1,0 +1,16 @@
+R0 N0=2
+stop: float32 precision exhausted
+R0: knots solved 60; distinct values resolved 0.0446, rows resolved 0.60173; dt range 2..73147
+knots: [2, 7, 9, 11, 15, 19, 23, 27, 33, 40, 48, 56, 60, 65, 69, 73, 79, 87, 97, 109, 116, 122, 127, 134, 139, 146, 156, 167, 179, 199, 223, 251, 271, 285, 315, 352, 413, 497, 574, 673, 800, 943, 1134, 1404, 1744, 2170, 2731, 3390, 4172, 5156, 6549, 8375, 10626, 13261, 15613, 18509, 20616, 23081, 27314, 73157, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+R1 N0=2
+stop: float32 precision exhausted
+R1: knots solved 47; distinct values resolved 0.0020, rows resolved 0.47698; dt range 2..87418
+knots: [2, 21, 23, 29, 40, 44, 56, 59, 69, 80, 93, 109, 118, 134, 149, 165, 172, 185, 196, 205, 218, 222, 228, 240, 250, 264, 278, 292, 309, 329, 348, 373, 397, 427, 458, 496, 535, 575, 624, 680, 749, 831, 926, 1052, 1216, 2918, 87418, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+R2 N0=1
+stop: float32 precision exhausted
+R2: knots solved 81; distinct values resolved 0.0364, rows resolved 0.64809; dt range 2..239960
+knots: [1, 6, 8, 18, 120, 121, 122, 142, 162, 192, 212, 242, 262, 292, 332, 372, 402, 442, 492, 494, 496, 498, 500, 536, 538, 540, 542, 544, 568, 592, 632, 672, 728, 784, 848, 896, 936, 968, 1000, 1040, 1080, 1120, 1176, 1240, 1312, 1408, 1512, 1624, 1744, 1872, 2008, 2176, 2352, 2560, 2808, 3072, 3392, 3728, 4112, 4584, 5144, 5744, 6472, 7344, 8288, 9472, 10848, 12296, 14040, 16352, 19464, 25104, 33552, 46088, 62576, 81480, 101968, 123096, 146398, 189408, 239966, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+R3 N0=1
+stop: float32 precision exhausted
+R3: knots solved 77; distinct values resolved 0.0057, rows resolved 0.82736; dt range 2..333401
+knots: [1, 6, 7, 8, 8, 8, 9, 9, 10, 10, 11, 12, 13, 14, 16, 18, 20, 22, 24, 26, 28, 31, 35, 38, 41, 44, 47, 50, 52, 54, 56, 57, 58, 60, 61, 63, 65, 67, 69, 70, 71, 73, 75, 78, 82, 88, 94, 103, 110, 112, 115, 118, 121, 124, 128, 134, 141, 148, 158, 172, 195, 224, 258, 297, 348, 416, 524, 694, 910, 1195, 1555, 2020, 2586, 3193, 3953, 14229, 333401, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]

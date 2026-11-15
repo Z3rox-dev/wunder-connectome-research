@@ -1,0 +1,113 @@
+{
+  "protocol_sha256": "30390a5fb750569fe8451b2e429168b76999261d776706063a7920fdc126ccef",
+  "control_score": 0.6995382980829675,
+  "rows": {
+    "w": {
+      "mode": "w",
+      "epoch": 3,
+      "score": 0.6995423324632091,
+      "delta_vs_L2SP": 4.034380241546565e-06,
+      "passes_threshold": false,
+      "checkpoint_sha256": "64edafa51e5b12c61b04d3f0f1cb36c8fe5ff851d0bcf567130c03707c9145b4",
+      "peak_bytes": 338036224,
+      "targets": [
+        0.6980056315737867,
+        0.7010790333526316
+      ],
+      "score_error": 0.0,
+      "fixed_buffers_identical": true,
+      "standard_loader_schema_unchanged": true,
+      "exported_unmix_remains_buffers": true,
+      "blocks": [
+        {
+          "block": 0,
+          "W_squared_distance": 0.011377754621207714,
+          "max_abs_knot_jump": 4.045963287353793e-06,
+          "source_max_abs_knot_jump": 4.045963287353793e-06,
+          "negative_knot_jumps": 430,
+          "minimum_slope": 0.294487863779068
+        },
+        {
+          "block": 1,
+          "W_squared_distance": 0.008206745609641075,
+          "max_abs_knot_jump": 4.045963287353793e-06,
+          "source_max_abs_knot_jump": 4.045963287353793e-06,
+          "negative_knot_jumps": 427,
+          "minimum_slope": 0.14432336390018463
+        },
+        {
+          "block": 2,
+          "W_squared_distance": 0.005864474456757307,
+          "max_abs_knot_jump": 4.045963287353793e-06,
+          "source_max_abs_knot_jump": 4.045963287353793e-06,
+          "negative_knot_jumps": 405,
+          "minimum_slope": 0.20590029656887054
+        },
+        {
+          "block": 3,
+          "W_squared_distance": 0.004300285130739212,
+          "max_abs_knot_jump": 3.583431243896207e-06,
+          "source_max_abs_knot_jump": 3.583431243896207e-06,
+          "negative_knot_jumps": 427,
+          "minimum_slope": 0.032079942524433136
+        }
+      ]
+    },
+    "w_spline": {
+      "mode": "w_spline",
+      "epoch": 3,
+      "score": 0.6995658587716378,
+      "delta_vs_L2SP": 2.7560688670269506e-05,
+      "passes_threshold": false,
+      "checkpoint_sha256": "c8aeb956373a1ae4c8f3097d3e1b38c280e9f1684121fadd07f977c6d018ee40",
+      "peak_bytes": 346508800,
+      "targets": [
+        0.6981775872067262,
+        0.7009541303365495
+      ],
+      "score_error": 0.0,
+      "fixed_buffers_identical": true,
+      "standard_loader_schema_unchanged": true,
+      "exported_unmix_remains_buffers": true,
+      "blocks": [
+        {
+          "block": 0,
+          "W_squared_distance": 0.011337466537952423,
+          "max_abs_knot_jump": 4.045963287353793e-06,
+          "source_max_abs_knot_jump": 4.045963287353793e-06,
+          "negative_knot_jumps": 409,
+          "minimum_slope": 0.29429733753204346
+        },
+        {
+          "block": 1,
+          "W_squared_distance": 0.008200330659747124,
+          "max_abs_knot_jump": 5.2332878112126835e-06,
+          "source_max_abs_knot_jump": 4.045963287353793e-06,
+          "negative_knot_jumps": 442,
+          "minimum_slope": 0.14467482268810272
+        },
+        {
+          "block": 2,
+          "W_squared_distance": 0.005747648421674967,
+          "max_abs_knot_jump": 4.045963287353793e-06,
+          "source_max_abs_knot_jump": 4.045963287353793e-06,
+          "negative_knot_jumps": 411,
+          "minimum_slope": 0.20542150735855103
+        },
+        {
+          "block": 3,
+          "W_squared_distance": 0.004326232708990574,
+          "max_abs_knot_jump": 3.6115944385545218e-06,
+          "source_max_abs_knot_jump": 3.583431243896207e-06,
+          "negative_knot_jumps": 423,
+          "minimum_slope": 0.032025326043367386
+        }
+      ]
+    }
+  },
+  "best_mode": "w_spline",
+  "advance": false,
+  "rule": "epoch3 fixed; > control + .0002; no V2 reads",
+  "spline_precision": "Positive segment slopes; legacy rounding produces knot jumps of a few e-6. Not mathematically exact global monotonicity.",
+  "script_sha256": "29f8defed8e09e4b7917a3063e69177a38868fc1f91a95b896355ebbe06018ca"
+}

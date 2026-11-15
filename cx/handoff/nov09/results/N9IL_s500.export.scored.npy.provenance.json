@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "N9IL_s500",
+  "variant": "export",
+  "bs": 4,
+  "chunk": 1000,
+  "checkpoint_sha256": "127f79570beec6d5cc430c073ba2e2dbe0d1a7b65d9ff4835d5edaca7f90e281",
+  "precision_mode": "control",
+  "eval_amp": false,
+  "fastscan": true,
+  "tf32": false,
+  "input_dtype": "float16",
+  "prediction_dtype": "float32",
+  "common_sha256": "b24f51fad10cdff413eead6672ee6faab22338427fca81b000308415f1ef01bf",
+  "precision_patch_sha256": "ef2948f77aae4ad224d36934727af1b448ef3e270800901851fc244030117fa1",
+  "offsets_sha256": "a23a657d658a57aaa405b10927bc1e436e7587a3be404b487386b5b2cd44718d",
+  "shape": [
+    3528273,
+    2
+  ],
+  "created_at_utc": "2026-11-09T12:11:40.399740+00:00",
+  "checkpoint": "/workspace/cx/runs/N9IL_s500.pt",
+  "evaluator_sha256": "6f60b5fcc69df13da4e35d6ebb6bbce9a6beee1d1a5a2a069698ddb38d4e736b",
+  "training_completed_at_utc": "2026-11-09T12:02:25.478421+00:00"
+}

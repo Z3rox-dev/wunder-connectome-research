@@ -1,0 +1,9 @@
+MG10u_d256L3                 valid 0.6914 | train-mix valid 0.6467 | train-holdout 0.6220 | regimes[0.805 0.778 0.736 0.441]
+[W1017 03:05:52.098238756 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 304087040 bytes (free: 139526144, total: 25250627584).
+G10u_tcn256                  valid 0.6917 | train-mix valid 0.6467 | train-holdout 0.6201 | regimes[0.807 0.777 0.735 0.442]
+MG10u_d320L4                 valid 0.6909 | train-mix valid 0.6462 | train-holdout 0.6216 | regimes[0.804 0.778 0.736 0.441]
+UMc_s96                      valid 0.6919 | train-mix valid 0.6468 | train-holdout 0.6219 | regimes[0.807 0.778 0.735 0.441]
+UMc_s197                     valid 0.6915 | train-mix valid 0.6467 | train-holdout 0.6223 | regimes[0.806 0.778 0.737 0.441]
+G8_tcn256                    valid 0.6912 | train-mix valid 0.6461 | train-holdout 0.6190 | regimes[0.807 0.776 0.734 0.441]
+MG8_d256L3                   valid 0.6911 | train-mix valid 0.6461 | train-holdout 0.6203 | regimes[0.806 0.777 0.734 0.440]
+ENSEMBLE of all              valid 0.6926 | train-mix valid 0.6477 | train-holdout 0.6224 | regimes[0.807 0.779 0.737 0.443]

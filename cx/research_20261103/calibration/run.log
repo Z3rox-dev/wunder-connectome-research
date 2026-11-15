@@ -1,0 +1,112 @@
+loaded 3528273 scored rows
+causal features 0
+causal features 300
+causal features 600
+causal features 900
+causal features 1200
+causal features 1500
+causal features 1800
+inner identity 0 [0.6913962  0.69678973] 0.6940929665746578
+inner scale 0 [0.69158119 0.69672328] 0.694152236406419
+inner affine 0 [0.69180983 0.69654556] 0.694177693598052
+inner warm 0.01 [0.6903484  0.69604173] 0.693195067732882
+inner warm 0.1 [0.69070382 0.69615796] 0.6934308904160764
+inner warm 1.0 [0.69144839 0.69668261] 0.6940654979178409
+inner activity 0.01 [0.69147335 0.69670413] 0.6940887400369533
+inner activity 0.1 [0.69154517 0.69679532] 0.6941702462299457
+inner activity 1.0 [0.69171453 0.69711633] 0.6944154282403188
+inner all 0.01 [0.69030425 0.69631177] 0.693308012787165
+inner all 0.1 [0.69065877 0.69645145] 0.6935551128081452
+inner all 1.0 [0.69142662 0.69693883] 0.6941827252920367
+{
+  "baseline": "mean of cached LE8T_s300,LE8T_s400,LE8T_s500,LE8T_s600 validation predictions",
+  "metric": "global masked WP, y/p clipped +/-2, weight abs(clipped y), then average targets",
+  "split": "common.splits RandomState(0), consume train permutation10607 then valid1873: V1=936 random sequences; V2=937 random sequences",
+  "v2_caveat": "No calibration fitting/selection on V2; baseline historical hyperparameter research repeatedly inspected V2. Not a pristine final or chronological holdout. Baseline checkpoint selected by V1; LE8T original training logs unavailable. Existing queue/job source documents LE8T train-only label models, KD=0; job_ett.sh documents STETT trained only on train with KD from ETT train-only teacher ensemble. train_pm mask model is trained on V1.",
+  "features": [
+    "warm_log_i0_price_delta",
+    "warm_log_i1_price_delta",
+    "warm_i0_quote_event_rate",
+    "warm_i0_volume_change",
+    "log_i0_delta_ema256",
+    "log_i1_delta_ema256",
+    "i0_quote_event_ema256",
+    "i0_quote_event_ema2048"
+  ],
+  "feature_causality": "regime and warm features use only x[0:99]; running EMA at step t uses x[:t+1]; zero state per sequence; no labels or masks in feature construction",
+  "v1_inner_train_n": 624,
+  "v1_inner_selection_n": 312,
+  "selected": {
+    "kind": "activity",
+    "lambda": 1.0,
+    "inner_score": [
+      0.6917145280920715,
+      0.6971163283885662
+    ],
+    "mean": 0.6944154282403188
+  },
+  "v2_baseline": [
+    0.6858223031108092,
+    0.6943300634762032
+  ],
+  "v2_selected": [
+    0.6860910210903013,
+    0.6947483530067151
+  ],
+  "v2_delta": 0.0003435037550020281,
+  "paired_sequence_bootstrap_2000_delta_ci95": [
+    3.650389287593314e-05,
+    0.0006768705206201523
+  ],
+  "regime_classifier_accuracy": 0.99893219434063,
+  "elapsed_seconds": 25.66018056869507,
+  "v2_by_regime": {
+    "0": {
+      "baseline": [
+        0.8146003178147073,
+        0.8196763148989166
+      ],
+      "selected": [
+        0.8144118797836754,
+        0.8196548342482668
+      ]
+    },
+    "1": {
+      "baseline": [
+        0.773931470129682,
+        0.7804752930749153
+      ],
+      "selected": [
+        0.7741955369262482,
+        0.7811317471557574
+      ]
+    },
+    "2": {
+      "baseline": [
+        0.7312498220921577,
+        0.7370089483635183
+      ],
+      "selected": [
+        0.7313591921810855,
+        0.7367676882407898
+      ]
+    },
+    "3": {
+      "baseline": [
+        0.4349024227027172,
+        0.4333227255828717
+      ],
+      "selected": [
+        0.4348649432625169,
+        0.4330872095432769
+      ]
+    }
+  },
+  "selected_vs_affine": {
+    "v2_delta": -3.7829932858612914e-05,
+    "bootstrap_ci95": [
+      -0.0002202062931341689,
+      0.00012245070710757545
+    ]
+  }
+}

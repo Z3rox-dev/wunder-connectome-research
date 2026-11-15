@@ -1,0 +1,11 @@
+extract 0 578 0.1
+extract 100 578 5.3
+extract 200 578 11.1
+extract 300 578 16.4
+extract 400 578 21.8
+extract 500 578 27.5
+baseline globalV1 0.7019221532932549 r3 0.47141377304784204 fitrows 74080 selectrows 18400
+selected {'kind': 'hidden', 'method': 'ridge', 'lambda': 0.01, 'alpha': 0.25, 'v1_global': 0.7021420095998803, 'v1_r3': 0.47241339965072204, 'delta': np.float64(0.0002198563066253545)}
+selected {'kind': 'ordinary', 'method': 'ridge', 'lambda': 0.01, 'alpha': 0.25, 'v1_global': 0.7021945219449259, 'v1_r3': 0.47261963461238177, 'delta': np.float64(0.00027236865167101776)}
+selected {'kind': 'conditional', 'method': 'lgb', 'rounds': 100, 'alpha': 0.25, 'v1_global': 0.7022788228099004, 'v1_r3': 0.4728360488011872, 'delta': np.float64(0.0003566695166454803)}
+FINISHED {"baseline_global_v1": 0.7019221532932549, "baseline_r3_v1": 0.47141377304784204, "selected": {"hidden": {"kind": "hidden", "method": "ridge", "lambda": 0.01, "alpha": 0.25, "v1_global": 0.7021420095998803, "v1_r3": 0.47241339965072204, "delta": 0.0002198563066253545}, "ordinary": {"kind": "ordinary", "method": "ridge", "lambda": 0.01, "alpha": 0.25, "v1_global": 0.7021945219449259, "v1_r3": 0.47261963461238177, "delta": 0.00027236865167101776}, "conditional": {"kind": "conditional", "method": "lgb", "rounds": 100, "alpha": 0.25, "v1_global": 0.7022788228099004, "v1_r3": 0.4728360488011872, "delta": 0.0003566695166454803}}, "seconds": 75.42063975334167, "v2_read": false, "n_fit_rows": 74080, "n_select_rows": 18400, "n_sequences": 578}

@@ -1,0 +1,10 @@
+i0 book    rows changing 0.926  flicker share of changes 0.0168
+i0 trades  rows changing 0.389  flicker share of changes 0.0155
+i1 book    rows changing 0.565  flicker share of changes 0.0022
+a-cols     rows changing 1.000  flicker share of changes 0.0000
+i0 book gap between changes: pct [1. 1. 1. 1. 1.]  share gap==1/2/3 [np.float64(0.977), np.float64(0.012), np.float64(0.004)]
+periodicity (std of change share by row mod m; ~0 = none): {2: np.float64(0.0004), 3: np.float64(0.0005), 4: np.float64(0.0005), 5: np.float64(0.0005)}
+r0: scored rows within 5 after an i0 flicker 0.017 of regime | corr after-flicker 0.5699 vs other 0.8111
+r1: scored rows within 5 after an i0 flicker 0.008 of regime | corr after-flicker 0.6953 vs other 0.7784
+r2: scored rows within 5 after an i0 flicker 0.022 of regime | corr after-flicker 0.6536 vs other 0.7388
+r3: scored rows within 5 after an i0 flicker 0.028 of regime | corr after-flicker 0.1049 vs other 0.3999

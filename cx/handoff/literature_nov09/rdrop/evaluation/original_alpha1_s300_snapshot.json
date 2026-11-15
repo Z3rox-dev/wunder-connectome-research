@@ -1,0 +1,30 @@
+{
+  "name": "LITRD1_s300",
+  "source": "Completed before private-pool and last_o hardening; preserve unchanged.",
+  "artifacts": {
+    "/workspace/cx/handoff/literature_nov09/rdrop/results/LITRD1_s300.status.json": {
+      "sha256": "bec4f0416dafb292f2d3fdf0e79b52a6fa2c65900990a2d1bed412e93ffe2e50",
+      "bytes": 1490
+    },
+    "/workspace/cx/handoff/literature_nov09/rdrop/logs/LITRD1_s300.log": {
+      "sha256": "252e6583536f8e24503606ab288f9d8e5829ada0e475ba22b59e9f8873771da7",
+      "bytes": 16650
+    },
+    "/workspace/cx/runs/LITRD1_s300.pt": {
+      "sha256": "1795af85a8c0d3fc7e826509ba5f6b7993f3411b5d89144ab3cbc5ef2b91fe86",
+      "bytes": 1854649
+    },
+    "/workspace/cx/runs/LITRD1_s300_last.pt": {
+      "sha256": "266998928fe064678186a3a13282c6ab44034b5fa13d5100ee8f989f77fc7575",
+      "bytes": 1855181
+    },
+    "/workspace/cx/runs/LITRD1_s300.research.json": {
+      "sha256": "bdf3b93d9252641b2b9e9080b9baea1cbbe80df325a057412310b2300eaa41a5",
+      "bytes": 475
+    },
+    "/workspace/cx/runs/LITRD1_s300.precision.json": {
+      "sha256": "c15625a09a3e686a60d7de5a45b165aa0a3a4703ecc3b7a47e8e018e2ad8df98",
+      "bytes": 85
+    }
+  }
+}

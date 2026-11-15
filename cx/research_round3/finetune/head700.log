@@ -1,0 +1,19 @@
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 1, "batch": 0, "loss": 3.3714349627494813, "seconds": 6.713828802108765}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 1, "batch": 16, "loss": 3.3264934024390054, "seconds": 9.593090295791626}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 1, "batch": 32, "loss": 3.39837911381866, "seconds": 12.483391284942627}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 1, "batch": 48, "loss": 3.393320948493724, "seconds": 15.404824495315552}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 1, "batch": 64, "loss": 3.3543656133688415, "seconds": 18.18087911605835}
+{"completed": {"epoch": 1, "score": [0.696958502331453, 0.7001789887015165], "mean": 0.6985687455164847, "seconds": 26.065006971359253, "anchor_squared": 0.0}, "lambda": 0.0, "source": "LE8TM_s700_last.pt"}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 2, "batch": 0, "loss": 3.5702497243881224, "seconds": 26.236274480819702}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 2, "batch": 16, "loss": 3.4283495426177977, "seconds": 28.976391792297363}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 2, "batch": 32, "loss": 3.4119993527730306, "seconds": 31.714460372924805}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 2, "batch": 48, "loss": 3.3837072143749314, "seconds": 34.34698033332825}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 2, "batch": 64, "loss": 3.380282196631798, "seconds": 36.95393943786621}
+{"completed": {"epoch": 2, "score": [0.696931213697219, 0.7007683907226266], "mean": 0.6988498022099228, "seconds": 44.70370841026306, "anchor_squared": 0.0}, "lambda": 0.0, "source": "LE8TM_s700_last.pt"}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 3, "batch": 0, "loss": 3.5308022618293764, "seconds": 44.8735191822052}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 3, "batch": 16, "loss": 3.278426818637287, "seconds": 47.53932857513428}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 3, "batch": 32, "loss": 3.3362477904016323, "seconds": 50.143521308898926}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 3, "batch": 48, "loss": 3.36099051273599, "seconds": 52.81739640235901}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 3, "batch": 64, "loss": 3.3528040164250594, "seconds": 55.483004093170166}
+{"completed": {"epoch": 3, "score": [0.697020146262396, 0.700784159647705], "mean": 0.6989021529550505, "seconds": 63.2705762386322, "anchor_squared": 0.0}, "lambda": 0.0, "source": "LE8TM_s700_last.pt"}
+{"done": 0.0, "source": "LE8TM_s700_last.pt", "selection": {"epoch": 3, "source": "/workspace/cx/research_round3/finetune/headonly_LE8TM_s700/lambda_0_s81103/epoch3.pt", "mean": 0.6989021529550505, "fixed_before_replication": true}, "seconds": 63.27521896362305, "peak_bytes": 304943616}

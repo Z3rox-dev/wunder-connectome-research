@@ -1,0 +1,64 @@
+{
+  "status": "PASS_CPU_RELOCATION_REVIEW",
+  "reviewer": "pipeline_audit",
+  "reviewed_utc": "2026-11-09T18:47:55.806338+00:00",
+  "gpu_used": false,
+  "training_started_by_reviewer": false,
+  "existing_workspace_mutated": false,
+  "frozen_sources_modified": false,
+  "blockers": [],
+  "source_lock_sha256": "79cf6af23228ecbe8e43413be8707529ac16cc3bd3d1f740aa4a67af7ba38490",
+  "remote_logistics_manifest_sha256": "b6ef341244d3817c89bae52324670a4456b593b8676f224125ec9fd3c572822f",
+  "source_counts": {
+    "canonical_sources": 28,
+    "byte_identical": 22,
+    "logistical_changes": 6
+  },
+  "changed_files": [
+    "/workspace/cx/handoff/literature_nov09/dae/train_dae.py",
+    "/workspace/cx/handoff/literature_nov09/dae/source_lock_guard.py",
+    "/workspace/cx/handoff/literature_nov09/dae/run_queue.py",
+    "/workspace/cx/handoff/literature_nov09/dae/smoke_review.py",
+    "/workspace/cx/handoff/literature_nov09/dae/review_cpu.py",
+    "/workspace/cx/handoff/literature_nov09/dae/cx_literature_dae.conf"
+  ],
+  "math_sources_byte_identical": [
+    "/workspace/cx/common.py",
+    "/workspace/cx/train.py",
+    "/workspace/cx/handoff/literature_nov09/dae/method.py",
+    "/workspace/cx/handoff/literature_nov09/dae/source_transform.py",
+    "/workspace/cx/handoff/literature_nov09/dae/train64_stats.json"
+  ],
+  "verified_checks": [
+    "Remote CPU source_lock_guard returned REMOTE_SOURCE_LOCK_PASS, 28 files, gpu_used=false.",
+    "Local payload hashes independently matched every remote source-manifest entry.",
+    "Five declared math sources plus linscan/precision/four PNL weights remain byte-identical.",
+    "Four-file Unmix mapping and common.D initialization checked; unexpected PNL path rejected.",
+    "Audit hook tested directly with synthetic event arguments: old workspace/data writes denied, isolated output writes allowed, shared reads allowed. No real file open/write attempted.",
+    "Single serial runner and nonblocking flock; supervisor autostart=false/autorestart=false; isolated interpreter, LD_LIBRARY_PATH, caches and TMPDIR.",
+    "Importer fixed-name whitelist, complete/exit0, source/logistics locks, transfer hashes and strict CPU model/auxiliary checks.",
+    "Importer checks existing destinations, atomically promotes artifacts, writes receipt, publishes original status last.",
+    "Existing local evaluator accepts the preserved remote source-lock/provenance fields; status output_hashes stay remote and receipt maps local locations.",
+    "Python AST parse for reviewed adapters and importer; supervisor config parsed.",
+    "Local runs, DAE outputs and import staging ancestors all have st_dev=67; os.replace promotions stay on one filesystem."
+  ],
+  "importer_execution": "NOT RUN: no completed remote job imported during this review.",
+  "scope_limits": [
+    "CPU/static logistics review; does not independently execute or certify the separate GPU parity smoke.",
+    "Python audit hook is not an OS sandbox; actual writes of the fixed recipe were checked to target isolated paths."
+  ],
+  "reviewed_hashes": {
+    "handoff/literature_nov09/remote_setup/dae_relocation.diff": "25a3b452d9e0aa44010aa2c4a434b27095cf520806985c21e2c3e7c0404ccee0",
+    "handoff/literature_nov09/remote_setup/import_dae_result.py": "898a250543ffd31b904da8bbff0e2785769374c4b10fed7f172d040ac97b4dc2",
+    "handoff/literature_nov09/remote_setup/dae_path_runtime.py": "98daf7d370a554b4827817ffba3ace7c1937d7e052c973f6ea3a192652d40627",
+    "handoff/literature_nov09/remote_setup/dae_remote_guard.py": "ba3cb798c1645a29c458e3c3d8ef42fb08a559f1434079edd1ef9734ca31dc0e",
+    "handoff/literature_nov09/remote_setup/finalize_dae_remote.py": "7aa6023fc24ca3aa6d1693c7d90488043c4706a0f9489645112cf2e188e49ff9",
+    "handoff/literature_nov09/remote_setup/compare_dae_remote_smoke.py": "daa3600772ad12ff3e9e88b240c285125552b1a99dfde5ee69191992eb8b7438",
+    "handoff/literature_nov09/remote_setup/dae_payload/handoff/literature_nov09/dae/train_dae.py": "864c14faf0bce845a701eee3974b0d57bbe7b8b93bb1854b54e1957f35fc5f2c",
+    "handoff/literature_nov09/remote_setup/dae_payload/handoff/literature_nov09/dae/run_queue.py": "5e57d486836b7e3dfb84f241c26aa38966e034c760d9698a3b47d7dedfbd42ee",
+    "handoff/literature_nov09/remote_setup/dae_payload/handoff/literature_nov09/dae/source_lock_guard.py": "ba3cb798c1645a29c458e3c3d8ef42fb08a559f1434079edd1ef9734ca31dc0e",
+    "handoff/literature_nov09/remote_setup/dae_payload/handoff/literature_nov09/dae/smoke_review.py": "cd211bdeb648e9ccac2fdad54acf1fcc9b9902f822860c5b5c9676bacc592b4a",
+    "handoff/literature_nov09/remote_setup/dae_payload/handoff/literature_nov09/dae/review_cpu.py": "af65d8559380bed162206fd1ec78e359294a5902755a74bc0d4d7c3b0f560f40",
+    "handoff/literature_nov09/remote_setup/dae_payload/handoff/literature_nov09/dae/cx_literature_dae.conf": "53c43c85b91933604bf136402db7c7c00a39f186b1a7db4a1e97af2eff1d09be"
+  }
+}

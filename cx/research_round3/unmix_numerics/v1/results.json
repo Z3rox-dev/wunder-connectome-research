@@ -1,0 +1,164 @@
+{
+  "protocol": {
+    "common_sha256": "59665459a0bc8c1a289f476410036e757d510465538a9f63d75089f46b1901f1",
+    "kernel_sha256": "91a24137994ccab0b8af08c032436bcfa74ebc0b8e4a3f3829ad15b1a4294d7b",
+    "script_sha256": "bc482b7ff524b21cf48d7b0e146b9a159f81be2d02fc0fdc20fb1a4104dd27af",
+    "inputs": "Train0..3 first1000 rows, plus Train4..35 for feature-only replication",
+    "targets_read": false,
+    "V1_or_V2_read": false,
+    "training": false,
+    "gpu_used": false,
+    "production_changed": false,
+    "hypothesis": "FP64 interpolation and delta-before-projection stabilize hard argmax without changing its mathematical definition.",
+    "tolerances": {
+      "torch_batch_stream_max": 0.001,
+      "C_torch_max": 0.01,
+      "reset": 0.0
+    },
+    "note": "Arithmetic changes can change old-model predictions at near ties; this is not a score claim."
+  },
+  "models": {
+    "source": {
+      "checkpoint_sha256": "2265af09cf51e778c96de25c396e0903904a950b2dbb25789acee970c0d9c6f5",
+      "torch_batch_vs_stream": {
+        "max_abs": 7.733702659606934e-05,
+        "rmse": 3.7145381590383026e-06,
+        "p999": 3.857390582561539e-05,
+        "rows_gt_01": 0,
+        "finite": true
+      },
+      "torch_chunk127_vs_stream": {
+        "max_abs": 1.9691884517669678e-05,
+        "rmse": 8.297570043884377e-07,
+        "p999": 9.35916602611567e-06,
+        "rows_gt_01": 0,
+        "finite": true
+      },
+      "C_vs_torch_stream": {
+        "max_abs": 0.0005713105201721191,
+        "rmse": 0.000143903803745117,
+        "p999": 0.00047806259989738537,
+        "rows_gt_01": 0,
+        "finite": true
+      },
+      "C_new_vs_original": {
+        "max_abs": 0.029935002326965332,
+        "rmse": 0.0005318015365719874,
+        "p999": 0.004416924685239837,
+        "rows_gt_01": 3,
+        "finite": true
+      },
+      "reset_error": 0.0,
+      "timing_us": {
+        "original": {
+          "median": 19.61726925219409,
+          "values": [
+            33.18621523794718,
+            19.48084047762677,
+            19.576710736146197,
+            19.61726925219409,
+            19.775851513259113,
+            19.415431248489767,
+            20.15929951448925,
+            19.6174145094119,
+            19.48995827115141
+          ]
+        },
+        "stable": {
+          "median": 19.546614756109193,
+          "values": [
+            20.351822749944404,
+            19.67118598986417,
+            19.546614756109193,
+            19.49110100395046,
+            19.41685625934042,
+            19.523851748090237,
+            19.895622244803235,
+            19.56690551014617,
+            19.393625494558364
+          ]
+        }
+      },
+      "paired_slowdown": 0.9950573123219235,
+      "seconds": 6.566761257010512,
+      "passed": true
+    },
+    "candidate": {
+      "checkpoint_sha256": "06c3027e9c3be034075001fc2c314e18401934c4eb2112c0368879da9a6c5c1b",
+      "torch_batch_vs_stream": {
+        "max_abs": 4.5359134674072266e-05,
+        "rmse": 3.0145882932130983e-06,
+        "p999": 3.384108841419231e-05,
+        "rows_gt_01": 0,
+        "finite": true
+      },
+      "torch_chunk127_vs_stream": {
+        "max_abs": 9.700655937194824e-06,
+        "rmse": 6.339254055860692e-07,
+        "p999": 6.4374208450317626e-06,
+        "rows_gt_01": 0,
+        "finite": true
+      },
+      "C_vs_torch_stream": {
+        "max_abs": 0.001431286334991455,
+        "rmse": 0.0001781605288766661,
+        "p999": 0.0010262834429740927,
+        "rows_gt_01": 0,
+        "finite": true
+      },
+      "C_new_vs_original": {
+        "max_abs": 0.023026853799819946,
+        "rmse": 0.00043466552236036925,
+        "p999": 0.0021738093793392723,
+        "rows_gt_01": 3,
+        "finite": true
+      },
+      "reset_error": 0.0,
+      "timing_us": {
+        "original": {
+          "median": 19.802222232101485,
+          "values": [
+            19.861610984662548,
+            19.353221752680838,
+            19.549905002349988,
+            19.72534749074839,
+            20.132736244704574,
+            19.831622747005895,
+            19.802222232101485,
+            19.993952242657542,
+            19.567887735320255
+          ]
+        },
+        "stable": {
+          "median": 20.18453774508089,
+          "values": [
+            20.29919851338491,
+            19.944583502365276,
+            20.29353825491853,
+            20.605287252692506,
+            20.113735750783235,
+            20.231726753991097,
+            20.180587482172996,
+            20.18453774508089,
+            19.970076740719378
+          ]
+        }
+      },
+      "paired_slowdown": 1.0205535217106325,
+      "seconds": 6.485905050067231,
+      "passed": true
+    }
+  },
+  "feature_replication": {
+    "rows": 32000,
+    "C_vs_torch": {
+      "max_abs": 3.272294998168945e-05,
+      "rmse": 6.155121275483135e-08,
+      "p999": 7.897615432739258e-07,
+      "rows_gt_01": 0,
+      "finite": true
+    },
+    "onehot_disagree_rows": 0
+  },
+  "production_kernel_unchanged": true
+}

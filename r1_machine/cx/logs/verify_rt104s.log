@@ -1,0 +1,14 @@
+================ 6-GATE VERIFICATION: /workspace/out/submission_RT104s_ct3_wlob5_fast_int8.zip ================
+[GATE 1 PASS] Size = 6.51 MB (< 20.0 MB), files = ['solution.py', 'weights.npz', 'mgu16x.c', 'wlob5_c.c', 'mgu16x_avx2.so']
+[GATE 2 PASS] Precompiled .so AND fresh GCC recompile both passed _selftest!
+[GATE 3 PASS] Exact reset() determinism = 0.00e+00 across all 4 regimes (SO == GCC)!
+  r0 seq=354 (len=3567, quiet_rows=300): corr_all=0.999003 | QUIET corr=0.999840 MAE=0.03556 max_err=0.04980
+  r1 seq=269 (len=4633, quiet_rows=300): corr_all=0.999990 | QUIET corr=0.999999 MAE=0.00434 max_err=0.01569
+  r2 seq=39 (len=4584, quiet_rows=300): corr_all=0.999988 | QUIET corr=0.999992 MAE=0.00105 max_err=0.00408
+  r3 seq=29 (len=2617, quiet_rows=300): corr_all=0.999942 | QUIET corr=0.999932 MAE=0.00654 max_err=0.02066
+[GATE 4 PASS] Deep-quiet (age >= 1000) C-vs-PyTorch parity verified across all regimes!
+[GATE 5 PASS] Official check_submission.py output:
+{'t0': 0.6821416710735303, 't1': 0.7386116308850466, 'weighted_pearson': 0.7103766509792884, 'selected_rows': 51414}
+us/row incl. scorer overhead: 54.6  -> full test (39.4M rows) est. 35.9 min here
+[GATE 6 PASS] Local CPU us/row: NEW=51.50 | RT100r=67.19 (~47.5m Zen4) | RT98=64.34 (45.95m) | RT96=55.45 (38.5m)
+              Projected Zen 4 site runtime: ~36.4 min (< 60.0 min hard limit)

@@ -1,0 +1,115 @@
+{
+  "selection": {
+    "current": {
+      "epoch": 8,
+      "alpha": 0.25,
+      "score": 0.7026063776232774
+    },
+    "row": {
+      "epoch": 4,
+      "alpha": 0.25,
+      "score": 0.7023212928196239
+    },
+    "event": {
+      "epoch": 4,
+      "alpha": 0.25,
+      "score": 0.703238025463507
+    }
+  },
+  "scores": {
+    "native": {
+      "global": 0.6866122565892856,
+      "by_regime": {
+        "0": 0.8162045620375848,
+        "1": 0.774538227007082,
+        "2": 0.7313971325379882,
+        "3": 0.4233173143902351
+      }
+    },
+    "base": {
+      "global": 0.686612256589337,
+      "by_regime": {
+        "0": 0.8162045620375848,
+        "1": 0.774538227007082,
+        "2": 0.7313971325379882,
+        "3": 0.4233173143904295
+      }
+    },
+    "current": {
+      "global": 0.6869025728439162,
+      "by_regime": {
+        "0": 0.8171767975642392,
+        "1": 0.7753891632782983,
+        "2": 0.7327878272398309,
+        "3": 0.421741176282498
+      }
+    },
+    "row": {
+      "global": 0.6871055726858832,
+      "by_regime": {
+        "0": 0.8168762096146182,
+        "1": 0.7752155865472754,
+        "2": 0.7325857389100642,
+        "3": 0.42321633489786836
+      }
+    },
+    "event": {
+      "global": 0.686375559837193,
+      "by_regime": {
+        "0": 0.8168961085694642,
+        "1": 0.7750469248876978,
+        "2": 0.7325729384985469,
+        "3": 0.4208331227062245
+      }
+    }
+  },
+  "differences": {
+    "current_minus_base": {
+      "delta": 0.00029031625457920374,
+      "ci95": [
+        -0.0003918844829869178,
+        0.0009911163650552725
+      ]
+    },
+    "row_minus_base": {
+      "delta": 0.0004933160965462369,
+      "ci95": [
+        -8.515302750659869e-05,
+        0.0010869976518238457
+      ]
+    },
+    "event_minus_base": {
+      "delta": -0.00023669675214399444,
+      "ci95": [
+        -0.001115418078286068,
+        0.0006124179889106799
+      ]
+    },
+    "event_minus_current": {
+      "delta": -0.0005270130067231982,
+      "ci95": [
+        -0.0013721553217956816,
+        0.0002842267383523445
+      ]
+    },
+    "event_minus_row": {
+      "delta": -0.0007300128486902313,
+      "ci95": [
+        -0.001559344455311981,
+        4.526156977725522e-05
+      ]
+    }
+  },
+  "scored_rows": 1759996,
+  "sequences": 937,
+  "causal_regime_mismatches": 2,
+  "sha256": {
+    "selected.pt": "83a24a26071d527c496537c8634a114702fcc2ea911eeacf866f2d16fbfe660d",
+    "projection.npz": "61557623a80b16c6da14c3cb456a692ad1e2de3f7844d0965822d79cb2255ecd",
+    "selection.json": "3af1b2dfe67a5691c35741c7c524a906ceb767abb821f2f1451f58024e53572d",
+    "train.py": "eec301a0f5b97af2b979ef4ea01cf33bf4b48cfd0588c0e95e67130ddfc6c7ab",
+    "evaluate.py": "ba263b746b99ceb8b04e3bfb40b84c3dc3ba59cd327cadc0735670651d7df701",
+    "protocol.json": "694d07e5d90b86d5883d9ea0faebc6b3a6721f9175b020917c79ae9cda73ea32"
+  },
+  "note": "Frozen V1 choices. All moments saved after complete V2 inference. Original evaluator failed only while writing prediction row index due same name as row-memory predictions; reconstructed scores/CI here without re-inference or new selections. V2 historically explored; bootstrap conditional on chosen models."
+}

@@ -1,0 +1,5 @@
+subset /dev/shm/agy_spec/tch/all_r3.npy 4557
+spec: valid restricted to regime 3 697
+Namespace(name='PROD7_GLA6_r3_s300', outdir='/dev/shm/agy_day/prod7', hid=192, layers=3, cell='gla-H6-k8-d32-c1536-g60', s_hid=48, rk_hid=8, inst_hid=128, um_var=3, odrop=0.03, hz=5, hzt='4,16,64,256', hzg=1.0, hzm=0.5, tdb=1.0, ema=0.98, epochs=5.5, bs=16, chunk=1000, lr=0.00035, wd=0.01, mse=0.1, wcw=1.0, dist=1.0, maskw='data/train_pm.npy', maskfloor=0.1, addvalid='all', vrep=2, validonly='', subset='/dev/shm/agy_spec/tch/all_r3.npy', nseq=0, teacher='/dev/shm/agy_day/tch/train_tchCT7XF.npy', kd=500.0, kdreg='1.0,1.0,1.0,2.0', mirror='', pmirror=0.5, mirreg='', init='/dev/shm/agy_day/prod7/PROD7_GLA6_r3_st1_soup3.pt', seed=300, evals=1, save_all_evals=0, amp=1, fast=1, graph=1, max_batches=0, w15='', aux_kd=0.0, eval_reg=3, vrep_scale=1) params: 1598531 (decay=1580224, nodecay=18307) nb_steps: 2045
+graph: captured first-chunk and continuing-chunk steps
+b 0/2045 loss 5.3049 lr 1.41e-05 vram 2.82G t 5.4s

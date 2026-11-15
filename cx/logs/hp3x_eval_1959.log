@@ -1,0 +1,4 @@
+LGK6_s96                     valid 0.6962 | train-mix valid 0.6519 | train-holdout 0.6236 | regimes[0.809 0.784 0.745 0.448]
+LGK6_s197                    valid 0.6964 | train-mix valid 0.6521 | train-holdout 0.6239 | regimes[0.809 0.785 0.745 0.449]
+LGK6_s300                    valid 0.6966 | train-mix valid 0.6522 | train-holdout 0.6243 | regimes[0.810 0.785 0.746 0.448]
+ENSEMBLE of all              valid 0.6967 | train-mix valid 0.6524 | train-holdout 0.6243 | regimes[0.810 0.785 0.746 0.449]

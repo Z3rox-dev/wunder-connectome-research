@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "batch": 1499,
+  "chunk": 19,
+  "phase": "optimizer",
+  "sequence_ids": [
+    97,
+    204,
+    2036,
+    2998,
+    4017,
+    4236,
+    4671,
+    5196,
+    5221,
+    5473,
+    6345,
+    6735,
+    6980,
+    8071,
+    9081,
+    9669
+  ],
+  "batches": 1500,
+  "optimizer_steps": 30000,
+  "elapsed_s": 572.4785258839838,
+  "peak_allocated_gb": 1.04569856,
+  "warning": "A successful bounded run does not prove absence of a rare lifetime/race defect."
+}

@@ -1,0 +1,5 @@
+LEANP_s96+LEANP_s197                         ALLV all 0.6878 | r0 0.8044 r1 0.7747 r2 0.7312 r3 0.4337 r3-noc1 0.4473
+LEANP_s96                                    ALLV all 0.6846 | r0 0.8017 r1 0.7724 r2 0.7285 r3 0.4276 r3-noc1 0.4418
+LEANP_s197                                   ALLV all 0.6841 | r0 0.8021 r1 0.7691 r2 0.7265 r3 0.4291 r3-noc1 0.4426
+LE8T_s300+LE8T_s400                          ALLV all 0.6919 | r0 0.8085 r1 0.7789 r2 0.7378 r3 0.4396 r3-noc1 0.4538
+STETT_s96+STETT_s197                         ALLV all 0.6932 | r0 0.8080 r1 0.7800 r2 0.7401 r3 0.4435 r3-noc1 0.4566

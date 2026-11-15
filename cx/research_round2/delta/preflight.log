@@ -1,0 +1,20 @@
+/workspace/cx/research_round2/delta/preflight.py:26: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  relative=lambda a,b: float((a.float()-b.float()).norm()/b.float().norm().clamp_min(1e-8))
+{
+  "kernel_output_relative_l2": 0.003941521514207125,
+  "kernel_state_relative_l2": 0.0034291280899196863,
+  "kernel_gradient_relative_l2": [
+    0.0037250416353344917,
+    0.004525784403085709,
+    0.005001452751457691,
+    0.0005112966173328459,
+    0.0016405507922172546
+  ],
+  "lob_chunk_logits_max_abs": 0.0078125,
+  "lob_prefix_logits_max_abs": 0.0078125,
+  "lob_reset_exact": true,
+  "forward_backward_seconds_per_4000_rows_including_compile": 2.4374789383340008,
+  "peak_cuda_allocated_MB": 366.70458984375,
+  "elapsed_seconds": 57.55799500097055
+}

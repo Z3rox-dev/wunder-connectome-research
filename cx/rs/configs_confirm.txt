@@ -1,0 +1,12 @@
+CF23_s400|--lr 0.001 --wd 0.03 --epochs 8 --cell mingru-H256 --hid 256 --sside 48 --hier 128 --mse 0.05 --maskfloor 0.1 --nb 33 --bs 24 --b2 0.99 --dclip 5.0 --seed 400
+CF23_s500|--lr 0.001 --wd 0.03 --epochs 8 --cell mingru-H256 --hid 256 --sside 48 --hier 128 --mse 0.05 --maskfloor 0.1 --nb 33 --bs 24 --b2 0.99 --dclip 5.0 --seed 500
+CF23_s600|--lr 0.001 --wd 0.03 --epochs 8 --cell mingru-H256 --hid 256 --sside 48 --hier 128 --mse 0.05 --maskfloor 0.1 --nb 33 --bs 24 --b2 0.99 --dclip 5.0 --seed 600
+CF23_s700|--lr 0.001 --wd 0.03 --epochs 8 --cell mingru-H256 --hid 256 --sside 48 --hier 128 --mse 0.05 --maskfloor 0.1 --nb 33 --bs 24 --b2 0.99 --dclip 5.0 --seed 700
+CF28_s400|--lr 0.0014 --wd 0.03 --epochs 6 --cell mingru-H192 --hid 192 --sside 48 --hier 160 --mse 0.1 --maskfloor 0.1 --nb 25 --bs 16 --b2 0.99 --dclip 3.0 --seed 400
+CF28_s500|--lr 0.0014 --wd 0.03 --epochs 6 --cell mingru-H192 --hid 192 --sside 48 --hier 160 --mse 0.1 --maskfloor 0.1 --nb 25 --bs 16 --b2 0.99 --dclip 3.0 --seed 500
+CF28_s600|--lr 0.0014 --wd 0.03 --epochs 6 --cell mingru-H192 --hid 192 --sside 48 --hier 160 --mse 0.1 --maskfloor 0.1 --nb 25 --bs 16 --b2 0.99 --dclip 3.0 --seed 600
+CF28_s700|--lr 0.0014 --wd 0.03 --epochs 6 --cell mingru-H192 --hid 192 --sside 48 --hier 160 --mse 0.1 --maskfloor 0.1 --nb 25 --bs 16 --b2 0.99 --dclip 3.0 --seed 700
+CF39_s400|--lr 0.001 --wd 0.003 --epochs 10 --cell mingru-H224 --hid 224 --sside 32 --hier 96 --mse 0.05 --maskfloor 0.3 --nb 15 --bs 16 --b2 0.99 --dclip 3.0 --seed 400
+CF39_s500|--lr 0.001 --wd 0.003 --epochs 10 --cell mingru-H224 --hid 224 --sside 32 --hier 96 --mse 0.05 --maskfloor 0.3 --nb 15 --bs 16 --b2 0.99 --dclip 3.0 --seed 500
+CF39_s600|--lr 0.001 --wd 0.003 --epochs 10 --cell mingru-H224 --hid 224 --sside 32 --hier 96 --mse 0.05 --maskfloor 0.3 --nb 15 --bs 16 --b2 0.99 --dclip 3.0 --seed 600
+CF39_s700|--lr 0.001 --wd 0.003 --epochs 10 --cell mingru-H224 --hid 224 --sside 32 --hier 96 --mse 0.05 --maskfloor 0.3 --nb 15 --bs 16 --b2 0.99 --dclip 3.0 --seed 700

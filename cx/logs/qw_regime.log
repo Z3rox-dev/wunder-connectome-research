@@ -1,0 +1,10 @@
+== valid: weight share and score by regime
+  unit 0.125: n  398 weight 0.282 | HIER_s96 0.8089 (+0.0000) QW_s96 0.8083 (-0.0007) QWh_s96 0.8093 (+0.0003)
+  unit 0.241: n  347 weight 0.158 | HIER_s96 0.7800 (+0.0000) QW_s96 0.7798 (-0.0002) QWh_s96 0.7796 (-0.0004)
+  unit 0.469: n  431 weight 0.083 | HIER_s96 0.7377 (+0.0000) QW_s96 0.7383 (+0.0005) QWh_s96 0.7372 (-0.0005)
+  unit 0.657: n  697 weight 0.477 | HIER_s96 0.4422 (+0.0000) QW_s96 0.4420 (-0.0002) QWh_s96 0.4430 (+0.0009)
+== holdout: weight share and score by regime
+  unit 0.125: n   43 weight 0.179 | HIER_s96 0.7193 (+0.0000) QW_s96 0.7191 (-0.0002) QWh_s96 0.7194 (+0.0000)
+  unit 0.241: n   51 weight 0.163 | HIER_s96 0.6608 (+0.0000) QW_s96 0.6613 (+0.0005) QWh_s96 0.6591 (-0.0017)
+  unit 0.469: n  115 weight 0.126 | HIER_s96 0.6234 (+0.0000) QW_s96 0.6244 (+0.0011) QWh_s96 0.6244 (+0.0011)
+  unit 0.657: n  191 weight 0.532 | HIER_s96 0.4963 (+0.0000) QW_s96 0.4953 (-0.0011) QWh_s96 0.4968 (+0.0005)

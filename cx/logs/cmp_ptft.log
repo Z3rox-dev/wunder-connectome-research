@@ -1,0 +1,15 @@
+Welcome to vast.ai. If authentication fails, try again after a few seconds, and double check your ssh key.
+Have fun!
+X_PTFT_DONE
+/workspace/cx/common.py:99: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  d = torch.load(f); C = d['W'].shape[0]; K = d['K']
+                     ALL       r0       r1       r2       r3       c0       c1       c2
+s300 AUX-CTL     +0.0014  -0.0010  +0.0016  +0.0003  +0.0045  +0.0057  +0.0091  +0.0008 | CTL ALL 0.6898
+/workspace/cx/common.py:99: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  d = torch.load(f); C = d['W'].shape[0]; K = d['K']
+s400 AUX-CTL     +0.0005  +0.0008  +0.0003  -0.0009  +0.0010  +0.0007  -0.0043  +0.0043 | CTL ALL 0.6900
+s500 AUX-CTL     +0.0011  +0.0008  +0.0016  +0.0005  +0.0018  +0.0015  +0.0080  -0.0016 | CTL ALL 0.6903
+s600 AUX-CTL     -0.0010  -0.0012  +0.0005  +0.0003  -0.0030  -0.0063  -0.0022  -0.0008 | CTL ALL 0.6915
+ENS4 AUX         0.6931   0.8089   0.7803   0.7387   0.4424   0.4462   0.4057   0.4626
+ENS4 CTL         0.6926   0.8088   0.7792   0.7386   0.4415   0.4460   0.4032   0.4621
+ENS4 AUX-CTL    +0.0005  +0.0002  +0.0011  +0.0001  +0.0009  +0.0002  +0.0026  +0.0005

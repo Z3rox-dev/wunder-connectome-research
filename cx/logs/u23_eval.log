@@ -1,0 +1,5 @@
+ENS_T12H3                    valid 0.6936 | train-mix valid 0.6488 | train-holdout 0.6259 | regimes[0.809 0.781 0.739 0.444]
+ENS_HIER3                    valid 0.6935 | train-mix valid 0.6486 | train-holdout 0.6251 | regimes[0.809 0.780 0.738 0.443]
+ENS_T12S3                    valid 0.6934 | train-mix valid 0.6487 | train-holdout 0.6261 | regimes[0.808 0.780 0.739 0.444]
+ENS_UT3                      valid 0.6930 | train-mix valid 0.6483 | train-holdout 0.6239 | regimes[0.807 0.779 0.737 0.444]
+ENSEMBLE of all              valid 0.6938 | train-mix valid 0.6490 | train-holdout 0.6257 | regimes[0.809 0.780 0.739 0.444]

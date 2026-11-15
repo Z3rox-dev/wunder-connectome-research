@@ -1,0 +1,7 @@
+SOUP_A13                     valid 0.6913 | train-mix valid 0.6465 | train-holdout 0.6211 | regimes[0.806 0.777 0.734 0.442]
+SF_131_last                  valid 0.6913 | train-mix valid 0.6465 | train-holdout 0.6212 | regimes[0.806 0.777 0.734 0.442]
+SF_132_last                  valid 0.6912 | train-mix valid 0.6464 | train-holdout 0.6209 | regimes[0.805 0.777 0.734 0.442]
+SF_133_last                  valid 0.6913 | train-mix valid 0.6465 | train-holdout 0.6209 | regimes[0.805 0.777 0.734 0.442]
+MG8_d192L2_e14_last          valid 0.6912 | train-mix valid 0.6464 | train-holdout 0.6210 | regimes[0.806 0.777 0.734 0.442]
+MG8_d192L2_e14               valid 0.6912 | train-mix valid 0.6464 | train-holdout 0.6210 | regimes[0.806 0.777 0.734 0.442]
+ENSEMBLE of all              valid 0.6913 | train-mix valid 0.6465 | train-holdout 0.6210 | regimes[0.806 0.777 0.734 0.442]

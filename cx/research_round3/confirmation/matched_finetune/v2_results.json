@@ -1,0 +1,138 @@
+{
+  "split": "v2",
+  "control_name": "head_only",
+  "sequences": 937,
+  "scored_rows": 1759996,
+  "scores": {
+    "static": {
+      "targets": [
+        0.6862636914604325,
+        0.6952906535861434
+      ],
+      "mean": 0.690777172523288
+    },
+    "head_only_pair": {
+      "targets": [
+        0.6847640477986912,
+        0.6942064403834655
+      ],
+      "mean": 0.6894852440910784
+    },
+    "head_only_blend": {
+      "targets": [
+        0.686432638648793,
+        0.6955314871769306
+      ],
+      "mean": 0.6909820629128618
+    },
+    "combined_pair": {
+      "targets": [
+        0.6853704718552744,
+        0.69468845296075
+      ],
+      "mean": 0.6900294624080122
+    },
+    "combined_blend": {
+      "targets": [
+        0.686591802661773,
+        0.6957790061037501
+      ],
+      "mean": 0.6911854043827615
+    }
+  },
+  "comparisons": {
+    "head_only_pair__minus__static": {
+      "delta": -0.0012919284322095992,
+      "ci95": [
+        -0.0026505438976934053,
+        8.748577280894854e-05
+      ]
+    },
+    "head_only_blend__minus__static": {
+      "delta": 0.00020489038957383077,
+      "ci95": [
+        -0.00012635807137147402,
+        0.000545043769998302
+      ]
+    },
+    "combined_pair__minus__static": {
+      "delta": -0.0007477101152757459,
+      "ci95": [
+        -0.00229696673828268,
+        0.0007327522667966436
+      ]
+    },
+    "combined_blend__minus__static": {
+      "delta": 0.00040823185947358454,
+      "ci95": [
+        -0.0003478100224531683,
+        0.0011492848317572607
+      ]
+    },
+    "combined_pair__minus__head_only_pair": {
+      "delta": 0.0005442183169338533,
+      "ci95": [
+        -0.00013843230461323407,
+        0.0011972253999161576
+      ]
+    },
+    "combined_blend__minus__head_only_blend": {
+      "delta": 0.00020334146989975377,
+      "ci95": [
+        -0.00028064670087509235,
+        0.0006551124015191035
+      ]
+    }
+  },
+  "by_causal_regime": {
+    "0": {
+      "static": 0.8175421805759016,
+      "head_only_pair": 0.8173184540253559,
+      "head_only_blend": 0.8178770330528498,
+      "combined_pair": 0.8183363454049515,
+      "combined_blend": 0.8185049214906737
+    },
+    "1": {
+      "static": 0.7780463533761794,
+      "head_only_pair": 0.7771480790172813,
+      "head_only_blend": 0.7782624800900287,
+      "combined_pair": 0.7782230376199392,
+      "combined_blend": 0.778750938529573
+    },
+    "2": {
+      "static": 0.7353364680287731,
+      "head_only_pair": 0.7365342079239765,
+      "head_only_blend": 0.7364401038105133,
+      "combined_pair": 0.7378627110882005,
+      "combined_blend": 0.7378406129151707
+    },
+    "3": {
+      "static": 0.4341395114351973,
+      "head_only_pair": 0.4300439167646647,
+      "head_only_blend": 0.43406027604519515,
+      "combined_pair": 0.43028700397371655,
+      "combined_blend": 0.4336007084085819
+    }
+  },
+  "selection": {
+    "head_only": {
+      "alpha": 0.25,
+      "score": [
+        0.6991648483677058,
+        0.701280270610512
+      ],
+      "mean": 0.7002225594891089
+    },
+    "combined": {
+      "alpha": 0.5,
+      "score": [
+        0.6994298922281654,
+        0.702035808163653
+      ],
+      "mean": 0.7007328501959091
+    }
+  },
+  "bootstrap": "3000 paired whole-sequence draws, conditional on frozen choices",
+  "metric": "clip y,p +/-2; abs(clipped y); global per-target Pearson; mean two targets",
+  "caveat": "V1-tune excluded from candidate training but strong static readout was fit on fullV1; shared control limitation. V2 historically reused by project. CI does not include training or search variability."
+}

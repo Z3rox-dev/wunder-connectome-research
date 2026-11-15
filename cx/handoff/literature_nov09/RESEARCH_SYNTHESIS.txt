@@ -1,0 +1,243 @@
+SINTESI CRITICA DELLA RICERCA — 9 NOVEMBRE 2026
+
+Conclusione: la ricerca giustifica tre esperimenti controllati sul training,
+non una previsione di vittoria. Il replay del gradiente ha un meccanismo misurato
+ma non ha superato il gate del proprio screen. R-Drop e ricostruzione denoising
+restano ipotesi da valutare con i controlli già preregistrati. In questo audit non
+sono stati consultati punteggi V2 parziali delle campagne nuove, né modificati
+core, protocolli, PLAN o LIBRO_NERO. Le fonti esterne sono state lette, non eseguite.
+
+PERIMETRO E CONTEGGI VERIFICATI
+
+Il catalogo principale ha 12 schede e 43 URL letterali distinti: 11 challenge
+esterne più Connectome. Il supplemento Numerai/JPX porta a 14 schede, 13 esterne
+più Connectome; Numerai è un torneo continuativo. Non sono 14 soluzioni del primo
+classificato né 14 riproduzioni sperimentali. Diverse schede dichiarano che la
+soluzione vincitrice non è stata recuperata, o documentano piazzamenti inferiori.
+
+La letteratura contiene 15 schede dettagliate: 7 LOB/microstruttura e 8 metodi
+generali. A queste si aggiungono 5 lavori brevemente recensiti nel documento
+general_methods_review, 2 lavori teorici sulla composizione stocastica, e Vincent
+2008 verificato qui: 23 lavori accademici distinti citati, con profondità di
+lettura diversa, senza 23 repliche locali. SCGD (Wang/Fang/Liu) e Accelerating
+Stochastic Composition Optimization (Wang/Liu/Fang, JMLR 2017) sono due lavori,
+non due URL dello stesso articolo. I conteggi non includono discussioni Kaggle
+come se fossero paper sottoposti a revisione.
+
+root_repo_review.json registra 3 repository tecnici (SOAP, R-Drop, LOBench).
+L'audit Jane Street aggiunge notebook dell'autore e repository del co-vincitore;
+JPX aggiunge notebook distribuito dall'organizzatore. Non tutto il codice delle
+14 schede è disponibile. SOAP è MIT; la licenza Apache di una dipendenza vendored
+di R-Drop non dimostra la licenza dell'intero repository. LOBench non aveva una
+licenza root identificata. I metodi locali non importano questi pacchetti.
+
+La raccolta non è una revisione sistematica esaustiva. Una fonte primaria può
+contenere un'affermazione dell'autore non sottoposta ad ablation: origine primaria
+e forza causale della prova sono due proprietà distinte.
+
+MAPPA DOMANDA → EVIDENZA → DECISIONE
+
+1. Possiamo copiare la ricetta di un vincitore finanziario?
+Le metriche e la disponibilità dei dati cambiano il problema. G-Research ha
+struttura multi-asset; Optiver RV usa finestre intere e rapporti fra titoli;
+Optiver Close include attenzione fra titoli e identità cross-sectional del target;
+Jane Street 2024 consente informazione da label rivelate e identità nel tempo;
+Ubiquant sfrutta medie/mediane per time_id. Nessuna di queste condizioni è provata
+per la nostra riga corrente e il solo passato della stessa sequenza.
+Decisione: estrarre meccanismi compatibili, non trasferire ciecamente preprocessing,
+online learning o un'architettura con lo stesso nome. Per ogni scheda le fonti
+dirette sono in challenge_review.txt/.json e challenge_supplement.txt/.json.
+
+Esempi di attribuzione che la sintesi deve preservare: Jane Street 2024 recensisce
+l'ottava privata, non il vincitore; Two Sigma Financial Modeling e Two Sigma News
+sono due gare diverse, e Bestfitting è una fonte per la prima, non la seconda;
+il repository Predictorium citato riporta un 43° posto, non una vittoria. Per
+G-Research la fonte di secondo/terzo non sostituisce una soluzione primaria del
+primo. Le lacune del catalogo sono limiti dichiarati, non risultati mancanti
+da ricostruire per intuizione.
+
+2. Il denoising ha una base scientifica e un precedente davvero implementato?
+Vincent et al. 2008 ricostruiscono input puliti da versioni corrotte, con
+pretraining layerwise poi fine-tuning supervisionato. Gli esperimenti riguardano
+immagini; la corruzione principale azzera componenti. Il confronto con AE senza
+corruzione è informativo, ma i vantaggi non sono universali. Il metodo consente
+hidden sovracompleti: denoising non implica necessariamente un collo di bottiglia.
+Non fornisce prova diretta su finanza, serie temporali o Pearson pesata.
+Fonte primaria, sezioni 2.3–2.4, 5 e tabella 1:
+https://icml.cc/2008/papers/592.pdf
+
+Nel codice primario Jane Street 2020, l'encoder riceve input normalizzato con
+GaussianNoise; un decoder dal solo encoder ricostruisce l'input pulito; un ramo
+supervisionato parte dal decoder, mentre il classificatore principale concatena
+input normalizzato ed encoder. L'assenza di skip riguarda il decoder, non la rete
+intera. Le tre loss sono MSE + BCE + BCE. È evidenza di un componente presente
+in una soluzione vincente, non ablation che ne isola il contributo. La fonte
+testuale e il notebook non coincidono sull'early stopping: il codice monitora
+val_action_AUC, non la BCE menzionata nel writeup. Il controllo conserva entrambe
+le evidenze senza inventare quale variante fosse il sistema finale effettivo.
+Fonti:
+https://www.kaggle.com/code/gogo827jz/jane-street-supervised-autoencoder-mlp
+https://github.com/MingjieWang0606/Kaggle-Jane-Street-AE-MLP-xgb-TOP1/tree/c979e3574104d09a341a116b39ae38cbc2e6e806
+Dettagli e hash: js20_ae_audit.txt.
+
+L'adattamento locale aggiunge un decoder lineare training-only dallo stato
+ricorrente, con target corrente pulito standardizzato da statistiche solo Train.
+Il rumore è dopo Feat, non dopo BatchNorm; manca il classificatore dal decoder;
+la dimensione 192→112 non garantisce compressione informativa. Il medesimo numero
+per sigma o alpha non equivale allo stesso rapporto segnale/rumore o alla stessa
+scala dei gradienti. L'alpha 0 conserva rumore, decoder e calcolo della loss;
+l'alpha 1 ne attiva il gradiente. Inferenza Net invariata, costo aggiuntivo zero.
+Decisione: test controllato plausibile e distinto dall'SSL locale già negativo,
+che prediceva delta futuri con SmoothL1 prima del fine-tuning. La precedente
+negatività SSL abbassa il prior, senza rendere identici i due esperimenti.
+
+3. Target rumorosi: si può regolarizzare senza cambiare etichette e inferenza?
+R-Drop confronta due passaggi stocastici dello stesso modello, con loss
+supervisionate mediate e consistenza delle distribuzioni. Le prove originarie
+sono NLP/visione; il supplemento usa MSE per STS-B regression. Qui la KL è sulla
+nostra testa categorica a 15 bin, conservando la loss di regressione originale.
+Le due viste condividono pesi, non un maestro congelato: la KL verso parent già
+provata nel round3 non copre questa ipotesi.
+Fonti primarie:
+https://arxiv.org/html/2106.14448
+https://proceedings.neurips.cc/paper_files/paper/2021/file/5a66b9200f29ac3fa0ae244cc2a51b39-Supplemental.pdf
+Decisione: quattro semi alpha 1 contro quattro alpha 0, due forward e dropout .1
+in entrambi; stessa ricorrenza e stessa forma dei tensori. Deve battere il controllo
+e la ricetta legacy: recuperare soltanto danno introdotto dal dropout non basta.
+Costo inferenza aggiuntivo zero. Protocolli: rdrop/ e rdrop/evaluation/.
+
+4. Il TBPTT perde credito causale utile oltre il confine dei 1.000 passi?
+ARTBP dimostra come randomizzazione e compensazione della probabilità possano
+correggere il bias; Aicher/Foti/Fox stimano il decadimento del gradiente con
+assunzioni esplicite. Nessuno dimostra che allungare il gradiente migliori sempre
+la generalizzazione su dati finanziari.
+Fonti:
+https://arxiv.org/pdf/1705.08209
+https://proceedings.mlr.press/v115/aicher20a/aicher20a.pdf
+La sonda locale a pesi fissi confronta full 2.000 e replay su forward identici,
+FP32, ultima finestra di loss identica. Replay 256 riduce l'errore relativo mediano
+del gradiente da circa 20–21% a 9–10%. Il primo risultato nullo era un errore della
+sonda: il detach interno alla rete impediva il gradiente proposto. Non è una
+dimostrazione che il detach della ricetta TBPTT canonica fosse un bug.
+
+Decisione ed esito: screen preregistrato di quattro coppie, un'epoca Train-only,
+lr 1e-4, 1.000 righe nuove per update, confronto replay con/senza gradiente a
+parità di splitting e refresh stato. Solo V1 finale. Delte per seed:
+300 +.0001123144; 400 +.0001477950; 500 +.0000439949; 600 +.0001779379.
+Media +.0001205106; ensemble +.0000850385 sul controllo, IC95
+[-.0001362471,+.0003039845]; ensemble contro parent -.0000085115.
+Gate fallito: 4/4 segni positivi, ma soglie .0003 di media ed ensemble non raggiunte
+e nessun miglioramento del parent ensemble. Nessuna promozione da zero o prova
+V2. Questo screen misura adattamento; non dimostra l'impossibilità di un vantaggio
+from-scratch. Il costo in inferenza sarebbe comunque zero.
+Evidenza locale: methods/TBPTT_RESULTS.txt, SCREEN_PROTOCOL.txt, SCREEN_RESULTS.txt.
+
+5. L'obiettivo per chunk è incompatibile con Pearson globale: idea nuova?
+Il problema matematico è reale: la Pearson pesata globale dipende da massa totale,
+Ew[y], Ew[p], Ew[y²], Ew[p²], Ew[yp]. Medie correnti sole non completano il
+gradiente; momenti EMA detached e minibatch normalizzati possono introdurre bias.
+LDM senza correlazione e --gmom non risolvono da soli questo audit. Tuttavia il
+round3 ha già implementato B2P con momenti completi, refresh e pseudo-loss con
+gradiente esatto rispetto ai momenti stimati, insieme a L2-SP, con controllo di
+fine-tuning ordinario. Non ha superato quel controllo nel blend valutato.
+Decisione: ritirare la proposta di global moments come nuova. Il paper B2P è un
+preprint ottobre 2026; l'accettazione NeurIPS è dichiarata nel record arXiv,
+non verificata indipendentemente in atti definitivi in questo audit.
+Fonti:
+https://arxiv.org/abs/2610.38171
+https://arxiv.org/abs/1411.3803
+https://jmlr.org/papers/v18/16-504.html
+Evidenza locale: research_round3/RISULTATI.md, methods/GLOBAL_PEARSON_DERIVATION.txt.
+
+6. Normalizzazione causale, neutralizzazione e validazione temporale?
+DAIN/RevIN forniscono motivazioni per affrontare shift, ma i loro task e assi di
+normalizzazione non sono intercambiabili con 112 feature anonime e due target.
+Normalizzare usando tutta la sequenza darebbe accesso al futuro; una variante
+solo prefix cambia il metodo. La centratura causale era già negativa localmente.
+Wild-Time ricorda che un rimedio universale allo shift non è dimostrato, e richiede
+domini cronologici noti. Numerai ha ere datate e target sovrapposti; il purge deve
+rispettare quegli orizzonti. Qui non esiste una cronologia provata di seq_ix.
+Decisione: mantenere split per intera sequenza, giudice fuori periodo e cache
+canoniche; niente cronologia inventata o riapertura della neutralizzazione
+Numerai-style già testata. Le differenze precise e il codice JPX sono nel supplemento.
+Fonti DAIN/RevIN/Wild-Time e dettagli: methods/bibliography.json e RESEARCH.txt.
+
+7. Perché non provare subito un'altra architettura LOB o un optimizer?
+DeepVOL e molti benchmark LOB sfruttano un asse fisico di tick/volume che i
+componenti Unmix non possiedono. I risultati su classi di movimento smussato,
+F1 bilanciato o OFI contemporaneo non equivalgono al nostro target futuro e al
+suo peso. TLOB/HLOB meritano comprensione, ma non autorizzano a inventare l'ordine
+dei componenti. Un grafo di dipendenza come HLOB non richiede necessariamente
+ordine fisico: la ragione per non promuoverlo è l'assenza di stabilità/informazione
+residua dimostrata, non un divieto generale dei grafi.
+
+La cronologia locale contiene Gated DeltaNet con controlli e conferma su 4.096
+sequenze, non soltanto codice disponibile; anche attention sugli ultimi eventi,
+co-occorrenze, LoRA, supervisione Unmix e CE inclinata sono già in round2/round3.
+Il generatore LOB-Bench misura qualità di simulazione; non è un nuovo predittore
+supervisionato pronto. Il separato repository LOBench riguarda rappresentazioni:
+un percorso generico random_split/normalizzazione dataframe non prova che tutti
+gli esperimenti del paper usino quello stesso percorso.
+
+SOAP usa Adam in una base aggiornata dei gradienti; è distinto da Lion/SAM già
+provati. Però il vantaggio su grandi language model non dimostra generalizzazione
+finanziaria e non abbiamo diagnosticato un collo di bottiglia ottimizzativo che
+lo selezioni. FDS/LDS mirano a prestazione bilanciata sull'intervallo dei target;
+inverse density cambierebbe il rischio naturale pesato |y|. Non sono scartati
+come matematicamente inutili, ma non giustificano la prossima campagna rispetto
+ai tre confronti con meccanismo locale e costo di inferenza nullo.
+Fonti e ablation: lob/REPORT.txt/.json, general_methods_review.txt,
+root_repo_review.json, novelty_audit.txt, research_round2/3/RISULTATI.md.
+
+REQUISITI DI PROVA E LIMITI DEL GIUDICE
+
+I tre test sono stati scelti perché cambiano il training senza aggiungere operatori
+al percorso CPU e consentono controlli abbinati chiari. Questo protegge il vincolo
+1 vCPU/16 GB/60 minuti, ma non certifica automaticamente export o KD della versione
+finale. La promozione scientifica richiede prima un guadagno di qualità, poi la
+catena di produzione: non basta superare uno smoke numerico.
+
+Cache con batch/chunk diversi possono cambiare la discretizzazione Unmix BF16:
+dtype, bs4/chunk1000 e provenienza fanno parte del confronto. La media delle
+predizioni precede il calcolo della Pearson; la media dei punteggi di quattro
+modelli è una quantità diversa dal punteggio del loro ensemble. Own BF16 e export
+FP32 sono viste distinte. Il bootstrap per sequenza è coerente con l'unità
+indipendente dichiarata, ma è condizionato ai modelli scelti e non corregge tutte
+le decisioni della ricerca precedente. V2 è già stato usato storicamente;
+clean737 rimuove 200 sequenze di una sonda di selezione, non crea un test vergine.
+
+Un crash CUDA prima della prima valutazione non è un risultato predittivo negativo.
+Pool privati e rilascio last_o hanno dato parità numerica nei test e stress passati;
+la causa del crash resta non identificata. I documenti degli smoke iniziali
+descrivono versioni storiche: non usare lo stato shared-pool di rdrop/REVIEW.txt
+per rappresentare il percorso finale hardened, né gli 'non avviato' dei protocolli
+preregistrati come monitor aggiornati. Nessun esito parziale nuovo è usato qui.
+
+ERRATA E INCONGRUENZE RISCONTRATE
+
+1. Corretto, con autorizzazione root, il solo transfer DRW nel catalogo TXT/JSON:
+la fonte dichiara utilità di un AE, ma non documenta denoising/corruzione o lo
+stesso decoder JS. Backup e hash prima/dopo sono in
+supplement_sources/drw_errata_provenance.json. La motivazione DAE rimane il codice
+JS con rumore effettivo più Vincent; nessun protocollo è stato alterato.
+2. Corretto il rimando editoriale di general_methods_review.txt: pipeline/ non
+esiste, il percorso pertinente è methods/. Backup e hash prima/dopo sono in
+supplement_sources/path_errata_provenance.json; nessuna modifica ai protocolli.
+3. La differenza early-stopping JS writeup/codice resta esplicita; i piazzamenti
+discordanti di alcune pagine migrate Kaggle restano caveat delle rispettive schede.
+4. 'La fonte è primaria', 'il codice contiene il componente', 'l'ablation dimostra
+che aiuta' e 'il metodo aiuta Connectome' sono quattro affermazioni diverse. Le
+ultime due richiedono dati che spesso le soluzioni pubbliche non forniscono.
+
+INDICE MINIMO PER PROSEGUIRE
+novelty_audit.txt — precedenti locali inclusi i round non riassunti nel brief.
+lob/REPORT.txt — sette lavori LOB, assunzioni e ablation.
+methods/RESEARCH.txt — otto lavori generali e ipotesi ritirate o selezionate.
+general_methods_review.txt — R-Drop, SOAP, FDS e distinzione LOBench/LOB-Bench.
+challenge_review.txt/.json — dodici schede originarie, attribuzione DRW corretta.
+challenge_supplement.txt/.json — Numerai e JPX, totale quattordici schede.
+js20_ae_audit.txt — codice primario AE vincitore, provenienza e differenze locali.
+root_repo_review.json — commit, licenze e porzioni dei repository effettivamente lette.
+methods/SCREEN_RESULTS.txt — unico nuovo screen concluso discusso in questa sintesi.
+rdrop/evaluation/PROTOCOL.txt, dae/evaluation/PROTOCOL.txt — criteri congelati,
+senza anticipare qui l'esito delle nuove campagne.

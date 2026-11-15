@@ -1,0 +1,3 @@
+[2026-11-12T15:58:01Z] WLOB4_GATE_QUEUED on main (waiting politely for ct_infer.py to finish)
+[2026-11-12T16:11:51Z] WLOB4_GATE_START on main: 3x WLOB4ST_s{300,400,500} (solo-train, 7ep, hzt=4,16,64,256, um_var=3, g40)
+[2026-11-12T18:00:04Z] WLOB4ST_TRAIN_DONE -> running eval_wlob4_gate.py

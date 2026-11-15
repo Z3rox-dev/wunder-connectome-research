@@ -1,0 +1,3 @@
+#!/bin/bash
+# run a command after a marker line appears in logs/queue_lab.out.  Usage: job_after.sh MARKER cmd args...
+cd /workspace/cx; M=$1; shift; until grep -qx "$M" logs/queue_lab.out; do sleep 60; done; "$@"

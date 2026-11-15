@@ -1,0 +1,193 @@
+{
+  "schema": 1,
+  "campaign": "DAE_alpha0_alpha1_four_seeds",
+  "created_utc": "2026-11-09T17:50:13.835837+00:00",
+  "source_hashes": {
+    "/workspace/cx/common.py": "00f22461b8a2b4f8ec3e6592739dd49b099c2765d58230c39419db92838f1cb2",
+    "/workspace/cx/train.py": "400e96d3d80cf493a727cea8e48aa7c95e7af4395030b946990b2c1308682415",
+    "/workspace/cx/linscan.py": "5423700feaa569c5d02cd3deeda40ed5dda4ae8e735292c809a64d3068516859",
+    "/workspace/cx/handoff/nov09_pipeline/precision.py": "40c9c93d6ed19f52ae4aa5952e7caf0de4c5bf023a6ec5a7bc27e9d4ba2d7ecb",
+    "/workspace/cx/handoff/nov09_pipeline/cache_guard.py": "4889f8f59c00d264e37273d1596225423c05c4e671ec2ee126e59f5c5086e6c4",
+    "/workspace/cx/handoff/nov09_pipeline/evaluate_precision.py": "c992991f4a854cbaa804ee6b9abeaf67479fc5de384a7f09c050cf54a3baa5ea",
+    "/workspace/cx/handoff/literature_nov09/dae/method.py": "e3d1684836adb9036716a4b507f5029a646777a6255e9529da603575cd137067",
+    "/workspace/cx/handoff/literature_nov09/dae/source_transform.py": "9198a0464ef42b39391141877696663896f79423f1bf2eca87ec8bc7d621edd1",
+    "/workspace/cx/handoff/literature_nov09/dae/train_dae.py": "ab6476a381a70dd89216cd83a646edf3dc788f961f1b946b75a490d5f1f05263",
+    "/workspace/cx/handoff/literature_nov09/dae/source_lock_guard.py": "e1a89abf4110df865a3da4e96faa7d1380a756e02e0a0dc7625c89baf822c159",
+    "/workspace/cx/handoff/literature_nov09/dae/run_queue.py": "4cc7bd4654d03100c3efec1c22e3047adfaece86b86a1537cfc092cc9e80dbd7",
+    "/workspace/cx/handoff/literature_nov09/dae/smoke_review.py": "21187c0f2e39c8a653f4483a98a7c8c9488cf003bfe000de4d53ed1af9d0a65d",
+    "/workspace/cx/handoff/literature_nov09/dae/review_cpu.py": "126d250e031c1c7ef623d51d90a03f97093215963c22587f938ac999d2ada244",
+    "/workspace/cx/handoff/literature_nov09/dae/train64_stats.json": "31b0b7bca3734836b92cdda2f1685d1f64bc68b904f95bd59df0eecd727bded2",
+    "/workspace/cx/handoff/literature_nov09/dae/PROTOCOL.txt": "39eeabefb9c913dcda817de138bdf3ffef0654621abf59fd988f8f254667ac00",
+    "/workspace/cx/handoff/literature_nov09/dae/REVIEW.txt": "37e32a6769c1ce29f7fb2896a13365b5467c5f3c52314b4d9d189614f00e3ee0",
+    "/workspace/cx/handoff/literature_nov09/dae/RUNNER.txt": "f7ce523fbd8d351a9d0f3f357c25fdfc4cfb53bfccf8f98b50541060b981bf14",
+    "/workspace/cx/handoff/literature_nov09/dae/cx_literature_dae.conf": "0a195e0deab75e645b01cad19fc38e7ffa8f85f981c00180d6c48c930c4dc7db",
+    "/workspace/cx/handoff/literature_nov09/dae/review_cpu.json": "01966dbafd32a087cb8598fd494edda074691d823263f7fe3e2651911529fb85",
+    "/workspace/cx/handoff/literature_nov09/dae/smoke_review_private_cleared_trace.json": "556eac9ad8a0be1a483bfe12d08567ba5d43a1aae16853936034b7184a1df893",
+    "/workspace/cx/handoff/literature_nov09/dae/lifetime_comparison.json": "580145ea75a42ddaa378d456cb6419608f9479af94b37a66c6785048cd55c323",
+    "/workspace/cx/handoff/literature_nov09/dae/evaluation/evaluate_dae.py": "c9ee64288a409a7b6cd2ff3391fb339710f97fb47cabb8a267d9f0e4807b8848",
+    "/workspace/cx/handoff/literature_nov09/dae/evaluation/PROTOCOL.txt": "dad5361a66374453302a813a21a3a0f9dfe36ca32b61922e75792a7b47bbe63f",
+    "/workspace/cx/handoff/literature_nov09/dae/evaluation/clone_source.txt": "146b859053ac46547b102cc2b936e32bdde90741ef9600932e35e7ef397f4025",
+    "/workspace/cx/runs/pnl_22_33.pt": "efb7a87f656b8dd744083f86b283d993aa2f88ff296eca91912c45c81caad234",
+    "/workspace/cx/runs/pnl_33_44.pt": "ef1698354eab8d6989103e225393e7f305d95ff7211e99ab09836622fca39cd3",
+    "/workspace/cx/runs/pnl_74_85.pt": "f205fdd8068a4cf363762c6b0554b4064dd3290227f706fd18fa62736a8352a4",
+    "/workspace/cx/runs/pnl_85_96.pt": "8b22b8b95963bfdfb6f7cc095df0c6feb3e2c2590d1baa411d46a205cb8d4a42"
+  },
+  "math_sources_verified_against_gpu_report": [
+    "/workspace/cx/common.py",
+    "/workspace/cx/train.py",
+    "/workspace/cx/handoff/literature_nov09/dae/method.py",
+    "/workspace/cx/handoff/literature_nov09/dae/source_transform.py",
+    "/workspace/cx/handoff/literature_nov09/dae/train64_stats.json"
+  ],
+  "data_stat_records": [
+    {
+      "path": "/workspace/cx/data/train_x.npy",
+      "bytes": 47519360128,
+      "mtime_ns": 1791842899802589515,
+      "inode": 4343126687,
+      "device": 67
+    },
+    {
+      "path": "/workspace/cx/data/train_y.npy",
+      "bytes": 1697120128,
+      "mtime_ns": 1791842899802589515,
+      "inode": 4343108613,
+      "device": 67
+    },
+    {
+      "path": "/workspace/cx/data/train_pm.npy",
+      "bytes": 424280128,
+      "mtime_ns": 1791844259697144099,
+      "inode": 4345090029,
+      "device": 67
+    },
+    {
+      "path": "/workspace/cx/data/train_unit.npy",
+      "bytes": 42556,
+      "mtime_ns": 1791866723708177871,
+      "inode": 4346676031,
+      "device": 67
+    },
+    {
+      "path": "/workspace/cx/data/valid_x.npy",
+      "bytes": 8391040128,
+      "mtime_ns": 1791843266753682998,
+      "inode": 4385925945,
+      "device": 67
+    },
+    {
+      "path": "/workspace/cx/data/valid_y.npy",
+      "bytes": 299680128,
+      "mtime_ns": 1791842758321550938,
+      "inode": 4385925947,
+      "device": 67
+    },
+    {
+      "path": "/workspace/cx/data/valid_m.npy",
+      "bytes": 37460128,
+      "mtime_ns": 1791842758321550938,
+      "inode": 4343108609,
+      "device": 67
+    },
+    {
+      "path": "/workspace/cx/data/valid_unit.npy",
+      "bytes": 7620,
+      "mtime_ns": 1791866723792181914,
+      "inode": 4345298657,
+      "device": 67
+    },
+    {
+      "path": "/workspace/cx/data/lt_cluster_valid.npy",
+      "bytes": 15112,
+      "mtime_ns": 1792619148582055761,
+      "inode": 4345161336,
+      "device": 67
+    }
+  ],
+  "recipe": {
+    "workers": 1,
+    "order": [
+      [
+        0,
+        300
+      ],
+      [
+        1,
+        300
+      ],
+      [
+        0,
+        400
+      ],
+      [
+        1,
+        400
+      ],
+      [
+        0,
+        500
+      ],
+      [
+        1,
+        500
+      ],
+      [
+        0,
+        600
+      ],
+      [
+        1,
+        600
+      ]
+    ],
+    "base_argv": [
+      "--addvalid",
+      "v1",
+      "--vrep",
+      "0",
+      "--cell",
+      "mingru-H192",
+      "--layers",
+      "2",
+      "--hid",
+      "192",
+      "--bs",
+      "16",
+      "--chunk",
+      "1000",
+      "--epochs",
+      "8",
+      "--kd",
+      "0",
+      "--unmix",
+      "1",
+      "--sside",
+      "48",
+      "--hier",
+      "128",
+      "--lr",
+      "0.001",
+      "--dist",
+      "1",
+      "--fast",
+      "1",
+      "--graph",
+      "1",
+      "--maskw",
+      "data/train_pm.npy",
+      "--evals",
+      "4",
+      "--innoise",
+      "0.03527936123679956",
+      "--amp",
+      "1"
+    ],
+    "alpha_env": "CX_DAE_ALPHA",
+    "name_prefix": "LITDAE",
+    "train_eval_bs": 16,
+    "final_eval_bs": 4,
+    "final_eval_chunk": 1000,
+    "bootstrap_replicates": 5000
+  },
+  "qa_note": "GPU-tested math sources unchanged; wrapper metadata/lock and serial orchestration added afterwards and checked CPU-only. Full training not started."
+}

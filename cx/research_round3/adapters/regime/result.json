@@ -1,0 +1,9 @@
+{
+  "kind": "regime",
+  "epoch": 3,
+  "mean": 0.6988496787091578,
+  "seconds": 125.66258406639099,
+  "peak_bytes": 303118336,
+  "frozen_body_unchanged": true,
+  "checkpoint_sha256": "aff02a326a42489bc4d7fd5cc54431e7657e2d270c246f6265bca733491e772f"
+}

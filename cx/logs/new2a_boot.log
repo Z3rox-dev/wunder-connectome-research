@@ -1,0 +1,6 @@
+V2       QAGE_s96             - UT10_s96            : diff +0.00013  95% CI [-0.00075, +0.00099]  P(diff>0) 0.61
+V2       SENC_s96             - UT10_s96            : diff +0.00052  95% CI [-0.00037, +0.00145]  P(diff>0) 0.86
+valid    QAGE_s96             - UT10_s96            : diff -0.00032  95% CI [-0.00090, +0.00025]  P(diff>0) 0.15
+valid    SENC_s96             - UT10_s96            : diff +0.00034  95% CI [-0.00030, +0.00100]  P(diff>0) 0.84
+holdout  QAGE_s96             - UT10_s96            : diff +0.00056  95% CI [-0.00045, +0.00152]  P(diff>0) 0.85
+holdout  SENC_s96             - UT10_s96            : diff +0.00030  95% CI [-0.00092, +0.00145]  P(diff>0) 0.69

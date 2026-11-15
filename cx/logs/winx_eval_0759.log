@@ -1,0 +1,4 @@
+L3V5_s96                     valid 0.7111 | train-mix valid 0.6680 | train-holdout 0.6236 | regimes[0.825 0.795 0.752 0.478]
+L3V5_s600                    valid 0.7109 | train-mix valid 0.6675 | train-holdout 0.6225 | regimes[0.826 0.797 0.753 0.475]
+L3V5_s700                    valid 0.7114 | train-mix valid 0.6689 | train-holdout 0.6229 | regimes[0.823 0.797 0.755 0.480]
+ENSEMBLE of all              valid 0.7132 | train-mix valid 0.6703 | train-holdout 0.6248 | regimes[0.827 0.798 0.757 0.480]

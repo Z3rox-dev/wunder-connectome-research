@@ -1,0 +1,46 @@
+pass 1: footer
+  2.0 GB  13 MB/s
+  4.0 GB  13 MB/s
+  6.0 GB  13 MB/s
+  8.0 GB  13 MB/s
+  10.0 GB  13 MB/s
+  12.0 GB  13 MB/s
+  14.0 GB  13 MB/s
+  16.0 GB  13 MB/s
+  18.0 GB  13 MB/s
+  20.0 GB  13 MB/s
+  22.0 GB  13 MB/s
+  24.0 GB  13 MB/s
+  26.0 GB  13 MB/s
+  28.0 GB  13 MB/s
+row groups 10607 ranges 233354 bytes GB 10.204583792
+pass 2: columns
+  2.0 GB  49 MB/s
+  4.0 GB  48 MB/s
+  6.0 GB  45 MB/s
+  8.0 GB  43 MB/s
+  10.0 GB  42 MB/s
+  12.0 GB  41 MB/s
+  14.0 GB  40 MB/s
+  16.0 GB  40 MB/s
+  18.0 GB  40 MB/s
+  20.0 GB  42 MB/s
+  22.0 GB  44 MB/s
+  24.0 GB  45 MB/s
+  26.0 GB  47 MB/s
+  28.0 GB  48 MB/s
+build residual
+  seq 0: max |fp16(v32) - train_x| 0.00e+00
+  seq 1: max |fp16(v32) - train_x| 0.00e+00
+  seq 2: max |fp16(v32) - train_x| 0.00e+00
+  seq 1000: max |fp16(v32) - train_x| 0.00e+00
+  seq 2000: max |fp16(v32) - train_x| 0.00e+00
+  seq 3000: max |fp16(v32) - train_x| 0.00e+00
+  seq 4000: max |fp16(v32) - train_x| 0.00e+00
+  seq 5000: max |fp16(v32) - train_x| 0.00e+00
+  seq 6000: max |fp16(v32) - train_x| 0.00e+00
+  seq 7000: max |fp16(v32) - train_x| 0.00e+00
+  seq 8000: max |fp16(v32) - train_x| 0.00e+00
+  seq 9000: max |fp16(v32) - train_x| 0.00e+00
+  seq 10000: max |fp16(v32) - train_x| 0.00e+00
+DONE bad 0

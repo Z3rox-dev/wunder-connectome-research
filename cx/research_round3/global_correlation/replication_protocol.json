@@ -1,0 +1,23 @@
+{
+  "first_stage_alpha": 0.001,
+  "first_stage_epoch": 3,
+  "first_stage_scores": [
+    {
+      "epoch": 3,
+      "source": "/workspace/cx/research_round3/global_correlation/alpha_0.001_s81103/epoch3.pt",
+      "mean": 0.6994946077047428
+    },
+    {
+      "epoch": 3,
+      "source": "/workspace/cx/research_round3/global_correlation/alpha_0.01_s81103/epoch3.pt",
+      "mean": 0.6994812752188015
+    }
+  ],
+  "replication_source": "/workspace/cx/runs/LE8TM_s800_last.pt",
+  "replication_source_sha256": "98295bfd85a75fbc16a33683abff7d1387e920a252de0a4a814e6c4cc1130f33",
+  "replication_seed": 91103,
+  "replication_epoch": 3,
+  "selection_policy": "fixed before parent800 replication; V2 not read",
+  "reference": "https://arxiv.org/abs/2610.38171",
+  "combination_policy": "If L2SP and global objective are supported on V1, test their fixed choices jointly before first V2; no V2 tuning"
+}

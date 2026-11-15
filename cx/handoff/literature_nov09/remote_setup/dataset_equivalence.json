@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "method": "Full-file SHA256, not sampling",
+  "files": {
+    "train_x.npy": {
+      "bytes": 47519360128,
+      "sha256": "471e7097fdb15d005e72317370c7897aca64272bda4a520d76849cbb970f5a95",
+      "identical": true
+    },
+    "train_y.npy": {
+      "bytes": 1697120128,
+      "sha256": "2fe448974c32dc29a72f4a4d82383c95c46d214f33e37930e2e1d020401d43c1",
+      "identical": true
+    },
+    "train_pm.npy": {
+      "bytes": 424280128,
+      "sha256": "f6cf9c42ea42437dd61e163fd63a6dbc7e6cb5fa1a0c90de819d6e37ae1e1ad0",
+      "identical": true
+    },
+    "train_unit.npy": {
+      "bytes": 42556,
+      "sha256": "fe341fc59a80d37ec9cfaa5aa756cec83bbffde23b95395234ddf9eca4f95a8a",
+      "identical": true
+    },
+    "valid_x.npy": {
+      "bytes": 8391040128,
+      "sha256": "fe829cb57dd10ed81b864391a93eac783b743c40b51d545d14ce8ddb4d8de6ea",
+      "identical": true
+    },
+    "valid_y.npy": {
+      "bytes": 299680128,
+      "sha256": "9c07ff11e0dcdb726c0d82c74667e114ad82628ba6c7b676ac27a1fe2af5344b",
+      "identical": true
+    },
+    "valid_m.npy": {
+      "bytes": 37460128,
+      "sha256": "789e3d6d177d731179f8d14edb3c5333fc9719f0c70c461cb09fbb5ebc7781af",
+      "identical": true
+    },
+    "valid_unit.npy": {
+      "bytes": 7620,
+      "sha256": "474b58a92815a3ec260897bdc7fcc3f61d5e34edd9211153152b9743341894b1",
+      "identical": true
+    },
+    "lt_cluster_valid.npy": {
+      "bytes": 15112,
+      "sha256": "4f9164756ebc7707fb2805baed85cb10e390c18e968d8e96d9b0e2691b41364e",
+      "identical": true
+    }
+  },
+  "source_reports": {
+    "local_dataset_hashes.json": "1f6e0ec5ee8ea045a85eaca7aeb9610f09b6ba426d6e622bd045af23778db36f",
+    "remote_dataset_hashes.json": "5ab192a4dffcea396b39e315f07e5eed4c69c2fbf707648a5952ea296501c738"
+  }
+}

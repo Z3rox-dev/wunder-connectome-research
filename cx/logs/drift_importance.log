@@ -1,0 +1,20 @@
+== UT10_s197: base holdout 0.6171 valid 0.6208
+  i0 px      drop holdout 0.0702  valid 0.0701  ratio v/h 1.00
+  i0 vol     drop holdout 0.1375  valid 0.1734  ratio v/h 1.26
+  i0 trades  drop holdout 0.0261  valid 0.0202  ratio v/h 0.77
+  i1 all     drop holdout 0.0312  valid 0.0328  ratio v/h 1.05
+  a0 a1 a4   drop holdout 0.0085  valid 0.0061  ratio v/h 0.71
+  a2 a3      drop holdout 0.0021  valid 0.0032  ratio v/h 1.52
+  a5         drop holdout 0.0006  valid 0.0006  ratio v/h 1.01
+  a6         drop holdout 0.0097  valid 0.0087  ratio v/h 0.90
+  a7         drop holdout 0.0024  valid 0.0029  ratio v/h 1.19
+== SENC_s197: base holdout 0.6177 valid 0.6203
+  i0 px      drop holdout 0.0700  valid 0.0732  ratio v/h 1.05
+  i0 vol     drop holdout 0.1418  valid 0.1741  ratio v/h 1.23
+  i0 trades  drop holdout 0.0252  valid 0.0190  ratio v/h 0.76
+  i1 all     drop holdout 0.0401  valid 0.0473  ratio v/h 1.18
+  a0 a1 a4   drop holdout 0.0089  valid 0.0056  ratio v/h 0.63
+  a2 a3      drop holdout 0.0023  valid 0.0036  ratio v/h 1.57
+  a5         drop holdout 0.0006  valid 0.0002  ratio v/h 0.29
+  a6         drop holdout 0.0366  valid 0.0311  ratio v/h 0.85
+  a7         drop holdout 0.0024  valid 0.0032  ratio v/h 1.32

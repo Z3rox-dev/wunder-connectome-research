@@ -1,0 +1,140 @@
+{
+  "fixed_delta_checkpoint_sha256": "18ab5f10de8df6385bcc6820c98f3ccb598a674d06efeb1f497d17599e3576e8",
+  "fixed_selection_lock_sha256": "9de105ae90e36793437d3e4fc29d91a0b547a298227a7dc70f959bf467f5123d",
+  "selection": {
+    "route": "global",
+    "alpha": 0.025,
+    "score": [
+      0.6957071703177643,
+      0.6992099564453205
+    ],
+    "mean": 0.6974585633815424
+  },
+  "holdout_count": 400,
+  "postwarmup_rows": 7960400,
+  "holdout_fit_intersection": 0,
+  "static_moments_max_error_vs_prior_check": {
+    "uniform": 0.0,
+    "pseudo": 0.0
+  },
+  "metric_caveat": "Uniform and train_pm-weighted diagnostics, NOT official mask score; true train is_scored unavailable.",
+  "history_caveat": "No current fitting/selection used hold400, but project historically inspected this split.",
+  "results": {
+    "uniform": {
+      "static": [
+        0.4638222457132566,
+        0.47012070366097936
+      ],
+      "delta_blend": [
+        0.4637258082339752,
+        0.4700910526481374
+      ],
+      "delta": -6.304424606168313e-05,
+      "paired_sequence_ci95": [
+        -0.0001708978091256655,
+        5.106864417703536e-05
+      ],
+      "by_regime": {
+        "0": {
+          "static": [
+            0.6348880748683481,
+            0.6203040072569229
+          ],
+          "delta_blend": [
+            0.6349168089068834,
+            0.6202827083743749
+          ]
+        },
+        "1": {
+          "static": [
+            0.5426246063127332,
+            0.5534082412542839
+          ],
+          "delta_blend": [
+            0.5424411340301217,
+            0.5532331238713226
+          ]
+        },
+        "2": {
+          "static": [
+            0.41510114567377243,
+            0.43621991134722415
+          ],
+          "delta_blend": [
+            0.41485584584084156,
+            0.43611915815843844
+          ]
+        },
+        "3": {
+          "static": [
+            0.32536420235547986,
+            0.33638100379415337
+          ],
+          "delta_blend": [
+            0.3252814332312179,
+            0.336093327208683
+          ]
+        }
+      }
+    },
+    "pseudo": {
+      "static": [
+        0.6232535082534468,
+        0.6293763894115024
+      ],
+      "delta_blend": [
+        0.6232184503555451,
+        0.6293090891134054
+      ],
+      "delta": -5.117909799934317e-05,
+      "paired_sequence_ci95": [
+        -0.00013993421921103114,
+        3.501952869258149e-05
+      ],
+      "by_regime": {
+        "0": {
+          "static": [
+            0.7202436987383976,
+            0.7202879973504518
+          ],
+          "delta_blend": [
+            0.720289782211866,
+            0.7203523100080859
+          ]
+        },
+        "1": {
+          "static": [
+            0.6578258861798364,
+            0.6773569555925016
+          ],
+          "delta_blend": [
+            0.6576197750798569,
+            0.6771293317338078
+          ]
+        },
+        "2": {
+          "static": [
+            0.6202386180878144,
+            0.6295071843265889
+          ],
+          "delta_blend": [
+            0.6201163598297879,
+            0.6294188335988391
+          ]
+        },
+        "3": {
+          "static": [
+            0.4910773216511763,
+            0.5067533066892536
+          ],
+          "delta_blend": [
+            0.4910523578066318,
+            0.5065982436363063
+          ]
+        }
+      }
+    }
+  },
+  "runtime_seconds": 20.35811948776245,
+  "peak_cuda_allocated_bytes": 85763072
+}

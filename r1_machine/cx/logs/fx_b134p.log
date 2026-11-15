@@ -1,0 +1,23 @@
+Replaced A_mg: ['runs/MA15CT2F_s96.pt', 'runs/MA25CT2F_s197.pt'] [[0.65, 0.65, 0.65], [0.35, 0.35, 0.35]] qtd: [0, 1]
+BUILT /workspace/out/submission_RT134p.zip (10.98 MB) tags=('a', 'b') selftest=True
+-rw-rw-r-- 1 root root 11514950 Nov 14 03:15 /workspace/out/submission_RT134p.zip
+
+/workspace/out/RT134p:
+total 11480
+drwxrwxr-x   3 root root      146 Nov 14 03:15 .
+drwxrwxr-x 101 root root     8192 Nov 14 03:15 ..
+drwxrwxr-x   2 root root       46 Nov 14 03:15 __pycache__
+-rw-rw-r--   1 root root    23352 Nov 14 03:15 mgu16x.c
+-rwxrwxr-x   1 root root   210728 Nov 14 03:15 mgu16x_avx2.so
+-rw-rw-r--   1 root root    15847 Nov 14 03:15 solution.py
+-rw-rw-r--   1 root root 11380212 Nov 14 03:15 weights.npz
+-rw-rw-r--   1 root root   105586 Nov 14 03:15 wlob5_c.c
+a_mix (4,) [0.0, 1.0, 1.0, 0.0]
+a_qmix (4, 4) [[0.5, 0.0, 0.0, 100.0], [1.0, 1.0, 1.0, 0.0], [1.0, 1.0, 1.0, 0.0], [0.0, 0.0, 0.0, 0.0]]
+b_mix (4,) [1.0, 1.0, 1.0, 1.0]
+a_dims (2, 10) [[192, 192, 2, 15, 1, 0, 0, 48, 128, 0], [192, 192, 2, 25, 1, 0, 0, 48, 128, 0]]
+a_wdims (2, 16) [[192, 192, 3, 4, 48, 128, 3, 0, 155, 95, 5, 800, 5, 8, 0, 0], [192, 192, 3, 4, 48, 128, 3, 0, 155, 95, 5, 600, 5, 8, 0, 0]]
+b_wdims (2, 16) [[192, 192, 3, 4, 48, 128, 3, 0, 155, 95, 5, 800, 5, 8, 0, 0], [192, 1536, 3, 4, 48, 128, 4, 0, 155, 95, 5, 600, 5, 8, 6, 8]]
+per-regime output weights of the A-side WL nets: [[0.0, 1.0, 1.0, 0.0], [1.0, 0.0, 0.0, 0.0]]
+per-regime output weights of the B-side WL nets: [[0.0, 0.0, 0.0, 0.550000011920929], [0.0, 0.0, 0.0, 0.44999998807907104]]
+BUILD_DONE

@@ -1,0 +1,9 @@
+built /dev/shm/v2x32.npy
+max |float32 - float16| on 3 sequences: 0.0009765625
+STQU_s96 47s
+STW3T_s96 83s
+STW2C_s96 69s
+STQU_s197 42s
+STW3T_s197 76s
+STQU_s300 42s
+F32_DONE

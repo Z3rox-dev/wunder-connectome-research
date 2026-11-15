@@ -1,0 +1,5 @@
+  File "<stdin>", line 16
+    print(f"  w={w}: V1 {wp(yv[sp[\"v1\"]], pv[sp[\"v1\"]], VM[sp[\"v1\"]]):.5f} V2 {wp(yv[sp[\"v2\"]], pv[sp[\"v2\"]], VM[sp[\"v2\"]]):.5f} holdout {wp(yh, ph, wh):.5f}")
+                                   ^
+SyntaxError: unexpected character after line continuation character
+BLEND_DONE

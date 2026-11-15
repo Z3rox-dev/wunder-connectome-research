@@ -1,0 +1,221 @@
+{
+  "locked_utc": "2026-11-09T19:56:28.134590+00:00",
+  "models": {
+    "LITDAE0_s300": {
+      "checkpoint": {
+        "path": "/workspace/cx/runs/LITDAE0_s300.pt",
+        "bytes": 1854525,
+        "sha256": "940aad1421f11c7ea6c9a9d2ed3763129b92f1b54cede6a2e03c89df0321629e"
+      },
+      "precision": {
+        "path": "/workspace/cx/runs/LITDAE0_s300.precision.json",
+        "bytes": 85,
+        "sha256": "c15625a09a3e686a60d7de5a45b165aa0a3a4703ecc3b7a47e8e018e2ad8df98"
+      },
+      "research": {
+        "path": "/workspace/cx/runs/LITDAE0_s300.research.json",
+        "bytes": 2826,
+        "sha256": "87699241a9aae247315a42509857c6341ee54befa33165657f0dc60909226c4c"
+      },
+      "status": {
+        "path": "/workspace/cx/handoff/literature_nov09/dae/results/LITDAE0_s300.status.json",
+        "bytes": 2673,
+        "sha256": "7ed570c001c9a1feac0c8039d6547d84f5cb611e32e2016149f837b85337dd99"
+      },
+      "auxiliary_training_only": {
+        "path": "/workspace/cx/handoff/literature_nov09/dae/checkpoints/LITDAE0_s300_aux_last.pt",
+        "bytes": 94573,
+        "sha256": "8845c7b64e46bc4cd0282b0196e45c08e7f5286762eb66e8ac88203d6b5e4ec9"
+      }
+    },
+    "LITDAE0_s400": {
+      "checkpoint": {
+        "path": "/workspace/cx/runs/LITDAE0_s400.pt",
+        "bytes": 1854525,
+        "sha256": "23677746fe2fd38f983982269b4340d0b51d4cefe59d248a45b2949479f306ea"
+      },
+      "precision": {
+        "path": "/workspace/cx/runs/LITDAE0_s400.precision.json",
+        "bytes": 85,
+        "sha256": "c15625a09a3e686a60d7de5a45b165aa0a3a4703ecc3b7a47e8e018e2ad8df98"
+      },
+      "research": {
+        "path": "/workspace/cx/runs/LITDAE0_s400.research.json",
+        "bytes": 2826,
+        "sha256": "455347b9fcc7e5954aaf17112a836340015f4491c1c7f84366a047a7aa334b07"
+      },
+      "status": {
+        "path": "/workspace/cx/handoff/literature_nov09/dae/results/LITDAE0_s400.status.json",
+        "bytes": 2674,
+        "sha256": "b33b0e12070f5910ffb202233638fef49acdbf2d6728f708dfea76f4ff4e907a"
+      },
+      "auxiliary_training_only": {
+        "path": "/workspace/cx/handoff/literature_nov09/dae/checkpoints/LITDAE0_s400_aux_last.pt",
+        "bytes": 94573,
+        "sha256": "a2a011f2aa9734c9b174acf07fc397de9f1ab4b69b642db33e7145997ab01c70"
+      }
+    },
+    "LITDAE0_s500": {
+      "checkpoint": {
+        "path": "/workspace/cx/runs/LITDAE0_s500.pt",
+        "bytes": 1854525,
+        "sha256": "b104998c81b866303e8a1de8941bcf49bb544bae2d73a1d9782c56bd72e4f862"
+      },
+      "precision": {
+        "path": "/workspace/cx/runs/LITDAE0_s500.precision.json",
+        "bytes": 85,
+        "sha256": "c15625a09a3e686a60d7de5a45b165aa0a3a4703ecc3b7a47e8e018e2ad8df98"
+      },
+      "research": {
+        "path": "/workspace/cx/runs/LITDAE0_s500.research.json",
+        "bytes": 2826,
+        "sha256": "eeec470e23fabb6b9058e6671b684faeb03ab53205f1a9f8ac9f714e940e6104"
+      },
+      "status": {
+        "path": "/workspace/cx/handoff/literature_nov09/dae/results/LITDAE0_s500.status.json",
+        "bytes": 2673,
+        "sha256": "03a16e91f0da131598f8ec91356448adfdf23c6903d4c699aab42d69a2dde463"
+      },
+      "auxiliary_training_only": {
+        "path": "/workspace/cx/handoff/literature_nov09/dae/checkpoints/LITDAE0_s500_aux_last.pt",
+        "bytes": 94573,
+        "sha256": "933a34b6ef6f80882e5f6685d504288ae2dc79735c56877fe73adbec2351c95e"
+      }
+    },
+    "LITDAE0_s600": {
+      "checkpoint": {
+        "path": "/workspace/cx/runs/LITDAE0_s600.pt",
+        "bytes": 1854525,
+        "sha256": "5f6105174197a444f853951269a38f0888ef45d5f2bdd9fe103ef3ff29685a66"
+      },
+      "precision": {
+        "path": "/workspace/cx/runs/LITDAE0_s600.precision.json",
+        "bytes": 85,
+        "sha256": "c15625a09a3e686a60d7de5a45b165aa0a3a4703ecc3b7a47e8e018e2ad8df98"
+      },
+      "research": {
+        "path": "/workspace/cx/runs/LITDAE0_s600.research.json",
+        "bytes": 2826,
+        "sha256": "78e5c38d7b86d65a6428dfd54ead4ffc4716245ce6e28e7ece2703b40fee466e"
+      },
+      "status": {
+        "path": "/workspace/cx/handoff/literature_nov09/dae/results/LITDAE0_s600.status.json",
+        "bytes": 2673,
+        "sha256": "dc7336628409402caaf16c4e87f2b2cfe51200794712eba7cdb5dac83dc6b414"
+      },
+      "auxiliary_training_only": {
+        "path": "/workspace/cx/handoff/literature_nov09/dae/checkpoints/LITDAE0_s600_aux_last.pt",
+        "bytes": 94573,
+        "sha256": "0864bccadb6ad53ecdcb4aeeaf61179f9ccba8c8d50659ea9efbbd48922c9ba1"
+      }
+    },
+    "LITDAE1_s300": {
+      "checkpoint": {
+        "path": "/workspace/cx/runs/LITDAE1_s300.pt",
+        "bytes": 1854717,
+        "sha256": "6d2de2289409a00d65333cd187540e0bdb6ba72a9a1409b4a8345b430ebf2f1c"
+      },
+      "precision": {
+        "path": "/workspace/cx/runs/LITDAE1_s300.precision.json",
+        "bytes": 85,
+        "sha256": "c15625a09a3e686a60d7de5a45b165aa0a3a4703ecc3b7a47e8e018e2ad8df98"
+      },
+      "research": {
+        "path": "/workspace/cx/runs/LITDAE1_s300.research.json",
+        "bytes": 2826,
+        "sha256": "eff84a5eb86ac38123a544693f3aed53c55441b4b8f8e4b1a43ad4968295277c"
+      },
+      "status": {
+        "path": "/workspace/cx/handoff/literature_nov09/dae/results/LITDAE1_s300.status.json",
+        "bytes": 2673,
+        "sha256": "df89a68c12482b7726f56b7807e5fd5538f149852953aa55b973621de9e154f4"
+      },
+      "auxiliary_training_only": {
+        "path": "/workspace/cx/handoff/literature_nov09/dae/checkpoints/LITDAE1_s300_aux_last.pt",
+        "bytes": 94573,
+        "sha256": "b26ed457bde531382503d8ac071f4603fa481006cee1238d169c2e7826c62cfa"
+      }
+    },
+    "LITDAE1_s400": {
+      "checkpoint": {
+        "path": "/workspace/cx/runs/LITDAE1_s400.pt",
+        "bytes": 1854717,
+        "sha256": "9b5e324811ad104369637a6649a40a81b91064ae00ce1e3c8f903a97082dd86a"
+      },
+      "precision": {
+        "path": "/workspace/cx/runs/LITDAE1_s400.precision.json",
+        "bytes": 85,
+        "sha256": "c15625a09a3e686a60d7de5a45b165aa0a3a4703ecc3b7a47e8e018e2ad8df98"
+      },
+      "research": {
+        "path": "/workspace/cx/runs/LITDAE1_s400.research.json",
+        "bytes": 2826,
+        "sha256": "ad0aa4f2bd1742fee886bae3b587de2da53a3661709ed29fd0dcd625b77c3466"
+      },
+      "status": {
+        "path": "/workspace/cx/handoff/literature_nov09/dae/results/LITDAE1_s400.status.json",
+        "bytes": 2672,
+        "sha256": "13288f7d55de492c61f30616a90439ec455305d3951f0574e1910c032ab5e8b7"
+      },
+      "auxiliary_training_only": {
+        "path": "/workspace/cx/handoff/literature_nov09/dae/checkpoints/LITDAE1_s400_aux_last.pt",
+        "bytes": 94573,
+        "sha256": "4b9fa36020a382f9822fcb67c15bd9dff9a415dd02b7d56850287e54dd734f88"
+      }
+    },
+    "LITDAE1_s500": {
+      "checkpoint": {
+        "path": "/workspace/cx/runs/LITDAE1_s500.pt",
+        "bytes": 1854717,
+        "sha256": "949505e2f16b0fc6e6504d15bbba853d52c8c8659c73124db45992ca0893f1c0"
+      },
+      "precision": {
+        "path": "/workspace/cx/runs/LITDAE1_s500.precision.json",
+        "bytes": 85,
+        "sha256": "c15625a09a3e686a60d7de5a45b165aa0a3a4703ecc3b7a47e8e018e2ad8df98"
+      },
+      "research": {
+        "path": "/workspace/cx/runs/LITDAE1_s500.research.json",
+        "bytes": 2826,
+        "sha256": "8a22388eecf6982105210461db9d1564db627ebeee1b45b103718b62b2fa105c"
+      },
+      "status": {
+        "path": "/workspace/cx/handoff/literature_nov09/dae/results/LITDAE1_s500.status.json",
+        "bytes": 2673,
+        "sha256": "63ddc0e98eba51bbf4690ece1cece1933e62f3d2c6f4e9b029df14c59728dcad"
+      },
+      "auxiliary_training_only": {
+        "path": "/workspace/cx/handoff/literature_nov09/dae/checkpoints/LITDAE1_s500_aux_last.pt",
+        "bytes": 94573,
+        "sha256": "e04bf1e6533cf4d516c611397074bbe463b6b92c0cc8a2121a09a70b9968d4f2"
+      }
+    },
+    "LITDAE1_s600": {
+      "checkpoint": {
+        "path": "/workspace/cx/runs/LITDAE1_s600.pt",
+        "bytes": 1854525,
+        "sha256": "a22f1e6f7dc174fabf542e0c8f799db568c885b91456c34916a44d61a29b0743"
+      },
+      "precision": {
+        "path": "/workspace/cx/runs/LITDAE1_s600.precision.json",
+        "bytes": 85,
+        "sha256": "c15625a09a3e686a60d7de5a45b165aa0a3a4703ecc3b7a47e8e018e2ad8df98"
+      },
+      "research": {
+        "path": "/workspace/cx/runs/LITDAE1_s600.research.json",
+        "bytes": 2826,
+        "sha256": "f96970e66a3955f181ef13477c2681e0bb1d39b8b6f3053db269b0c1b2ada5cc"
+      },
+      "status": {
+        "path": "/workspace/cx/handoff/literature_nov09/dae/results/LITDAE1_s600.status.json",
+        "bytes": 2673,
+        "sha256": "9385e8934c4ba72484e84a30ac362b13fea56b84b38fc8800f4a0e1619df85a1"
+      },
+      "auxiliary_training_only": {
+        "path": "/workspace/cx/handoff/literature_nov09/dae/checkpoints/LITDAE1_s600_aux_last.pt",
+        "bytes": 94573,
+        "sha256": "4b77d083be36d1fcb26a123119b0cf936a4f6dd86d4c485b2b41d40f90f809e0"
+      }
+    }
+  }
+}

@@ -1,0 +1,3 @@
+V2       VABig_s96            - ENS_VA3             : diff -0.00210  95% CI [-0.00426, -0.00033]  P(diff>0) 0.00
+valid    VABig_s96            - ENS_VA3             : diff +0.00642  95% CI [+0.00491, +0.00792]  P(diff>0) 1.00
+holdout  VABig_s96            - ENS_VA3             : diff +0.00016  95% CI [-0.00095, +0.00143]  P(diff>0) 0.59

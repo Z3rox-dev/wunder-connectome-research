@@ -1,0 +1,67 @@
+{
+  "source_sha256": "2265af09cf51e778c96de25c396e0903904a950b2dbb25789acee970c0d9c6f5",
+  "common_sha256": "59665459a0bc8c1a289f476410036e757d510465538a9f63d75089f46b1901f1",
+  "results": {
+    "w": {
+      "new_parameters": 484,
+      "gradient_norms": {
+        "feat.um.W0": 0.17020785808563232,
+        "feat.um.W1": 0.5681651830673218,
+        "feat.um.W2": 0.06381438672542572,
+        "feat.um.W3": 0.04538634419441223
+      },
+      "zero_init_prediction_bitwise_equal": true,
+      "old_gradient_max_error": 0.0,
+      "zero_init_state_dict_bitwise_equal": true,
+      "zero_init_pack_bytes_equal": true,
+      "perturbed_export_prediction_bitwise_equal": true,
+      "splines": []
+    },
+    "w_spline": {
+      "new_parameters": 804,
+      "gradient_norms": {
+        "feat.um.W0": 0.17020785808563232,
+        "feat.um.log_slope_delta0": 0.08659610897302628,
+        "feat.um.W1": 0.5681651830673218,
+        "feat.um.log_slope_delta1": 0.15384541451931,
+        "feat.um.W2": 0.06381438672542572,
+        "feat.um.log_slope_delta2": 0.031486876308918,
+        "feat.um.W3": 0.04538634419441223,
+        "feat.um.log_slope_delta3": 0.05195944011211395
+      },
+      "zero_init_prediction_bitwise_equal": true,
+      "old_gradient_max_error": 0.0,
+      "zero_init_state_dict_bitwise_equal": true,
+      "zero_init_pack_bytes_equal": true,
+      "perturbed_export_prediction_bitwise_equal": true,
+      "splines": [
+        {
+          "block": 0,
+          "K": 80,
+          "positive": true,
+          "gradcheck": true
+        },
+        {
+          "block": 1,
+          "K": 80,
+          "positive": true,
+          "gradcheck": true
+        },
+        {
+          "block": 2,
+          "K": 80,
+          "positive": true,
+          "gradcheck": true
+        },
+        {
+          "block": 3,
+          "K": 80,
+          "positive": true,
+          "gradcheck": true
+        }
+      ]
+    }
+  },
+  "pack_source_sha256": "4ca62b1766aafc369d6f4ee8581d19301f577fd6daec0a4e747661f1cabce5cc",
+  "only_preflight_no_optimizer_updates": true
+}

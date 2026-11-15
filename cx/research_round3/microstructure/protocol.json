@@ -1,0 +1,60 @@
+{
+  "hypothesis": "Causal past-only inter-instrument marked event co-occurrence helps r3 beyond ordinary marked flows and frozen hidden state.",
+  "sources": [
+    "https://arxiv.org/abs/2209.10334",
+    "https://arxiv.org/abs/2112.13213",
+    "https://arxiv.org/abs/1809.08060"
+  ],
+  "split": "Exact joint_head cache: split0 Train512; split1 V1fit624; split2 V1select312; split3 never loaded here. Restrict all fits to r3.",
+  "taus": [
+    4.0,
+    32.0,
+    256.0
+  ],
+  "recent_rows_excluding_current": 8,
+  "ridges": [
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "lgb_rounds": [
+    40,
+    100,
+    250
+  ],
+  "alpha": [
+    0.0,
+    0.1,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "lgb_params": {
+    "objective": "regression",
+    "learning_rate": 0.025,
+    "num_leaves": 15,
+    "min_data_in_leaf": 600,
+    "lambda_l2": 20.0,
+    "max_bin": 63,
+    "feature_fraction": 0.8,
+    "bagging_fraction": 0.8,
+    "bagging_freq": 1,
+    "num_threads": 2,
+    "verbosity": -1,
+    "seed": 83103
+  },
+  "fit_weight": "cache inclusion weight; V1-fit multiplied by3, true |clipped target| per target; no epsilon floor",
+  "backbone_sha256": "2265af09cf51e778c96de25c396e0903904a950b2dbb25789acee970c0d9c6f5",
+  "causality": "i0 trade event x109<-5; i1 trade-block-change proxy. Categories depend solely on previous8rows. Anonymous trade marks are standardized raw differences, not identified signed order sizes.",
+  "candidate_dimensions": {
+    "context": 14,
+    "ordinary": 48,
+    "conditional": 192,
+    "hidden": 192,
+    "prediction": 2
+  },
+  "selection_metric": "Global pooled metric on all V1-select regimes; only r3 predictions change; sampling inclusion weights retained",
+  "no_new_gpu": true,
+  "v2_read": false
+}

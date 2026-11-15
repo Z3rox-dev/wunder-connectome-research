@@ -1,0 +1,22 @@
+r1: 40 seqs, echo-pattern transitions 126048, sign combos (bid+a, ask+e): {(1, 1): 64013, (0, 0): 62035}, load 1s
+it  0: kept 1.000 | relative residual quantiles 50/90/99% (kept): [0.4824 0.5547 0.6655] | all: [0.4824 0.5547]
+it  5: kept 1.000 | relative residual quantiles 50/90/99% (kept): [0.0405 0.0646 0.1464] | all: [0.0405 0.0646]
+it 10: kept 1.000 | relative residual quantiles 50/90/99% (kept): [0.0205 0.0305 0.0806] | all: [0.0205 0.0305]
+it 15: kept 0.699 | relative residual quantiles 50/90/99% (kept): [0.0028 0.0049 0.007 ] | all: [0.0045 0.0221]
+it 20: kept 0.699 | relative residual quantiles 50/90/99% (kept): [0.002  0.0043 0.007 ] | all: [0.0028 0.0212]
+it 25: kept 0.699 | relative residual quantiles 50/90/99% (kept): [0.0018 0.0042 0.007 ] | all: [0.0021 0.0207]
+it 30: kept 0.699 | relative residual quantiles 50/90/99% (kept): [0.0016 0.0041 0.007 ] | all: [0.0018 0.0201]
+it 35: kept 0.625 | relative residual quantiles 50/90/99% (kept): [0.0005 0.001  0.0013] | all: [0.0008 0.2972]
+exact it 0: inliers 0.674 | residual/|w| quantiles over inliers 50/90/99%: [0.003  0.0071 0.0336] | |k| counts {np.int64(1): np.int64(73463), np.int64(2): np.int64(8772), np.int64(3): np.int64(2140), np.int64(4): np.int64(572), np.int64(5): np.int64(23), np.int64(6): np.int64(1)}
+exact it 1: inliers 0.690 | residual/|w| quantiles over inliers 50/90/99%: [0.     0.0001 0.0126] | |k| counts {np.int64(1): np.int64(74423), np.int64(2): np.int64(9058), np.int64(3): np.int64(2393), np.int64(4): np.int64(1019), np.int64(5): np.int64(112), np.int64(6): np.int64(25)}
+exact it 2: inliers 0.690 | residual/|w| quantiles over inliers 50/90/99%: [0.     0.     0.0002] | |k| counts {np.int64(1): np.int64(74359), np.int64(2): np.int64(9051), np.int64(3): np.int64(2401), np.int64(4): np.int64(1019), np.int64(5): np.int64(114), np.int64(6): np.int64(25)}
+exact it 3: inliers 0.692 | residual/|w| quantiles over inliers 50/90/99%: [0. 0. 0.] | |k| counts {np.int64(1): np.int64(74597), np.int64(2): np.int64(9060), np.int64(3): np.int64(2403), np.int64(4): np.int64(1025), np.int64(5): np.int64(154), np.int64(6): np.int64(27), np.int64(7): np.int64(8)}
+exact it 4: inliers 0.692 | residual/|w| quantiles over inliers 50/90/99%: [0. 0. 0.] | |k| counts {np.int64(1): np.int64(74597), np.int64(2): np.int64(9060), np.int64(3): np.int64(2404), np.int64(4): np.int64(1026), np.int64(5): np.int64(154), np.int64(6): np.int64(27), np.int64(7): np.int64(8), np.int64(8): np.int64(1), np.int64(9): np.int64(2)}
+exact it 5: inliers 0.692 | residual/|w| quantiles over inliers 50/90/99%: [0. 0. 0.] | |k| counts {np.int64(1): np.int64(74597), np.int64(2): np.int64(9060), np.int64(3): np.int64(2404), np.int64(4): np.int64(1026), np.int64(5): np.int64(154), np.int64(6): np.int64(27), np.int64(7): np.int64(8), np.int64(8): np.int64(1), np.int64(9): np.int64(2)}
+exact it 6: inliers 0.692 | residual/|w| quantiles over inliers 50/90/99%: [0. 0. 0.] | |k| counts {np.int64(1): np.int64(74597), np.int64(2): np.int64(9060), np.int64(3): np.int64(2404), np.int64(4): np.int64(1026), np.int64(5): np.int64(154), np.int64(6): np.int64(27), np.int64(7): np.int64(8), np.int64(8): np.int64(1), np.int64(9): np.int64(2)}
+exact it 7: inliers 0.692 | residual/|w| quantiles over inliers 50/90/99%: [0. 0. 0.] | |k| counts {np.int64(1): np.int64(74597), np.int64(2): np.int64(9060), np.int64(3): np.int64(2404), np.int64(4): np.int64(1026), np.int64(5): np.int64(154), np.int64(6): np.int64(27), np.int64(7): np.int64(8), np.int64(8): np.int64(1), np.int64(9): np.int64(2)}
+FINAL: share of echo-pattern transitions with residual < 1e-3 / 1e-2 / 5e-2: [np.float64(0.6924), np.float64(0.6924), np.float64(0.6928)] | per-column abs error over those <1e-2 (quantile 99%): 2.6385074816115406e-06
+knots visited: 99 | dq < -1e-3: 1 | dq ~ 0 (plateaus, <1e-3): 26 | dq max: 7.579282566236294
+w bid: [-0.7267  0.0977  0.1636 -0.5668  0.6858 -0.9311  0.7197 -0.1303 -0.8086  1.     -0.4533] 
+w ask: [ 0.6472  0.8306  1.2019  0.9157  0.0494  0.0627 -0.6286 -0.1938  0.      0.6967 -0.2316] 
+|w|^2 bid, ask: 4.617224555812308 4.369847072469247

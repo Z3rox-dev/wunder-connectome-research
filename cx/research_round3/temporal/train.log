@@ -1,0 +1,49 @@
+/workspace/cx/research_round3/temporal/train.py:66: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  a={k:torch.as_tensor(v,device=DEVICE) for k,v in vals.items()}
+BASE 0.701922153293256 gpu_bytes 716038656
+current 73103 0 0.701922153293256 sec 1.7
+current 73103 1 0.7021506185521496 sec 2.2
+current 73103 2 0.7010071167101664 sec 2.3
+current 73103 4 0.6996989907039237 sec 2.6
+current 73103 8 0.6943839369785907 sec 3.0
+current 73103 12 0.686781326724766 sec 3.4
+current 73103 20 0.6702635924292448 sec 4.2
+current 74103 0 0.701922153293256 sec 4.2
+current 74103 1 0.7020378756323842 sec 4.3
+current 74103 2 0.7008807243229016 sec 4.5
+current 74103 4 0.6983588254740729 sec 4.7
+current 74103 8 0.6925105599716318 sec 5.1
+current 74103 12 0.6811903763777873 sec 5.6
+current 74103 20 0.6723781050309077 sec 6.4
+SELECTED current {'epoch': 8, 'alpha': 0.25, 'score': 0.7026063776232774}
+row 73103 0 0.701922153293256 sec 6.7
+row 73103 1 0.702058659023739 sec 6.9
+row 73103 2 0.7003514927412828 sec 7.0
+row 73103 4 0.6991677240572438 sec 7.4
+row 73103 8 0.6900266010469527 sec 8.0
+row 73103 12 0.679834341515398 sec 8.6
+row 73103 20 0.6626419593471619 sec 9.9
+row 74103 0 0.701922153293256 sec 9.9
+row 74103 1 0.7017867929127831 sec 10.2
+row 74103 2 0.7007573096736758 sec 10.4
+row 74103 4 0.6970600376256618 sec 10.8
+row 74103 8 0.6874283134317931 sec 11.6
+row 74103 12 0.6746796670823372 sec 12.3
+row 74103 20 0.662424621983881 sec 13.5
+SELECTED row {'epoch': 4, 'alpha': 0.25, 'score': 0.7023212928196239}
+event 73103 0 0.701922153293256 sec 13.8
+event 73103 1 0.7026544017503173 sec 14.0
+event 73103 2 0.7021229160076934 sec 14.2
+event 73103 4 0.6976162213009238 sec 14.6
+event 73103 8 0.6887823470281642 sec 15.2
+event 73103 12 0.675346922558046 sec 15.9
+event 73103 20 0.6585877976622038 sec 17.3
+event 74103 0 0.701922153293256 sec 17.3
+event 74103 1 0.7026551098044757 sec 17.5
+event 74103 2 0.6983222262266602 sec 17.7
+event 74103 4 0.692665299773672 sec 18.2
+event 74103 8 0.677979868552957 sec 18.9
+event 74103 12 0.6649594033368669 sec 19.6
+event 74103 20 0.6486553758554336 sec 21.1
+SELECTED event {'epoch': 4, 'alpha': 0.25, 'score': 0.703238025463507}
+DONE {"base_tune": 0.701922153293256, "selections": {"current": {"epoch": 8, "alpha": 0.25, "score": 0.7026063776232774}, "row": {"epoch": 4, "alpha": 0.25, "score": 0.7023212928196239}, "event": {"epoch": 4, "alpha": 0.25, "score": 0.703238025463507}}, "parameter_counts": {"current": 25454, "row": 25094, "event": 25094}, "seconds": 21.290634393692017, "peak_gpu_bytes": 937241600, "source_sha256": "eec301a0f5b97af2b979ef4ea01cf33bf4b48cfd0588c0e95e67130ddfc6c7ab", "no_new_V2_reads": true, "criterion_met": true}

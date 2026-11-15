@@ -1,0 +1,4 @@
+L3K4_s300                    valid 0.7021 | train-mix valid 0.6577 | train-holdout 0.6227 | regimes[0.818 0.791 0.748 0.457]
+L3K4_s400                    valid 0.7030 | train-mix valid 0.6592 | train-holdout 0.6228 | regimes[0.818 0.789 0.750 0.461]
+L3K4_s500                    valid 0.7032 | train-mix valid 0.6595 | train-holdout 0.6231 | regimes[0.816 0.790 0.749 0.462]
+ENSEMBLE of all              valid 0.7040 | train-mix valid 0.6601 | train-holdout 0.6243 | regimes[0.819 0.791 0.751 0.461]

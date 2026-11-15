@@ -1,0 +1,7 @@
+graph: captured first-chunk and continuing-chunk steps
+original_lifetime 40 1.8129020282067358 0.978960896
+Traceback (most recent call last):
+  File "/workspace/cx/handoff/literature_nov09/rdrop/diagnostics/lifetime_parity.py", line 54, in <module>
+    assert code.count(needle)==1
+           ^^^^^^^^^^^^^^^^^^^^^
+AssertionError

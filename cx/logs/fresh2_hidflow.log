@@ -1,0 +1,3 @@
+large-tick V2: 346 seqs, 861995 scored rows; mean |count| 64-row window fp32 4.29 vs fp16 4.01 (n_up+n_down)
+t0: model 0.4342 | fp16 counts lam1e+03 0.3877 | fp16 counts lam1e+05 0.4213 | fp32 counts lam1e+03 0.4108 | fp32 counts lam1e+05 0.4223 | fp32-only part lam1e+03 0.3802 | fp32-only part lam1e+05 0.4004 | model-only affine 0.4277
+t1: model 0.4314 | fp16 counts lam1e+03 0.3819 | fp16 counts lam1e+05 0.4102 | fp32 counts lam1e+03 0.4017 | fp32 counts lam1e+05 0.4106 | fp32-only part lam1e+03 0.3831 | fp32-only part lam1e+05 0.3987 | model-only affine 0.4176

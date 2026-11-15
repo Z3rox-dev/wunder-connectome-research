@@ -1,0 +1,11 @@
+{
+  "prediction_artifacts_checked": 8,
+  "official_metric_max_error": 2.3314683517128287e-15,
+  "frozen_file_hashes_valid": true,
+  "source_train624_excludes_selection312": true,
+  "refit936_excludes_V2": true,
+  "scored_rows": 1759996,
+  "V2_sequences": 937,
+  "primary_and_supplemental_base_score_identical": true,
+  "no_new_inference": true
+}

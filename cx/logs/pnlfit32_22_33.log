@@ -1,0 +1,8 @@
+transitions 2927678 read 1s
+existing pnl (K=80, f16 fit) dominance median 0.696  >0.9 0.259  >0.99 0.047  >0.999 0.000
+warm start                   dominance median 0.696  >0.9 0.259  >0.99 0.047  >0.999 0.000
+iter 3000 nll -27.7800       dominance median 0.703  >0.9 0.257  >0.99 0.066  >0.999 0.002
+iter 6000 nll -28.5834       dominance median 0.704  >0.9 0.257  >0.99 0.067  >0.999 0.003
+iter 9000 nll -28.7252       dominance median 0.706  >0.9 0.259  >0.99 0.066  >0.999 0.004
+iter 12000 nll -28.6817      dominance median 0.706  >0.9 0.259  >0.99 0.068  >0.999 0.003
+saved runs/pnl32_22_33.pt

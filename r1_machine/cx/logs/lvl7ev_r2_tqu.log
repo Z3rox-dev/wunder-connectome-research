@@ -1,0 +1,9 @@
+r2 TQU.npy split v2: scored rows 159142, seq 230; rows with age >= 150: 0.099, >= 300: 0.032
+--- direction: base rate 0.383; belief+ctrl logloss 0.36062 AUC 0.9036  | AUC by age all 0.9036 age<20 0.9198 20-150 0.8982 150-500 0.8428
+  + EV         (12 feat, 3s) AUC 0.9036 | logloss change (negative = information): all -0.00050+-0.00070  age<20 -0.00192+-0.00061  20-150 +0.00033+-0.00106  150-500 +0.00162+-0.00301  | top: pd 0.39, p1 0.35, p0 0.18, imb 0.01, lvb 0.01, age 0.01
+  + TR         ( 5 feat, 3s) AUC 0.9045 | logloss change (negative = information): all -0.00076+-0.00054  age<20 -0.00239+-0.00040  20-150 +0.00041+-0.00082  150-500 +0.00114+-0.00282  | top: pd 0.49, p1 0.27, p0 0.16, imb 0.01, lvb 0.01, lva 0.01
+  + EVTR       (17 feat, 3s) AUC 0.9040 | logloss change (negative = information): all -0.00064+-0.00077  age<20 -0.00260+-0.00060  20-150 +0.00028+-0.00125  150-500 +0.00251+-0.00385  | top: pd 0.44, p1 0.29, p0 0.19, imb 0.01, lvb 0.01, lva 0.01
+--- run: base rate 0.479; belief+ctrl logloss 0.64401 AUC 0.6693  | AUC by age all 0.6693 age<20 0.6747 20-150 0.6584 150-500 0.6420
+  + EV         (12 feat, 3s) AUC 0.6692 | logloss change (negative = information): all +0.00024+-0.00059  age<20 +0.00042+-0.00062  20-150 -0.00084+-0.00085  150-500 +0.00395+-0.00238  | top: ps 0.18, p0 0.18, p1 0.15, pd 0.15, spread 0.06, lvb 0.05
+  + TR         ( 5 feat, 3s) AUC 0.6703 | logloss change (negative = information): all -0.00036+-0.00062  age<20 -0.00020+-0.00046  20-150 +0.00023+-0.00096  150-500 -0.00371+-0.00358  | top: ps 0.21, p0 0.17, pd 0.15, p1 0.13, spread 0.06, lvb 0.04
+  + EVTR       (17 feat, 4s) AUC 0.6708 | logloss change (negative = information): all -0.00045+-0.00081  age<20 -0.00009+-0.00067  20-150 -0.00038+-0.00115  150-500 -0.00294+-0.00406  | top: ps 0.20, p0 0.16, pd 0.13, p1 0.13, spread 0.05, lvb 0.04

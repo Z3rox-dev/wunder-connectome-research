@@ -1,0 +1,12 @@
+{
+  "source": "/workspace/cx/runs/STETT_s96_last.pt",
+  "checkpoint_sha256": "3bb1bbc65da6f261cfc6583de0d7c0ca1db58e8f38d4bf8804e0f29205a64bb9",
+  "probe_sha256": "020a3fcd95b925fb2484b8e72cf8293051f074995ee7a19c2fa942800a08ea32",
+  "stable_C_sha256": "71f24e3baf639e6831b28f33868f3d78a368591eab39e8a3b092fcde1be49452",
+  "inputs": "Train36..39, full20000rows; no labels/masks/Valid",
+  "new_training": false,
+  "new_hyperparameters": false,
+  "GPU": false,
+  "tolerance_C_vs_torch_max": 0.01,
+  "tolerance_torch_batch_vs_stream": 0.001
+}

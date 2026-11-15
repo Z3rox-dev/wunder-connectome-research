@@ -1,0 +1,17 @@
+{
+  "date_utc": "2026-11-09T18:12:06.279465+00:00",
+  "authorization": "Root authorized narrowly scoped DRW attribution correction after verifying catalog not source-locked by training/evaluator. No protocol change.",
+  "reason": "DRW author reports an autoencoder but source does not establish denoising corruption or decoder mechanics.",
+  "files": {
+    "challenge_review.txt": {
+      "before_sha256": "3f1e3ced445070a090b3b393f00a913af7bdad46135b67c0db214af0ea558b3b",
+      "after_sha256": "ee030e8b0e99fd30816151a3e1813d7412fac32d12cbe66e1745713d58e0a917",
+      "backup": "handoff/literature_nov09/supplement_sources/challenge_review.txt.before_drw_errata"
+    },
+    "challenge_review.json": {
+      "before_sha256": "d26a9b73d560a26ee69ed50bab40bfc431eb7c05355e306ef0b79aa61f325132",
+      "after_sha256": "ac1624b484b5476070932a4f099f9f62b48b863d5fb32728b85b17be33c69ddb",
+      "backup": "handoff/literature_nov09/supplement_sources/challenge_review.json.before_drw_errata"
+    }
+  }
+}

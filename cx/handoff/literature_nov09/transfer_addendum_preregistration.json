@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-11-09T19:11:30.633379+00:00",
+  "scope": "Conditional future transfer only; no changes to current training/evaluation protocols",
+  "prior_plan_sha256": "03525d2f27602f94dfbd1f882312dbb08d4654499cdbbdd3b65c74e2085786b3",
+  "updated_plan_sha256": "0ddc9be717d3e63866aab9a8bf026be9228d6c9895948825a36e77ee84528ca5",
+  "review_sha256": "140e216be09af34756ee58f2c688b1aba2cc207cd72837dadce8348a63a11ec7",
+  "primary_J3": "main C/F C versus main M/F M",
+  "common_F_role": "Separate fixed diagnostic; cannot replace primary contrast",
+  "current_final_reports_exist": false,
+  "transfer_started": false
+}

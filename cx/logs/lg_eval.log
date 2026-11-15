@@ -1,0 +1,3 @@
+VAlxG_s96                    valid 0.7030 | train-mix valid 0.6593 | train-holdout 0.6251 | regimes[0.816 0.790 0.750 0.462]
+VAlxG_s197                   valid 0.7030 | train-mix valid 0.6594 | train-holdout 0.6250 | regimes[0.816 0.790 0.750 0.462]
+ENSEMBLE of all              valid 0.7035 | train-mix valid 0.6598 | train-holdout 0.6256 | regimes[0.817 0.790 0.751 0.462]

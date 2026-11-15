@@ -1,0 +1,3 @@
+HK_s96                       valid 0.6915 | train-mix valid 0.6466 | train-holdout 0.6225 | regimes[0.806 0.778 0.736 0.442]
+UT10_s96                     valid 0.6926 | train-mix valid 0.6479 | train-holdout 0.6229 | regimes[0.807 0.779 0.737 0.443]
+ENSEMBLE of all              valid 0.6925 | train-mix valid 0.6477 | train-holdout 0.6233 | regimes[0.807 0.779 0.737 0.443]

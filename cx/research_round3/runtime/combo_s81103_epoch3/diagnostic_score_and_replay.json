@@ -1,0 +1,99 @@
+{
+  "scope": "Descriptive same-period Train0..3 prefixes. No true Train mask; NOT held-out or official competition score.",
+  "train_target_prefixes_read": true,
+  "v2_read": false,
+  "weights_or_kernel_changed": false,
+  "error_distribution": {
+    "source_warmup": {
+      "max_abs": 0.0004845559597015381,
+      "p99": 0.00035369693068787456,
+      "p999": 0.00047661163262091577,
+      "over_0_01_rows": 0,
+      "over_0_001_rows": 0
+    },
+    "source_postwarmup": {
+      "max_abs": 0.030172646045684814,
+      "p99": 0.0009868338238447905,
+      "p999": 0.004844280891120434,
+      "over_0_01_rows": 3,
+      "over_0_001_rows": 41
+    },
+    "candidate_warmup": {
+      "max_abs": 0.0009366273880004883,
+      "p99": 0.0008818459464237094,
+      "p999": 0.0009323841077275574,
+      "over_0_01_rows": 0,
+      "over_0_001_rows": 0
+    },
+    "candidate_postwarmup": {
+      "max_abs": 0.02316644787788391,
+      "p99": 0.0008589437347836792,
+      "p999": 0.0037944228388369083,
+      "over_0_01_rows": 3,
+      "over_0_001_rows": 31
+    }
+  },
+  "scores": {
+    "source_uniform": {
+      "torch": [
+        0.8477540554341366,
+        -0.024814147237429633
+      ],
+      "c": [
+        0.8477431801339294,
+        -0.02477307301230704
+      ]
+    },
+    "source_train_pm": {
+      "torch": [
+        0.46065553525314884,
+        0.452560472572609
+      ],
+      "c": [
+        0.46065250295314886,
+        0.4525277929702468
+      ]
+    },
+    "candidate_uniform": {
+      "torch": [
+        0.8189980401295166,
+        -0.09206742872554234
+      ],
+      "c": [
+        0.8190014217721049,
+        -0.09209392864361621
+      ]
+    },
+    "candidate_train_pm": {
+      "torch": [
+        0.481340463310232,
+        0.48007901109910284
+      ],
+      "c": [
+        0.48131354309548036,
+        0.4800969173009779
+      ]
+    },
+    "candidate_minus_source_uniform": {
+      "torch": -0.04800464839636637,
+      "c": -0.048031306996566825
+    },
+    "candidate_minus_source_train_pm": {
+      "torch": 0.024101733291788496,
+      "c": 0.024115082236531304
+    }
+  },
+  "fixed_feature_replay": {
+    "source": {
+      "max_abs": 7.681548595428467e-05,
+      "rmse": 3.5911580198444426e-06,
+      "scope": "Identical precomputed full-batch features fed to batch and row recurrence; weights unchanged, diagnostic execution only."
+    },
+    "candidate": {
+      "max_abs": 5.334615707397461e-05,
+      "rmse": 3.0294738735392457e-06,
+      "scope": "Identical precomputed full-batch features fed to batch and row recurrence; weights unchanged, diagnostic execution only."
+    }
+  },
+  "cause_evidence": "Earlier direct Feat comparison found identical raw/difference blocks but Unmix differences up to1 in hard signedonehot features, including component switches. Fixed-feature replay isolates downstream batch-vs-row numerical error."
+}

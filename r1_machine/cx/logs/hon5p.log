@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/workspace/cx/cells.py", line 11, in <module>
+    assert not missing, missing
+           ^^^^^^^^^^^
+AssertionError: ['HON4s_k']
+HON5P_DONE

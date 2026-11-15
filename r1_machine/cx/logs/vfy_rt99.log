@@ -1,0 +1,16 @@
+1) zip 9.60 MB (< 20: True)
+2) prebuilt library loaded, kernel = mgu16x_avx2.so
+   gcc fallback loaded, kernel = None
+3) reset determinism max diff 0.00e+00; finite True; prebuilt vs gcc fallback max diff 0.00e+00
+4) C package (float32 rows) vs PyTorch students (GPU, bf16 training path):
+   r0: all corr 0.997890 rmse 0.03994 | age>=300 corr 0.993086 (n=19156) | age>=1000 corr 0.992260 (n=9826) | score on these seqs (all rows): C 0.6794 torch 0.6831
+   r1: all corr 0.994832 rmse 0.06505 | age>=300 corr 0.999027 (n=12809) | age>=1000 corr 0.999492 (n=8765) | score on these seqs (all rows): C 0.6850 torch 0.6839
+   r2: all corr 0.995322 rmse 0.04429 | age>=300 corr 0.994550 (n=29250) | age>=1000 corr 0.994638 (n=12022) | score on these seqs (all rows): C 0.4744 torch 0.4837
+   r3: all corr 0.999875 rmse 0.00756 | age>=300 corr 0.999744 (n=36545) | age>=1000 corr 0.999781 (n=21054) | score on these seqs (all rows): C 0.4167 torch 0.4174
+   parity ok (quiet cells corr > .999): False
+5) time per row, same core, back to back (this box is NOT quiet: use only the ratio):
+   rep 0 reference: 59.5 us/row
+   rep 0 candidate: 59.9 us/row
+   rep 1 reference: 59.2 us/row
+   rep 1 candidate: 59.4 us/row
+VERIFY_DONE

@@ -1,0 +1,113 @@
+{
+  "base_inner": {
+    "mean": 0.6927057991814007,
+    "targets": [
+      0.6927867018971479,
+      0.6926248964656535
+    ]
+  },
+  "candidates": [
+    {
+      "kind": "affine",
+      "lambda_": 0.001,
+      "inner_score": {
+        "mean": 0.6919264248688357,
+        "targets": [
+          0.691639101976361,
+          0.6922137477613103
+        ]
+      },
+      "delta_base": -0.0007793743125650288
+    },
+    {
+      "kind": "affine",
+      "lambda_": 0.01,
+      "inner_score": {
+        "mean": 0.6922471816000174,
+        "targets": [
+          0.6920313358709471,
+          0.6924630273290877
+        ]
+      },
+      "delta_base": -0.00045861758138332487
+    },
+    {
+      "kind": "regime",
+      "lambda_": 0.01,
+      "inner_score": {
+        "mean": 0.6919801503767447,
+        "targets": [
+          0.6916212056050985,
+          0.6923390951483906
+        ]
+      },
+      "delta_base": -0.0007256488046560872
+    },
+    {
+      "kind": "regime",
+      "lambda_": 0.1,
+      "inner_score": {
+        "mean": 0.6923496458439855,
+        "targets": [
+          0.6922812018128391,
+          0.692418089875132
+        ]
+      },
+      "delta_base": -0.0003561533374152326
+    },
+    {
+      "kind": "spread",
+      "lambda_": 0.01,
+      "inner_score": {
+        "mean": 0.6919959891882216,
+        "targets": [
+          0.6916060262228969,
+          0.6923859521535463
+        ]
+      },
+      "delta_base": -0.0007098099931791557
+    },
+    {
+      "kind": "spread",
+      "lambda_": 0.1,
+      "inner_score": {
+        "mean": 0.6923694751118947,
+        "targets": [
+          0.6922898077624473,
+          0.6924491424613421
+        ]
+      },
+      "delta_base": -0.000336324069506011
+    }
+  ],
+  "selected": {
+    "affine": {
+      "kind": "affine",
+      "lambda_": 0.01,
+      "inner_score": {
+        "mean": 0.6922471816000174,
+        "targets": [
+          0.6920313358709471,
+          0.6924630273290877
+        ]
+      },
+      "delta_base": -0.00045861758138332487
+    },
+    "nonlinear": {
+      "kind": "spread",
+      "lambda_": 0.1,
+      "inner_score": {
+        "mean": 0.6923694751118947,
+        "targets": [
+          0.6922898077624473,
+          0.6924491424613421
+        ]
+      },
+      "delta_base": -0.000336324069506011
+    }
+  },
+  "steps": 300,
+  "batch": 8192,
+  "selection_only": "V1",
+  "v1_row_importance": "number official scored rows / sampled rows per sequence"
+}

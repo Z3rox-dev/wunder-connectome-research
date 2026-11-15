@@ -1,0 +1,3 @@
+r1: 347 seq in 24s; decode integer 0.9113 (min 0.6279); spread identity 0.1221 (min 0.0000, seq below .999: 347); fallback rows/seq 261.9; quote changes on a6 rows 0.9848; a6 rows that are quote changes 0.9992; stays/seq median 2880 (10%-90%: 1927-3951)
+rows 536650 saved
+sanity: sign(t0 - t1) == direction of the next quote move on 0.8917 of scored rows, weighted 0.9425

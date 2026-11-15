@@ -1,0 +1,82 @@
+regime subset 1262
+bin m1 [[-4.   -2.8  -1.36 -0.68 -0.33 -0.11 -0.02  0.    0.02  0.1   0.32  0.67
+   1.39  2.82  4.  ]
+ [-4.   -2.79 -1.36 -0.68 -0.33 -0.11 -0.02  0.    0.02  0.1   0.32  0.66
+   1.39  2.81  4.  ]] m0 [[2.   1.67 1.16 0.82 0.57 0.33 0.13 0.   0.13 0.31 0.56 0.81 1.17 1.67
+  2.  ]
+ [2.   1.67 1.16 0.82 0.57 0.33 0.13 0.   0.13 0.31 0.56 0.81 1.17 1.67
+  2.  ]]
+Namespace(name='STQR0_s96', hid=192, layers=2, cell='mingru-H192', proj=0, drop=0.0, epochs=14.0, bs=16, nb=15, fold='', sam=0.0, rw3=1.0, ema=0.0, stdz=0, yclip=0.0, odrop=0.0, innoise=0.0, chunk=1000, lr=0.001, wd=0.01, mse=0.1, maskw='data/train_pm.npy', maskfloor=0.1, maskwm='', mirreg='', vscale=0.0, pvscale=1.0, nodiff=False, seed=96, teacher='/dev/shm/tch/train_tchTQU.npy', kd=30.0, swap2=0.0, swap2reg='', swap2anneal=0, addvalid='v1', ple=0, knots=16, evals=2, enc='', f32=-1, nseq=0, aux=0.0, ssl=0.0, dist=1.0, slow='', init='', regime=0.125, mirror='', td=0.0, validonly='', shift=0, aug='', swap=0.0, i1aux=0.0, swapw=1.0, flags=0, unmix=1, fdrop=0.0, taps=0, wpow=1.0, center='', zero='', cew=0.0, evt=0, joint=0, nolabel=False, headmlp=0, fut=0.0, hind2='', hid1=256, hw=1.0, feedh=1, laghack=0, hind=0.0, occ=0.0, b1=0.9, b2=0.999, pmirror=0.5, chrono=0.0, kdanneal=0, gdiag=0, kdext=0.0, seqw='', seqwpow=1.0, tsoft='', tsw=1.0, mh=1, wcw=1.0, plr=0, hawk=0, look='', rblab='', rba=1.0, vrep=3, qimb=0, hier=128, siam=0, sside=48, hskip=0, reset=0, gmom=0.0, hlg=0.0, kdcorr=0.0, qage=0, senc=0, kdyw=0.0, kdws='y', subset='', vkd=1.0, kdreg='0.5,0.5,0.5,2', sx='', jit=0.0, seqcorr=0.0, dclip=5.0, sxev=0, kdc1=1.0, aux4=0.0, auxfs=0.0, fast=1, graph=1, evd=0, swa=0.0, swalr=0.0, period=0, rcond=0, opt='adamw', amp=1, zdiff=0, curric=0.0, curmode='small', vfloor=-1.0, kdmf=-1.0, kdaux='', kdauxw=1.0, smear=0.0, mixup=0.0, trainp='', qdw=0.0, vgroup='', tw=0.0, twp=0.5, mcond=0, tdkd=0, hzt='', hzg=1.0, hzm=0.0, tdc=0.0, tdm=32, tdb=1.0, tdx=0, dro=0.0, tick=0, crps=0.0, vrepsl='', dann=0.0, lablarge=1.0, winset='', winmode='rand', compile=1, win=0, burn=300, wbs=64) 449390
+regime valid subset 200
+fast: fused AdamW, compiled losses, Triton minGRU scan, no per-chunk sync
+/venv/main/lib/python3.12/site-packages/torch/autograd/graph.py:1072: UserWarning: The AccumulateGrad node's stream does not match the stream of the node that produced the incoming gradient. This may incur unnecessary synchronization and break CUDA graph capture if the AccumulateGrad node's stream is the default stream. This mismatch is caused by an AccumulateGrad node created prior to the current iteration being kept alive. This can happen if the autograd graph is still being kept alive by tensors such as the loss, or if you are using DDP, which will stash a reference to the node. To resolve the mismatch, delete all references to the autograd graph or ensure that DDP initialization is performed under the same stream as subsequent forwards. If the mismatch is intentional, you can use torch.autograd.graph.set_warn_on_accumulate_grad_stream_mismatch(False) to suppress this warning. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/input_buffer.cpp:310.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+graph: captured first-chunk and continuing-chunk steps
+b 0/1279 loss 9.2078 lr 4.06e-05 t 107s
+b 20/1279 loss 5.2535 lr 2.74e-04 t 116s
+b 40/1279 loss 5.0222 lr 7.27e-04 t 126s
+b 60/1279 loss 4.7712 lr 9.95e-04 t 135s
+b 80/1279 loss 4.7368 lr 1.00e-03 t 144s
+b 100/1279 loss 4.6681 lr 9.98e-04 t 153s
+b 120/1279 loss 4.7748 lr 9.95e-04 t 162s
+b 140/1279 loss 4.7047 lr 9.90e-04 t 173s
+b 160/1279 loss 4.5155 lr 9.84e-04 t 183s
+b 180/1279 loss 4.5248 lr 9.77e-04 t 191s
+b 200/1279 loss 4.5809 lr 9.69e-04 t 199s
+b 220/1279 loss 4.6499 lr 9.59e-04 t 207s
+b 240/1279 loss 4.5546 lr 9.49e-04 t 216s
+b 260/1279 loss 4.4586 lr 9.37e-04 t 225s
+b 280/1279 loss 4.5437 lr 9.23e-04 t 234s
+b 300/1279 loss 4.4288 lr 9.09e-04 t 242s
+b 320/1279 loss 4.4471 lr 8.94e-04 t 253s
+b 340/1279 loss 4.4264 lr 8.77e-04 t 262s
+b 360/1279 loss 4.5175 lr 8.60e-04 t 271s
+b 380/1279 loss 4.3767 lr 8.41e-04 t 279s
+b 400/1279 loss 4.4782 lr 8.22e-04 t 288s
+b 420/1279 loss 4.4093 lr 8.02e-04 t 297s
+b 440/1279 loss 4.5266 lr 7.81e-04 t 306s
+b 460/1279 loss 4.3153 lr 7.59e-04 t 316s
+b 480/1279 loss 4.4150 lr 7.37e-04 t 327s
+b 500/1279 loss 4.4033 lr 7.13e-04 t 335s
+b 520/1279 loss 4.4257 lr 6.90e-04 t 344s
+b 540/1279 loss 4.4351 lr 6.66e-04 t 354s
+b 560/1279 loss 4.5615 lr 6.41e-04 t 363s
+b 580/1279 loss 4.3619 lr 6.16e-04 t 372s
+b 600/1279 loss 4.4878 lr 5.91e-04 t 381s
+b 620/1279 loss 4.3843 lr 5.65e-04 t 390s
+EVAL {"v1": 0.6188715584920619, "v1_t": [0.6101, 0.6277], "v1_all": 0.44248150582635515, "v2": 0.6093852016563002, "v2_t": [0.6004, 0.6183], "v2_all": 0.42940870314800306, "b": 638, "t": 491.86479115486145}
+b 640/1279 loss 4.3820 lr 5.40e-04 t 492s
+b 660/1279 loss 4.2286 lr 5.14e-04 t 498s
+b 680/1279 loss 4.3116 lr 4.88e-04 t 506s
+b 700/1279 loss 4.4878 lr 4.62e-04 t 513s
+b 720/1279 loss 4.3092 lr 4.37e-04 t 523s
+b 740/1279 loss 4.2863 lr 4.11e-04 t 533s
+b 760/1279 loss 4.1517 lr 3.86e-04 t 542s
+b 780/1279 loss 4.4250 lr 3.61e-04 t 550s
+b 800/1279 loss 4.3626 lr 3.36e-04 t 557s
+b 820/1279 loss 4.2647 lr 3.12e-04 t 566s
+b 840/1279 loss 4.3331 lr 2.88e-04 t 574s
+b 860/1279 loss 4.3168 lr 2.65e-04 t 583s
+b 880/1279 loss 4.2960 lr 2.43e-04 t 592s
+b 900/1279 loss 4.3080 lr 2.21e-04 t 601s
+b 920/1279 loss 4.1577 lr 2.00e-04 t 609s
+b 940/1279 loss 4.3448 lr 1.80e-04 t 619s
+b 960/1279 loss 4.1132 lr 1.60e-04 t 628s
+b 980/1279 loss 4.2283 lr 1.42e-04 t 637s
+b 1000/1279 loss 4.2358 lr 1.24e-04 t 645s
+b 1020/1279 loss 4.1822 lr 1.08e-04 t 653s
+b 1040/1279 loss 4.3052 lr 9.24e-05 t 662s
+b 1060/1279 loss 4.1994 lr 7.80e-05 t 671s
+b 1080/1279 loss 4.2125 lr 6.48e-05 t 680s
+b 1100/1279 loss 4.1656 lr 5.28e-05 t 688s
+b 1120/1279 loss 4.2069 lr 4.19e-05 t 697s
+b 1140/1279 loss 4.2190 lr 3.22e-05 t 706s
+b 1160/1279 loss 4.2552 lr 2.39e-05 t 715s
+b 1180/1279 loss 4.0802 lr 1.67e-05 t 723s
+b 1200/1279 loss 4.0990 lr 1.09e-05 t 733s
+b 1220/1279 loss 4.2723 lr 6.40e-06 t 741s
+b 1240/1279 loss 4.1997 lr 3.20e-06 t 749s
+b 1260/1279 loss 4.1916 lr 1.34e-06 t 758s
+EVAL {"v1": 0.619940057978865, "v1_t": [0.6033, 0.6366], "v1_all": 0.43799546244001897, "v2": 0.6020905715822479, "v2_t": [0.5866, 0.6176], "v2_all": 0.4157487003378183, "b": 1277, "t": 857.3069417476654}
+EVAL {"v1": 0.6199150874104391, "v1_t": [0.6033, 0.6366], "v1_all": 0.4379586760724987, "v2": 0.6020758413217502, "v2_t": [0.5866, 0.6176], "v2_all": 0.4157164766718954, "b": 1278, "t": 949.577874660492}
+DONE best v1 0.619940057978865

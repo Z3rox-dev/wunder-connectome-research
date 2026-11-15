@@ -1,0 +1,18 @@
+{
+  "checks": [
+    "duplicate lane launcher lock rejected",
+    "lane lock released when owner exits",
+    "live running dependency waits",
+    "intermediate failure aborts",
+    "reused upstream runner PID detected",
+    "dead upstream runner detected",
+    "dead training child detected",
+    "20 minute log stall detected",
+    "3 hour upstream runtime detected",
+    "completed donor ready after runner exit",
+    "complete status without checkpoint rejected"
+  ],
+  "count": 11,
+  "gpu_used": false,
+  "external_processes_modified": false
+}

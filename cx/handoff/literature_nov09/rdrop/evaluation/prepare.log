@@ -1,0 +1,2 @@
+{"event": "prepared_cpu_only", "out": "/workspace/cx/handoff/literature_nov09/rdrop/evaluation", "models": ["LITRD0_s300", "LITRD0_s400", "LITRD0_s500", "LITRD0_s600", "LITRD1_s300", "LITRD1_s400", "LITRD1_s500", "LITRD1_s600"], "gpu_started": false}
+{"event": "awaiting_parent_gpu_go_ahead", "baseline_check": "PASS", "gpu_started": false}

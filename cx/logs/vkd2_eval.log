@@ -1,0 +1,4 @@
+VA_s197                      valid 0.7025 | train-mix valid 0.6590 | train-holdout 0.6250 | regimes[0.815 0.786 0.746 0.464]
+VB_s197                      valid 0.7101 | train-mix valid 0.6685 | train-holdout 0.6259 | regimes[0.818 0.789 0.752 0.484]
+T12H_s197                    valid 0.6930 | train-mix valid 0.6481 | train-holdout 0.6254 | regimes[0.809 0.780 0.738 0.443]
+ENSEMBLE of all              valid 0.7032 | train-mix valid 0.6601 | train-holdout 0.6262 | regimes[0.815 0.786 0.747 0.466]

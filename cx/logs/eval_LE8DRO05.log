@@ -1,0 +1,5 @@
+LE8DRO05_s300                valid 0.6870 | train-mix valid 0.6410 | train-holdout 0.6175 | regimes[0.804 0.776 0.732 0.429]
+LE8DRO05_s400                valid 0.6881 | train-mix valid 0.6425 | train-holdout 0.6176 | regimes[0.805 0.775 0.733 0.433]
+LE8DRO05_s500                valid 0.6880 | train-mix valid 0.6426 | train-holdout 0.6154 | regimes[0.804 0.775 0.735 0.433]
+LE8DRO05_s600                valid 0.6883 | train-mix valid 0.6430 | train-holdout 0.6185 | regimes[0.804 0.774 0.731 0.437]
+ENSEMBLE of all              valid 0.6906 | train-mix valid 0.6453 | train-holdout 0.6211 | regimes[0.806 0.778 0.736 0.438]

@@ -1,0 +1,19 @@
+{
+  "strong_static_baseline_v1": 0.7040427637337228,
+  "variants": {
+    "hidden": {
+      "score": 0.7041361267524313,
+      "delta": 9.336301870854768e-05
+    },
+    "ordinary": {
+      "score": 0.7042065201729115,
+      "delta": 0.00016375643918875582
+    },
+    "conditional": {
+      "score": 0.7042943184704789,
+      "delta": 0.00025155473675608775
+    }
+  },
+  "v2_used": false,
+  "caveat": "Strong static readout fitted on allV1; this is a conditional transfer diagnostic, not untouched independent validation."
+}

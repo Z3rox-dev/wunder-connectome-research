@@ -1,0 +1,44 @@
+{
+  "created_utc": "2026-11-09T19:56:26.370451+00:00",
+  "state": "running",
+  "command": [
+    "/venv/main/bin/python",
+    "/workspace/cx/handoff/literature_nov09/dae/evaluation/evaluate_dae.py",
+    "--predict",
+    "--report"
+  ],
+  "authorization": "Root delegated complete DAE evaluation; data_audit explicitly released local GPU after sixteen validated R-Drop caches.",
+  "training_models_complete": [
+    "LITDAE0_s300",
+    "LITDAE0_s400",
+    "LITDAE0_s500",
+    "LITDAE0_s600",
+    "LITDAE1_s300",
+    "LITDAE1_s400",
+    "LITDAE1_s500",
+    "LITDAE1_s600"
+  ],
+  "remote_supervisor": "EXITED exit0 verified",
+  "local_dae_training": "STOPPED",
+  "source_lock_sha256": "79cf6af23228ecbe8e43413be8707529ac16cc3bd3d1f740aa4a67af7ba38490",
+  "evaluator_sha256": "c9ee64288a409a7b6cd2ff3391fb339710f97fb47cabb8a267d9f0e4807b8848",
+  "config_sha256": "87fba160b11216e5ebd86fb6a3c5127d152126ec02ee36034a582d6899eb7a34",
+  "bs": 4,
+  "chunk": 1000,
+  "variants": [
+    "own",
+    "export"
+  ],
+  "bootstrap_replicates": 5000,
+  "checkpoint_sha256": {
+    "LITDAE0_s300": "940aad1421f11c7ea6c9a9d2ed3763129b92f1b54cede6a2e03c89df0321629e",
+    "LITDAE0_s400": "23677746fe2fd38f983982269b4340d0b51d4cefe59d248a45b2949479f306ea",
+    "LITDAE0_s500": "b104998c81b866303e8a1de8941bcf49bb544bae2d73a1d9782c56bd72e4f862",
+    "LITDAE0_s600": "5f6105174197a444f853951269a38f0888ef45d5f2bdd9fe103ef3ff29685a66",
+    "LITDAE1_s300": "6d2de2289409a00d65333cd187540e0bdb6ba72a9a1409b4a8345b430ebf2f1c",
+    "LITDAE1_s400": "9b5e324811ad104369637a6649a40a81b91064ae00ce1e3c8f903a97082dd86a",
+    "LITDAE1_s500": "949505e2f16b0fc6e6504d15bbba853d52c8c8659c73124db45992ca0893f1c0",
+    "LITDAE1_s600": "a22f1e6f7dc174fabf542e0c8f799db568c885b91456c34916a44d61a29b0743"
+  },
+  "started_utc": "2026-11-09T19:56:28.005833+00:00"
+}

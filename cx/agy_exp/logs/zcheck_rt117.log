@@ -1,0 +1,48 @@
+13933250 /workspace/submission_RT117_ct6f_wlob5_r1mirunm_r3ct6pair_w15_mgct4_r0gateU85_fastk_int8.zip
+11670998 /workspace/submission_RT116_ct46f_wlob5_r13glapair_w15_mgct4_r0gate50_fastk_int8.zip
+== RT117  md5 82746cd1c4153f6ca888bff675af8bdd  files: mgu16x.c mgu16x_avx2.so solution.py weights.npz wlob5_c.c 
+shipped .so has_vnni = 1 NO_VNNI env = None
+   side a: finite True  max err 0.00000  mean err 0.000000  rows>5e-3 0/300  ref rms 0.8207  first bad row -1
+   side b: finite True  max err 0.00000  mean err 0.000000  rows>5e-3 0/300  ref rms 0.8633  first bad row -1
+shipped .so has_vnni = 0 NO_VNNI env = 1
+   side a: finite True  max err 0.00000  mean err 0.000000  rows>5e-3 0/300  ref rms 0.8207  first bad row -1
+   side b: finite True  max err 0.00000  mean err 0.000000  rows>5e-3 0/300  ref rms 0.8633  first bad row -1
+   without the shipped .so (gcc 11 fallback): STARTS OK
+orig r0  31.0 r1  43.4 r2  43.3 r3  42.3 us/row | valid-mix average 40.3
+RT117 r0  45.5 r1  44.4 r2  25.6 r3  44.2 us/row | valid-mix average 40.2
+orig r0  31.3 r1  43.4 r2  42.4 r3  42.1 us/row | valid-mix average 40.1
+RT117 r0  45.4 r1  44.1 r2  27.1 r3  45.2 us/row | valid-mix average 40.8
+   predictions finite: True  max |p| 1.969
+ZCHECK_DONE RT117
+#!/bin/bash
+# Zen 4 acceptance of a package zip (session Fable): usage zcheck.sh NAME   (expects /root/k/NAME.zip)
+#  1. starts with the default dispatch (AVX-512 VNNI on this CPU) and with WLOB_NO_VNNI=1, shipped .so: self-test error must be 0
+#  2. starts WITHOUT the shipped .so (fallback compiled by this box s gcc)
+#  3. one-core timing next to the reference (zpk/orig = RT98: 38.2 us/row = 45m57s on the site), predictions finite
+cd /root/k; N=$1; rm -rf $N; mkdir $N; (cd $N && python3 -c "import zipfile; zipfile.ZipFile(\"../$N.zip\").extractall(\".\")")
+echo "== $N  md5 $(md5sum $N.zip | cut -c1-32)  files: $(ls $N | tr "\n" " ")"
+python3 st5.py $N 2>&1 | grep -A3 "shipped" | tail -n 3
+WLOB_NO_VNNI=1 python3 st5.py $N 2>&1 | grep -A3 "shipped" | tail -n 3
+T=$(mktemp -d); cp -r $N $T/p; rm -f $T/p/*.so
+python3 - <<PY 2>&1 | tail -n 1
+import importlib.util
+spec = importlib.util.spec_from_file_location("s", "$T/p/solution.py"); mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+try:
+    mod.PredictionModel(); print("   without the shipped .so (gcc $(gcc -dumpversion) fallback): STARTS OK")
+except Exception as e: print("   without the shipped .so: FAILS ->", repr(e)[:80])
+PY
+rm -rf $T
+for rep in 1 2; do taskset -c 9 python3 ztest.py zpk/orig 2>&1 | tail -1; taskset -c 9 python3 ztest.py $N 2>&1 | tail -1; done
+python3 -c "
+import numpy as np; P = np.load(\"/root/k/${N}_pred.npy\"); print(\"   predictions finite:\", bool(np.isfinite(P).all()), \" max |p| %.3f\" % float(np.abs(P).max()))"
+echo ZCHECK_DONE $N
+=== RUN BENCH ===
+=== ztest WLOB_NO_VNNI=1 (2 reps) ===
+RT117 r0  50.1 r1  50.1 r2  29.0 r3  50.1 us/row | valid-mix average 45.2
+RT117 r0  51.9 r1  51.0 r2  28.7 r3  50.3 us/row | valid-mix average 45.8
+=== 1k & 20k VNNI vs AVX2 ===
+BENCH vnni20k T=20000 no_vnni=0 vnni_flag=1 r=[46.48, 45.39, 25.29, 46.34] wavg=41.21 us/row
+BENCH avx2_20k T=20000 no_vnni=1 vnni_flag=0 r=[49.83, 49.55, 28.49, 52.18] wavg=45.59 us/row
+BENCH avx2_1k_a T=1000 no_vnni=1 vnni_flag=0 r=[53.05, 54.31, 28.75, 54.88] wavg=48.21 us/row
+BENCH avx2_1k_b T=1000 no_vnni=1 vnni_flag=0 r=[52.53, 53.85, 28.42, 54.62] wavg=47.85 us/row
+VNNI vs AVX2 20k maxdiff: 0.0

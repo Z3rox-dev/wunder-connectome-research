@@ -1,0 +1,8 @@
+OOS_SPC6_r3_kd12_hz_s96_v6: w15=[0.35, 0.0, 0.18, 0.68]
+OOS_SPC6_r3_kd12_hz_s96_v6: done (27.6s)
+OOS_SPG4_r3_kd22_hz_s197_v6: w15=[0.35, 0.0, 0.18, 0.68]
+OOS_SPG4_r3_kd22_hz_s197_v6: done (26.9s)
+CALIB0_OOS_SPC6_r3_kd12_hz_s96_v6: w15=[0.0, 0.0, 0.0, 0.0]
+CALIB0_OOS_SPC6_r3_kd12_hz_s96_v6: done (25.4s)
+CALIB0_OOS_SPG4_r3_kd22_hz_s197_v6: w15=[0.0, 0.0, 0.0, 0.0]
+CALIB0_OOS_SPG4_r3_kd22_hz_s197_v6: done (26.9s)

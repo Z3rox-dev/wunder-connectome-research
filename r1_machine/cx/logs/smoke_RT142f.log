@@ -1,0 +1,10 @@
+0 5s
+200 23s
+400 41s
+600 60s
+800 78s
+RUN_DONE SMK_RT142f 937 91s
+
+real	1m31.047s
+user	20m33.625s
+sys	0m8.572s

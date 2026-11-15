@@ -1,0 +1,4 @@
+Clone del valutatore R-Drop verificato, con nomi/output DAE e guardie sul source lock/checkpoint ausiliario.
+Sorgente: /workspace/cx/handoff/literature_nov09/rdrop/evaluation/evaluate_rdrop.py
+SHA256: 1f3309e7e67c8395603a79fcd656c976b05b78bea46da96705b860b11f4b1d22
+Formula, aggregazione e bootstrap invariati.

@@ -1,0 +1,15 @@
+{
+  "probe.py": "bc482b7ff524b21cf48d7b0e146b9a159f81be2d02fc0fdc20fb1a4104dd27af",
+  "run.log": "0f1bf29cca94e588946b4d75be0957664dee23fc48eeb0f7f5bb06a45bc92f3d",
+  "protocol.json": "babe2b2c43fa47ff55436c852b0dc4becf407c64a5c9924d74dc8e34d33b15da",
+  "mgu16x_stable.c": "71f24e3baf639e6831b28f33868f3d78a368591eab39e8a3b092fcde1be49452",
+  "mgu16x_original.c": "91a24137994ccab0b8af08c032436bcfa74ebc0b8e4a3f3829ad15b1a4294d7b",
+  "stable.so": "c99d530bd832b8916bd08be8dd834ac53022d4c8b39f15d1d58238623a9d4f82",
+  "original.so": "ff7ef0e86415960292178fd8433640734fe327c4ae85758819d151bbda0b7f57",
+  "predictions.npz": "faf5fee03fca9fadcc4d1f248a0d57f155f57023e3bb29288937e96427504c9a",
+  "results.json": "dcbfd53b9f6bf5a7a27026b933445de55250239458f12545329c0c73a3f76061",
+  "verify_student.py": "08b0d9ce8301aa701149463806d21292e6a9c6ff6cf24427bdb3a076db25629a",
+  "student_run.log": "15a3066559f52715b8a0d697e0c6479c652cd695881732f1f8d93c39a2b4c5b7",
+  "student_protocol.json": "7d8b6172be084fe002855878fcca798b8dee5918cc17127bfdb95457c7e4617a",
+  "student_results.json": "b97e175deca0bea86a1b27a167c9ed631c42ec90fc495ab35aff1c553aced156"
+}

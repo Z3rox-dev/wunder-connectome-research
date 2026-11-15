@@ -1,0 +1,17 @@
+LHh256_s500      V2 all 0.6887 | r0 0.8149 r1 0.7733 r2 0.7312 r3 0.4336
+LHh256_s600      V2 all 0.6869 | r0 0.8153 r1 0.7750 r2 0.7283 r3 0.4260
+LE8F_s500        (no cache)
+LE8F_s400        (no cache)
+LHh256_s500                              all 0.4336 | c0 0.4568 | c1 0.3830 | c2 0.4507 | no c1 0.4532
+LHh256_s600                              all 0.4260 | c0 0.4494 | c1 0.3723 | c2 0.4451 | no c1 0.4466
+Traceback (most recent call last):
+  File "/workspace/cx/plots/r3_cluster.py", line 17, in <module>
+    ns = spec.split('+'); P = sum(np.load(f'/dev/shm/q_{n}.npz')['v'].astype(np.float32) for n in ns) / len(ns)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/plots/r3_cluster.py", line 17, in <genexpr>
+    ns = spec.split('+'); P = sum(np.load(f'/dev/shm/q_{n}.npz')['v'].astype(np.float32) for n in ns) / len(ns)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/dev/shm/q_LE8F_s500.npz'

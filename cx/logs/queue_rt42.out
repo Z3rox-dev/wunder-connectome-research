@@ -1,0 +1,6 @@
+[32mActivated conda/uv virtual environment at [36m/venv/main[0m
+runs/LE8LRUA_s197.pt
+runs/LE8LRUA_s300.pt
+runs/LE8LRUA_s400.pt
+runs/LE8LRUA_s96.pt
+cp: cannot stat 'sub/RT42.zip': No such file or directory

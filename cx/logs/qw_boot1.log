@@ -1,0 +1,6 @@
+V2       QW_s96               - HIER_s96            : diff -0.00038  95% CI [-0.00153, +0.00060]  P(diff>0) 0.25
+V2       QWh_s96              - HIER_s96            : diff +0.00073  95% CI [-0.00012, +0.00168]  P(diff>0) 0.95
+valid    QW_s96               - HIER_s96            : diff -0.00027  95% CI [-0.00093, +0.00037]  P(diff>0) 0.23
+valid    QWh_s96              - HIER_s96            : diff +0.00024  95% CI [-0.00030, +0.00080]  P(diff>0) 0.80
+holdout  QW_s96               - HIER_s96            : diff -0.00033  95% CI [-0.00151, +0.00091]  P(diff>0) 0.28
+holdout  QWh_s96              - HIER_s96            : diff +0.00005  95% CI [-0.00082, +0.00094]  P(diff>0) 0.53

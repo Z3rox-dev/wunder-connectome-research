@@ -1,0 +1,11 @@
+saved /dev/shm/ro_tmp/SPVG_kd7_y10.pt | w15 = [0.55, 0.45, 0.35, 1.0]
+SPVG_kd7_y10: done (18s)
+INFER_HOLD_DONE
+INFER_DONE SPVG_kd7_y10 amp 35s
+OK SPVG_kd7 08:13:23
+saved /dev/shm/ro_tmp/SPG4_r3b_y10.pt | w15 = [0.55, 0.45, 0.35, 1.0]
+SPG4_r3b_y10: done (16s)
+INFER_HOLD_DONE
+INFER_DONE SPG4_r3b_y10 amp 40s
+OK SPG4_r3b 08:14:24
+RO11_DONE

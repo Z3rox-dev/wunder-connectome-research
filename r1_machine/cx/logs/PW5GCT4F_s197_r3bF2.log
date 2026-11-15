@@ -1,0 +1,12 @@
+valid restricted to regime 3 351
+valid-only pool restricted to regime 3 697
+Namespace(name='PW5GCT4F_s197_r3bF2', outdir='/workspace/cx/runs_x', hid=192, layers=3, cell='gla-H6-k8-d32-c1536-g60', s_hid=48, rk_hid=8, inst_hid=128, um_var=3, odrop=0.03, hz=5, hzt='4,16,64,256', hzg=1.0, hzm=0.5, tdb=1.0, ema=0.98, epochs=3.0, bs=16, chunk=1000, lr=0.0002, wd=0.01, mse=0.1, wcw=1.0, dist=1.0, maskw='data/train_pm.npy', maskfloor=0.1, addvalid='v1', vrep=1, validonly='all', subset='', nseq=0, teacher='/dev/shm/tch/train_tchCT3F.npy', kd=30.0, kdreg='1.0,0.75,0.75,2.0', mirror='', pmirror=0.5, mirreg='', init='runs_x/PW5GCT4F_s197_r3b.pt', seed=197, evals=1, save_all_evals=0, amp=1, fast=1, graph=1, max_batches=0) params: 1598531 (decay=1580224, nodecay=18307) nb_steps: 130
+graph: captured first-chunk and continuing-chunk steps
+b 0/130 loss 4.0292 lr 1.92e-05 vram 2.82G t 3.6s
+b 25/130 loss 4.2955 lr 1.88e-04 vram 3.03G t 50.4s
+b 50/130 loss 3.9685 lr 1.42e-04 vram 3.03G t 97.3s
+b 75/130 loss 3.7667 lr 8.04e-05 vram 3.03G t 142.5s
+b 100/130 loss 3.8128 lr 2.61e-05 vram 3.03G t 186.3s
+b 125/130 loss 4.1950 lr 6.64e-07 vram 3.03G t 227.7s
+EVAL {"v1": 0.72663, "v1_t": [0.7258, 0.7274], "v1_all": 0.57096, "v2": 0.71958, "v2_t": [0.7173, 0.7219], "v2_all": 0.56602, "v2_r": [0.83414, 0.79353, 0.7558, 0.50448], "b": 129, "t": 319.5}
+DONE best v1 0.72663

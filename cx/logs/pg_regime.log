@@ -1,0 +1,10 @@
+VAkr_s96         V2 all 0.6909 | r0 0.8193 r1 0.7793 r2 0.7350 r3 0.4301
+VAkrG_s96        V2 all -0.0002 | r0 +0.0002 r1 -0.0001 r2 -0.0013 r3 -0.0005
+VAkr_s197        V2 all 0.6908 | r0 0.8176 r1 0.7790 r2 0.7334 r3 0.4325
+VAkrG_s197       V2 all -0.0003 | r0 +0.0010 r1 +0.0002 r2 +0.0016 r3 -0.0027
+V2       VAkrG_s96            - VAkr_s96            : diff -0.00020  95% CI [-0.00078, +0.00034]  P(diff>0) 0.25
+valid    VAkrG_s96            - VAkr_s96            : diff +0.00099  95% CI [+0.00054, +0.00143]  P(diff>0) 1.00
+holdout  VAkrG_s96            - VAkr_s96            : diff +0.00029  95% CI [-0.00069, +0.00137]  P(diff>0) 0.69
+V2       VAkrG_s197           - VAkr_s197           : diff -0.00026  95% CI [-0.00123, +0.00077]  P(diff>0) 0.30
+valid    VAkrG_s197           - VAkr_s197           : diff +0.00093  95% CI [+0.00035, +0.00155]  P(diff>0) 1.00
+holdout  VAkrG_s197           - VAkr_s197           : diff +0.00086  95% CI [-0.00013, +0.00185]  P(diff>0) 0.96

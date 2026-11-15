@@ -1,0 +1,11 @@
+[32mActivated conda/uv virtual environment at [36m/venv/main[0m
+scp: open local "runs/LXWD1_s96_last.pt": No space left on device
+scp: open local "runs/LXWD1_s197_last.pt": No space left on device
+scp: open local "runs/LXWD1_s300_last.pt": No space left on device
+scp: open local "runs/LXWD1_s400_last.pt": No space left on device
+./queue_build_site4.sh: line 5: logs/rt26_build.log: No space left on device
+./queue_build_site4.sh: line 6: logs/check_RT26_300.log: No space left on device
+cp: cannot stat 'sub/RT26.zip': No such file or directory
+scp: open local "runs/LXWD0_s96_last.pt": No space left on device
+scp: open local "runs/LXWD0_s197_last.pt": No space left on device
+cp: cannot stat 'sub/RT27.zip': No such file or directory

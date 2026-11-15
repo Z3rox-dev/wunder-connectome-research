@@ -1,0 +1,89 @@
+{
+  "protocol": {
+    "seed": 218113,
+    "rows": 50000,
+    "case_rows": 10000,
+    "batch": 1000,
+    "dtype": "float32 x/prev and stored parameters; canonical float32 endpoints; FP64 interpolation/delta/projection",
+    "data": "Train features only: sequences36:68 first1000 rows provide background rows",
+    "targets_read": false,
+    "training": false,
+    "gpu_used": false,
+    "production_changed": false,
+    "mode": "Feature API only; independent explicit previous/current pairs, no recurrent-model inference",
+    "frozen_sha256": {
+      "/workspace/cx/research_round3/unmix_numerics/probe.py": "020a3fcd95b925fb2484b8e72cf8293051f074995ee7a19c2fa942800a08ea32",
+      "/workspace/cx/research_round3/unmix_numerics/stable.so": "c99d530bd832b8916bd08be8dd834ac53022d4c8b39f15d1d58238623a9d4f82",
+      "/workspace/cx/research_round3/unmix_numerics/mgu16x_stable.c": "71f24e3baf639e6831b28f33868f3d78a368591eab39e8a3b092fcde1be49452",
+      "/workspace/cx/runs/LE8TM_s700_last.pt": "2265af09cf51e778c96de25c396e0903904a950b2dbb25789acee970c0d9c6f5",
+      "/workspace/cx/research_round3/confirmation_hold400/common_frozen.py": "59665459a0bc8c1a289f476410036e757d510465538a9f63d75089f46b1901f1",
+      "/workspace/cx/research_round3/unmix_numerics/fuzz.py": "339afa0cb12cdd782c73a2e27463577625238a1e13c6c94466cd11d937e09a03"
+    },
+    "unmix_offset": 112,
+    "caveat": "Zero mismatches on finite samples is not a universal floating-point equivalence guarantee."
+  },
+  "cases": {
+    "unchanged": {
+      "rows": 10000,
+      "max_abs": 0.0,
+      "rmse": 0.0,
+      "p999": 0.0,
+      "onehot_disagree_rows": 0,
+      "all_four_blocks_zero_onehot_rows": 10000,
+      "finite": true,
+      "torch_batch_row_max_abs": 0.0,
+      "torch_batch_row_onehot_disagree": 0,
+      "delta_onehot_dominance_max_abs": 0.0
+    },
+    "random_changes": {
+      "rows": 10000,
+      "max_abs": 2.384185791015625e-07,
+      "rmse": 4.739298180483373e-09,
+      "p999": 5.960464477539063e-08,
+      "onehot_disagree_rows": 0,
+      "all_four_blocks_zero_onehot_rows": 0,
+      "finite": true,
+      "torch_batch_row_max_abs": 0.0,
+      "torch_batch_row_onehot_disagree": 0
+    },
+    "saturation": {
+      "rows": 10000,
+      "max_abs": 1.7881393432617188e-07,
+      "rmse": 4.809390304497203e-09,
+      "p999": 5.960464477539063e-08,
+      "onehot_disagree_rows": 0,
+      "all_four_blocks_zero_onehot_rows": 0,
+      "finite": true,
+      "torch_batch_row_max_abs": 0.0,
+      "torch_batch_row_onehot_disagree": 0
+    },
+    "knot_neighbors": {
+      "rows": 10000,
+      "max_abs": 2.384185791015625e-07,
+      "rmse": 1.0228063733153615e-09,
+      "p999": 0.0,
+      "onehot_disagree_rows": 0,
+      "all_four_blocks_zero_onehot_rows": 8974,
+      "finite": true,
+      "torch_batch_row_max_abs": 0.0,
+      "torch_batch_row_onehot_disagree": 0
+    },
+    "near_component_ties": {
+      "rows": 10000,
+      "max_abs": 2.384185791015625e-07,
+      "rmse": 2.5334962054089465e-09,
+      "p999": 5.960464477539063e-08,
+      "onehot_disagree_rows": 0,
+      "all_four_blocks_zero_onehot_rows": 3200,
+      "finite": true,
+      "torch_batch_row_max_abs": 0.0,
+      "torch_batch_row_onehot_disagree": 0
+    }
+  },
+  "mismatches": [],
+  "seconds": 1.529536485671997,
+  "hashes_unchanged": true,
+  "onehot_disagree_total": 0,
+  "all_finite": true,
+  "unchanged_exact_zero_delta": true
+}

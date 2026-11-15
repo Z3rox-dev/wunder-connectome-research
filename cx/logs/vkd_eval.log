@@ -1,0 +1,4 @@
+VA_s96                       valid 0.7031 | train-mix valid 0.6599 | train-holdout 0.6240 | regimes[0.815 0.786 0.746 0.466]
+VB_s96                       valid 0.7105 | train-mix valid 0.6689 | train-holdout 0.6253 | regimes[0.819 0.790 0.750 0.485]
+T12H_s96                     valid 0.6931 | train-mix valid 0.6482 | train-holdout 0.6256 | regimes[0.808 0.780 0.739 0.442]
+ENSEMBLE of all              valid 0.7036 | train-mix valid 0.6607 | train-holdout 0.6257 | regimes[0.815 0.786 0.746 0.468]

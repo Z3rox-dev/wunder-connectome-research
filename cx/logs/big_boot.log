@@ -1,0 +1,3 @@
+V2       VABig_s96            - VA_s96              : diff -0.00206  95% CI [-0.00421, -0.00022]  P(diff>0) 0.01
+valid    VABig_s96            - VA_s96              : diff +0.00543  95% CI [+0.00396, +0.00686]  P(diff>0) 1.00
+holdout  VABig_s96            - VA_s96              : diff +0.00147  95% CI [+0.00006, +0.00308]  P(diff>0) 0.98

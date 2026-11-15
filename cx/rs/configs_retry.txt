@@ -1,0 +1,17 @@
+RS07|--lr 0.001 --wd 0.1 --epochs 6 --cell mingru-H224 --hid 224 --sside 48 --hier 160 --mse 0.0 --maskfloor 0.3 --nb 15 --bs 12 --b2 0.99 --dclip 3.0
+RS09|--lr 0.0007 --wd 0.01 --epochs 8 --cell mingru-H192 --hid 192 --sside 64 --hier 128 --mse 0.1 --maskfloor 0.1 --nb 25 --bs 12 --b2 0.999 --dclip 5.0
+RS11|--lr 0.0005 --wd 0.003 --epochs 8 --cell mingru-H224 --hid 224 --sside 48 --hier 128 --mse 0.0 --maskfloor 0.3 --nb 25 --bs 16 --b2 0.99 --dclip 8.0
+RS13|--lr 0.0014 --wd 0.1 --epochs 8 --cell mingru-H256 --hid 256 --sside 32 --hier 128 --mse 0.1 --maskfloor 0.3 --nb 33 --bs 12 --b2 0.999 --dclip 3.0
+RS15|--lr 0.0014 --wd 0.01 --epochs 8 --cell mingru-H160 --hid 160 --sside 32 --hier 160 --mse 0.05 --maskfloor 0.1 --nb 33 --bs 16 --b2 0.99 --dclip 5.0
+RS17|--lr 0.0005 --wd 0.1 --epochs 8 --cell mingru-H224 --hid 224 --sside 64 --hier 160 --mse 0.0 --maskfloor 0.3 --nb 25 --bs 24 --b2 0.99 --dclip 5.0
+RS19|--lr 0.0005 --wd 0.03 --epochs 8 --cell mingru-H192 --hid 192 --sside 48 --hier 96 --mse 0.2 --maskfloor 0.3 --nb 25 --bs 12 --b2 0.999 --dclip 3.0
+RS21|--lr 0.0005 --wd 0.03 --epochs 10 --cell mingru-H224 --hid 224 --sside 48 --hier 96 --mse 0.0 --maskfloor 0.1 --nb 25 --bs 16 --b2 0.99 --dclip 3.0
+RS23|--lr 0.001 --wd 0.03 --epochs 8 --cell mingru-H256 --hid 256 --sside 48 --hier 128 --mse 0.05 --maskfloor 0.1 --nb 33 --bs 24 --b2 0.99 --dclip 5.0
+RS25|--lr 0.0014 --wd 0.01 --epochs 10 --cell mingru-H224 --hid 224 --sside 48 --hier 160 --mse 0.05 --maskfloor 0.03 --nb 25 --bs 16 --b2 0.999 --dclip 3.0
+RS27|--lr 0.001 --wd 0.003 --epochs 6 --cell mingru-H256 --hid 256 --sside 48 --hier 160 --mse 0.05 --maskfloor 0.3 --nb 15 --bs 24 --b2 0.99 --dclip 5.0
+RS29|--lr 0.0005 --wd 0.1 --epochs 8 --cell mingru-H224 --hid 224 --sside 48 --hier 96 --mse 0.1 --maskfloor 0.3 --nb 25 --bs 24 --b2 0.99 --dclip 8.0
+RS31|--lr 0.0005 --wd 0.003 --epochs 8 --cell mingru-H160 --hid 160 --sside 32 --hier 160 --mse 0.2 --maskfloor 0.1 --nb 33 --bs 16 --b2 0.99 --dclip 5.0
+RS33|--lr 0.0007 --wd 0.03 --epochs 8 --cell mingru-H224 --hid 224 --sside 32 --hier 128 --mse 0.0 --maskfloor 0.03 --nb 33 --bs 12 --b2 0.999 --dclip 3.0
+RS35|--lr 0.0005 --wd 0.01 --epochs 8 --cell mingru-H224 --hid 224 --sside 48 --hier 160 --mse 0.05 --maskfloor 0.1 --nb 15 --bs 24 --b2 0.99 --dclip 3.0
+RS37|--lr 0.001 --wd 0.03 --epochs 8 --cell mingru-H256 --hid 256 --sside 48 --hier 128 --mse 0.2 --maskfloor 0.3 --nb 15 --bs 24 --b2 0.999 --dclip 3.0
+RS39|--lr 0.001 --wd 0.003 --epochs 10 --cell mingru-H224 --hid 224 --sside 32 --hier 96 --mse 0.05 --maskfloor 0.3 --nb 15 --bs 16 --b2 0.99 --dclip 3.0

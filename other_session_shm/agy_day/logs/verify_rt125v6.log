@@ -1,0 +1,67 @@
+Start Gate 2 & 3 verify (root_free=542.8 MB)
+
+=== Gate 2: Package metadata & solo b0..b3 check ===
+ZIP OK: submission_RT125v6_ct7xf_r13tworoutes_soup3_fastkv6_int8.zip size=12,028,431 B (11.471 MiB) md5=89dbc5fc29e824127ec42cf7803e0b42 root_free=542.6 MB
+  solo b0: w15=0.40 rms_0..2k=0.73144 rms_99..2k=0.73106
+  solo b1: w15=0.40 rms_0..2k=0.72966 rms_99..2k=0.72894
+  solo b2: w15=0.68 rms_0..2k=0.73470 rms_99..2k=0.73408
+  solo b3: w15=0.72 rms_0..2k=0.73188 rms_99..2k=0.73117
+  solo corr(b0, b1) = 0.99869
+  solo corr(b0, b2) = 0.99444
+  solo corr(b0, b3) = 0.99700
+  solo corr(b1, b2) = 0.99079
+  solo corr(b1, b3) = 0.99707
+  solo corr(b2, b3) = 0.99121
+
+=== Gate 3a: N=3500 parity (.so vs gcc == 0.0, native vs NO_VNNI < 2e-3, sw_diff == 0.0) ===
+  hold_r3 seq=42 (reg=3): so_vs_gcc=0.0e+00 nat_vs_noVNNI=0.000000e+00 pr_lg_diff=0.0e+00 mw_diff=0.0e+00 pr_lg=[-1.0204, -1.3658, -3.1388, -2.5019]
+  V2_r3 seq=3 (reg=3): so_vs_gcc=0.0e+00 nat_vs_noVNNI=0.000000e+00 pr_lg_diff=0.0e+00 mw_diff=0.0e+00 pr_lg=[2.62, 3.3953, 2.5123, 3.7665]
+  V2_r0 seq=0 (reg=0): so_vs_gcc=0.0e+00 nat_vs_noVNNI=0.000000e+00 pr_lg_diff=0.0e+00 mw_diff=0.0e+00 pr_lg=[]
+  SWITCH_OK env_no_vnni=0 sw_diff=0.0e+00 lgs=[-1.0204, -1.3658, -3.1388, 2.62, 3.3953, 2.5123, -1.0204, -1.3658, -3.1388]
+  SWITCH_OK env_no_vnni=1 sw_diff=0.0e+00 lgs=[-1.0204, -1.3658, -3.1388, 2.62, 3.3953, 2.5123, -1.0204, -1.3658, -3.1388]
+
+=== Gate 3b: Full-20k branch equivalence (20 hold_r3 + 20 V2_r3) ===
+  hold_r3(20): n=20 (final sel=1:10, sel=0:10, flips=2) | max_diff[99..2999]=3.814697e-06 (<1e-4) | max_diff[3000..19999]=0.000000e+00 (==0.0)
+  V2_r3(20): n=20 (final sel=1:10, sel=0:10, flips=9) | max_diff[99..2999]=3.933907e-06 (<1e-4) | max_diff[3000..19999]=0.000000e+00 (==0.0)
+
+=== Gate 3c: Full V2 (937 seqs), Full hold_r3 (191 seqs), & Full routing rates ===
+  ALL V2_r3 PM routing (n=346, 32.5s): sel=1 @ (99,400,1000,3000) = [0.8902, 0.9191, 0.9364, 0.9653]
+  ALL hold_r3 PM routing (n=191, 89.2s): sel=1 @ (99,400,1000,3000) = [0.1675, 0.1099, 0.1047, 0.0681]
+
+--- fx_hj.py (hold_r3 exact pkg comparison) ---
+hold pieces per regime: [43, 51, 115, 191]   weight shares: [0.178, 0.163, 0.129, 0.531]
+
+== r0 hold (cell weight share 0.698 0.210 0.073 0.018 0.002)
+                     all      QW |     0-20   20-100  100-300   300-1k     >=1k
+_vfy_RT122_2272978  0.7341  0.7293 |   0.7632   0.6739   0.6221   0.5787   0.7067
+_vfy_RT125_2272978  0.7341  0.7293 |   0.7632   0.6739   0.6221   0.5787   0.7067
+
+== r1 hold (cell weight share 0.645 0.275 0.067 0.014 0.000)
+                     all      QW |     0-20   20-100  100-300   300-1k     >=1k
+_vfy_RT122_2272978  0.6765  0.6509 |   0.7260   0.6559   0.5072  -0.2889  -0.0000
+_vfy_RT125_2272978  0.6765  0.6509 |   0.7260   0.6559   0.5072  -0.2889  -0.0000
+
+== r2 hold (cell weight share 0.475 0.335 0.135 0.049 0.007)
+                     all      QW |     0-20   20-100  100-300   300-1k     >=1k
+_vfy_RT122_2272978  0.6397  0.6300 |   0.6586   0.6348   0.6225   0.5368   0.6267
+_vfy_RT125_2272978  0.6397  0.6300 |   0.6586   0.6348   0.6225   0.5368   0.6267
+
+== r3 hold (cell weight share 0.403 0.395 0.146 0.044 0.010)
+                     all      QW |     0-20   20-100  100-300   300-1k     >=1k  |    noc1      c0      c1      c2
+_vfy_RT122_2272978  0.5250  0.5254 |   0.5004   0.5448   0.5274   0.5420   0.5673  |   0.5262  0.5408  0.5191  0.4499
+_vfy_RT125_2272978  0.5410  0.5449 |   0.5103   0.5578   0.5572   0.5799   0.6383  |   0.5424  0.5568  0.5341  0.4680
+
+== global hold: _vfy_RT122_2272978 0.64297  _vfy_RT125_2272978 0.64983
+paired bootstrap over hold pieces: difference to _vfy_RT122_2272978 in 1e-4 (sd; P>0)
+  r0     _vfy_RT125_2272978   +0.0 ( 0.0; 0.00)
+  r1     _vfy_RT125_2272978   +0.0 ( 0.0; 0.00)
+  r2     _vfy_RT125_2272978   +0.0 ( 0.0; 0.00)
+  r3     _vfy_RT125_2272978 +159.7 (16.3; 1.00)
+  global _vfy_RT125_2272978  +68.7 ( 8.7; 1.00)
+
+--- eval_pkg_v2.py --np 10 (all 937 V2 seqs) ---
+Evaluating 2 package(s) on V2 (937 seqs, nproc=10)
+RT122      | finite=True max|p|=1.9828 | V2=0.72017 (t0=0.71817, t1=0.72218) V2_all=0.57061 | r=[0.84558, 0.79416, 0.75848, 0.49211] | 172.0s
+RT125      | finite=True max|p|=1.9828 | V2=0.72016 (t0=0.71816, t1=0.72216) V2_all=0.57059 | r=[0.84558, 0.79412, 0.75848, 0.49209] | 185.2s
+
+ALL GATE 2 & 3 CHECKS PASSED (root_free=577.3 MB)

@@ -1,0 +1,67 @@
+REVIEW CPU INDIPENDENTE DELLA RILOCAZIONE DAE — 9 NOVEMBRE 2026
+Esito: PASS_CPU_RELOCATION_REVIEW. Nessun blocker concreto trovato.
+
+Base esaminata: payload corrente revision2 e manifest logistico remoto SHA256
+b6ef341244d3817c89bae52324670a4456b593b8676f224125ec9fd3c572822f.
+Snapshot indipendente: review_remote_logistics_manifest.json. Hash dei singoli
+file e dello script import_dae_result.py in dae_relocation_cpu_review.json.
+Non ho modificato sorgenti congelati, workspace remoto originale o dati, né
+avviato GPU, training o import di risultati.
+
+1. Codice e matematica
+Il lock scientifico originale resta identico, SHA79cf6af2...ba38490. Dei 28 file
+elencati,22 restano identici e 6 cambiano solo wrapper/config/percorso/guardia:
+train_dae, source_lock_guard, run_queue, smoke_review, review_cpu e supervisorconf.
+I 5 math_sources dichiarati (common,train,method,source_transform,train64_stats)
+sono byte-identici. Anche linscan, precision e le 4 PNL sono identici. Le aggiunte
+non cambiano loss, dati, noise, seed, optimizer, schedule, splitting o decoder.
+Ho confrontato indipendentemente gli hash del payload con ogni voce del manifest;
+il source_lock_guard eseguito remoto solo CPU ha restituito PASS su 28 file.
+
+2. Percorsi e input
+common.D è installato prima di exec(train) e quindi anche prima del from common
+import *. Lo shim Unmix converte esclusivamente i 4 nomi PNL canonici in copie
+nella nuova runs; rifiuta nomi inattesi. Hash input già certificati dal confronto
+integrale root; il guard controlla evidenze, stat e destinazione dei 9 symlink.
+Checkpoint e aux usano paths relativi a cwd isolata o HERE isolata. Gli altri
+path assoluti opzionali di train/common non sono attivati dalla BASE congelata.
+
+Il mapping è stato provato su uno stub senza import Torch. Ho invocato direttamente
+l'audit hook con argomenti sintetici: scritture nel vecchio workspace e nei link
+data negate; letture condivise e scritture/rinomine in runs isolata consentite.
+Nessun vero open in scrittura è stato tentato. Il hook è una protezione Python,
+non una sandbox OS: la correttezza qui comprende l'audit degli effettivi path della
+ricetta, non una promessa su arbitrari programmi futuri.
+
+3. Runner e ambiente
+Queue seriale 8 job, flock nonbloccante contro doppio launcher; rifiuto di artifact
+preesistenti non identici e resume limitato a job completi verificati. Supervisor
+non autostart e non autorestart, process group posseduto, stopwatch/stall limit.
+Interpreter, PYTHONNOUSERSITE, LD_LIBRARY_PATH, cache e TMPDIR sono isolati. Il
+parent può validare checkpoint su CPU senza alterare i seed dei processi training.
+Runner --run e train_dae rifiutano la partenza senza il confronto GPU preregistrato
+PASS e gli hash del report, del golden locale e del manifest logistico coerenti.
+Questa review non esegue quel confronto GPU; è gestito separatamente dall'agente.
+
+4. Provenienza e import locale
+Research e status includono origine remota, source lock scientifico, manifest
+logistico, hash ambiente e dati. Il checkpoint Net conserva formato/cfg canonici;
+il decoder resta nel sidecar ausiliario. La provenienza non viene riscritta per
+far sembrare locali i training remoti.
+
+import_dae_result.py accetta solo i 8 nomi previsti, uno stato complete/exit0 e
+la whitelist dei 5 output attesi. Trasferisce anche log/status e 2 documenti di
+provenienza; verifica ogni hash, i 2 lock, il confronto smoke e i checkpoint/aux
+su CPU prima di promuovere. Controlla collisioni prima della prima promozione;
+staging e destinazioni hanno st_dev=67. Rinomina atomica degli artifact, poi
+ricevuta, infine status originale come
+ultimo file. Un'interruzione prima dello status non rende il job completo per
+l'evaluator; la riesecuzione può riprendere artifact già presenti con hash uguale.
+I byte status/research e output_hashes remoti sono preservati; la ricevuta mappa
+le destinazioni locali. completed_checkpoints dell'evaluator usa i file locali
+e il lock canonico ed è compatibile con questi metadati. Nessuna nuova precisione,
+selezione semi o valutazione parziale viene introdotta dall'importer.
+
+L'importer è stato letto e analizzato sintatticamente, non eseguito in questa
+review; gli 8 job non erano ancora disponibili per un import completo. Gli output
+rimangono soggetti ai controlli del primo import reale. Nessun punteggio V2 letto.

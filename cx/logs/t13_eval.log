@@ -1,0 +1,7 @@
+T13H_s96                     valid 0.6928 | train-mix valid 0.6477 | train-holdout 0.6254 | regimes[0.808 0.780 0.738 0.442]
+T13H_s197                    valid 0.6932 | train-mix valid 0.6482 | train-holdout 0.6266 | regimes[0.809 0.780 0.738 0.442]
+T12H_s96                     valid 0.6931 | train-mix valid 0.6482 | train-holdout 0.6256 | regimes[0.808 0.780 0.739 0.442]
+T12H_s197                    valid 0.6930 | train-mix valid 0.6481 | train-holdout 0.6254 | regimes[0.809 0.780 0.738 0.443]
+HIER_s96                     valid 0.6931 | train-mix valid 0.6481 | train-holdout 0.6243 | regimes[0.809 0.780 0.738 0.442]
+HIER_s197                    valid 0.6929 | train-mix valid 0.6480 | train-holdout 0.6244 | regimes[0.808 0.779 0.737 0.443]
+ENSEMBLE of all              valid 0.6937 | train-mix valid 0.6487 | train-holdout 0.6260 | regimes[0.809 0.781 0.739 0.443]

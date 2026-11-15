@@ -1,0 +1,19 @@
+Namespace(name='PW6CTMF_s96', outdir='/workspace/cx/agy_exp/runs', hid=192, layers=3, cell='rglru-H192-k4-c1536-g80', ev_slots=16, s_hid=48, rk_hid=8, inst_hid=128, um_var=3, odrop=0.03, hz=5, hzt='4,16,64,256', hzg=1.0, hzm=0.5, tdb=1.0, ema=0.98, epochs=3.0, bs=16, chunk=1000, lr=0.0002, wd=0.01, mse=0.1, wcw=1.0, dist=1.0, distreg='', maskw='data/train_pm.npy', maskfloor=0.1, addvalid='v1', vrep=1, validonly='all', subset='', nseq=0, teacher='ct/train_tchCTF.npy', kd=30.0, kdreg='1.0,0.75,0.75,2.0', mirror='exact', pmirror=0.5, mirreg='1,2,3', init='/workspace/cx/agy_exp/runs/PW6CTM_s96.pt', seed=96, evals=1, save_all_evals=0, amp=1, fast=1, graph=1, max_batches=0) params: 1696587 (decay=1675200, nodecay=21387) nb_steps: 351
+graph: captured first-chunk and continuing-chunk steps
+b 0/351 loss 5.2677 lr 9.54e-06 vram 3.02G t 3.2s
+b 25/351 loss 6.1296 lr 2.00e-04 vram 3.43G t 40.8s
+b 50/351 loss 5.8709 lr 1.95e-04 vram 3.43G t 77.2s
+b 75/351 loss 5.3170 lr 1.85e-04 vram 3.43G t 115.0s
+b 100/351 loss 5.5779 lr 1.71e-04 vram 3.55G t 152.7s
+b 125/351 loss 5.1015 lr 1.52e-04 vram 3.55G t 190.5s
+b 150/351 loss 5.6852 lr 1.31e-04 vram 3.67G t 228.3s
+b 175/351 loss 5.5187 lr 1.08e-04 vram 3.67G t 256.5s
+b 200/351 loss 5.9834 lr 8.44e-05 vram 3.67G t 282.1s
+b 225/351 loss 5.3409 lr 6.18e-05 vram 3.67G t 307.4s
+b 250/351 loss 5.9731 lr 4.13e-05 vram 3.67G t 332.8s
+b 275/351 loss 5.7613 lr 2.41e-05 vram 3.67G t 358.1s
+b 300/351 loss 6.0568 lr 1.10e-05 vram 3.67G t 383.6s
+b 325/351 loss 6.3181 lr 2.91e-06 vram 3.67G t 409.0s
+b 350/351 loss 5.4137 lr 1.60e-07 vram 3.67G t 434.2s
+EVAL {"v1": 0.72514, "v1_t": [0.7237, 0.7266], "v1_all": 0.57542, "v2": 0.71879, "v2_t": [0.7163, 0.7213], "v2_all": 0.56932, "v2_r": [0.8536, 0.79681, 0.75722, 0.47831], "b": 350, "t": 565.0}
+DONE best v1 0.72514

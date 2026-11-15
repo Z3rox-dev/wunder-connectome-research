@@ -1,0 +1,12 @@
+extra features /dev/shm/lvl/r3_ob.npz (1716179, 63)
+r3 HON5s_k.npy split v2: scored rows 861995, seq 346; rows with age >= 150: 0.203, >= 300: 0.097
+    baselines for direction: LOGISTIC on (p0, p1) AUC 0.8270 logloss 0.50619 | GBM on (p0, p1, pd, ps) AUC 0.8633 logloss 0.45341
+--- direction: base rate 0.527; belief+ctrl logloss 0.45304 AUC 0.8641  | AUC by age all 0.8641 age<20 0.9424 20-150 0.8146 150-500 0.7684 >=500 0.7128
+  + ob         (63 feat, 20s) AUC 0.8646 | logloss change (negative = information): all -0.00023+-0.00153  age<20 +0.00093+-0.00052  20-150 +0.00004+-0.00164  150-500 -0.00087+-0.00441  >=500 -0.00984+-0.01403  | top: pd 0.33, p1 0.21, ps 0.17, imb 0.07, p0 0.03, ob_a_big1 0.01
+  + obL1       (18 feat, 12s) AUC 0.8652 | logloss change (negative = information): all -0.00134+-0.00113  age<20 +0.00000+-0.00037  20-150 -0.00173+-0.00123  150-500 -0.00269+-0.00312  >=500 -0.00418+-0.00990  | top: pd 0.35, p1 0.23, ps 0.19, imb 0.07, p0 0.03, ob_a_big1 0.02
+  + obRT       ( 6 feat, 10s) AUC 0.8636 | logloss change (negative = information): all +0.00084+-0.00093  age<20 +0.00108+-0.00030  20-150 +0.00104+-0.00088  150-500 +0.00238+-0.00291  >=500 -0.00797+-0.01053  | top: pd 0.40, ps 0.20, p1 0.19, imb 0.07, p0 0.02, lva 0.02
+    baselines for run: LOGISTIC on (p0, p1) AUC 0.6075 logloss 0.58885 | GBM on (p0, p1, pd, ps) AUC 0.6693 logloss 0.55250
+--- run: base rate 0.299; belief+ctrl logloss 0.55204 AUC 0.6776  | AUC by age all 0.6776 age<20 0.7762 20-150 0.5815 150-500 0.5336 >=500 0.5698
+  + ob         (63 feat, 19s) AUC 0.6771 | logloss change (negative = information): all +0.00192+-0.00126  age<20 +0.00350+-0.00050  20-150 +0.00000+-0.00148  150-500 -0.00011+-0.00423  >=500 +0.01264+-0.01182  | top: age 0.16, ps 0.12, ob_a_lvlage1 0.11, ob_b_lvlage1 0.08, p1 0.05, p0 0.04
+  + obL1       (18 feat, 13s) AUC 0.6751 | logloss change (negative = information): all +0.00147+-0.00096  age<20 +0.00131+-0.00028  20-150 +0.00056+-0.00100  150-500 +0.00189+-0.00337  >=500 +0.00958+-0.00735  | top: age 0.34, ps 0.17, p1 0.08, p0 0.06, ob_b_big1 0.03, ob_b_oldage1 0.03
+  + obRT       ( 6 feat, 10s) AUC 0.6727 | logloss change (negative = information): all +0.00213+-0.00064  age<20 +0.00111+-0.00027  20-150 +0.00112+-0.00061  150-500 +0.00287+-0.00213  >=500 +0.01695+-0.00723  | top: age 0.40, ps 0.17, p1 0.07, p0 0.07, net32 0.04, lva 0.03

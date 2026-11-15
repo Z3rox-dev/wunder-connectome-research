@@ -1,0 +1,6 @@
+V2       SSIDE_s197           - UT10_s197           : diff +0.00132  95% CI [+0.00014, +0.00283]  P(diff>0) 0.99
+V2       SENC_s197            - UT10_s197           : diff +0.00038  95% CI [-0.00070, +0.00154]  P(diff>0) 0.75
+valid    SSIDE_s197           - UT10_s197           : diff +0.00063  95% CI [-0.00027, +0.00159]  P(diff>0) 0.92
+valid    SENC_s197            - UT10_s197           : diff +0.00019  95% CI [-0.00067, +0.00105]  P(diff>0) 0.68
+holdout  SSIDE_s197           - UT10_s197           : diff +0.00053  95% CI [-0.00093, +0.00204]  P(diff>0) 0.75
+holdout  SENC_s197            - UT10_s197           : diff +0.00126  95% CI [-0.00012, +0.00280]  P(diff>0) 0.96

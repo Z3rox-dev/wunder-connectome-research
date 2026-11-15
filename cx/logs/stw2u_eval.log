@@ -1,0 +1,51 @@
+STW2C_s96 cfg {'hid': 192, 'layers': 3, 'cell': 'rglru-H192-k4', 's_hid': 48, 'inst_hid': 128, 'um_var': 3, 'odrop': 0.04}
+STW2U_s96 cfg {'hid': 192, 'layers': 3, 'cell': 'rglru-H192-k4', 's_hid': 48, 'inst_hid': 128, 'um_var': 3, 'odrop': 0.04, 'stale2': 1}
+=== unseen V2
+                 ALL       r0       r1       r2       r3   r3noc1       c1
+old           0.6949   0.8243   0.7838   0.7398   0.4360   0.4603   0.3720
+W2R           0.6962   0.8221   0.7841   0.7436   0.4418   0.4626   0.3876
+CTL           0.6949   0.8237   0.7840   0.7422   0.4357   0.4584   0.3761
+NEW           0.6932   0.8186   0.7842   0.7429   0.4349   0.4599   0.3692
+NEW-CTL      -0.0017  -0.0051  +0.0002  +0.0007  -0.0007  +0.0015  -0.0069
+NEW-old      -0.0017  -0.0057  +0.0004  +0.0031  -0.0011  -0.0004  -0.0028
+   bootstrap NEW-CTL ALL: mean -0.0017 sd 0.0016
+   bootstrap NEW-CTL r0: mean -0.0051 sd 0.0050
+   bootstrap NEW-CTL r1: mean +0.0002 sd 0.0005
+   bootstrap NEW-CTL r2: mean +0.0007 sd 0.0006
+   bootstrap NEW-CTL r3: mean -0.0008 sd 0.0015
+--- r0
+   0-20          weight  0.760  old 0.8435  W2R 0.8446  CTL 0.8437  NEW 0.8439   NEW-CTL +0.0002  NEW-old +0.0003
+   20-100        weight  0.179  old 0.7726  W2R 0.7737  CTL 0.7732  NEW 0.7722   NEW-CTL -0.0010  NEW-old -0.0004
+   100-300       weight  0.049  old 0.7142  W2R 0.7127  CTL 0.7166  NEW 0.7111   NEW-CTL -0.0056  NEW-old -0.0031
+   300-1000      weight  0.009  old 0.7991  W2R 0.6366  CTL 0.7529  NEW 0.5843   NEW-CTL -0.1686  NEW-old -0.2148
+   1000-1000000  weight  0.003  old 0.9161  W2R 0.5557  CTL 0.7919  NEW 0.2142   NEW-CTL -0.5777  NEW-old -0.7019
+   mixes of old with CTL (delta vs old 0.8243): const m=0.25: +0.0003 m=0.5: +0.0003 m=0.75: +0.0000 m=1.0: -0.0006 | gated<100 m=0.5: +0.0006 m=0.75: +0.0005 m=1.0: +0.0002
+   mixes of old with NEW (delta vs old 0.8243): const m=0.25: -0.0003 m=0.5: -0.0013 m=0.75: -0.0031 m=1.0: -0.0057 | gated<100 m=0.5: +0.0006 m=0.75: +0.0005 m=1.0: +0.0002
+   quiet x3 weights: old 0.8254  W2R 0.8171  CTL 0.8231  NEW 0.8090
+--- r1
+   0-20          weight  0.671  old 0.8116  W2R 0.8127  CTL 0.8121  NEW 0.8123   NEW-CTL +0.0002  NEW-old +0.0007
+   20-100        weight  0.270  old 0.7486  W2R 0.7487  CTL 0.7489  NEW 0.7487   NEW-CTL -0.0002  NEW-old +0.0001
+   100-300       weight  0.053  old 0.6631  W2R 0.6581  CTL 0.6597  NEW 0.6643   NEW-CTL +0.0046  NEW-old +0.0012
+   300-1000      weight  0.006  old 0.5823  W2R 0.5644  CTL 0.5764  NEW 0.5524   NEW-CTL -0.0240  NEW-old -0.0300
+   1000-1000000  weight  0.000  old -0.3800  W2R -0.2858  CTL -0.2314  NEW -0.2831   NEW-CTL -0.0517  NEW-old +0.0969
+   mixes of old with CTL (delta vs old 0.7838): const m=0.25: +0.0005 m=0.5: +0.0008 m=0.75: +0.0006 m=1.0: +0.0002 | gated<100 m=0.5: +0.0008 m=0.75: +0.0008 m=1.0: +0.0004
+   mixes of old with NEW (delta vs old 0.7838): const m=0.25: +0.0006 m=0.5: +0.0009 m=0.75: +0.0008 m=1.0: +0.0004 | gated<100 m=0.5: +0.0009 m=0.75: +0.0008 m=1.0: +0.0005
+   quiet x3 weights: old 0.7808  W2R 0.7808  CTL 0.7809  NEW 0.7809
+--- r2
+   0-20          weight  0.468  old 0.7516  W2R 0.7568  CTL 0.7545  NEW 0.7546   NEW-CTL +0.0001  NEW-old +0.0031
+   20-100        weight  0.363  old 0.7383  W2R 0.7402  CTL 0.7397  NEW 0.7405   NEW-CTL +0.0009  NEW-old +0.0022
+   100-300       weight  0.135  old 0.7150  W2R 0.7182  CTL 0.7156  NEW 0.7176   NEW-CTL +0.0020  NEW-old +0.0026
+   300-1000      weight  0.032  old 0.6582  W2R 0.6587  CTL 0.6649  NEW 0.6686   NEW-CTL +0.0037  NEW-old +0.0104
+   1000-1000000  weight  0.002  old 0.9210  W2R 0.9140  CTL 0.9222  NEW 0.9142   NEW-CTL -0.0080  NEW-old -0.0068
+   mixes of old with CTL (delta vs old 0.7398): const m=0.25: +0.0011 m=0.5: +0.0019 m=0.75: +0.0023 m=1.0: +0.0024 | gated<100 m=0.5: +0.0016 m=0.75: +0.0020 m=1.0: +0.0020
+   mixes of old with NEW (delta vs old 0.7398): const m=0.25: +0.0013 m=0.5: +0.0023 m=0.75: +0.0029 m=1.0: +0.0031 | gated<100 m=0.5: +0.0018 m=0.75: +0.0023 m=1.0: +0.0024
+   quiet x3 weights: old 0.7355  W2R 0.7391  CTL 0.7383  NEW 0.7391
+--- r3
+   0-20          weight  0.304  old 0.4548  W2R 0.4592  CTL 0.4556  NEW 0.4550   NEW-CTL -0.0007  NEW-old +0.0001
+   20-100        weight  0.362  old 0.4827  W2R 0.4866  CTL 0.4825  NEW 0.4830   NEW-CTL +0.0005  NEW-old +0.0003
+   100-300       weight  0.218  old 0.4020  W2R 0.4075  CTL 0.3997  NEW 0.3998   NEW-CTL +0.0001  NEW-old -0.0022
+   300-1000      weight  0.099  old 0.3228  W2R 0.3356  CTL 0.3236  NEW 0.3161   NEW-CTL -0.0075  NEW-old -0.0068
+   1000-1000000  weight  0.017  old 0.3163  W2R 0.3475  CTL 0.3146  NEW 0.3086   NEW-CTL -0.0060  NEW-old -0.0078
+   mixes of old with CTL (delta vs old 0.4360): const m=0.25: +0.0003 m=0.5: +0.0003 m=0.75: +0.0001 m=1.0: -0.0004 | gated<100 m=0.5: +0.0004 m=0.75: +0.0004 m=1.0: +0.0002
+   mixes of old with NEW (delta vs old 0.4360): const m=0.25: +0.0001 m=0.5: -0.0001 m=0.75: -0.0005 m=1.0: -0.0011 | gated<100 m=0.5: +0.0004 m=0.75: +0.0004 m=1.0: +0.0003
+   quiet x3 weights: old 0.4128  W2R 0.4204  CTL 0.4126  NEW 0.4107

@@ -1,0 +1,336 @@
+{
+  "completed_runs": 21,
+  "note": "Counts training runs, not checkpoints/epochs; includes head-only controls, replicas and full-V1 refits. Does not count temporal residual heads or CPU feature models.",
+  "runs": [
+    {
+      "path": "finetune/headonly_LE8TM_s700/lambda_0_s81103",
+      "fit_count": 624,
+      "last_epoch": 3,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "head_only": true,
+      "checkpoint": "/workspace/cx/research_round3/finetune/headonly_LE8TM_s700/lambda_0_s81103/epoch3.pt",
+      "checkpoint_sha256": "39c7cddfb7e3bdb74ca1259976226eb6735a07a063eaa7904da0effd0c6008c2",
+      "source_seed": 81103,
+      "selection": {
+        "epoch": 3,
+        "source": "/workspace/cx/research_round3/finetune/headonly_LE8TM_s700/lambda_0_s81103/epoch3.pt",
+        "mean": 0.6989021529550505,
+        "fixed_before_replication": true
+      }
+    },
+    {
+      "path": "finetune/headonly_LE8TM_s800/lambda_0_s91103",
+      "fit_count": 624,
+      "last_epoch": 3,
+      "source": "/workspace/cx/runs/LE8TM_s800_last.pt",
+      "head_only": true,
+      "checkpoint": "/workspace/cx/research_round3/finetune/headonly_LE8TM_s800/lambda_0_s91103/epoch3.pt",
+      "checkpoint_sha256": "e92b7340d3c9169727c88929c178794007d75992d47152b2aee34fd27d43c6e8",
+      "source_seed": 91103,
+      "selection": {
+        "epoch": 3,
+        "source": "/workspace/cx/research_round3/finetune/headonly_LE8TM_s800/lambda_0_s91103/epoch3.pt",
+        "mean": 0.6969182203156912,
+        "fixed_before_replication": true
+      }
+    },
+    {
+      "path": "finetune/lambda_0.01_s81103",
+      "fit_count": 624,
+      "last_epoch": 3,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "head_only": false,
+      "checkpoint": "/workspace/cx/research_round3/finetune/lambda_0.01_s81103/epoch3.pt",
+      "checkpoint_sha256": "15206f955e489e6fc329db1e3e86802ae41b73cbc9867936a8b1d71e2292bee9",
+      "source_seed": 81103,
+      "selection": {
+        "epoch": 3,
+        "source": "/workspace/cx/research_round3/finetune/lambda_0.01_s81103/epoch3.pt",
+        "mean": 0.6995382980829675
+      }
+    },
+    {
+      "path": "finetune/lambda_0.1_s81103",
+      "fit_count": 624,
+      "last_epoch": 3,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "head_only": false,
+      "checkpoint": "/workspace/cx/research_round3/finetune/lambda_0.1_s81103/epoch3.pt",
+      "checkpoint_sha256": "d8c0dd0736aff65752537bf161d32774c7b6f3f66c664c6b7061d1bf8a40ff48",
+      "source_seed": 81103,
+      "selection": {
+        "epoch": 3,
+        "source": "/workspace/cx/research_round3/finetune/lambda_0.1_s81103/epoch3.pt",
+        "mean": 0.699518733675188
+      }
+    },
+    {
+      "path": "finetune/lambda_0_s81103",
+      "fit_count": 624,
+      "last_epoch": 3,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "head_only": false,
+      "checkpoint": "/workspace/cx/research_round3/finetune/lambda_0_s81103/epoch3.pt",
+      "checkpoint_sha256": "82347ec8882e7f1a0c02727f9f0b7ee53746a6cebaf5dbe55e5d3b384c7bc5ce",
+      "source_seed": 81103,
+      "selection": {
+        "epoch": 3,
+        "source": "/workspace/cx/research_round3/finetune/lambda_0_s81103/epoch3.pt",
+        "mean": 0.6987332571758885
+      }
+    },
+    {
+      "path": "finetune/lambda_1_s81103",
+      "fit_count": 624,
+      "last_epoch": 3,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "head_only": false,
+      "checkpoint": "/workspace/cx/research_round3/finetune/lambda_1_s81103/epoch3.pt",
+      "checkpoint_sha256": "6dd656a8b4d4dc718a13d1ad43f81dabb30daf3054814f98f8ef6d9dedf7452d",
+      "source_seed": 81103,
+      "selection": {
+        "epoch": 3,
+        "source": "/workspace/cx/research_round3/finetune/lambda_1_s81103/epoch3.pt",
+        "mean": 0.6991107394044845
+      }
+    },
+    {
+      "path": "finetune/refit_LE8TM_s700/lambda_0_s81103",
+      "fit_count": 936,
+      "last_epoch": 3,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "head_only": false,
+      "checkpoint": "/workspace/cx/research_round3/finetune/refit_LE8TM_s700/lambda_0_s81103/epoch3.pt",
+      "checkpoint_sha256": "1cc4037ccaeba0ae9398581a296b145f15913ec079af8df409ef1a2c64cc9cef",
+      "source_seed": 81103,
+      "selection": {
+        "epoch": 3,
+        "source": "/workspace/cx/research_round3/finetune/refit_LE8TM_s700/lambda_0_s81103/epoch3.pt",
+        "mean": 0.7121217293407138,
+        "fixed_before_replication": true
+      }
+    },
+    {
+      "path": "finetune/refit_LE8TM_s800/lambda_0_s91103",
+      "fit_count": 936,
+      "last_epoch": 3,
+      "source": "/workspace/cx/runs/LE8TM_s800_last.pt",
+      "head_only": false,
+      "checkpoint": "/workspace/cx/research_round3/finetune/refit_LE8TM_s800/lambda_0_s91103/epoch3.pt",
+      "checkpoint_sha256": "3f86b5bad3834ae3bea4d1c15f59928325367ffd0e33b874fb540b17e358a478",
+      "source_seed": 91103,
+      "selection": {
+        "epoch": 3,
+        "source": "/workspace/cx/research_round3/finetune/refit_LE8TM_s800/lambda_0_s91103/epoch3.pt",
+        "mean": 0.7103901480289025,
+        "fixed_before_replication": true
+      }
+    },
+    {
+      "path": "finetune/refit_headonly_LE8TM_s700/lambda_0_s81103",
+      "fit_count": 936,
+      "last_epoch": 3,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "head_only": true,
+      "checkpoint": "/workspace/cx/research_round3/finetune/refit_headonly_LE8TM_s700/lambda_0_s81103/epoch3.pt",
+      "checkpoint_sha256": "6039104068a78a92b5059bc9677735eb42cfee052b58e4f10b45dd29cfa479c2",
+      "source_seed": 81103,
+      "selection": {
+        "epoch": 3,
+        "source": "/workspace/cx/research_round3/finetune/refit_headonly_LE8TM_s700/lambda_0_s81103/epoch3.pt",
+        "mean": 0.7006988231424692,
+        "fixed_before_replication": true
+      }
+    },
+    {
+      "path": "finetune/refit_headonly_LE8TM_s800/lambda_0_s91103",
+      "fit_count": 936,
+      "last_epoch": 3,
+      "source": "/workspace/cx/runs/LE8TM_s800_last.pt",
+      "head_only": true,
+      "checkpoint": "/workspace/cx/research_round3/finetune/refit_headonly_LE8TM_s800/lambda_0_s91103/epoch3.pt",
+      "checkpoint_sha256": "e9a8309a0f69af1bf3bd3f94e37eefa7a119d46c2c05fc809e2fabc6d4980be9",
+      "source_seed": 91103,
+      "selection": {
+        "epoch": 3,
+        "source": "/workspace/cx/research_round3/finetune/refit_headonly_LE8TM_s800/lambda_0_s91103/epoch3.pt",
+        "mean": 0.6992660501891481,
+        "fixed_before_replication": true
+      }
+    },
+    {
+      "path": "finetune/replica_LE8TM_s800/lambda_0.01_s91103",
+      "fit_count": 624,
+      "last_epoch": 3,
+      "source": "/workspace/cx/runs/LE8TM_s800_last.pt",
+      "head_only": false,
+      "checkpoint": "/workspace/cx/research_round3/finetune/replica_LE8TM_s800/lambda_0.01_s91103/epoch3.pt",
+      "checkpoint_sha256": "24868d3b81ae72cd8ecb5c6408862f077cb0f5c5b57330964ab85718199370d2",
+      "source_seed": 91103,
+      "selection": {
+        "epoch": 3,
+        "source": "/workspace/cx/research_round3/finetune/replica_LE8TM_s800/lambda_0.01_s91103/epoch3.pt",
+        "mean": 0.697462051449024,
+        "fixed_before_replication": true
+      }
+    },
+    {
+      "path": "finetune/replica_LE8TM_s800/lambda_0_s91103",
+      "fit_count": 624,
+      "last_epoch": 3,
+      "source": "/workspace/cx/runs/LE8TM_s800_last.pt",
+      "head_only": false,
+      "checkpoint": "/workspace/cx/research_round3/finetune/replica_LE8TM_s800/lambda_0_s91103/epoch3.pt",
+      "checkpoint_sha256": "3d185aa111a24db4240f2104a273af980ac5f512d4506f8c0ccb17fa765fd09a",
+      "source_seed": 91103,
+      "selection": {
+        "epoch": 3,
+        "source": "/workspace/cx/research_round3/finetune/replica_LE8TM_s800/lambda_0_s91103/epoch3.pt",
+        "mean": 0.6964621737047656,
+        "fixed_before_replication": true
+      }
+    },
+    {
+      "path": "global_correlation/alpha_0.001_anchor0.01_s81103_LE8TM_s700_last",
+      "fit_count": 624,
+      "last_epoch": 3,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "head_only": false,
+      "checkpoint": "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0.01_s81103_LE8TM_s700_last/epoch3.pt",
+      "checkpoint_sha256": "06c3027e9c3be034075001fc2c314e18401934c4eb2112c0368879da9a6c5c1b",
+      "source_seed": 81103,
+      "selection": {
+        "epoch": 3,
+        "source": "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0.01_s81103_LE8TM_s700_last/epoch3.pt",
+        "mean": 0.6997302081044855,
+        "fixed_without_second_stage_selection": true
+      }
+    },
+    {
+      "path": "global_correlation/alpha_0.001_anchor0.01_s81103_LE8TM_s700_last_allv1",
+      "fit_count": 936,
+      "last_epoch": 3,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "head_only": false,
+      "checkpoint": "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0.01_s81103_LE8TM_s700_last_allv1/epoch3.pt",
+      "checkpoint_sha256": "8a876c2731509cc20ab86fbb340204c63fb92c66db7075e61d4cf10502976b0c",
+      "source_seed": 81103,
+      "selection": {
+        "epoch": 3,
+        "source": "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0.01_s81103_LE8TM_s700_last_allv1/epoch3.pt",
+        "mean": 0.7056229705252619,
+        "fixed_without_second_stage_selection": true
+      }
+    },
+    {
+      "path": "global_correlation/alpha_0.001_anchor0.01_s91103_LE8TM_s800_last",
+      "fit_count": 624,
+      "last_epoch": 3,
+      "source": "/workspace/cx/runs/LE8TM_s800_last.pt",
+      "head_only": false,
+      "checkpoint": "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0.01_s91103_LE8TM_s800_last/epoch3.pt",
+      "checkpoint_sha256": "08540b231c96b7ad57c12c86c9ac71d361c2640acb778972f497d629ce2649c8",
+      "source_seed": 91103,
+      "selection": {
+        "epoch": 3,
+        "source": "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0.01_s91103_LE8TM_s800_last/epoch3.pt",
+        "mean": 0.6978554264020058,
+        "fixed_without_second_stage_selection": true
+      }
+    },
+    {
+      "path": "global_correlation/alpha_0.001_anchor0.01_s91103_LE8TM_s800_last_allv1",
+      "fit_count": 936,
+      "last_epoch": 3,
+      "source": "/workspace/cx/runs/LE8TM_s800_last.pt",
+      "head_only": false,
+      "checkpoint": "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0.01_s91103_LE8TM_s800_last_allv1/epoch3.pt",
+      "checkpoint_sha256": "58d8e9d7dfec22b393ee71a4fec7e0b360514353f2c5c72941f436eb5f0e1882",
+      "source_seed": 91103,
+      "selection": {
+        "epoch": 3,
+        "source": "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0.01_s91103_LE8TM_s800_last_allv1/epoch3.pt",
+        "mean": 0.7039477471700848,
+        "fixed_without_second_stage_selection": true
+      }
+    },
+    {
+      "path": "global_correlation/alpha_0.001_anchor0_s81103_LE8TM_s700_last_allv1",
+      "fit_count": 936,
+      "last_epoch": 3,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "head_only": false,
+      "checkpoint": "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0_s81103_LE8TM_s700_last_allv1/epoch3.pt",
+      "checkpoint_sha256": "d1fcfbabe5a7f7d74708e77c2c06ec3f7295f13eb9b2f2db97a2b8281a125d16",
+      "source_seed": 81103,
+      "selection": {
+        "epoch": 3,
+        "source": "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0_s81103_LE8TM_s700_last_allv1/epoch3.pt",
+        "mean": 0.7123489400824252,
+        "fixed_without_second_stage_selection": true
+      }
+    },
+    {
+      "path": "global_correlation/alpha_0.001_anchor0_s91103_LE8TM_s800_last",
+      "fit_count": 624,
+      "last_epoch": 3,
+      "source": "/workspace/cx/runs/LE8TM_s800_last.pt",
+      "head_only": false,
+      "checkpoint": "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0_s91103_LE8TM_s800_last/epoch3.pt",
+      "checkpoint_sha256": "9699587a7c43c318930e70839f1639ab7daeca472d59b32d5160d7af46d00366",
+      "source_seed": 91103,
+      "selection": {
+        "epoch": 3,
+        "source": "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0_s91103_LE8TM_s800_last/epoch3.pt",
+        "mean": 0.697312632874421,
+        "fixed_without_second_stage_selection": true
+      }
+    },
+    {
+      "path": "global_correlation/alpha_0.001_anchor0_s91103_LE8TM_s800_last_allv1",
+      "fit_count": 936,
+      "last_epoch": 3,
+      "source": "/workspace/cx/runs/LE8TM_s800_last.pt",
+      "head_only": false,
+      "checkpoint": "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0_s91103_LE8TM_s800_last_allv1/epoch3.pt",
+      "checkpoint_sha256": "bd0d0a699601cf8f7890950d6ec5d7aba0344cccd724e0bb38fc77267500a2d5",
+      "source_seed": 91103,
+      "selection": {
+        "epoch": 3,
+        "source": "/workspace/cx/research_round3/global_correlation/alpha_0.001_anchor0_s91103_LE8TM_s800_last_allv1/epoch3.pt",
+        "mean": 0.7104983940023858,
+        "fixed_without_second_stage_selection": true
+      }
+    },
+    {
+      "path": "global_correlation/alpha_0.001_s81103",
+      "fit_count": 624,
+      "last_epoch": 3,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "head_only": false,
+      "checkpoint": "/workspace/cx/research_round3/global_correlation/alpha_0.001_s81103/epoch3.pt",
+      "checkpoint_sha256": "cfe387736ce5a97928d8e3fb51b8b1581b44266739040484a9b33237fd24e7e2",
+      "source_seed": 81103,
+      "selection": {
+        "epoch": 3,
+        "source": "/workspace/cx/research_round3/global_correlation/alpha_0.001_s81103/epoch3.pt",
+        "mean": 0.6994946077047428
+      }
+    },
+    {
+      "path": "global_correlation/alpha_0.01_s81103",
+      "fit_count": 624,
+      "last_epoch": 3,
+      "source": "/workspace/cx/runs/LE8TM_s700_last.pt",
+      "head_only": false,
+      "checkpoint": "/workspace/cx/research_round3/global_correlation/alpha_0.01_s81103/epoch3.pt",
+      "checkpoint_sha256": "12c3489eb2fbfa874f38ee5006b2add14d18bf0bf23e160ec9159090f299b325",
+      "source_seed": 81103,
+      "selection": {
+        "epoch": 3,
+        "source": "/workspace/cx/research_round3/global_correlation/alpha_0.01_s81103/epoch3.pt",
+        "mean": 0.6994812752188015
+      }
+    }
+  ]
+}

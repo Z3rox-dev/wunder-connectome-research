@@ -1,0 +1,55 @@
+STE8_s96         V2 all 0.6919 | r0 0.8201 r1 0.7794 r2 0.7359 r3 0.4327
+STE8_s197        V2 all 0.6916 | r0 0.8209 r1 0.7789 r2 0.7366 r3 0.4311
+STE8_s300        V2 all 0.6923 | r0 0.8205 r1 0.7797 r2 0.7365 r3 0.4335
+STE8_s400        V2 all 0.6922 | r0 0.8207 r1 0.7791 r2 0.7374 r3 0.4332
+STE8LR_s96       V2 all 0.6923 | r0 0.8185 r1 0.7790 r2 0.7357 r3 0.4365
+STE8LR_s197      V2 all 0.6924 | r0 0.8191 r1 0.7788 r2 0.7349 r3 0.4366
+STE8LR_s300      V2 all 0.6922 | r0 0.8186 r1 0.7796 r2 0.7355 r3 0.4355
+Traceback (most recent call last):
+  File "/workspace/cx/plots/v2abs.py", line 19, in <module>
+    P = np.load(f)['v'].astype(np.float32); q = [wp(g, P) for g in G]
+        ^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 471, in load
+    ret = NpzFile(fid, own_fid=own_fid, allow_pickle=allow_pickle,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 197, in __init__
+    _zip = zipfile_factory(fid)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 112, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/zipfile/__init__.py", line 1371, in __init__
+    self._RealGetContents()
+  File "/venv/main/lib/python3.12/zipfile/__init__.py", line 1438, in _RealGetContents
+    raise BadZipFile("File is not a zip file")
+zipfile.BadZipFile: File is not a zip file
+STE8_s197+STE8_s96             V2 all 0.6922 | r0 0.8212 r1 0.7798 r2 0.7370 r3 0.4323
+STE8_s197+STE8_s300            V2 all 0.6924 | r0 0.8213 r1 0.7799 r2 0.7373 r3 0.4327
+STE8_s197+STE8_s400            V2 all 0.6924 | r0 0.8215 r1 0.7796 r2 0.7378 r3 0.4325
+STE8_s300+STE8_s96             V2 all 0.6925 | r0 0.8209 r1 0.7802 r2 0.7370 r3 0.4336
+STE8_s300+STE8_s400            V2 all 0.6927 | r0 0.8212 r1 0.7800 r2 0.7378 r3 0.4338
+STE8_s400+STE8_s96             V2 all 0.6925 | r0 0.8211 r1 0.7799 r2 0.7375 r3 0.4334
+STE8_s96+STE8LR_s96            V2 all 0.6931 | r0 0.8205 r1 0.7804 r2 0.7373 r3 0.4359
+STE8_s96+STE8LR_s197           V2 all 0.6932 | r0 0.8207 r1 0.7803 r2 0.7370 r3 0.4360
+STE8_s96+STE8LR_s300           V2 all 0.6930 | r0 0.8206 r1 0.7807 r2 0.7371 r3 0.4355
+Traceback (most recent call last):
+  File "/workspace/cx/plots/v2ens.py", line 9, in <module>
+    P = sum(np.load(f)['v'].astype(np.float32) for f in fs) / len(fs); q = [wp(g, P) for g in G]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/plots/v2ens.py", line 9, in <genexpr>
+    P = sum(np.load(f)['v'].astype(np.float32) for f in fs) / len(fs); q = [wp(g, P) for g in G]
+            ^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 471, in load
+    ret = NpzFile(fid, own_fid=own_fid, allow_pickle=allow_pickle,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 197, in __init__
+    _zip = zipfile_factory(fid)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 112, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/zipfile/__init__.py", line 1371, in __init__
+    self._RealGetContents()
+  File "/venv/main/lib/python3.12/zipfile/__init__.py", line 1438, in _RealGetContents
+    raise BadZipFile("File is not a zip file")
+zipfile.BadZipFile: File is not a zip file

@@ -1,0 +1,42 @@
+DERIVAZIONE PEARSON PESATA E COPERTURA PREESISTENTE
+9 novembre2026. Derivazione algebrica indipendente; nessun nuovo training o test modello.
+
+Per un target, y=clip(label,−2,2), p=clip(pred,−2,2), w fissato rispetto ai parametri. A train w=(.1+pm)|y| dopo warmup99; a valutazione w=is_scored|y|. La differenza fra queste popolazioni è intenzionale nella ricetta, non viene rimossa cambiando lo stimatore del gradiente.
+
+S=sum_i w_i; mu_y=sum(w*y)/S; mu_p=sum(w*p)/S.
+V_y=sum(w*(y−mu_y)^2)/S; V_p=sum(w*(p−mu_p)^2)/S.
+C=sum(w*(y−mu_y)*(p−mu_p))/S; rho=C/sqrt(V_y V_p).
+
+d(−rho)/dp_i = (w_i/S) [rho*(p_i−mu_p)/V_p − (y_i−mu_y)/sqrt(V_y V_p)].
+
+La media dei due target aggiunge un fattore1/2. La derivata rispetto alla previsione non clippata è moltiplicata per il Jacobiano del clamp, nullo fuori[−2,2]. I punti esattamente agli estremi seguono la convenzione dell'autodiff. Varianze nulle richiedono stabilizzazione e non vanno confuse con il caso non degenere della formula.
+
+Con coefficienti corretti e DETACH, una pseudo-loss per osservazione è
+phi_i = w_i/Z * [ .5*rho/V_p*(p_i−mu_p)^2 − (y_i−mu_y)/sqrt(V_y V_p)*(p_i−mu_p) ],
+dove Z=E_uniforme_righe[w]=S/N.
+Il gradiente di mean_i(phi_i), con N righe, coincide esattamente con quello di−rho. Il valore numerico della pseudo-loss non è la Pearson e non deve essere usato per confrontare checkpoint.
+
+Momenti da memorizzare per target, prima di fare rapporti:
+E[w], E[wy], E[wp], E[wy²], E[wp²], E[wyp].
+Ricostruire medie/varianze/covarianza da questi sei numeri. Fare EMA di varianze già centrate nel singolo blocco perderebbe la componente fra blocchi. E[w], E[wy], E[wy²] sono fissi se dataset, pesi e sampling non cambiano; i tre momenti contenenti p cambiano con la rete.
+
+Sampling: sotto campionamento uniforme di righe o blocchi di pari dimensione, usare mean_batch(w*phi_without_w)/Zglobale. NON dividere per sum_batch(w): crea un altro rapporto casuale, modifica il contributo relativo dei blocchi e reintroduce bias. Per blocchi di lunghezza diversa l'aggregazione esatta usa n_batch/N; il primo chunk con99pesi zero conserva il numero reale di righe se Z è definito su tutte le righe. L'implementazione e il refresh devono usare la stessa convenzione.
+
+Target e class weights: sono due Pearson distinte mediate, quindi due masseZ distinte. Sostituire w_k con |y0|+|y1| cambia la popolazione; sostituire i pesi perregime cambia il rischio. Se si sovracampionano gruppi bisogna correggere la probabilità d'inclusione, non normalizzare ogni gruppo a massa1 automaticamente. La CE della ricetta ordinaria ha peso maschera condiviso e nessun |y|; ciò è coerente con stimare una distribuzione non inclinata e leggere il rapporto. Una CE inclinata richiede lettura coerente: quella prova è già nel round2.
+
+EMA: coefficienti dalla stima precedente, aggiornamento dei momenti con predizioni detach dopo aver costruito la loss; refresh a rete corrente limita staleness. Nessuna EMA finita è esattamente il gradiente della popolazione corrente mentre cambiano i parametri. Le assunzioni teoriche di tracking e i campioni indipendenti non sono garantiti dai20chunk consecutivi di una stessa coorte. Stato TBPTT e detach introducono un'altra approssimazione, distinta dai momenti.
+
+CONFRONTO CON CODICE/STORIA
+1. common.wcorr_loss usa tutti i momenti del chunk: gradiente esatto di quella loss, non della Pearson dell'intero training.
+2. train.py --gmom usa medie EMA, ma covarianza e varianze ancora locali. Non realizza la formula globale.
+3. research_round3/global_correlation/global_loss.py REALIZZA la formula sopra, con sei raw moments per riga, Zglobale e detach. La mia prima ipotesi di novità era quindi errata: il registro principale non elencava questa campagna.
+4. Test preesistente: research_round3/global_correlation/verify_gradient.py e gradient_verification.json; errorefloat64 riportato6.94e−17, include blocchi diseguali, peso zero e clipping. Non rieseguito perché ripetere la stessa identità non aggiungerebbe evidenza utile.
+5. Training già svolto: due parent solo-train, adattamento suV1 con maschera+.1, alpha .001/.01 e refresh a ogni epoca. La confermaV2 non migliora in modo robusto il blend contro fullFT. LDM MSE+CE senzaPearson era già nullo: ulteriore controindizio.
+
+SONDA EVENTUALE RESIDUA, NON ESEGUITA
+Se root volesse valutare il diverso stadio KD0 da inizializzazione, usare cachehold400 e train_pm per misurare a parametri fissi: gradiente rispetto alle predizioni con momenti esatti su tuttohold, concatenazione dei gradienti delle losschunk16×1000, gmom con medie globali esatte, momenti completi con massa globale, e momenti completi con massa minibatch (controllo errato). Report cosine e relativeerror dopo ottimale riscalamento globale; permutare le coorti e confrontare righe mescolate soltanto come diagnosi della dipendenza. Questo non è un gradiente rispetto ai pesi: senza Jacobiano del modello non può dimostrare che il training migliora. I cache storici hanno precisione/segmentazione nota; non usare il confronto per scegliere pesi o leggere un delta score. Nessun motivo attuale per ripetere l'intero fine-tuning round3.
+
+Fonti metodologiche primarie:
+https://arxiv.org/html/2610.38171v2 (B2P-Corr,§§3–5 eappendiceC)
+https://arxiv.org/pdf/1411.3803 (SCGD,§2 Algoritmo1 eassunzioni)
+La derivazione pesata sopra è algebrica e specifica della pipeline; non si attribuisce al paper una prova di guadagno su questa gara.

@@ -1,0 +1,29 @@
+{
+  "applied": false,
+  "gpu_used": false,
+  "pytorch_imported": false,
+  "checks": [
+    "legacy core default prediction dispatch remains autocast enabled",
+    "legacy helper control default amp=True and explicit override pass",
+    "legacy helper control default amp=False and explicit override pass",
+    "legacy helper frontend default amp=True and explicit override pass",
+    "legacy helper frontend default amp=False and explicit override pass",
+    "legacy helper full default amp=True and explicit override pass",
+    "legacy helper full default amp=False and explicit override pass",
+    "native core default prediction dispatch remains autocast enabled",
+    "native amp=False disables autocast",
+    "native helper control default amp=True and explicit override pass",
+    "native helper control default amp=False and explicit override pass",
+    "native helper frontend default amp=True and explicit override pass",
+    "native helper frontend default amp=False and explicit override pass",
+    "native helper full default amp=True and explicit override pass",
+    "native helper full default amp=False and explicit override pass",
+    "legacy train wrapper dispatch with eval amp=True passes",
+    "legacy train wrapper dispatch with eval amp=False passes",
+    "native train wrapper dispatch with eval amp=True passes",
+    "native train wrapper dispatch with eval amp=False passes",
+    "all four live files unchanged; staged hashes match proposal"
+  ],
+  "count": 20,
+  "limitations": "Uses NumPy tensors and a recording autocast stub; real GPU dtype/parity check remains due after jobs finish."
+}

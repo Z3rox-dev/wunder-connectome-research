@@ -1,0 +1,251 @@
+baseline v2 minGRU
+baseline v2 LRU
+baseline v2 TCN
+infer confirmation4096_s71103 delta_frozen 0 of 937 seconds 0.8
+infer confirmation4096_s71103 delta_frozen 128 of 937 seconds 4.9
+infer confirmation4096_s71103 delta_frozen 256 of 937 seconds 9.2
+infer confirmation4096_s71103 delta_frozen 384 of 937 seconds 13.4
+infer confirmation4096_s71103 delta_frozen 512 of 937 seconds 17.6
+infer confirmation4096_s71103 delta_frozen 640 of 937 seconds 21.8
+infer confirmation4096_s71103 delta_frozen 768 of 937 seconds 26.0
+infer confirmation4096_s71103 delta_frozen 896 of 937 seconds 30.4
+infer confirmation4096_s71103 mingru_frozen 0 of 937 seconds 0.2
+infer confirmation4096_s71103 mingru_frozen 128 of 937 seconds 3.4
+infer confirmation4096_s71103 mingru_frozen 256 of 937 seconds 6.7
+infer confirmation4096_s71103 mingru_frozen 384 of 937 seconds 9.9
+infer confirmation4096_s71103 mingru_frozen 512 of 937 seconds 13.1
+infer confirmation4096_s71103 mingru_frozen 640 of 937 seconds 16.3
+infer confirmation4096_s71103 mingru_frozen 768 of 937 seconds 19.5
+infer confirmation4096_s71103 mingru_frozen 896 of 937 seconds 22.7
+infer confirmation4096_s71103 mingru256_frozen 0 of 937 seconds 0.1
+infer confirmation4096_s71103 mingru256_frozen 128 of 937 seconds 3.4
+infer confirmation4096_s71103 mingru256_frozen 256 of 937 seconds 6.7
+infer confirmation4096_s71103 mingru256_frozen 384 of 937 seconds 9.9
+infer confirmation4096_s71103 mingru256_frozen 512 of 937 seconds 13.2
+infer confirmation4096_s71103 mingru256_frozen 640 of 937 seconds 16.4
+infer confirmation4096_s71103 mingru256_frozen 768 of 937 seconds 19.6
+infer confirmation4096_s71103 mingru256_frozen 896 of 937 seconds 22.9
+{
+  "split": "v2",
+  "selection": {
+    "delta": {
+      "route": "global",
+      "alpha": 0.025,
+      "score": [
+        0.6957071703177643,
+        0.6992099564453205
+      ],
+      "mean": 0.6974585633815424
+    },
+    "mingru": {
+      "route": "global",
+      "alpha": 0.0,
+      "score": [
+        0.695730133003866,
+        0.6991620948003353
+      ],
+      "mean": 0.6974461139021007
+    },
+    "mingru256": {
+      "route": "global",
+      "alpha": 0.0,
+      "score": [
+        0.695730133003866,
+        0.6991620948003353
+      ],
+      "mean": 0.6974461139021007
+    }
+  },
+  "scores": {
+    "static": [
+      0.6862636914604325,
+      0.6952906535861434
+    ],
+    "delta_blend": [
+      0.6863205645159897,
+      0.6953624281811461
+    ],
+    "delta_alone": [
+      0.6756571256863796,
+      0.6878934369143204
+    ],
+    "mingru_blend": [
+      0.6862636914604325,
+      0.6952906535861434
+    ],
+    "mingru_alone": [
+      0.6746011264458659,
+      0.6896581782280219
+    ],
+    "mingru256_blend": [
+      0.6862636914604325,
+      0.6952906535861434
+    ],
+    "mingru256_alone": [
+      0.6762596299283881,
+      0.6893191977851587
+    ]
+  },
+  "comparisons": {
+    "delta_blend__minus__static": {
+      "delta": 6.432382527987723e-05,
+      "paired_sequence_ci95": [
+        -4.700876661761777e-06,
+        0.00013332174992266855
+      ]
+    },
+    "mingru_blend__minus__static": {
+      "delta": 0.0,
+      "paired_sequence_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "delta_blend__minus__mingru_blend": {
+      "delta": 6.432382527987723e-05,
+      "paired_sequence_ci95": [
+        -2.946745466431144e-06,
+        0.00013372524396004505
+      ]
+    },
+    "mingru256_blend__minus__static": {
+      "delta": 0.0,
+      "paired_sequence_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "delta_blend__minus__mingru256_blend": {
+      "delta": 6.432382527987723e-05,
+      "paired_sequence_ci95": [
+        -4.85303898157402e-06,
+        0.00013271138068987333
+      ]
+    }
+  },
+  "by_regime": {
+    "0": {
+      "static": [
+        0.8150823677436415,
+        0.8200019934081615
+      ],
+      "delta_blend": [
+        0.8149918724424027,
+        0.8199981695604218
+      ],
+      "delta_alone": [
+        0.7968661520986142,
+        0.8112362434672034
+      ],
+      "mingru_blend": [
+        0.8150823677436415,
+        0.8200019934081615
+      ],
+      "mingru_alone": [
+        0.7905442025087429,
+        0.8132590179400236
+      ],
+      "mingru256_blend": [
+        0.8150823677436415,
+        0.8200019934081615
+      ],
+      "mingru256_alone": [
+        0.796449400995144,
+        0.8139380858411049
+      ]
+    },
+    "1": {
+      "static": [
+        0.7748341073932635,
+        0.7812585993590954
+      ],
+      "delta_blend": [
+        0.7749170290432628,
+        0.7814112095524255
+      ],
+      "delta_alone": [
+        0.7674480980748579,
+        0.7754457724287455
+      ],
+      "mingru_blend": [
+        0.7748341073932635,
+        0.7812585993590954
+      ],
+      "mingru_alone": [
+        0.7672478678235859,
+        0.7750648557383375
+      ],
+      "mingru256_blend": [
+        0.7748341073932635,
+        0.7812585993590954
+      ],
+      "mingru256_alone": [
+        0.7682286683581642,
+        0.7750199510396779
+      ]
+    },
+    "2": {
+      "static": [
+        0.7319144033896483,
+        0.7387585326678977
+      ],
+      "delta_blend": [
+        0.7320008361380248,
+        0.7388278574889628
+      ],
+      "delta_alone": [
+        0.7244423407319428,
+        0.7277395736523136
+      ],
+      "mingru_blend": [
+        0.7319144033896483,
+        0.7387585326678977
+      ],
+      "mingru_alone": [
+        0.7249464821274233,
+        0.7297050954497514
+      ],
+      "mingru256_blend": [
+        0.7319144033896483,
+        0.7387585326678977
+      ],
+      "mingru256_alone": [
+        0.7263446840928232,
+        0.7315113645119501
+      ]
+    },
+    "3": {
+      "static": [
+        0.43417828968220606,
+        0.43410073318818854
+      ],
+      "delta_blend": [
+        0.4343720476437196,
+        0.43425533951116047
+      ],
+      "delta_alone": [
+        0.42186579479902325,
+        0.42294126223512274
+      ],
+      "mingru_blend": [
+        0.43417828968220606,
+        0.43410073318818854
+      ],
+      "mingru_alone": [
+        0.42515213337819063,
+        0.4270342967596264
+      ],
+      "mingru256_blend": [
+        0.43417828968220606,
+        0.43410073318818854
+      ],
+      "mingru256_alone": [
+        0.4236429233186537,
+        0.42423760527415816
+      ]
+    }
+  },
+  "bootstrap": "3000 paired whole-sequence draws, conditional on frozen V1 choices",
+  "metric": "global clipped +/-2 weighted Pearson, abs(clipped y), true valid_m, mean2targets",
+  "caveat": "V1 scores and confidence intervals are selection/in-sample diagnostics, not held-out evidence; V2 is historically reused but excluded from this fit/selection."
+}

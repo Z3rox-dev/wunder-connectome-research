@@ -1,0 +1,63 @@
+AMBIENTE DAE REMOTO ISOLATO — 9 NOVEMBRE 2026
+
+Destinazione autorizzata: istanza esistente 57067954, label wnn-ours.
+SSH: ssh -o BatchMode=yes -o StrictHostKeyChecking=yes -p35988 root@ssh6.vast.ai
+Nessun nuovo noleggio, modifica driver, scrittura nel vecchio /workspace/cx,
+training o test GPU autorizzato da questo documento.
+
+Scelta: clone selettivo byte-identico da /venv/main locale, evitando una nuova
+risoluzione delle dipendenze. Prefix remoto /workspace/cx_lit_dae_nov09_env.
+Comprende Python 3.12.14, libreria standard/header/runtime native, Torch
+2.14.0+cu130, Triton 3.8.0, NumPy 2.5.3, SciPy 1.18.1, 33 distribuzioni con
+closure CUDA. clone_manifest.json registra 20.180 file/link e 6.239.635.317 byte
+regolari prima del supervisor. Tutti i link sono relativi; bytecode escluso.
+
+Hardware verificato senza operazioni CUDA: RTX4090, driver615.71.09, CUDA UMD13.4.
+La glibc remota è2.35 contro2.39 locale. L'interprete copiato richiede al massimo
+GLIBC2.17; l'import CPU effettivo delle estensioni è verificato nel report finale.
+Il report non è una certificazione della parità GPU: quella richiede lo smoke
+scientifico separato coordinato da root/evaluation_audit.
+
+Comandi riproducibili locali:
+/venv/main/bin/python handoff/literature_nov09/remote_setup/prepare_clone.py
+rsync -a -r --compress --compress-choice=zstd --compress-level=1 --info=stats2 --files-from=handoff/literature_nov09/remote_setup/clone_files.txt -e 'ssh -o BatchMode=yes -o StrictHostKeyChecking=yes -p35988' /venv/main/ root@ssh6.vast.ai:/workspace/cx_lit_dae_nov09_env/
+
+Artefatti della preparazione sono trasferiti sotto env/provenance/:
+clone_manifest.json, verify_clone.py, supervisord.conf, install_supervisor.sh,
+supervisor-4.3.0-py2.py3-none-any.whl. Il wheel supervisor è scaricato da PyPI
+con pip download --no-deps supervisor==4.3.0; l'installazione remota è offline.
+
+Comando remoto di verifica, senza CUDA:
+PYTHONNOUSERSITE=1 LD_LIBRARY_PATH=/workspace/cx_lit_dae_nov09_env/lib /workspace/cx_lit_dae_nov09_env/bin/python /workspace/cx_lit_dae_nov09_env/provenance/verify_clone.py
+Verifica SHA256/link di tutti i file copiati, versioni, prefix/sys.path, import
+torch/numpy/scipy/triton/ssl e due operazioni CPU. Assert CUDA non inizializzato.
+Output: env/provenance/verified_environment.json e copia locale omonima.
+Richiede status PASS; il report e clone_manifest devono essere bloccati dal
+manifest logistico prima di qualsiasi training remoto.
+
+Invocazione Python supportata:
+PYTHONNOUSERSITE=1 LD_LIBRARY_PATH=/workspace/cx_lit_dae_nov09_env/lib /workspace/cx_lit_dae_nov09_env/bin/python ...
+Le console-script copiate delle librerie possono mantenere shebang /venv/main:
+non usarle; usare il Python esplicito con -m (pip, torch.distributed.run, ecc.).
+Gli script supervisor installati offline hanno invece il prefix remoto corretto.
+
+Supervisor separato, nessuna porta TCP o processo di training avviato dal setup:
+/workspace/cx_lit_dae_nov09_env/bin/python -m supervisor.supervisord -c /workspace/cx_lit_dae_nov09_env/supervisor/supervisord.conf
+/workspace/cx_lit_dae_nov09_env/bin/python -m supervisor.supervisorctl -c /workspace/cx_lit_dae_nov09_env/supervisor/supervisord.conf status
+Usare anche per questi comandi PYTHONNOUSERSITE=1 e LD_LIBRARY_PATH indicati sopra.
+Socket Unix: env/supervisor/supervisor.sock, permessi0600.
+Config dei programmi futuri: env/supervisor/conf.d/*.conf, inizialmente vuota.
+Log e PID: env/supervisor/. Nessuna modifica /etc/supervisor o servizi esistenti.
+
+Provenienza finale: setup_summary.json, verified_environment.json,
+clone_manifest.json, transfer.log e hash degli script/wheel.
+I dati restano nella directory originale; root li ha verificati separatamente
+con SHA256 integrale (dataset_equivalence.json). Il clone del codice scientifico
+e i controlli contro scritture nella directory originale sono gestiti da
+/root/evaluation_audit, separatamente da questo ambiente.
+
+Nota di completezza: il primo controllo ha trovato assente la sola metadata
+egg-info di setuptools (SOURCES non elencava la propria metadata). Il clone
+è stato integrato con sei file metadata e distutils-precedence.pth, poi
+manifest e verifica integrale rigenerati. Log iniziale conservato; nessuna
+versione di libreria modificata per risolverlo.

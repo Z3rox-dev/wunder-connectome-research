@@ -1,0 +1,39 @@
+DAE — coda preparata, non avviata
+
+Otto modelli, un solo worker. Ordine fissato: per ciascun seme 300, 400, 500, 600,
+prima alpha 0 e poi alpha 1. Nomi LITDAE0_s300 ... LITDAE1_s600. Otto epoche dalla
+stessa inizializzazione per seme; nessun parent, replay, R-Drop o combinazione.
+Ricetta, rumore e decoder sono quelli del PROTOCOL.txt; pool privati e rilascio
+di last_o dopo consumo del decoder, già verificati nello smoke CUDA.
+
+source_lock.json congela codice, statistiche, protocollo, frontend Unmix, valutatore
+e prove QA. I sorgenti matematici corrispondono agli hash dello smoke GPU riuscito.
+Le nuove parti di orchestrazione e guardia sono verificate su CPU; non si dichiara
+di aver eseguito un training completo con il runner. I grandi memmap sono verificati
+per percorso, dimensione, mtime, inode e device; non se ne dichiara un hash integrale.
+
+Il wrapper verifica il lock prima di importare il codice di training. Il runner lo
+ricontrolla prima, durante e dopo ogni job. Rifiuta checkpoint, sidecar, log o stati
+preesistenti. Un solo processo può acquisire runner.lock. Limiti per job: quattro
+ore totali oppure venti minuti senza aggiornamento del log; in caso di errore
+termina soltanto il proprio gruppo figlio e interrompe la coda. Nessun retry automatico.
+--resume salta soltanto job complete/exit 0 con sorgenti e artefatti immutati; gli
+incompleti richiedono revisione esplicita. Non vengono cancellati artefatti.
+
+Dopo ogni training il runner carica best e last su CPU con Net strict=True e
+verifica che non contengano decoder. I pesi ausiliari restano in checkpoints/, con
+alpha e statistiche. Le predizioni usano soltanto runs/LITDAE*.pt.
+
+Controllo CPU, nessun training:
+/venv/main/bin/python handoff/literature_nov09/dae/run_queue.py --prepare
+
+La configurazione cx_literature_dae.conf è pronta ma NON installata né avviata.
+Root può usarla con supervisor quando libera la corsia. Il comando reale è:
+/venv/main/bin/python -u /workspace/cx/handoff/literature_nov09/dae/run_queue.py --run
+
+Valutazione separata: evaluation/evaluate_dae.py è un clone del valutatore R-Drop.
+--prepare usa soltanto CPU e conferma i controlli storici; --predict richiede gli
+otto training complete/exit 0 e il successivo slot GPU di root. Confronto primario
+4 vs 4, più LE8T4 omogeneo, own BF16/export FP32, bs 4/chunk 1000, bootstrap 5000
+con seed fisso. Nessuna selezione di semi, precisione o miscela. Il riferimento
+LE8T8 rimane supplementare ed esplicitamente eterogeneo.

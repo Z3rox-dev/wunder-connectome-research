@@ -1,0 +1,16 @@
+saved /dev/shm/ro_tmp/IPG_n7_y10.pt | w15 = [0.55, 0.45, 0.35, 1.0]
+IPG_n7_y10: done (18s)
+INFER_HOLD_DONE
+INFER_DONE IPG_n7_y10 amp 35s
+OK IPG_n7 08:13:23
+saved /dev/shm/ro_tmp/IPG_n30_y10.pt | w15 = [0.55, 0.45, 0.35, 1.0]
+IPG_n30_y10: done (17s)
+INFER_HOLD_DONE
+INFER_DONE IPG_n30_y10 amp 40s
+OK IPG_n30 08:14:24
+saved /dev/shm/ro_tmp/IPG_n10_y10.pt | w15 = [0.55, 0.45, 0.35, 1.0]
+IPG_n10_y10: done (11s)
+INFER_HOLD_DONE
+INFER_DONE IPG_n10_y10 amp 23s
+OK IPG_n10 08:15:03
+RO11_DONE

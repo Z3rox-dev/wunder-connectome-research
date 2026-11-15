@@ -1,0 +1,28 @@
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 1, "batch": 0, "loss": 3.1930129528045654, "seconds": 6.516123056411743}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 1, "batch": 16, "loss": 3.379079445670633, "seconds": 9.166256189346313}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 1, "batch": 32, "loss": 3.3560911283348545, "seconds": 11.80330514907837}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 1, "batch": 48, "loss": 3.390630795517746, "seconds": 14.438029766082764}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 1, "batch": 64, "loss": 3.411572398956005, "seconds": 17.11940360069275}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 1, "batch": 80, "loss": 3.408301893870036, "seconds": 19.86685562133789}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 1, "batch": 96, "loss": 3.375638037919998, "seconds": 22.61594009399414}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 1, "batch": 112, "loss": 3.390717202214013, "seconds": 25.231064319610596}
+{"completed": {"epoch": 1, "score": [0.6982610465536979, 0.7022573436540372], "mean": 0.7002591951038676, "seconds": 31.40662956237793, "anchor_squared": 0.0}, "lambda": 0.0, "source": "LE8TM_s700_last.pt"}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 2, "batch": 0, "loss": 3.5296985626220705, "seconds": 31.575176239013672}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 2, "batch": 16, "loss": 3.2642395412220675, "seconds": 34.16671109199524}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 2, "batch": 32, "loss": 3.3390252181977935, "seconds": 36.75460958480835}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 2, "batch": 48, "loss": 3.3590774178504943, "seconds": 39.44281888008118}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 2, "batch": 64, "loss": 3.3924557218184836, "seconds": 42.40535235404968}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 2, "batch": 80, "loss": 3.3799433356449926, "seconds": 45.408740758895874}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 2, "batch": 96, "loss": 3.3822652307982297, "seconds": 48.41617226600647}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 2, "batch": 112, "loss": 3.377463119325385, "seconds": 51.467870235443115}
+{"completed": {"epoch": 2, "score": [0.6985800488045711, 0.7023543338377576], "mean": 0.7004671913211644, "seconds": 58.2669358253479, "anchor_squared": 0.0}, "lambda": 0.0, "source": "LE8TM_s700_last.pt"}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 3, "batch": 0, "loss": 3.2845375776290893, "seconds": 58.477792501449585}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 3, "batch": 16, "loss": 3.377810495741227, "seconds": 61.45543456077576}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 3, "batch": 32, "loss": 3.370681211081418, "seconds": 64.47549223899841}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 3, "batch": 48, "loss": 3.3325240976956425, "seconds": 67.47306847572327}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 3, "batch": 64, "loss": 3.3613821066342866, "seconds": 70.82923316955566}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 3, "batch": 80, "loss": 3.348094501907443, "seconds": 74.27976298332214}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 3, "batch": 96, "loss": 3.3637811789807586, "seconds": 77.68803191184998}
+{"lambda": 0.0, "source": "LE8TM_s700_last.pt", "epoch": 3, "batch": 112, "loss": 3.3776447780364385, "seconds": 81.16343188285828}
+{"completed": {"epoch": 3, "score": [0.6987517150651371, 0.7026459312198013], "mean": 0.7006988231424692, "seconds": 88.66657972335815, "anchor_squared": 0.0}, "lambda": 0.0, "source": "LE8TM_s700_last.pt"}
+{"done": 0.0, "source": "LE8TM_s700_last.pt", "selection": {"epoch": 3, "source": "/workspace/cx/research_round3/finetune/refit_headonly_LE8TM_s700/lambda_0_s81103/epoch3.pt", "mean": 0.7006988231424692, "fixed_before_replication": true}, "seconds": 88.67169451713562, "peak_bytes": 304943616}

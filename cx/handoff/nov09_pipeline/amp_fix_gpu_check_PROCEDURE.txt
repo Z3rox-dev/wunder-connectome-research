@@ -1,0 +1,45 @@
+PREPARED CHECK — DO NOT RUN WHILE THE EXPERIMENT QUEUES ARE ACTIVE
+
+1. Finish all 16 N9FP/N9UM/N9MASK/N9IL jobs and any GPU prediction worker.
+   The script refuses to start GPU work if nvidia-smi still lists compute PIDs.
+   It does not stop or wait on any other process.
+
+2. Before applying amp_fix_proposed.diff, copy all four original files into one
+   backup directory, preserving paths relative to /workspace/cx:
+
+      <backup>/train.py
+      <backup>/common.py
+      <backup>/handoff/nov09_pipeline/precision.py
+      <backup>/handoff/nov09_pipeline/train_truefp32.py
+
+   Verify live hashes against amp_fix_proposal_manifest.json. Repeat the patch
+   dry-run and then deliberately apply the reviewed patch after the jobs end.
+
+3. Run the prepared check, substituting the actual mirrored backup path:
+
+   TORCH_NT=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
+     /venv/main/bin/python /workspace/cx/handoff/nov09_pipeline/check_amp_fix_gpu.py \
+     --backup-dir /absolute/path/to/the/mirrored/backup
+
+4. Require status=passed in:
+   /workspace/cx/handoff/nov09_pipeline/amp_fix_gpu_check.json
+
+   It checks:
+   - native predict with the default amp=True is bit-identical to the backup;
+   - native predict amp=False is bit-identical to the original isolated FP32
+     wrapper's inference on four validation sequences (one per regime);
+   - the updated precision helper's control/full modes match native inference;
+   - the real captured GraphStep produces BF16 head/recurrent outputs at amp=1
+     and FP32 outputs at amp=0;
+   - four real fused-AdamW updates with native amp=1 exactly match the backup;
+   - four native amp=0 updates exactly match the old wrapper's graph fix;
+   - the new train_truefp32 source adapter accepts both core versions and keeps
+     CX_EVAL_AMP authoritative.
+
+   No source files, datasets, checkpoint files or supervisor services are changed.
+   All sixteen optimizer updates affect temporary in-memory models only.
+   The script extracts the real GraphStep class; it never starts full training.
+   A failure should be inspected before continuing or advertising the repair.
+
+5. Record flag correctness separately from experiment scores. The check proves
+   the requested precision is used; it does not establish a challenge gain.

@@ -1,0 +1,21 @@
+subset data/fit_r0.npy 1262
+Namespace(name='SPC4_r0b', outdir='/workspace/cx/runs_x', hid=192, layers=3, cell='rglru-H192-k4-c1536-g80', s_hid=48, rk_hid=8, inst_hid=128, um_var=3, odrop=0.03, hz=5, hzt='4,16,64,256', hzg=1.0, hzm=0.5, tdb=1.0, ema=0.98, epochs=5.0, bs=16, chunk=1000, lr=0.0004, wd=0.01, mse=0.1, wcw=1.0, dist=1.0, maskw='data/train_pm.npy', maskfloor=0.1, addvalid='', vrep=0, validonly='', subset='data/fit_r0.npy', nseq=0, teacher='/workspace/tch_oof/ct4/train_tchCT4.npy', kd=30.0, kdreg='1.0,0.75,0.75,2.0', mirror='', pmirror=0.5, mirreg='', init='audit_wl5/STW5CT4N_s96.pt', seed=96, evals=1, save_all_evals=0, amp=1, fast=1, graph=1, max_batches=0) params: 1628051 (decay=1607872, nodecay=20179) nb_steps: 394
+graph: captured first-chunk and continuing-chunk steps
+b 0/394 loss 7.6308 lr 1.84e-05 vram 2.15G t 2.1s
+b 25/394 loss 7.8637 lr 4.00e-04 vram 2.40G t 11.6s
+b 50/394 loss 7.8177 lr 3.93e-04 vram 2.40G t 21.1s
+b 75/394 loss 7.7766 lr 3.78e-04 vram 2.40G t 30.7s
+b 100/394 loss 7.7707 lr 3.55e-04 vram 2.40G t 40.2s
+b 125/394 loss 7.7177 lr 3.26e-04 vram 2.40G t 49.7s
+b 150/394 loss 7.6063 lr 2.90e-04 vram 2.40G t 59.2s
+b 175/394 loss 7.6470 lr 2.51e-04 vram 2.40G t 68.7s
+b 200/394 loss 7.6495 lr 2.10e-04 vram 2.40G t 78.3s
+b 225/394 loss 7.6062 lr 1.68e-04 vram 2.40G t 87.8s
+b 250/394 loss 7.4938 lr 1.28e-04 vram 2.40G t 97.3s
+b 275/394 loss 7.6155 lr 9.05e-05 vram 2.40G t 106.8s
+b 300/394 loss 7.7002 lr 5.81e-05 vram 2.40G t 116.3s
+b 325/394 loss 7.6067 lr 3.19e-05 vram 2.40G t 125.8s
+b 350/394 loss 7.5270 lr 1.32e-05 vram 2.40G t 135.3s
+b 375/394 loss 7.7805 lr 2.58e-06 vram 2.40G t 144.8s
+EVAL {"v1": 0.70826, "v1_t": [0.7078, 0.7087], "v1_all": 0.55436, "v2": 0.70054, "v2_t": [0.6963, 0.7048], "v2_all": 0.55029, "v2_r": [0.82422, 0.78473, 0.74663, 0.45409], "oop_all": 0.70436, "oop_r": [0.81902, 0.78888, 0.75288, 0.46306], "b": 393, "t": 198.2}
+DONE best v1 0.70826

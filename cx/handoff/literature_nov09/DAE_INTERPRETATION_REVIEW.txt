@@ -1,0 +1,98 @@
+DAE — REVIEW INDIPENDENTE DEL REPORT FINALE, 9 NOVEMBRE 2026
+
+Conclusione: nessuna leva positiva dell’ordine +.002 contro LE8T4. La ricostruzione
+peggiora il controllo in tutti e quattro i semi, in entrambe le precisioni;
+l’ensemble candidato perde circa .00146 contro il baseline omogeneo. Il risultato
+è contrario alla formulazione locale provata, senza dimostrare che ogni DAE o
+ogni diversa pesatura della ricostruzione debba fallire. Non sostiene una
+promozione al trasferimento di produzione previsto per un candidato positivo.
+
+V2, media delle quattro predizioni prima della metrica globale:
+
+BF16 — bs4/chunk1000
+alpha0: 0.689920656
+alpha1: 0.688732310
+LE8T4 omogeneo: 0.690192826
+alpha1_vs_alpha0: -0.001188346; IC95 [-0.002686407, +0.000397180]
+alpha1_vs_homogeneous_LE8T4: -0.001460516; IC95 [-0.002964997, +0.000107274]
+alpha0_vs_homogeneous_LE8T4: -0.000272170; IC95 [-0.001115556, +0.000556519]
+alpha1_vs_legacy_LE8T8: -0.001606350; IC95 [-0.003065810, -0.000051655]
+alpha0_vs_legacy_LE8T8: -0.000418004; IC95 [-0.001161963, +0.000322092]
+Delte alpha1-alpha0 per seme: 300: -0.000330543, 400: -0.000673587, 500: -0.001601171, 600: -0.000907419
+
+FP32 senza TF32 — bs4/chunk1000
+alpha0: 0.689680855
+alpha1: 0.688703843
+LE8T4 omogeneo: 0.690159756
+alpha1_vs_alpha0: -0.000977012; IC95 [-0.002340497, +0.000471495]
+alpha1_vs_homogeneous_LE8T4: -0.001455913; IC95 [-0.002880673, +0.000077356]
+alpha0_vs_homogeneous_LE8T4: -0.000478901; IC95 [-0.001309388, +0.000307773]
+alpha1_vs_legacy_LE8T8: -0.001634817; IC95 [-0.003039164, -0.000145730]
+alpha0_vs_legacy_LE8T8: -0.000657805; IC95 [-0.001492930, +0.000173251]
+Delte alpha1-alpha0 per seme: 300: -0.000425277, 400: -0.000394398, 500: -0.001491494, 600: -0.000447188
+
+Interpretazione del controllo: alpha0 ha lo stesso rumore, decoder e percorso
+computazionale di alpha1, con coefficiente della ricostruzione zero. Il contrasto
+alpha1-alpha0 misura quindi l’effetto di attivare questa loss ausiliaria nella
+ricetta fissata; non confonde tale effetto con l’aggiunta del rumore. Alpha0 è
+leggermente sotto LE8T4 in stima puntuale (-.000272 BF16 / -.000479 FP32), ma
+entrambi gli IC95 comprendono zero: non è dimostrato separatamente un danno del
+rumore. Alpha1 peggiora ulteriormente questo controllo e il baseline forte.
+La perdita non è un apparente guadagno contro un controllo indebolito.
+
+Quattro delte individuali negative per precisione danno coerenza direzionale
+fra i semi fissati; non sono otto repliche indipendenti, perché le precisioni
+valutano gli stessi checkpoint e tutti i membri condividono dati e protocollo.
+Gli IC95 alpha1-alpha0 e alpha1-LE8T4 includono zero: non si dichiara una prova
+bilaterale al 95% di peggioramento su questi due confronti. Però non compare
+alcun segnale positivo utile: i limiti superiori candidate-LE8T4 sono +.000107
+BF16 e +.000077 FP32, lontani da +.002 sotto l’incertezza condizionata adottata.
+Questi limiti non sono un vincolo universale su nuove repliche di training.
+ALL-valid e clean737 sono anch’essi negativi contro controllo e LE8T4; non si
+cerca un regime, un seme o una precisione da promuovere dopo il risultato.
+
+Legacy8: alpha1 perde -.001606 BF16 / -.001635 FP32; i relativi IC95 sono
+interamente negativi. Questo resta un confronto supplementare con otto membri,
+shape storica e storage float16, non il confronto omogeneo a quattro membri.
+In particolare il confronto export-legacy8 mescola precisioni. La conclusione
+operativa negativa poggia già sul confronto omogeneo LE8T4. FP32 export non è
+una verifica del kernel C int8 di produzione; nessuna scelta BF16/FP32 è fatta.
+
+Portata scientifica: l’esperimento locale usa un decoder dallo stato ricorrente,
+rumore dopo Feat e ricostruzione delle feature grezze normalizzate con statistiche
+Train fissate. Non è una replica esatta del DAE su immagini di Vincent né del
+network vincitore Jane Street 2020. Il decoder resta escluso dall’inferenza:
+il costo CPU aggiuntivo sarebbe zero, ma ciò non compensa la perdita di qualità.
+Il risultato falsifica l’utilità pratica di questa implementazione e coefficiente
+nella ricetta provata, non l’intera famiglia della ricostruzione ausiliaria.
+
+Provenienza runtime: tutti gli otto training DAE sono stati eseguiti nel clone
+isolato remoto; tutti i confronti di inferenza sono canonici sulla box locale.
+Dati ed ambiente erano verificati prima del lancio; il confronto locale/remoto
+su 40 update aveva parità bit a bit per entrambi gli alpha, stato ed eval inclusi.
+Questo supporta la rilocazione, senza provare determinismo delle intere otto
+epoche. L’archivio operativo finale conferma otto checkpoint importati, sedici
+cache e relativi sidecar validati. Non emerge una differenza di runtime fra i
+bracci che giustifichi scartare il confronto o un seme.
+
+Limiti: bootstrap appaiato su sequenze intere, 5000 repliche, condizionato ai
+modelli e alle scelte fissate; non include tutta la varianza fra training e non
+corregge il riuso storico di V2 o la ricerca multipla. Clean737 è una diagnostica,
+non un holdout nuovo. I checkpoint seguono la selezione V1 già fissata; nessun
+seme, precisione, blend o sottoinsieme è selezionato mediante questi risultati.
+Non è stato duplicato lo scorer: verificata soltanto la coerenza aritmetica delle
+dieci delte V2 con gli ensemble/baseline, delle otto delte individuali con gli
+score dei membri, oltre a quattro semi fissi, due precisioni e sedici predizioni.
+JSON e TXT finali erano entrambi presenti prima della lettura; il produttore ha
+confermato uscita zero del processo e chiusura della validazione. Nessuna GPU
+usata, nessun risultato parziale letto e nessun report/protocollo modificato.
+
+Provenienza dei documenti recensiti:
+dae/evaluation/dae_final.json
+4ceb664802e294c8f4a76f9035edd0faeb9b73a8b5499ba291dab19cbf6940a2
+dae/evaluation/dae_final.txt
+8a2dc052fb90d72fd980ee70bb750837ee4e2360337157d11eb454512ee3467a
+remote_setup/remote_reports/remote_local_smoke_comparison.json
+a5c61f85608272cfec1589e81d51c4f8ae9e7959da53b40b2c5583750a5d0594
+remote_setup/dae_campaign_evaluation_complete.json
+4a1d65c8253e062bc85b2ea973273488896841059b9edc11fc6acd5eb55571f2

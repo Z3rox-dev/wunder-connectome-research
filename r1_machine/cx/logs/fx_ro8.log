@@ -1,0 +1,33 @@
+saved runs_x/IP2_n15_y05.pt | w15 = [0.55, 0.45, 0.35, 0.5]
+IP2_n15_y05: done (49s)
+INFER_HOLD_DONE
+INFER_DONE IP2_n15_y05 amp 95s
+saved runs_x/IP2_n_y05.pt | w15 = [0.55, 0.45, 0.35, 0.5]
+IP2_n_y05: done (44s)
+INFER_HOLD_DONE
+INFER_DONE IP2_n_y05 amp 98s
+saved runs_x/IP2_n15_y068.pt | w15 = [0.55, 0.45, 0.35, 0.68]
+IP2_n15_y068: done (44s)
+INFER_HOLD_DONE
+INFER_DONE IP2_n15_y068 amp 102s
+saved runs_x/IP2_n_y068.pt | w15 = [0.55, 0.45, 0.35, 0.68]
+IP2_n_y068: done (44s)
+INFER_HOLD_DONE
+INFER_DONE IP2_n_y068 amp 99s
+saved runs_x/IP2_n15_y085.pt | w15 = [0.55, 0.45, 0.35, 0.85]
+IP2_n15_y085: done (45s)
+INFER_HOLD_DONE
+INFER_DONE IP2_n15_y085 amp 106s
+saved runs_x/IP2_n_y085.pt | w15 = [0.55, 0.45, 0.35, 0.85]
+IP2_n_y085: done (44s)
+INFER_HOLD_DONE
+INFER_DONE IP2_n_y085 amp 98s
+saved runs_x/IP2_n15_y10.pt | w15 = [0.55, 0.45, 0.35, 1.0]
+IP2_n15_y10: done (44s)
+INFER_HOLD_DONE
+INFER_DONE IP2_n15_y10 amp 98s
+saved runs_x/IP2_n_y10.pt | w15 = [0.55, 0.45, 0.35, 1.0]
+IP2_n_y10: done (44s)
+INFER_HOLD_DONE
+INFER_DONE IP2_n_y10 amp 65s
+RO8_DONE

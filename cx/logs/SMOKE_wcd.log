@@ -1,0 +1,16 @@
+bin m1 [[-3.89 -2.27 -1.54 -0.68 -0.38 -0.08 -0.02  0.    0.02  0.07  0.36  0.78
+   1.55  2.61  3.96]
+ [-3.89 -2.3  -1.56 -0.68 -0.38 -0.08 -0.02  0.    0.02  0.07  0.35  0.78
+   1.65  2.47  3.95]] m0 [[1.97 1.5  1.24 0.82 0.61 0.28 0.13 0.   0.13 0.27 0.59 0.88 1.24 1.6
+  1.99]
+ [1.97 1.51 1.24 0.82 0.61 0.28 0.13 0.   0.13 0.27 0.59 0.88 1.28 1.56
+  1.99]]
+Namespace(name='SMOKE_wcd', hid=192, layers=2, cell='mingru-H192-w1', proj=0, drop=0.0, epochs=1.0, bs=4, nb=15, fold='', sam=0.0, rw3=1.0, ema=0.0, stdz=0, yclip=0.0, odrop=0.0, innoise=0.0, chunk=1000, lr=0.001, wd=0.01, mse=0.1, maskw='data/train_pm.npy', maskfloor=0.1, nodiff=False, seed=1, teacher='data/train_tch10.npy', kd=30.0, addvalid='', ple=0, knots=16, evals=0, enc='', f32=-1, nseq=24, aux=0.0, ssl=0.0, dist=1.0, slow='', init='', regime=0.0, mirror='', td=0.0, validonly='', shift=0, aug='', swap=0.0, i1aux=0.0, swapw=1.0, flags=0, unmix=1, fdrop=0.0, taps=0, wpow=1.0, center='', zero='', cew=0.0, evt=0, joint=0, nolabel=False, headmlp=0, fut=0.0, hind2='', hid1=256, hw=1.0, feedh=1, laghack=0, hind=0.0, occ=0.0, b1=0.9, b2=0.999, pmirror=0.5, chrono=0.0, kdanneal=0, gdiag=3, kdext=0.0, seqw='', seqwpow=1.0, tsoft='', tsw=1.0, mh=1, wcw=1.0, plr=0, hawk=0, look='', rblab='', rba=1.0, vrep=1, qimb=0, hskip=0, reset=0, gmom=0.0, hlg=0.0, kdcorr=0.0, qage=0, senc=0, kdyw=0.0, kdws='y') 455262
+GDIAG 0 {"label": 13.0248, "ce": 9.01934, "kd": 26.54408}
+GDIAG 3 {"label": 3.7859, "ce": 8.8365, "kd": 6.39465}
+GDIAG 6 {"label": 3.87201, "ce": 4.26535, "kd": 9.01338}
+GDIAG 9 {"label": 3.44419, "ce": 9.53239, "kd": 7.24416}
+GDIAG 12 {"label": 1.33707, "ce": 6.3414, "kd": 5.64066}
+GDIAG 15 {"label": 2.02338, "ce": 13.0061, "kd": 7.29852}
+GDIAG 18 {"label": 1.2077, "ce": 5.90921, "kd": 6.929}
+b 0/6 loss 7.0040 lr 9.58e-04 t 1s

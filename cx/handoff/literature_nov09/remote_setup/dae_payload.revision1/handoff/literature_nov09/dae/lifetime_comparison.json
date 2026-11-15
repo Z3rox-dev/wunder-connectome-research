@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "comparison": "retain vs release model.last_o after decoder consumption",
+  "updates_per_alpha": 40,
+  "alpha_values": [
+    0,
+    1
+  ],
+  "pool": "private",
+  "source_reports": {
+    "smoke_review_private_retained_trace.json": "811b504440bc903d6d6edbaf7ca11cb552edb73249a0888e80e032db2ed12d92",
+    "smoke_review_private_cleared_trace.json": "556eac9ad8a0be1a483bfe12d08567ba5d43a1aae16853936034b7184a1df893"
+  },
+  "arms": {
+    "0": {
+      "checks": {
+        "update_trace": true,
+        "final_state_sha256": true,
+        "final_eval_sha256": true
+      },
+      "warnings_retained": 1,
+      "warnings_released": 0,
+      "eager_graph_bitwise_equal": true
+    },
+    "1": {
+      "checks": {
+        "update_trace": true,
+        "final_state_sha256": true,
+        "final_eval_sha256": true
+      },
+      "warnings_retained": 0,
+      "warnings_released": 0,
+      "eager_graph_bitwise_equal": true
+    }
+  },
+  "scope": "diagnostic optimizer updates on disposable copies; no training campaign or checkpoint saved"
+}

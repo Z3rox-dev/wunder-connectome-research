@@ -1,0 +1,30 @@
+{"init_check": {"formula": "q=softmax(z+log(m0+eps)); c=m1/(m0+eps); Net.m0=1, Net.m1=c*(1+eps)", "epsilon": 0.0001, "float64_identity_max_error": 8.881784197001252e-16, "float32_network_max_error": 2.384185791015625e-07, "fit_indices_match_control": true, "v1_indices_match_control": true, "schedule_match_control": true}}
+{"start": "mingru", "rows_per_epoch": 20480000, "params": 449390}
+{"kind": "mingru", "epoch": 1, "batch": 0, "loss": 5.899261045455932, "seconds": 0.5129945229273289}
+{"kind": "mingru", "epoch": 1, "batch": 16, "loss": 4.996669995083528, "seconds": 4.041959513910115}
+{"kind": "mingru", "epoch": 1, "batch": 32, "loss": 4.581985950831211, "seconds": 7.586608172976412}
+{"kind": "mingru", "epoch": 1, "batch": 48, "loss": 4.371203398461245, "seconds": 11.059452767949551}
+{"kind": "mingru", "epoch": 1, "batch": 64, "loss": 4.265149457087883, "seconds": 14.546020166948438}
+{"kind": "mingru", "epoch": 1, "batch": 80, "loss": 4.198523301401256, "seconds": 18.413717187941074}
+{"kind": "mingru", "epoch": 1, "batch": 96, "loss": 4.156023517343187, "seconds": 22.36986703996081}
+{"kind": "mingru", "epoch": 1, "batch": 112, "loss": 4.107597363628117, "seconds": 26.34069040301256}
+{"epoch": 1, "v1": [0.63617565098457, 0.6242127433709368], "mean": 0.6301941971777534, "seconds": 33.43241222191136}
+{"kind": "mingru", "epoch": 2, "batch": 0, "loss": 3.5779823064804077, "seconds": 33.691307693952695}
+{"kind": "mingru", "epoch": 2, "batch": 16, "loss": 3.7590417546384476, "seconds": 37.60784495098051}
+{"kind": "mingru", "epoch": 2, "batch": 32, "loss": 3.7324874747883188, "seconds": 41.281097491970286}
+{"kind": "mingru", "epoch": 2, "batch": 48, "loss": 3.7616235068866186, "seconds": 45.214391686953604}
+{"kind": "mingru", "epoch": 2, "batch": 64, "loss": 3.7291280300800618, "seconds": 49.0664854219649}
+{"kind": "mingru", "epoch": 2, "batch": 80, "loss": 3.697135447278435, "seconds": 52.7811205330072}
+{"kind": "mingru", "epoch": 2, "batch": 96, "loss": 3.69537092250647, "seconds": 56.3703722700011}
+{"kind": "mingru", "epoch": 2, "batch": 112, "loss": 3.6896618737583666, "seconds": 60.00454638991505}
+{"epoch": 2, "v1": [0.6641669595633781, 0.6732972360323531], "mean": 0.6687320977978657, "seconds": 67.06565952894744}
+{"kind": "mingru", "epoch": 3, "batch": 0, "loss": 3.8928042531013487, "seconds": 67.30558512499556}
+{"kind": "mingru", "epoch": 3, "batch": 16, "loss": 3.6931191465433906, "seconds": 70.9742337979842}
+{"kind": "mingru", "epoch": 3, "batch": 32, "loss": 3.595046494585095, "seconds": 74.61007576796692}
+{"kind": "mingru", "epoch": 3, "batch": 48, "loss": 3.5981734876730003, "seconds": 78.37220526894089}
+{"kind": "mingru", "epoch": 3, "batch": 64, "loss": 3.6003173936330355, "seconds": 82.04202758602332}
+{"kind": "mingru", "epoch": 3, "batch": 80, "loss": 3.5856015231874254, "seconds": 85.83248349092901}
+{"kind": "mingru", "epoch": 3, "batch": 96, "loss": 3.596970583606012, "seconds": 89.966532816994}
+{"kind": "mingru", "epoch": 3, "batch": 112, "loss": 3.594548531760157, "seconds": 93.84366139501799}
+{"epoch": 3, "v1": [0.6687192099189871, 0.6770728935206938], "mean": 0.6728960517198405, "seconds": 100.83060711796861}
+{"done": "mingru", "best_v1": 0.6728960517198405, "seconds": 100.84224316501059}

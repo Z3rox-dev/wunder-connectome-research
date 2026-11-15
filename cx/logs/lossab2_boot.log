@@ -1,0 +1,6 @@
+V2       LA_wc2_s96           - UT10_s96            : diff -0.00006  95% CI [-0.00105, +0.00082]  P(diff>0) 0.43
+V2       LA_ce05_s96          - UT10_s96            : diff -0.00064  95% CI [-0.00147, +0.00008]  P(diff>0) 0.05
+valid    LA_wc2_s96           - UT10_s96            : diff -0.00047  95% CI [-0.00116, +0.00016]  P(diff>0) 0.08
+valid    LA_ce05_s96          - UT10_s96            : diff -0.00057  95% CI [-0.00109, -0.00007]  P(diff>0) 0.01
+holdout  LA_wc2_s96           - UT10_s96            : diff +0.00088  95% CI [-0.00050, +0.00267]  P(diff>0) 0.87
+holdout  LA_ce05_s96          - UT10_s96            : diff -0.00038  95% CI [-0.00127, +0.00045]  P(diff>0) 0.19

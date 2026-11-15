@@ -1,0 +1,11 @@
+subset data/all_r3.npy 4557
+valid restricted to regime 3 697
+Namespace(name='PW5GCT4F_s197_r3k', outdir='/workspace/cx/runs_x', hid=192, layers=3, cell='gla-H6-k8-d32-c1536-g60', s_hid=48, rk_hid=8, inst_hid=128, um_var=3, odrop=0.03, hz=5, hzt='4,16,64,256', hzg=1.0, hzm=0.5, tdb=1.0, ema=0.98, epochs=4.0, bs=16, chunk=1000, lr=0.0004, wd=0.01, mse=0.1, wcw=1.0, dist=1.0, maskw='data/train_pm.npy', maskfloor=0.1, addvalid='all', vrep=1, validonly='', subset='data/all_r3.npy', nseq=0, teacher='/workspace/tch_oof/sp6/train_tchSP6.npy', kd=60.0, kdreg='1.0,0.75,0.75,2.0', mirror='', pmirror=0.5, mirreg='', init='audit_wl5/agyF/PW5GCT4F_s197.pt', seed=197, evals=1, save_all_evals=0, amp=1, fast=1, graph=1, max_batches=0) params: 1598531 (decay=1580224, nodecay=18307) nb_steps: 1313
+graph: captured first-chunk and continuing-chunk steps
+b 0/1313 loss 5.5419 lr 1.62e-05 vram 2.82G t 3.7s
+b 25/1313 loss 5.4151 lr 1.47e-04 vram 3.03G t 55.3s
+b 50/1313 loss 5.6825 lr 3.55e-04 vram 3.03G t 96.0s
+b 75/1313 loss 5.2166 lr 4.00e-04 vram 3.03G t 137.2s
+b 100/1313 loss 5.8428 lr 3.99e-04 vram 3.03G t 183.3s
+b 125/1313 loss 5.6627 lr 3.98e-04 vram 3.03G t 240.6s
+b 150/1313 loss 5.0074 lr 3.95e-04 vram 3.03G t 299.0s

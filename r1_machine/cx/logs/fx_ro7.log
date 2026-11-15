@@ -1,0 +1,65 @@
+saved runs_x/SPV_kd7_y05.pt | w15 = [0.55, 0.45, 0.35, 0.5]
+SPV_kd7_y05: done (43s)
+INFER_HOLD_DONE
+INFER_DONE SPV_kd7_y05 amp 94s
+saved runs_x/SPVG_kd7_y05.pt | w15 = [0.55, 0.45, 0.35, 0.5]
+SPVG_kd7_y05: done (45s)
+INFER_HOLD_DONE
+INFER_DONE SPVG_kd7_y05 amp 110s
+saved runs_x/SPV_kd15_y05.pt | w15 = [0.55, 0.45, 0.35, 0.5]
+SPV_kd15_y05: done (51s)
+INFER_HOLD_DONE
+INFER_DONE SPV_kd15_y05 amp 113s
+saved runs_x/SPVG_kd15_y05.pt | w15 = [0.55, 0.45, 0.35, 0.5]
+SPVG_kd15_y05: done (49s)
+INFER_HOLD_DONE
+INFER_DONE SPVG_kd15_y05 amp 109s
+saved runs_x/SPV_kd7_y068.pt | w15 = [0.55, 0.45, 0.35, 0.68]
+SPV_kd7_y068: done (45s)
+INFER_HOLD_DONE
+INFER_DONE SPV_kd7_y068 amp 99s
+saved runs_x/SPVG_kd7_y068.pt | w15 = [0.55, 0.45, 0.35, 0.68]
+SPVG_kd7_y068: done (47s)
+INFER_HOLD_DONE
+INFER_DONE SPVG_kd7_y068 amp 131s
+saved runs_x/SPV_kd15_y068.pt | w15 = [0.55, 0.45, 0.35, 0.68]
+SPV_kd15_y068: done (50s)
+INFER_HOLD_DONE
+INFER_DONE SPV_kd15_y068 amp 116s
+saved runs_x/SPVG_kd15_y068.pt | w15 = [0.55, 0.45, 0.35, 0.68]
+SPVG_kd15_y068: done (49s)
+INFER_HOLD_DONE
+INFER_DONE SPVG_kd15_y068 amp 104s
+saved runs_x/SPV_kd7_y085.pt | w15 = [0.55, 0.45, 0.35, 0.85]
+SPV_kd7_y085: done (44s)
+INFER_HOLD_DONE
+INFER_DONE SPV_kd7_y085 amp 87s
+saved runs_x/SPVG_kd7_y085.pt | w15 = [0.55, 0.45, 0.35, 0.85]
+SPVG_kd7_y085: done (53s)
+INFER_HOLD_DONE
+INFER_DONE SPVG_kd7_y085 amp 113s
+saved runs_x/SPV_kd15_y085.pt | w15 = [0.55, 0.45, 0.35, 0.85]
+SPV_kd15_y085: done (46s)
+INFER_HOLD_DONE
+INFER_DONE SPV_kd15_y085 amp 96s
+saved runs_x/SPVG_kd15_y085.pt | w15 = [0.55, 0.45, 0.35, 0.85]
+SPVG_kd15_y085: done (46s)
+INFER_HOLD_DONE
+INFER_DONE SPVG_kd15_y085 amp 100s
+saved runs_x/SPV_kd7_y10.pt | w15 = [0.55, 0.45, 0.35, 1.0]
+SPV_kd7_y10: done (42s)
+INFER_HOLD_DONE
+INFER_DONE SPV_kd7_y10 amp 97s
+saved runs_x/SPVG_kd7_y10.pt | w15 = [0.55, 0.45, 0.35, 1.0]
+SPVG_kd7_y10: done (49s)
+INFER_HOLD_DONE
+INFER_DONE SPVG_kd7_y10 amp 110s
+saved runs_x/SPV_kd15_y10.pt | w15 = [0.55, 0.45, 0.35, 1.0]
+SPV_kd15_y10: done (46s)
+INFER_HOLD_DONE
+INFER_DONE SPV_kd15_y10 amp 98s
+saved runs_x/SPVG_kd15_y10.pt | w15 = [0.55, 0.45, 0.35, 1.0]
+SPVG_kd15_y10: done (50s)
+INFER_HOLD_DONE
+INFER_DONE SPVG_kd15_y10 amp 108s
+RO7_DONE

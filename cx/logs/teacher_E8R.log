@@ -1,0 +1,12 @@
+valid 0
+valid 1280
+train 0
+train 1280
+train 2560
+train 3840
+train 5120
+train 6400
+train 7680
+train 8960
+train 10240
+DONE

@@ -1,0 +1,3 @@
+STMX_s96                     valid 0.7072 | train-mix valid 0.6642 | train-holdout 0.6257 | regimes[0.820 0.792 0.753 0.471]
+STMX_s197                    valid 0.7076 | train-mix valid 0.6647 | train-holdout 0.6257 | regimes[0.820 0.791 0.753 0.472]
+ENSEMBLE of all              valid 0.7079 | train-mix valid 0.6649 | train-holdout 0.6262 | regimes[0.820 0.792 0.754 0.472]

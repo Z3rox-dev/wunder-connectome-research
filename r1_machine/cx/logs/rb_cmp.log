@@ -1,0 +1,21 @@
+== RT101s_ct2_wlob4_fast_int8
+keys only in A: [] | only in B: []
+identical arrays: 34 different: 0
+file mgu16x.c identical
+file mgu16x_avx2.so identical
+file solution.py DIFFERENT (15712 vs 15837 bytes)
+file wlob4_c.c identical
+== RT101_ct2_wlob4_vnni_int8
+keys only in A: [] | only in B: []
+identical arrays: 38 different: 0
+file mgu16x.c identical
+file mgu16x_avx2.so identical
+file solution.py DIFFERENT (15712 vs 15837 bytes)
+file wlob4_c.c identical
+== RT102sk_wlob5_fast_fixk_int8
+keys only in A: [] | only in B: []
+identical arrays: 34 different: 0
+file mgu16x.c identical
+file mgu16x_avx2.so identical
+file solution.py DIFFERENT (15722 vs 15847 bytes)
+file wlob5_c.c identical

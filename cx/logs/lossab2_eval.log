@@ -1,0 +1,4 @@
+LA_wc2_s96                   valid 0.6922 | train-mix valid 0.6473 | train-holdout 0.6238 | regimes[0.807 0.778 0.737 0.442]
+LA_ce05_s96                  valid 0.6921 | train-mix valid 0.6471 | train-holdout 0.6225 | regimes[0.807 0.779 0.736 0.442]
+UT10_s96                     valid 0.6926 | train-mix valid 0.6479 | train-holdout 0.6229 | regimes[0.807 0.779 0.737 0.443]
+ENSEMBLE of all              valid 0.6928 | train-mix valid 0.6479 | train-holdout 0.6237 | regimes[0.808 0.779 0.738 0.443]

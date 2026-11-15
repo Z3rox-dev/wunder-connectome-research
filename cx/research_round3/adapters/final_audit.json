@@ -1,0 +1,71 @@
+{
+  "head": {
+    "checkpoint_sha256": "061a668f7233012cd57719a009df01a28901c1e89ee543b56da331b69661688d",
+    "body_and_decoder_bitwise_unchanged": true,
+    "all_tensors_finite": true,
+    "trainable_parameter_count": 5790,
+    "adapter_norms_by_layer": []
+  },
+  "shared": {
+    "checkpoint_sha256": "0cbb6a64f94ccf16b417b958ab58c1352c156bdbdfa32f32d974a38066f45263",
+    "body_and_decoder_bitwise_unchanged": true,
+    "all_tensors_finite": true,
+    "trainable_parameter_count": 42654,
+    "adapter_norms_by_layer": [
+      {
+        "delta_frobenius_by_group": [
+          1.8604694604873657
+        ],
+        "relative_to_source": [
+          0.037190139293670654
+        ]
+      },
+      {
+        "delta_frobenius_by_group": [
+          1.771520972251892
+        ],
+        "relative_to_source": [
+          0.03577650338411331
+        ]
+      }
+    ]
+  },
+  "regime": {
+    "checkpoint_sha256": "aff02a326a42489bc4d7fd5cc54431e7657e2d270c246f6265bca733491e772f",
+    "body_and_decoder_bitwise_unchanged": true,
+    "all_tensors_finite": true,
+    "trainable_parameter_count": 42654,
+    "adapter_norms_by_layer": [
+      {
+        "delta_frobenius_by_group": [
+          1.0724948644638062,
+          1.2348212003707886,
+          1.0051960945129395,
+          0.8528814315795898
+        ],
+        "relative_to_source": [
+          0.021438799798488617,
+          0.024683646857738495,
+          0.0200935211032629,
+          0.017048804089426994
+        ]
+      },
+      {
+        "delta_frobenius_by_group": [
+          1.061957836151123,
+          0.6548740863800049,
+          0.7691634297370911,
+          0.7317048907279968
+        ],
+        "relative_to_source": [
+          0.021446621045470238,
+          0.013225418515503407,
+          0.015533532947301865,
+          0.014777043834328651
+        ]
+      }
+    ]
+  },
+  "passed": true,
+  "V2_rows_read": 0
+}

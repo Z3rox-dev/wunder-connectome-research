@@ -1,0 +1,17 @@
+LHwd3_s300       V2 all 0.6876 | r0 0.8150 r1 0.7755 r2 0.7277 r3 0.4289
+LHwd3_s400       V2 all 0.6882 | r0 0.8158 r1 0.7745 r2 0.7313 r3 0.4301
+LE8F_s300        (no cache)
+LE8F_s400        (no cache)
+LHwd3_s300                               all 0.4289 | c0 0.4519 | c1 0.3815 | c2 0.4438 | no c1 0.4473
+LHwd3_s400                               all 0.4301 | c0 0.4525 | c1 0.3781 | c2 0.4486 | no c1 0.4501
+Traceback (most recent call last):
+  File "/workspace/cx/plots/r3_cluster.py", line 17, in <module>
+    ns = spec.split('+'); P = sum(np.load(f'/dev/shm/q_{n}.npz')['v'].astype(np.float32) for n in ns) / len(ns)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/plots/r3_cluster.py", line 17, in <genexpr>
+    ns = spec.split('+'); P = sum(np.load(f'/dev/shm/q_{n}.npz')['v'].astype(np.float32) for n in ns) / len(ns)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/dev/shm/q_LE8F_s300.npz'

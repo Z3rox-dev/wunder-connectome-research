@@ -1,0 +1,118 @@
+SUPPLEMENTO NUMERAI E JPX — AUDIT DEL 9 NOVEMBRE 2026
+
+Questo supplemento aggiunge due schede al catalogo principale: 14 schede totali,
+13 esterne più Connectome. Numerai è un torneo continuativo, non una competizione
+con un unico vincitore finale. Quattordici schede non significano quattordici
+soluzioni vincenti recuperate o riprodotte. Le fonti qui sono ufficiali oppure
+codice/documentazione dell'autore distribuiti dall'organizzatore. Nessun codice
+esterno è stato eseguito e nessun nuovo training è proposto da questo supplemento.
+
+NUMERAI CLASSIC: COSA È DAVVERO AFFINE
+
+L'affinità è nelle feature finanziarie offuscate e nella valutazione correlativa.
+La struttura differisce: un'era raggruppa un insieme di titoli allo stesso istante,
+con date note. Le versioni storiche v4/v5 usano era e ID non persistenti fra ere;
+la documentazione corrente v6 usa date e numerai_ticker. Non descrivere lo schema
+storico come necessariamente quello attuale. Le etichette possono avere finestre
+future sovrapposte e sono rendimenti relativi/residualizzati per la strategia del
+fondo. Connectome ha sequenze anonime indipendenti e due target per riga: non
+abbiamo un paniere azionario completo né una data d'era per raggruppare sequenze.
+Fonti:
+https://github.com/numerai/docs/blob/master/numerai-tournament/data.md
+https://docs.numer.ai/numerai-tournament/data
+
+La CORR documentata fa ranking delle predizioni, trasformazione gaussiana e
+potenza con segno 1.5 di predizioni e target centrato, poi Pearson. Non equivale
+alla nostra Pearson pesata da |y|, su valori tagliati a ±2: qui l'ampiezza relativa
+resta parte della previsione. La pagina generale segnala inoltre una transizione
+di payout a NCORR/NMMC dal round 1393, previsto per il 6 novembre 2026, mantenendo
+le configurazioni dei round precedenti. Non occorre inferire l'effettivo payout
+di un round per trasferire la lezione metodologica; occorre versionare metrica,
+target e schema. Non chiamare CORR/FNC/MMC un unico obiettivo invariato.
+Fonti:
+https://docs.numer.ai/numerai-tournament/scoring/correlation-corr
+https://docs.numer.ai/numerai-tournament/scoring
+
+Neutralizzazione: la pagina FNC mostra la proiezione lineare delle predizioni sul
+blocco di feature, p' = p - F pinv(F) p, prima del punteggio. Il presupposto dichiarato
+è che esposizioni lineari troppo forti possano essere instabili. La formula è una
+trasformazione del vettore di predizioni di una sezione trasversale: calcolarla su
+tutte le 20.000 righe della nostra sequenza richiederebbe righe future. Adottare
+invece coefficienti fissi stimati solo su Train sarebbe causale, ma è un metodo
+diverso e può rimuovere segnale legittimo. L'assenza di correlazione lineare non è
+sinonimo di robustezza né una proprietà richiesta dal giudice Connectome.
+Fonte:
+https://docs.numer.ai/numerai-tournament/scoring/feature-neutral-correlation
+
+CONFRONTO LOCALE CONCRETO, NON SOLTANTO SOMIGLIANZA DI NOMI
+plots/neutral_test.py è esplicitamente un test Numerai-style: regressione delle
+predizioni su 48 feature di livelli volume, attività e timer più intercetta,
+fit sui dati holdout del periodo Train, valutazione nel periodo Valid. Corregge
+p con alpha 0/.25/.5/1, limitatamente al regime di tick grande. PLAN.md:162
+registra chiusura con perdite da -.002 a -.064. Il codice è stato riletto, ma i
+log numerici originari non sono stati ritrovati in questo audit: l'intervallo
+è un risultato del registro, non una nuova replica. La prova non esclude ogni
+possibile selezione di esposizioni, ma smentisce che la neutralizzazione lineare
+fissa sia una leva mai tentata. Nessuna riapertura senza nuova evidenza specifica.
+Costo: correzione fissa O(D) per riga e testa; regressione live per-era richiede
+batch e non rispetta la nostra API. Non è selezionata nessuna delle due.
+
+Validazione: i benchmark Numerai storici v4/v5 usano walk-forward con blocchi di
+156 ere e purge di 8 ere per target 20D o 16 per 60D. È un esempio legato a quel
+calendario e a quegli orizzonti, non una costante trasferibile. Le nostre partizioni
+per intera sequenza già evitano train/valid su finestre sovrapposte della medesima
+sequenza. V1 e V2 sono due split dello stesso periodo Valid; non due periodi
+successivi. seq_ix non dimostra ordine cronologico: applicargli un purge arbitrario
+inventerebbe una cronologia. Il trasferimento utile è mantenere il giudice
+Train→Valid separato e il resampling per sequenza, riconoscendo il limite di
+non avere molte epoche temporali indipendenti per stimare robustezza ai regimi.
+Fonte:
+https://docs.numer.ai/numerai-tournament/models
+
+JPX TOKYO STOCK EXCHANGE PREDICTION 2022
+
+Il giudice ufficiale è lo Sharpe dei rendimenti giornalieri dello spread di
+portafoglio: classifica dei circa 2.000 titoli, acquisto dei primi 200 e vendita
+dei 200 finali, pesi secondo rank. L'API procede per giorno con codici titolo e
+dati OHLCV/fondamentali. È un problema di sezione trasversale con calendario noto,
+non il nostro task ricorrente per-evento con Pearson pesata. La pagina Kaggle
+non rende testo con open; i dettagli sono recuperati dall'indice della medesima
+pagina ufficiale, non da un notebook di terzi.
+Fonte:
+https://www.kaggle.com/competitions/jpx-tokyo-stock-exchange-prediction/overview/evaluation
+
+Il repository dell'organizzatore elenca il primo classificato con score privato
+0.381 e pubblica README e notebook dell'autore. Commit ispezionato:
+7f88951692364be603be5cd042ff42b8a64697f8. Il README descrive LinearRegression,
+feature di prezzo/volume e media High/Low; l'ipotesi di ridurre il modello alle
+sole tre feature viene dichiarata non testata dall'autore. Non trasformarla in
+una ablation riuscita. La vittoria documenta il risultato della pipeline intera.
+Fonti:
+https://github.com/J-Quants/JPXTokyoStockExchangePrediction
+https://raw.githubusercontent.com/J-Quants/JPXTokyoStockExchangePrediction/7f88951692364be603be5cd042ff42b8a64697f8/winner-models/1st/README.md
+
+AUDIT STATICO DEL CODICE PRIMARIO
+Il notebook concatena prezzi principali/secondari e supplemental; applica
+ffill/bfill senza raggruppamento e zscore sull'insieme prima dello split temporale.
+Nell'API ricalcola zscore sul batch giornaliero. Pertanto le coordinate di
+normalizzazione di training e inferenza differiscono. È una constatazione del
+codice, senza esecuzione e senza dimostrare quale parte causò il risultato.
+Non deduciamo che la classifica fosse soltanto fortuna né che il risultato sia
+invalido. La normalizzazione globale delle nostre sequenze sarebbe invece
+non causale; il codice non autorizza quel trasferimento. Non è prova che una
+semplice regressione lineare supererebbe minGRU nel nostro compito.
+Fonte, celle 2–5 e 10–12:
+https://raw.githubusercontent.com/J-Quants/JPXTokyoStockExchangePrediction/7f88951692364be603be5cd042ff42b8a64697f8/winner-models/1st/jpx-regression.ipynb
+
+Copie primarie lette, non eseguite:
+supplement_sources/jpx1_README.md
+SHA256 e10f64fa71b894858415df10a72aee5b474c37a951cd8149007952e655273562
+supplement_sources/jpx1_jpx-regression.ipynb
+SHA256 2965759e753ad7225b193177db621765245d869764ae5450f35b553886d0d7d8
+
+DECISIONE
+Numerai rafforza le esigenze di versionare metrica, stimare instabilità delle
+esposizioni e validare fuori periodo; non riapre la neutralizzazione già negativa
+né crea date assenti. JPX rafforza l'audit del codice effettivo e del confine fra
+preprocessing, disponibilità dei dati e metrica; non propone una nuova architettura.
+Nessun cambio a protocolli, core, valutazioni in corso o numero di training.

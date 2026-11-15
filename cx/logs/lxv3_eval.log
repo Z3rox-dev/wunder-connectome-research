@@ -1,0 +1,5 @@
+VAsxLL_s96                   valid 0.7018 | train-mix valid 0.6581 | train-holdout 0.6245 | regimes[0.814 0.790 0.750 0.459]
+VAsxLL_s197                  valid 0.7019 | train-mix valid 0.6581 | train-holdout 0.6256 | regimes[0.815 0.789 0.749 0.460]
+VAsxL3_s96                   valid 0.7012 | train-mix valid 0.6572 | train-holdout 0.6246 | regimes[0.815 0.789 0.750 0.457]
+VAsxL3_s197                  valid 0.7009 | train-mix valid 0.6568 | train-holdout 0.6255 | regimes[0.814 0.790 0.749 0.456]
+ENSEMBLE of all              valid 0.7021 | train-mix valid 0.6582 | train-holdout 0.6259 | regimes[0.815 0.790 0.750 0.459]

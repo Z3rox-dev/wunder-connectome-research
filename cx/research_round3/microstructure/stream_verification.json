@@ -1,0 +1,21 @@
+{
+  "real_sequence": 51,
+  "real_prediction_rows": 12,
+  "end_to_end_stream_vs_saved_fit_prediction_error": {
+    "hidden": 0.0,
+    "ordinary": 0.0,
+    "conditional": 5.574509298611474e-08
+  },
+  "non_r3_identity_error": {
+    "hidden": 0.0,
+    "ordinary": 0.0,
+    "conditional": 0.0
+  },
+  "reset_error": {
+    "hidden": 0.0,
+    "ordinary": 0.0,
+    "conditional": 0.0
+  },
+  "v1_causal_routing_mismatch_count": 0,
+  "stream_source_sha256": "5c804ea7bb945200763bf3b895f9927c9193880c2e28cffb2317603f874a30ad"
+}

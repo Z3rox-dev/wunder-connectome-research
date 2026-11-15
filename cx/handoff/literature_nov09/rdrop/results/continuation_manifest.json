@@ -1,0 +1,58 @@
+{
+  "start": "2026-11-09T17:58:17.954109+00:00",
+  "workers": 1,
+  "source_hashes": {
+    "/workspace/cx/common.py": "00f22461b8a2b4f8ec3e6592739dd49b099c2765d58230c39419db92838f1cb2",
+    "/workspace/cx/train.py": "400e96d3d80cf493a727cea8e48aa7c95e7af4395030b946990b2c1308682415",
+    "/workspace/cx/handoff/literature_nov09/rdrop/method.py": "5e0a0b11867c812dcf70b30b9e6a0fbd9433a5fe2215a0853df8200ff76ce8e9",
+    "/workspace/cx/handoff/literature_nov09/rdrop/train_rdrop.py": "698ef92fd4cec2115ba49cfec52573d12d3565c803f6dbc50ec6e8a699794a66"
+  },
+  "clearance": "/workspace/cx/handoff/literature_nov09/rdrop/diagnostics/continuation_clearance.json",
+  "clearance_sha256": "528a471a93baa6fdcd7102c41f5ff5457fff07152c59d97068c172f0f1b83abe",
+  "order": [
+    "LITRD0_s300",
+    "LITRD1_s300",
+    "LITRD0_s400",
+    "LITRD1_s400",
+    "LITRD0_s500",
+    "LITRD1_s500",
+    "LITRD0_s600",
+    "LITRD1_s600"
+  ],
+  "preserved": [
+    {
+      "name": "LITRD1_s300",
+      "status_sha256": "bec4f0416dafb292f2d3fdf0e79b52a6fa2c65900990a2d1bed412e93ffe2e50",
+      "checkpoint_sha256": "1795af85a8c0d3fc7e826509ba5f6b7993f3411b5d89144ab3cbc5ef2b91fe86"
+    }
+  ],
+  "archived": [
+    {
+      "path": "/workspace/cx/handoff/literature_nov09/rdrop/diagnostics/failed_attempt1/LITRD0_s300.status.json",
+      "sha256": "a7971c89109125ad168979a499849b720495633c2dd22d231c1d29558705d9d5"
+    },
+    {
+      "path": "/workspace/cx/handoff/literature_nov09/rdrop/diagnostics/failed_attempt1/LITRD0_s300.log",
+      "sha256": "d78b0f9646e1d660ff815aa517bc102c34dcd9ac5b23fd3db43b538714e441f5"
+    },
+    {
+      "path": "/workspace/cx/handoff/literature_nov09/rdrop/diagnostics/failed_attempt1/LITRD0_s300.research.json",
+      "sha256": "256f4599a0442b0c3bb18877ea160303eafef5f049f2fb2d024a787384a35f89"
+    },
+    {
+      "path": "/workspace/cx/handoff/literature_nov09/rdrop/diagnostics/failed_attempt1/LITRD0_s300.precision.json",
+      "sha256": "c15625a09a3e686a60d7de5a45b165aa0a3a4703ecc3b7a47e8e018e2ad8df98"
+    }
+  ],
+  "completed": [
+    "LITRD0_s300",
+    "LITRD1_s300",
+    "LITRD0_s400",
+    "LITRD1_s400",
+    "LITRD0_s500",
+    "LITRD1_s500",
+    "LITRD0_s600",
+    "LITRD1_s600"
+  ],
+  "end": "2026-11-09T19:34:28.086776+00:00"
+}

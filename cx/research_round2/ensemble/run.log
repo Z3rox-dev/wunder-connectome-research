@@ -1,0 +1,114 @@
+loaded minGRU
+loaded LRU
+loaded TCN
+inner static minGRU 0 0.7082639449634838
+inner static uniform_members 0 0.7080067099756666
+inner static uniform_families 0 0.7066911767824056
+inner static same_target 0.0001 0.708002671944735
+inner static same_target 0.001 0.7080841890819661
+inner static same_target 0.01 0.7083501274778514
+inner static same_target 0.1 0.7083950318010885
+inner static joint_targets 0.0001 0.7080060671214508
+inner static joint_targets 0.001 0.7081037170184197
+inner static joint_targets 0.01 0.7083332655052875
+inner static joint_targets 0.1 0.7084531100208487
+inner dynamic confidence 0.1 0.7085612875254926
+inner dynamic confidence 1 0.7086024820275254
+inner dynamic confidence 10 0.7085297299851852
+inner dynamic confidence 100 0.7084655527781121
+inner dynamic context 0.1 0.7083381223424028
+inner dynamic context 1 0.7084272529709559
+inner dynamic context 10 0.7084983969292338
+inner dynamic context 100 0.7084616318298131
+inner dynamic both 0.1 0.7084484451740459
+inner dynamic both 1 0.708517047224468
+inner dynamic both 10 0.7085543602519646
+inner dynamic both 100 0.708473566612071
+LOCKED {'kind': 'joint_targets', 'lambda': 0.1, 'score': [0.7175417047640126, 0.6993645152776847], 'mean': 0.7084531100208487} {'kind': 'confidence', 'lambda': 1, 'score': [0.7175640125527553, 0.6996409515022954], 'mean': 0.7086024820275254}
+FINAL {
+  "families": {
+    "minGRU": [
+      "LE8T_s300",
+      "LE8T_s400",
+      "LE8T_s500",
+      "LE8T_s600",
+      "LE8T_s700",
+      "LE8T_s800",
+      "LE8T_s900",
+      "LE8T_s1000"
+    ],
+    "LRU": [
+      "LE8LRUT_s96",
+      "LE8LRUT_s197",
+      "LE8LRUT_s300"
+    ],
+    "TCN": [
+      "LE8TCNT_s96"
+    ]
+  },
+  "selected_static": {
+    "kind": "joint_targets",
+    "lambda": 0.1,
+    "score": [
+      0.7175417047640126,
+      0.6993645152776847
+    ],
+    "mean": 0.7084531100208487
+  },
+  "selected_dynamic": {
+    "kind": "confidence",
+    "lambda": 1,
+    "score": [
+      0.7175640125527553,
+      0.6996409515022954
+    ],
+    "mean": 0.7086024820275254
+  },
+  "v2_scores": {
+    "minGRU": [
+      0.6861113719901174,
+      0.6945659480960615
+    ],
+    "LRU": [
+      0.6848334130318212,
+      0.6943131445117772
+    ],
+    "TCN": [
+      0.6838391425048957,
+      0.6925262511975027
+    ],
+    "static": [
+      0.6862636914604325,
+      0.6952906535861434
+    ],
+    "conditional": [
+      0.6860202698168005,
+      0.6961013223580544
+    ]
+  },
+  "conditional_minus_static": 0.000283623564139579,
+  "paired_sequence_bootstrap_ci95": [
+    -0.00012154728605325154,
+    0.0007322509129551167
+  ],
+  "causal_confidence_features": [
+    "abs_family_mean",
+    "family_std",
+    "relative_disagreement",
+    "fraction_disagreeing_sign",
+    "cross_target_mean_difference"
+  ],
+  "causal_context_features": [
+    "log_quote_age",
+    "quote_event_ema256",
+    "quote_event_ema2048"
+  ],
+  "runtime_seconds": 65.9934093952179,
+  "caveats": [
+    "V2 excludes new fitting and selection, but was historically reused in project research.",
+    "V1/V2 are randomized sequence splits, not chronological.",
+    "Cached checkpoints were selected on V1. Family provenance reconstructed from scripts, not immutable training manifests.",
+    "Sequence bootstrap conditional on frozen V1 selection; no historical multiple-testing correction.",
+    "Research readout only; no inference runtime or leaderboard claim."
+  ]
+}

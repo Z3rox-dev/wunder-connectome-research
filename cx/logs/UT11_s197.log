@@ -1,0 +1,86 @@
+bin m1 [[-3.89 -2.29 -1.49 -0.7  -0.34 -0.08 -0.02  0.    0.02  0.08  0.33  0.81
+   1.63  2.58  3.96]
+ [-3.89 -2.3  -1.5  -0.71 -0.34 -0.08 -0.02  0.    0.02  0.07  0.33  0.81
+   1.65  2.55  3.96]] m0 [[1.97 1.5  1.22 0.83 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.27 1.59
+  1.99]
+ [1.97 1.51 1.22 0.84 0.58 0.28 0.13 0.   0.13 0.27 0.56 0.9  1.28 1.58
+  1.99]]
+Namespace(name='UT11_s197', hid=192, layers=2, cell='mingru-H192', proj=0, drop=0.0, epochs=14.0, bs=16, nb=15, fold='', sam=0.0, rw3=1.0, ema=0.0, stdz=0, yclip=0.0, odrop=0.0, innoise=0.0, chunk=1000, lr=0.001, wd=0.01, mse=0.1, maskw='data/train_pm.npy', maskfloor=0.1, nodiff=False, seed=197, teacher='data/train_tch11.npy', kd=30.0, addvalid='', ple=0, knots=16, evals=0, enc='', f32=-1, nseq=0, aux=0.0, ssl=0.0, dist=1.0, slow='', init='', regime=0.0, mirror='', td=0.0, validonly='', shift=0, aug='', swap=0.0, i1aux=0.0, swapw=1.0, flags=0, unmix=1, fdrop=0.0, taps=0, wpow=1.0, center='', zero='', cew=0.0, evt=0, joint=0, nolabel=False, headmlp=0, fut=0.0, hind2='', hid1=256, hw=1.0, feedh=1, laghack=0, hind=0.0, occ=0.0, b1=0.9, b2=0.999, pmirror=0.5, chrono=0.0, kdanneal=0, gdiag=0, kdext=0.0) 454878
+b 0/8931 loss 10.3494 lr 4.00e-05 t 1s
+b 20/8931 loss 6.3690 lr 4.52e-05 t 7s
+b 40/8931 loss 4.9165 lr 5.98e-05 t 13s
+b 60/8931 loss 4.5460 lr 8.35e-05 t 18s
+b 80/8931 loss 4.9576 lr 1.16e-04 t 24s
+b 100/8931 loss 4.7436 lr 1.56e-04 t 30s
+b 120/8931 loss 4.7634 lr 2.04e-04 t 36s
+b 140/8931 loss 4.1808 lr 2.57e-04 t 41s
+b 160/8931 loss 4.2409 lr 3.16e-04 t 47s
+b 180/8931 loss 3.8415 lr 3.79e-04 t 53s
+b 200/8931 loss 3.8501 lr 4.45e-04 t 60s
+b 220/8931 loss 3.9418 lr 5.12e-04 t 66s
+b 240/8931 loss 4.0364 lr 5.80e-04 t 71s
+b 260/8931 loss 4.5210 lr 6.46e-04 t 77s
+b 280/8931 loss 4.1239 lr 7.10e-04 t 83s
+b 300/8931 loss 3.9318 lr 7.70e-04 t 89s
+EVAL {"v1": 0.6830975710991138, "v1_t": [0.6791, 0.6871], "v1_all": 0.5114882139020303, "v2": 0.6750572703820098, "v2_t": [0.6681, 0.682], "v2_all": 0.5062411256727787, "b": 317, "t": 108.51113176345825}
+b 320/8931 loss 4.4397 lr 8.25e-04 t 110s
+b 340/8931 loss 4.1329 lr 8.74e-04 t 116s
+b 360/8931 loss 3.8720 lr 9.16e-04 t 122s
+b 380/8931 loss 3.8674 lr 9.50e-04 t 128s
+b 400/8931 loss 3.9328 lr 9.76e-04 t 134s
+b 420/8931 loss 3.9253 lr 9.92e-04 t 140s
+b 440/8931 loss 4.0060 lr 1.00e-03 t 146s
+b 460/8931 loss 3.8936 lr 1.00e-03 t 152s
+b 480/8931 loss 4.1506 lr 1.00e-03 t 158s
+b 500/8931 loss 3.9914 lr 1.00e-03 t 164s
+b 520/8931 loss 3.4255 lr 1.00e-03 t 169s
+b 540/8931 loss 3.9196 lr 1.00e-03 t 175s
+b 560/8931 loss 3.6998 lr 1.00e-03 t 181s
+b 580/8931 loss 3.8043 lr 9.99e-04 t 187s
+b 600/8931 loss 4.2433 lr 9.99e-04 t 193s
+b 620/8931 loss 3.6963 lr 9.99e-04 t 199s
+Traceback (most recent call last):
+  File "/workspace/cx/train.py", line 273, in <module>
+    e = evaluate(); e['b'] = b; e['t'] = time.time() - t0; hist.append(e); print('EVAL', json.dumps(e), flush=True)
+        ^^^^^^^^^^
+  File "/workspace/cx/train.py", line 119, in evaluate
+    idx = sp[k]; P = predict(mdl, VX, idx); y = np.asarray(VY[idx]); m = np.asarray(VM[idx])
+                     ^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/common.py", line 550, in predict
+    o, st = model(x[:, t:t + chunk], st)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/common.py", line 448, in forward
+    o, h = self.rnn(f, h)
+           ^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/common.py", line 324, in forward
+    y, hT = self.cells[i](u, hp); x = x + y
+            ^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/cx/common.py", line 272, in forward
+    a_star = torch.cumsum(log_a, 1); h = torch.exp(a_star + torch.logcumsumexp(log_b - a_star, 1))
+                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: CUDA driver error: unknown error
+The CUDA driver logged these messages, which may provide useful details:
+Failed to create GPU mapping
+Returning 999 (CUDA_ERROR_UNKNOWN) from cuMemSetAccess
+

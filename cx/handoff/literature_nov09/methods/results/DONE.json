@@ -1,0 +1,13 @@
+{
+  "end": "2026-11-09T17:57:51.477731+00:00",
+  "models": [
+    "LITRP0_s300",
+    "LITRP1_s300",
+    "LITRP0_s400",
+    "LITRP1_s400",
+    "LITRP0_s500",
+    "LITRP1_s500",
+    "LITRP0_s600",
+    "LITRP1_s600"
+  ]
+}

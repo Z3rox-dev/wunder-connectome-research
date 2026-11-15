@@ -1,0 +1,35 @@
+{
+  "created_utc": "2026-11-03T22:53:19.111224+00:00",
+  "reason": "External workspace common.py edit during student stage; failed guards stopped combined before any training.",
+  "frozen_common": "/workspace/cx/research_round3/finetune/recovered_common.py",
+  "frozen_common_sha256": "59665459a0bc8c1a289f476410036e757d510465538a9f63d75089f46b1901f1",
+  "workspace_common_untouched": true,
+  "workspace_common_sha256_at_migration": "b24f51fad10cdff413eead6672ee6faab22338427fca81b000308415f1ef01bf",
+  "scientific_protocol": "/workspace/cx/research_round3/finetune/student_transfer_protocol.json",
+  "scientific_protocol_sha256": "68e60fe0619979fbb2b6ba76aab29a467860911a97566cb32232ac4655920c3d",
+  "scientific_change": "none: same data, labels, hyperparameters, seeds, losses, checkpoint rule and evaluation plan",
+  "operational_change": "Import exact recovered common bytes as module common; validate that actual executed source under the original logical path; retain originals and add explicit runtime source identities.",
+  "fullft_controls": "Imported original59665459 at22:44:42UTC before external edit22:45:59UTC; unchanged checkpoints reused.",
+  "failed_attempt_logs": [
+    "student96_combined.log",
+    "student197_combined.log"
+  ],
+  "files": [
+    {
+      "original": "/workspace/cx/research_round3/finetune/student_transfer.py",
+      "original_sha256": "9f4c3f4c9f15877702eab962694570c2ade9cec41afb47aaea2e267a99a418db",
+      "runtime": "/workspace/cx/research_round3/finetune/student_transfer_frozen.py",
+      "runtime_sha256": "048c766dbe97f72d51829346a6f76df4edaf2ddb2687ab6c8289dd2b9aec2c49",
+      "diff": "/workspace/cx/research_round3/finetune/student_transfer_migration.diff",
+      "diff_sha256": "a196ad08d0ddcc1aa381f24bfb4cc2bf196b7de816f79bec2a8379799162b93d"
+    },
+    {
+      "original": "/workspace/cx/research_round3/finetune/student_evaluate.py",
+      "original_sha256": "7ab9dd7ffa3fbc74e92414429d880322467bb4c3236bd88174268a973c9c9332",
+      "runtime": "/workspace/cx/research_round3/finetune/student_evaluate_frozen.py",
+      "runtime_sha256": "b266f3321384848b0aed4384d39e842a37ef424c1c87ab45a36eae1b505d352e",
+      "diff": "/workspace/cx/research_round3/finetune/student_evaluate_migration.diff",
+      "diff_sha256": "6ae62292f14d5d87ef9f40ca867970950bdac130a2d87aa8a834a5a500562b0d"
+    }
+  ]
+}

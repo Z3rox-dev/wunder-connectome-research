@@ -1,0 +1,39 @@
+xfit seed 96 34s
+xfit seed 197 66s
+xfit seed 300 98s
+valid_w4xf seeds 3
+production members [96, 197, 300]
+valid 0 117s
+valid 384 137s
+valid 768 156s
+valid 1152 176s
+valid 1536 193s
+train 0 213s
+train 384 232s
+train 768 252s
+train 1152 271s
+train 1536 291s
+train 1920 310s
+train 2304 329s
+train 2688 349s
+train 3072 368s
+train 3456 388s
+train 3840 407s
+train 4224 427s
+train 4608 446s
+train 4992 466s
+train 5376 485s
+train 5760 505s
+train 6144 524s
+train 6528 543s
+train 6912 563s
+train 7296 582s
+train 7680 602s
+train 8064 621s
+train 8448 641s
+train 8832 660s
+train 9216 680s
+train 9600 699s
+train 9984 719s
+train 10368 731s
+PREDICT_DONE

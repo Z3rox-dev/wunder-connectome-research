@@ -1,0 +1,6 @@
+mean run V2 0.29914906698994775 mean pred M 0.2960786350156683 MF 0.29460156800993326 F 0.29511178842836233
+M   pooled AUC 0.6659 | recal logloss (half V2) 0.55693 | mean per-seq AUC 0.6690 | demeaned pooled AUC 0.6461 | c0 0.6687 c1 0.6333 c2 0.6796
+F   pooled AUC 0.6641 | recal logloss (half V2) 0.56074 | mean per-seq AUC 0.6618 | demeaned pooled AUC 0.6495 | c0 0.6611 c1 0.6310 c2 0.6802
+MF  pooled AUC 0.6735 | recal logloss (half V2) 0.55715 | mean per-seq AUC 0.6708 | demeaned pooled AUC 0.6584 | c0 0.6729 c1 0.6506 c2 0.6822
+M corr(seq mean pred, seq run rate) 0.66
+MF corr(seq mean pred, seq run rate) 0.612

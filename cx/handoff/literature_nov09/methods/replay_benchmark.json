@@ -1,0 +1,33 @@
+{
+  "None": {
+    "batch_size": 16,
+    "warmup_batches": 2,
+    "timed_batches": 10,
+    "timed_steps": 200,
+    "seconds": 1.4008598709478974,
+    "milliseconds_per_step": 7.004299354739487,
+    "max_allocated_mib": 626.208984375,
+    "max_reserved_mib": 774.0
+  },
+  "False": {
+    "batch_size": 16,
+    "warmup_batches": 2,
+    "timed_batches": 10,
+    "timed_steps": 200,
+    "seconds": 1.956009868066758,
+    "milliseconds_per_step": 9.78004934033379,
+    "max_allocated_mib": 576.45068359375,
+    "max_reserved_mib": 718.0
+  },
+  "True": {
+    "batch_size": 16,
+    "warmup_batches": 2,
+    "timed_batches": 10,
+    "timed_steps": 200,
+    "seconds": 2.186368656111881,
+    "milliseconds_per_step": 10.931843280559406,
+    "max_allocated_mib": 668.7822265625,
+    "max_reserved_mib": 822.0
+  },
+  "note": "Short shared-GPU benchmark while two other training jobs run; no score inference and no saved weights. Timing excludes first40steps/capture. Fresh data IO/evaluation not included."
+}

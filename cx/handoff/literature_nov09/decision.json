@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-11-09T20:09:01.182517+00:00",
+  "decision": "No promotion to production transfer",
+  "replay": "Preregistered V1 adaptation screen failed; ensemble delta vs parent -0.000008511470604544158",
+  "rdrop": "Small uncertain alpha1-alpha0 benefit, no robust benefit versus homogeneous LE8T4; 2 of 4 seed deltas positive",
+  "dae": "Negative point differences versus paired control and homogeneous LE8T4; all 4 seed deltas negative in both precisions",
+  "new_submission_package": false,
+  "new_public_score": false,
+  "production_reference": "RT80 / RT70a",
+  "generalization_limit": "Conclusions apply to the tested recipes, not all possible uses of these methods; V2 historically reused, conditional bootstrap intervals."
+}

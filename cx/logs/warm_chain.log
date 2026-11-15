@@ -1,0 +1,5 @@
+linked sequences 573
+STETT_s96_last   cold: linked seqs 0.6197 rows<2000 0.5942 regimes [0.7920 0.7636 0.7240 0.4393]
+STETT_s96_last   warm: linked seqs 0.6205 rows<2000 0.6000 regimes [0.7926 0.7635 0.7242 0.4410]
+STETT_s197_last  cold: linked seqs 0.6197 rows<2000 0.5974 regimes [0.7934 0.7646 0.7250 0.4385]
+STETT_s197_last  warm: linked seqs 0.6204 rows<2000 0.6025 regimes [0.7935 0.7644 0.7250 0.4401]

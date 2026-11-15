@@ -1,0 +1,11 @@
+Replaced A_mg: ['runs_h/STQU_s96.pt', 'runs_h/STQU_s197.pt'] [[0.65, 0.65, 0.65], [0.35, 0.35, 0.35]] qtd: [0, 1]
+BUILT /workspace/out/submission_HP3gbase.zip (8.87 MB) tags=('a', 'b') selftest=True
+patched /workspace/out/HP3g/solution.py |   r0-partner
+Replaced A_mg: ['runs_h/STQU_s96.pt', 'runs_h/STQU_s197.pt'] [[0.65, 0.65, 0.65], [0.35, 0.35, 0.35]] qtd: [0, 1]
+BUILT /workspace/out/submission_HP3bbase.zip (8.93 MB) tags=('a', 'b') selftest=True
+patched /workspace/out/HP3b/solution.py |   
+Replaced A_mg: ['runs_h/STQU_s96.pt', 'runs_h/STQU_s197.pt'] [[0.65, 0.65, 0.65], [0.35, 0.35, 0.35]] qtd: [0, 1]
+BUILT /workspace/out/submission_HP3wbase.zip (7.33 MB) tags=('a', 'b') selftest=True
+patched /workspace/out/HP3w/solution.py |   r0-partner
+BUILT_ALL
+BUILD129_DONE

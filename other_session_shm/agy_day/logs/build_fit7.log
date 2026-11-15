@@ -1,0 +1,33 @@
+[infer] STW5C6N_s96                    n=1873 mir=0 (38.9s)
+[infer] STW5CT4N_s197                  n=1873 mir=0 (72.6s)
+[infer] STW5CT4MN_s96                  n=1873 mir=1 (140.2s)
+[infer] STW5GCT4N_s197                 n=1873 mir=0 (189.3s)
+[infer] MA15CT4N_s96                   n= 398 mir=0 (191.1s)
+[infer] MA25CT4N_s197                  n= 398 mir=0 (193.0s)
+[infer] SPC4_r0                        n= 398 mir=0 (200.2s)
+[infer] SPC4M_r1                       n= 347 mir=1 (212.3s)
+[infer] SPC4_r1                        n= 347 mir=0 (219.2s)
+[infer] SPC4M_r2                       n= 431 mir=1 (237.2s)
+[infer] SPC6_r3b                       n= 697 mir=0 (262.5s)
+[infer] SPC6_r3b_s97                   n= 697 mir=0 (277.2s)
+[infer] SPG4_r3b                       n= 697 mir=0 (295.0s)
+[infer] OOS_MC6_r3                     n= 697 mir=1 (327.0s)
+[infer] OOS_MC4_r3                     n= 697 mir=1 (364.9s)
+[FIT7 V1-fit] r0: names=['SPC4_r0', 'STW5C6N_s96', 'STW5CT4MN_s96', 'STW5GCT4N_s197', 'MA15CT4N_s96', 'MA25CT4N_s197']
+  grp0 (<100): [0.431, 0.147, 0.267, 0.154, 0.0, 0.0]
+  grp1 (>=100): [0.086, 0.414, 0.0, 0.329, 0.0, 0.171]
+[FIT7 V1-fit] r1: names=['SPC4M_r1', 'SPC4_r1', 'STW5C6N_s96', 'STW5CT4MN_s96', 'STW5GCT4N_s197']
+  grp0 (<300): [0.824, 0.176, 0.0, 0.0, 0.0]
+  grp1 (>=300): [0.0, 0.0, 0.0, 0.0, 1.0]
+[FIT7 V1-fit] r2: names=['SPC4M_r2', 'STW5C6N_s96', 'STW5CT4MN_s96', 'STW5GCT4N_s197']
+  grp0 (<300): [0.33, 0.306, 0.0, 0.364]
+  grp1 (>=300): [1.0, 0.0, 0.0, 0.0]
+[FIT7 V1-fit] r3: names=['SPC6_r3b', 'SPC6_r3b_s97', 'SPG4_r3b', 'OOS_MC6_r3', 'OOS_MC4_r3', 'STW5C6N_s96', 'STW5GCT4N_s197']
+  grp0 (<300): [0.33, 0.165, 0.273, 0.0, 0.232, 0.0, 0.0]
+  grp1 (>=300): [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+
+=== OOS VALID TEACHER (strict solo-fit, V1-tuned simplex -> V2 OOS) ===
+TEACHER                    V1       V2  V2_gnoc1   r3noc1  r3>=300 |    V2_r0    V2_r1    V2_r2    V2_r3
+CT6F_old              0.70452  0.69779   0.72789  0.46265  0.33425 |  0.82691  0.78542  0.74487  0.44178
+valid_tchFIT7         0.71050  0.70211   0.73059  0.47499  0.36862 |  0.82501  0.78765  0.74773  0.45758
+SAVED /dev/shm/agy_day/tch/valid_tchFIT7.npy + symlink /dev/shm/agy_day/tch/train_tchFIT7.npy -> /dev/shm/agy_spec/tch/train_tchCT6.npy

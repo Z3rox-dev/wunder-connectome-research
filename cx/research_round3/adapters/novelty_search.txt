@@ -1,0 +1,2 @@
+Read-only search of Python/Markdown; excludes this experiment, ref311, all nested vendor directories.
+No existing task code matches. An initial wider search found only vendored flash-linear-attention RWKV LoRA internals, not an experiment adapting minGRU weights.

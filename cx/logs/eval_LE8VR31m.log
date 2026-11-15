@@ -1,0 +1,5 @@
+LE8VR31m_s300                valid 0.6992 | train-mix valid 0.6538 | train-holdout 0.6214 | regimes[0.818 0.790 0.748 0.446]
+LE8VR31m_s400                valid 0.6996 | train-mix valid 0.6544 | train-holdout 0.6225 | regimes[0.818 0.789 0.748 0.448]
+LE8VR31m_s500                valid 0.6995 | train-mix valid 0.6542 | train-holdout 0.6225 | regimes[0.818 0.789 0.749 0.447]
+LE8VR31m_s600                valid 0.7004 | train-mix valid 0.6554 | train-holdout 0.6229 | regimes[0.818 0.789 0.748 0.450]
+ENSEMBLE of all              valid 0.7017 | train-mix valid 0.6566 | train-holdout 0.6251 | regimes[0.820 0.792 0.751 0.451]

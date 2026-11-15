@@ -1,0 +1,6 @@
+V2       SSIDE_s96            - UT10_s96            : diff +0.00067  95% CI [-0.00057, +0.00203]  P(diff>0) 0.84
+V2       SENC_s96             - UT10_s96            : diff +0.00052  95% CI [-0.00037, +0.00145]  P(diff>0) 0.86
+valid    SSIDE_s96            - UT10_s96            : diff +0.00016  95% CI [-0.00054, +0.00092]  P(diff>0) 0.64
+valid    SENC_s96             - UT10_s96            : diff +0.00034  95% CI [-0.00030, +0.00100]  P(diff>0) 0.84
+holdout  SSIDE_s96            - UT10_s96            : diff +0.00077  95% CI [-0.00040, +0.00211]  P(diff>0) 0.88
+holdout  SENC_s96             - UT10_s96            : diff +0.00030  95% CI [-0.00092, +0.00145]  P(diff>0) 0.69

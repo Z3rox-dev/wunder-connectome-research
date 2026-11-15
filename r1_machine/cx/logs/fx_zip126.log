@@ -1,0 +1,13 @@
+saved runs_x/L5_w12.pt | w15 = [0.55, 0.0, 0.0, 0.4]
+BUILT /workspace/out/submission_RT127base.zip (11.20 MB) tags=('a', 'b') selftest=True
+patched /workspace/out/RT127/solution.py |   r0-partner
+submission_RT126_ct3_wlob5_unmir_preFwl_ro13_r3lab_r0gatez_int8.zip ['mgu16x.c', 'mgu16x_avx2.so', 'solution.py', 'weights.npz', 'wlob5_c.c'] 9373203
+15576f16dd83cc7c570a874d5e752d50  submission_RT126_ct3_wlob5_unmir_preFwl_ro13_r3lab_r0gatez_int8.zip
+submission_RT127_ct3_wlob5_unmir_preFwl_ro13_r13lab_r0gatez_int8.zip ['mgu16x.c', 'mgu16x_avx2.so', 'solution.py', 'weights.npz', 'wlob5_c.c'] 11744174
+980e3d41bc9b92b2bf2a800771ef0fe1  submission_RT127_ct3_wlob5_unmir_preFwl_ro13_r13lab_r0gatez_int8.zip
+ZIP126_DONE
+800 188s
+RUN_DONE SMK_RT126 937 214s
+800 200s
+RUN_DONE SMK_RT127 937 222s
+SMOKE126_DONE

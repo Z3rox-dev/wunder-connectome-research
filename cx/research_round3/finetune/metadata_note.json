@@ -1,0 +1,13 @@
+{
+  "scope": "replica_LE8TM_s800 manifests and checkpoint manifest dictionaries",
+  "issue": "Redundant source_log field inherited from original s700 protocol still names LE8TM_s700.log.",
+  "authoritative_fields": [
+    "source_checkpoint",
+    "source_sha256",
+    "source_provenance.log",
+    "source_provenance.log_sha256"
+  ],
+  "actual_source": "LE8TM_s800_last.pt; checked log LE8TM_s800.log kd0/vrep0/no init/no look",
+  "effect": "Metadata label only; numerical training initializes the explicit --source checkpoint, not the log path.",
+  "fix": "head_only.py and refit.py explicitly overwrite the redundant source_log; original replication artifacts retained unchanged."
+}

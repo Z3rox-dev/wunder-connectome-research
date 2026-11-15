@@ -1,0 +1,22 @@
+{
+  "status": "Extension chosen solely from V1, before any current V2 output",
+  "selection_lock_sha256": "9f7352f83560fe3655fad32f52ddacd46e79afdce59e2f3657283a2a32d54398",
+  "unchanged_primary": {
+    "candidate": "combined",
+    "control": "head_only",
+    "endpoint": "pair mean"
+  },
+  "supplemental_endpoint": {
+    "candidate": "b2p",
+    "control": "full_ft",
+    "endpoint": "blend with static",
+    "alpha_candidate": 0.5,
+    "alpha_control": 0.5,
+    "basis": "highest candidate blend and highest ordinary-control blend on same V1-tune; primary family policy remains pair mean"
+  },
+  "models": "Two same Train-only parent backbones each, refit936V1 at fixedepoch3 using original V1-selected recipes. No full-refit V1 score used for selection.",
+  "additional_diagnostic": "combined blend vsfull_ft blend reported but not a third confirmatory endpoint",
+  "confidence": "3000 paired sequence bootstraps; descriptive95% plus97.5% intervals for nominal Bonferroni adjustment across two new endpoints",
+  "historical_limit": "Does not correct for earlier project exploration of V2 or training-seed uncertainty",
+  "V2_opened": false
+}

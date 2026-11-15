@@ -1,0 +1,5 @@
+loaded f32 {'V1large': 351, 'V2all': 937} hold 191
+F16a_s96       on f32 inputs: V1large 0.5057 | V2all 0.6870 | V2 regimes 0.8074 0.7774 0.7316 0.4311 | holdout 0.4939
+F32a_s96       on f32 inputs: V1large 0.5085 | V2all 0.6859 | V2 regimes 0.8065 0.7772 0.7331 0.4280 | holdout 0.4947
+F16a_s197      on f32 inputs: V1large 0.5052 | V2all 0.6885 | V2 regimes 0.8111 0.7777 0.7331 0.4320 | holdout 0.4945
+F32a_s197      on f32 inputs: V1large 0.5056 | V2all 0.6878 | V2 regimes 0.8091 0.7777 0.7320 0.4320 | holdout 0.4936

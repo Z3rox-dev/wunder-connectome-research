@@ -1,0 +1,51 @@
+Written before any new training scores are inspected.
+
+Hypothesis: R-Drop consistency regularization can improve out-of-period
+generalization of the existing distributional minGRU without inference cost.
+Source: Liang et al. NeurIPS 2021, https://arxiv.org/abs/2106.14448;
+official formula inspected at https://github.com/dropreg/R-Drop/tree/9dcc8302eb9b0f112c38230864bbee807bbe1aa7.
+This is an adaptation to recurrent weighted correlation, not a paper replication.
+Prior is low: ordinary dropout, consistency with frozen teachers and larger
+regularized models have already failed here. R-Drop's two stochastic views of
+the SAME model are distinct from the earlier Learning-without-Forgetting KL.
+
+Arms: (A) two independent output-dropout .1 forward passes, alpha=0;
+(B) identical passes and supervised losses, plus symmetric KL alpha=1.
+CE, correlation and MSE are averaged between passes. The KL sums classes and
+targets and uses the same row-selection weights as CE. Only output dropout
+is stochastic, so recurrent state is identical between views. Use view 1 state.
+The full forward calls keep the same shape; never concatenate views along B
+because Unmix BF16 is shape sensitive. Inference uses the unmodified Net.
+
+Both arms: seeds 300/400/500/600; exact LE8T training data, 8 epochs, bs16,
+chunk1000, KD0, 192x2, unmix1, sside48, hier128, lr.001, dist1, bf16, graph.
+Addvalid v1, vrep0 preserves the original number of steps but samples Train only.
+Checkpoint chosen by V1 using existing four evaluations, same for both arms.
+No hyperparameter tuning on V2. Both four-seed averages must be evaluated.
+
+Primary endpoint: four-member B minus four-member A on V2, with paired
+whole-sequence bootstrap. Also compare B against four matched legacy seeds
+at identical inference precision/bs4/chunk1000 and against legacy8. Report
+own BF16 and export FP32 separately; do not blend their caches.
+Positive causal attribution requires B>A; usefulness requires B>legacy.
+Target promotion is >=.002 beyond legacy8, compatible effects across seeds,
+and independent-period evidence. Smaller effects are reported without promise.
+V2 is historically reused: its bootstrap is conditional, not a pristine test.
+
+Before launch: two-view no-drop loss/gradients vs single pass; alpha0 control;
+KL zero/symmetry/gradients; different dropout masks after graph replays;
+state identity; eval identity; real-data memory and speed smoke.
+Max three GPU jobs total; supervisor, overwrite guards and stall watchdog.
+No external data, no cross-sequence state, no new submission unless justified.
+
+Operational amendment after one pre-evaluation CUDA crash, without changing
+the statistical comparison: remaining jobs use separate graph memory pools
+and release model.last_o after both views have been consumed. Shared/private
+pools and lifetime clearing each preserve ALL weights/gradients/losses/state
+and RNG exactly over40 updates. Private asynchronous execution passed30000
+updates; the combination has40-update coverage before full training. Clearing
+removes the cross-stream autograd warning, but the crash cause is unknown.
+The completed alpha1_s300 with the original runtime remains eligible; its
+source hashes are retained. Failed alpha0 has no checkpoint and will restart
+from the same seed after archiving the failed attempt. Use one worker because
+two concurrent CUDA contexts were slower in the observed training logs.

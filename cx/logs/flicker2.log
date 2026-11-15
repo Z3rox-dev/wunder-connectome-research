@@ -1,0 +1,20 @@
+== r0
+  flicker only     share 0.013 weight share 0.012 mean|y| 0.650 corr 0.6766
+  price event only share 0.598 weight share 0.557 mean|y| 0.650 corr 0.8505
+  both             share 0.003 weight share 0.002 mean|y| 0.495 corr 0.7263
+  neither          share 0.387 weight share 0.429 mean|y| 0.773 corr 0.7819
+== r1
+  flicker only     share 0.006 weight share 0.005 mean|y| 0.590 corr 0.5932
+  price event only share 0.378 weight share 0.362 mean|y| 0.708 corr 0.8491
+  both             share 0.002 weight share 0.001 mean|y| 0.624 corr 0.7973
+  neither          share 0.614 weight share 0.632 mean|y| 0.762 corr 0.7812
+== r2
+  flicker only     share 0.018 weight share 0.016 mean|y| 0.636 corr 0.5501
+  price event only share 0.233 weight share 0.234 mean|y| 0.706 corr 0.7811
+  both             n 140
+  neither          share 0.749 weight share 0.749 mean|y| 0.702 corr 0.7133
+== r3
+  flicker only     share 0.025 weight share 0.027 mean|y| 0.742 corr 0.3117
+  price event only share 0.247 weight share 0.165 mean|y| 0.458 corr 0.4526
+  both             share 0.001 weight share 0.001 mean|y| 0.474 corr 0.0049
+  neither          share 0.727 weight share 0.807 mean|y| 0.759 corr 0.4555

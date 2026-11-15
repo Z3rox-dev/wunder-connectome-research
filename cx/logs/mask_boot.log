@@ -1,0 +1,3 @@
+V2       VO_true_s96_last     - VO_pred_s96_last    : diff -0.00251  95% CI [-0.00484, -0.00016]  P(diff>0) 0.02
+valid    VO_true_s96_last     - VO_pred_s96_last    : diff -0.00017  95% CI [-0.00176, +0.00146]  P(diff>0) 0.42
+holdout  VO_true_s96_last     - VO_pred_s96_last    : diff +0.00228  95% CI [-0.00073, +0.00518]  P(diff>0) 0.93
