@@ -13,7 +13,7 @@ The solution is a **CPU-optimised ensemble of small recurrent networks, distille
 2. **Tick-regime routing.** Each sequence belongs to one of four tick regimes (tick units ≈ .125 / .241 / .469 / .657). The regime is identified from the first 99 rows, without labels, by testing which regime's decoder yields integers. A logistic classifier is the fallback. Each regime gets its own specialised networks.
 3. **Students distilled from an ensemble teacher.** We trained large ensembles of label-trained models (minGRU, TCN, LRU, RG-LRU and GLA "WorldLOB" nets), blended them out-of-fold per regime × quote-age bin into a teacher, and distilled them into compact students. Across the competition the teacher was the single biggest lever.
 4. **WorldLOB5 student network.** A row-wise order-book front-end (per-side encoders, cross-level convolution, instrument pair features, hazard cues) feeds a 3-block recurrent backbone (RG-LRU or gated linear attention) and a mixture-of-hazards categorical head with two readouts.
-5. **Per-regime specialisation, 3-seed weight soups, int8 C kernels.** Students are fine-tuned per regime and averaged across seeds. They are quantised to block-int8 and executed by an AVX2 / AVX-512-VNNI C kernel. This lets 2–4 networks plus a minGRU pair run in about 48 minutes on the 1-vCPU budget.
+5. **Per-regime specialisation, 3-seed weight soups, int8 C kernels.** Students are fine-tuned per regime and averaged across seeds. They are quantised to int8 and executed by an AVX2 / AVX-512-VNNI C kernel. This lets 2–4 networks plus a minGRU pair run in about 48 minutes on the 1-vCPU budget.
 6. **Two-route r3 readout.** For the large-tick regime (≈45–48 % of the metric), a logistic rule on the sequence's own statistics, evaluated at rows 99/400/1000/3000, selects between a "recent-period" network pair and a "train-period" network pair.
 
 No state is carried across sequences and nothing is learned at test time. Every decision uses only rows of the current sequence (§7).
@@ -107,7 +107,7 @@ L = (1 − weighted Pearson) + 0.1 · weighted MSE + [hzm · CE_marginal + Σ (C
 2. **F step:** fine-tuning on validation sequences only, for 1.5–2.5 epochs at lr 2–3e-4, with KD weight 60.
 3. **Regime specialists:** fine-tuning on one regime's sequences (train + 2× validation), KD weight 500. There are two stages: lr 4e-4, then lr 3.5e-4. After each stage, the seed runs (96 / 197 / 300) are averaged into a uniform weight soup.
 4. **r3 "train-like" route:** specialists trained on train-period r3 sequences only (KD 12–22, 4 epochs). Each is a 3-seed soup.
-5. **Quantisation:** large matrices are quantised to int8 in blocks of 64 with an fp16 scale. Small tensors stay fp32. Against the fp16 weights, the maximum deviation is 0.009–0.031 on 300 reference rows.
+5. **Quantisation:** in the package, large matrices are stored as int8 in blocks of 64 with an fp16 scale per block. This only reduces the package size; for computation the kernel re-quantises each matrix per output row (§3.7). Small tensors stay fp32. Against the fp16 weights, the maximum deviation is 0.009–0.031 on 300 reference rows.
 
 ### 3.5 Teacher (distillation target)
 
@@ -130,7 +130,8 @@ L = (1 − weighted Pearson) + 0.1 · weighted MSE + [hzm · CE_marginal + Σ (C
 ### 3.7 Inference engineering
 
 - Each network is a hand-written C kernel (`wlob5_c.c`, `mgu16x.c`), compiled to a shared library and called through `ctypes` once per row.
-  - Weights are int8 with fp16 per-block scales; activations are int16 / fp32.
+  - Weights use two int8 layouts. In the package they are stored in blocks of 64 with fp16 scales, only to reduce its size. At load time they are expanded to fp16, and the kernel re-quantises each matrix to int8 with one scale per output row for computation.
+  - Activations are quantised on the fly for each matrix product: int16 in most layers, 7-bit unsigned after LayerNorm in the WorldLOB5 blocks. Other operations run in fp32.
   - AVX-512 VNNI is used where available, with an AVX2 path that gives bit-identical integer dot products.
   - If the shipped `.so` fails its self-test against stored reference outputs, the package compiles itself with gcc.
 - Speed:
