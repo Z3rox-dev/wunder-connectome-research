@@ -1,7 +1,7 @@
 # WNN Alfa Connectome (wnn33) — Technical Report
 
 **Final submission:** `submission_RT125v6_ct7xf_r13tworoutes_soup3_fastkv6_int8.zip` (md5 `89dbc5fc29e824127ec42cf7803e0b42`)
-**Public leaderboard:** 0.67419 · **Private leaderboard:** _[TO FILL: score / rank]_
+**Public leaderboard:** 0.67419 · **Private leaderboard:** 0.68779 — 5th place
 
 ---
 
@@ -225,4 +225,4 @@ These account for the −0.0010 gap in V2.
 
 ## 8. Development process
 
-_[TO CONFIRM by the author]_ The solution was developed by the author directing AI coding agents (Claude Code) on rented GPU machines (RTX 4090-class). The author set the strategy, chose which experiments to run and which packages to submit, and validated the results.
+The solution was developed by the author directing AI coding agents (Claude Code) on rented GPU machines (RTX 4090-class). The author set the strategy, chose which experiments to run and which packages to submit, and validated the results.
