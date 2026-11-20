@@ -1,0 +1,2 @@
+build_spec_prod: running /workspace/repo/other_session_shm/agy_v5/make_prod_tch.py with redirected paths; args ['splits']
+PROD_SPLITS all_r3: h0=2279 h1=2278 | all_r2: h0=1744 h1=1744

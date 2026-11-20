@@ -1,0 +1,335 @@
+Looking in indexes: https://pypi.org/simple, https://download.pytorch.org/whl/cu130
+Collecting alembic==1.20.0 (from -r repro/requirements.txt (line 1))
+  Downloading alembic-1.20.0-py3-none-any.whl.metadata (7.3 kB)
+Requirement already satisfied: anyio==4.15.1 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 2)) (4.15.1)
+Requirement already satisfied: asttokens==3.0.2 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 3)) (3.0.2)
+Collecting certifi==2026.7.22 (from -r repro/requirements.txt (line 4))
+  Downloading certifi-2026.7.22-py3-none-any.whl.metadata (2.5 kB)
+Requirement already satisfied: click==8.5.0 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 5)) (8.5.0)
+Collecting cloudpickle==3.1.2 (from -r repro/requirements.txt (line 6))
+  Downloading cloudpickle-3.1.2-py3-none-any.whl.metadata (7.1 kB)
+Collecting colorlog==6.12.0 (from -r repro/requirements.txt (line 7))
+  Downloading colorlog-6.12.0-py3-none-any.whl.metadata (11 kB)
+Requirement already satisfied: comm==0.2.3 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 8)) (0.2.3)
+Collecting contourpy==1.4.0 (from -r repro/requirements.txt (line 9))
+  Downloading contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+Collecting cuda-bindings==13.3.1 (from -r repro/requirements.txt (line 10))
+  Downloading cuda_bindings-13.3.1-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (2.5 kB)
+Collecting cuda-pathfinder==1.8.1 (from -r repro/requirements.txt (line 11))
+  Downloading cuda_pathfinder-1.8.1-py3-none-any.whl.metadata (1.9 kB)
+Requirement already satisfied: cuda-toolkit==13.0.3.0 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 12)) (13.0.3.0)
+Collecting cycler==0.12.1 (from -r repro/requirements.txt (line 13))
+  Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting debugpy==1.8.21 (from -r repro/requirements.txt (line 14))
+  Downloading debugpy-1.8.21-cp312-cp312-manylinux_2_34_x86_64.whl.metadata (1.4 kB)
+Collecting executing==2.2.1 (from -r repro/requirements.txt (line 15))
+  Downloading executing-2.2.1-py2.py3-none-any.whl.metadata (8.9 kB)
+Collecting filelock==3.32.5 (from -r repro/requirements.txt (line 16))
+  Downloading filelock-3.32.5-py3-none-any.whl.metadata (2.0 kB)
+Collecting flatbuffers==25.12.19 (from -r repro/requirements.txt (line 17))
+  Downloading flatbuffers-25.12.19-py2.py3-none-any.whl.metadata (1.0 kB)
+Collecting fonttools==4.66.1 (from -r repro/requirements.txt (line 18))
+  Downloading fonttools-4.66.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (130 kB)
+Collecting fsspec==2026.7.0 (from -r repro/requirements.txt (line 19))
+  Downloading fsspec-2026.7.0-py3-none-any.whl.metadata (10 kB)
+Requirement already satisfied: h11==0.16.0 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 20)) (0.16.0)
+Collecting hf-xet==1.6.0 (from -r repro/requirements.txt (line 21))
+  Downloading hf_xet-1.6.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.9 kB)
+Collecting httpcore==1.0.9 (from -r repro/requirements.txt (line 22))
+  Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+Collecting httpx==0.28.1 (from -r repro/requirements.txt (line 23))
+  Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+Collecting huggingface_hub==1.30.0 (from -r repro/requirements.txt (line 24))
+  Downloading huggingface_hub-1.30.0-py3-none-any.whl.metadata (16 kB)
+Collecting idna==3.19 (from -r repro/requirements.txt (line 25))
+  Downloading idna-3.19-py3-none-any.whl.metadata (9.2 kB)
+Collecting ipykernel==7.3.0 (from -r repro/requirements.txt (line 26))
+  Downloading ipykernel-7.3.0-py3-none-any.whl.metadata (4.5 kB)
+Requirement already satisfied: ipython==9.17.1 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 27)) (9.17.1)
+Requirement already satisfied: ipython_pygments_lexers==1.1.1 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 28)) (1.1.1)
+Requirement already satisfied: ipywidgets==8.1.9 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 29)) (8.1.9)
+Collecting jedi==0.20.0 (from -r repro/requirements.txt (line 30))
+  Downloading jedi-0.20.0-py2.py3-none-any.whl.metadata (23 kB)
+Requirement already satisfied: Jinja2==3.1.6 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 31)) (3.1.6)
+Collecting joblib==1.6.0 (from -r repro/requirements.txt (line 32))
+  Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+Requirement already satisfied: jupyter_client==8.10.0 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 33)) (8.10.0)
+Requirement already satisfied: jupyter_core==5.9.1 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 34)) (5.9.1)
+Requirement already satisfied: jupyterlab_widgets==3.0.17 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 35)) (3.0.17)
+Collecting kiwisolver==1.5.1 (from -r repro/requirements.txt (line 36))
+  Downloading kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+Collecting lightgbm==4.7.0 (from -r repro/requirements.txt (line 37))
+  Downloading lightgbm-4.7.0-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (18 kB)
+Collecting Mako==1.4.3 (from -r repro/requirements.txt (line 38))
+  Downloading mako-1.4.3-py3-none-any.whl.metadata (2.9 kB)
+Collecting MarkupSafe==3.0.3 (from -r repro/requirements.txt (line 39))
+  Downloading markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Collecting matplotlib==3.11.2 (from -r repro/requirements.txt (line 40))
+  Downloading matplotlib-3.11.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (80 kB)
+Requirement already satisfied: matplotlib-inline==0.2.2 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 41)) (0.2.2)
+Collecting ml_dtypes==0.6.0 (from -r repro/requirements.txt (line 42))
+  Downloading ml_dtypes-0.6.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (8.8 kB)
+Requirement already satisfied: mpmath==1.3.0 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 43)) (1.3.0)
+Collecting narwhals==2.27.1 (from -r repro/requirements.txt (line 44))
+  Downloading narwhals-2.27.1-py3-none-any.whl.metadata (15 kB)
+Collecting nest-asyncio2==1.7.2 (from -r repro/requirements.txt (line 45))
+  Downloading nest_asyncio2-1.7.2-py3-none-any.whl.metadata (6.3 kB)
+Collecting networkx==3.6.1 (from -r repro/requirements.txt (line 46))
+  Downloading networkx-3.6.1-py3-none-any.whl.metadata (6.8 kB)
+Collecting numpy==2.5.3 (from -r repro/requirements.txt (line 47))
+  Downloading numpy-2.5.3-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Requirement already satisfied: nvidia-cublas==13.1.1.3 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 48)) (13.1.1.3)
+Requirement already satisfied: nvidia-cuda-cupti==13.0.85 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 49)) (13.0.85)
+Requirement already satisfied: nvidia-cuda-nvrtc==13.0.88 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 50)) (13.0.88)
+Requirement already satisfied: nvidia-cuda-runtime==13.0.96 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 51)) (13.0.96)
+Requirement already satisfied: nvidia-cudnn-cu13==9.24.0.43 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 52)) (9.24.0.43)
+Requirement already satisfied: nvidia-cufft==12.0.0.61 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 53)) (12.0.0.61)
+Requirement already satisfied: nvidia-cufile==1.15.1.6 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 54)) (1.15.1.6)
+Requirement already satisfied: nvidia-curand==10.4.0.35 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 55)) (10.4.0.35)
+Requirement already satisfied: nvidia-cusolver==12.0.4.66 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 56)) (12.0.4.66)
+Requirement already satisfied: nvidia-cusparse==12.6.3.3 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 57)) (12.6.3.3)
+Requirement already satisfied: nvidia-cusparselt-cu13==0.8.1 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 58)) (0.8.1)
+Requirement already satisfied: nvidia-nccl-cu13==2.30.7 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 59)) (2.30.7)
+Collecting nvidia-nvjitlink==13.3.33 (from -r repro/requirements.txt (line 60))
+  Downloading nvidia_nvjitlink-13.3.33-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (40.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 40.7/40.7 MB 113.9 MB/s  0:00:00
+Requirement already satisfied: nvidia-nvshmem-cu13==3.4.5 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 61)) (3.4.5)
+Requirement already satisfied: nvidia-nvtx==13.0.85 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 62)) (13.0.85)
+Collecting onnx==1.23.2 (from -r repro/requirements.txt (line 63))
+  Downloading onnx-1.23.2-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (8.7 kB)
+Collecting onnxruntime==1.31.0 (from -r repro/requirements.txt (line 64))
+  Downloading onnxruntime-1.31.0-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (5.7 kB)
+Collecting optuna==5.0.0 (from -r repro/requirements.txt (line 65))
+  Downloading optuna-5.0.0-py3-none-any.whl.metadata (14 kB)
+Collecting pandas==3.0.6 (from -r repro/requirements.txt (line 66))
+  Downloading pandas-3.0.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (79 kB)
+Requirement already satisfied: parso==0.8.7 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 67)) (0.8.7)
+Requirement already satisfied: pexpect==4.9.0 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 68)) (4.9.0)
+Collecting pillow==12.3.0 (from -r repro/requirements.txt (line 69))
+  Downloading pillow-12.3.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+Collecting platformdirs==4.11.7 (from -r repro/requirements.txt (line 70))
+  Downloading platformdirs-4.11.7-py3-none-any.whl.metadata (5.5 kB)
+Requirement already satisfied: prompt_toolkit==3.0.53 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 71)) (3.0.53)
+Collecting protobuf==7.36.2 (from -r repro/requirements.txt (line 72))
+  Downloading protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl.metadata (595 bytes)
+Requirement already satisfied: psutil==7.2.2 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 73)) (7.2.2)
+Requirement already satisfied: ptyprocess==0.7.0 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 74)) (0.7.0)
+Collecting pure_eval==0.2.3 (from -r repro/requirements.txt (line 75))
+  Downloading pure_eval-0.2.3-py3-none-any.whl.metadata (6.3 kB)
+Collecting pyarrow==26.0.0 (from -r repro/requirements.txt (line 76))
+  Downloading pyarrow-26.0.0-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (3.0 kB)
+Requirement already satisfied: Pygments==2.21.0 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 77)) (2.21.0)
+Collecting pyparsing==3.3.3 (from -r repro/requirements.txt (line 78))
+  Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+Requirement already satisfied: python-dateutil==2.9.0.post0 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 79)) (2.9.0.post0)
+Requirement already satisfied: PyYAML==6.0.3 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 80)) (6.0.3)
+Requirement already satisfied: pyzmq==27.2.0 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 81)) (27.2.0)
+Collecting scikit-learn==1.9.1 (from -r repro/requirements.txt (line 82))
+  Downloading scikit_learn-1.9.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.3 kB)
+Collecting scipy==1.18.1 (from -r repro/requirements.txt (line 83))
+  Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Collecting setuptools==84.0.0 (from -r repro/requirements.txt (line 84))
+  Downloading setuptools-84.0.0-py3-none-any.whl.metadata (6.6 kB)
+Requirement already satisfied: six==1.17.0 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 85)) (1.17.0)
+Collecting SQLAlchemy==2.1.4 (from -r repro/requirements.txt (line 86))
+  Downloading sqlalchemy-2.1.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (9.7 kB)
+Requirement already satisfied: stack-data==0.6.3 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 87)) (0.6.3)
+Requirement already satisfied: sympy==1.14.0 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 88)) (1.14.0)
+Collecting threadpoolctl==3.7.0 (from -r repro/requirements.txt (line 89))
+  Downloading threadpoolctl-3.7.0-py3-none-any.whl.metadata (24 kB)
+Collecting torch==2.14.0+cu130 (from -r repro/requirements.txt (line 90))
+  Downloading torch-2.14.0%2Bcu130-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (37 kB)
+Requirement already satisfied: torchcodec==0.16.0+cu130 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 91)) (0.16.0+cu130)
+Collecting torchvision==0.29.0+cu130 (from -r repro/requirements.txt (line 92))
+  Downloading torchvision-0.29.0%2Bcu130-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (5.7 kB)
+Collecting tornado==6.5.8 (from -r repro/requirements.txt (line 93))
+  Downloading tornado-6.5.8-cp39-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (2.8 kB)
+Collecting tqdm==4.70.0 (from -r repro/requirements.txt (line 94))
+  Downloading tqdm-4.70.0-py3-none-any.whl.metadata (57 kB)
+Requirement already satisfied: traitlets==5.16.1 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 95)) (5.16.1)
+Requirement already satisfied: triton==3.8.0 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 96)) (3.8.0)
+Requirement already satisfied: typing_extensions==4.16.0 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 97)) (4.16.0)
+Collecting wcwidth==0.8.3 (from -r repro/requirements.txt (line 98))
+  Downloading wcwidth-0.8.3-py3-none-any.whl.metadata (43 kB)
+Requirement already satisfied: wheel==0.48.0 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 99)) (0.48.0)
+Requirement already satisfied: widgetsnbextension==4.0.16 in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 100)) (4.0.16)
+Requirement already satisfied: packaging in /venv/main/lib/python3.12/site-packages (from -r repro/requirements.txt (line 101)) (26.3)
+Downloading alembic-1.20.0-py3-none-any.whl (268 kB)
+Downloading certifi-2026.7.22-py3-none-any.whl (136 kB)
+Downloading cloudpickle-3.1.2-py3-none-any.whl (22 kB)
+Downloading colorlog-6.12.0-py3-none-any.whl (12 kB)
+Downloading contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (383 kB)
+Downloading cuda_bindings-13.3.1-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (6.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.7/6.7 MB 80.5 MB/s  0:00:00
+Downloading cuda_pathfinder-1.8.1-py3-none-any.whl (62 kB)
+Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading debugpy-1.8.21-cp312-cp312-manylinux_2_34_x86_64.whl (4.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.0/4.0 MB 71.8 MB/s  0:00:00
+Downloading executing-2.2.1-py2.py3-none-any.whl (28 kB)
+Downloading filelock-3.32.5-py3-none-any.whl (100 kB)
+Downloading flatbuffers-25.12.19-py2.py3-none-any.whl (26 kB)
+Downloading fonttools-4.66.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.4/5.4 MB 75.1 MB/s  0:00:00
+Downloading fsspec-2026.7.0-py3-none-any.whl (206 kB)
+Downloading hf_xet-1.6.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.5/4.5 MB 74.7 MB/s  0:00:00
+Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+Downloading huggingface_hub-1.30.0-py3-none-any.whl (796 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 796.8/796.8 kB 26.3 MB/s  0:00:00
+Downloading idna-3.19-py3-none-any.whl (68 kB)
+Downloading ipykernel-7.3.0-py3-none-any.whl (120 kB)
+Downloading jedi-0.20.0-py2.py3-none-any.whl (4.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 74.9 MB/s  0:00:00
+Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+Downloading kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 44.9 MB/s  0:00:00
+Downloading lightgbm-4.7.0-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (3.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.5/3.5 MB 67.8 MB/s  0:00:00
+Downloading mako-1.4.3-py3-none-any.whl (80 kB)
+Downloading markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+Downloading matplotlib-3.11.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 86.9 MB/s  0:00:00
+Downloading ml_dtypes-0.6.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (409 kB)
+Downloading narwhals-2.27.1-py3-none-any.whl (483 kB)
+Downloading nest_asyncio2-1.7.2-py3-none-any.whl (7.8 kB)
+Downloading networkx-3.6.1-py3-none-any.whl (2.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 55.5 MB/s  0:00:00
+Downloading numpy-2.5.3-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.7/16.7 MB 90.3 MB/s  0:00:00
+Downloading onnx-1.23.2-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (8.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.9/8.9 MB 84.0 MB/s  0:00:00
+Downloading onnxruntime-1.31.0-cp312-cp312-manylinux_2_28_x86_64.whl (23.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 23.8/23.8 MB 95.1 MB/s  0:00:00
+Downloading optuna-5.0.0-py3-none-any.whl (442 kB)
+Downloading pandas-3.0.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (10.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.8/10.8 MB 87.8 MB/s  0:00:00
+Downloading pillow-12.3.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (6.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.9/6.9 MB 84.0 MB/s  0:00:00
+Downloading platformdirs-4.11.7-py3-none-any.whl (23 kB)
+Downloading protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl (343 kB)
+Downloading pure_eval-0.2.3-py3-none-any.whl (11 kB)
+Downloading pyarrow-26.0.0-cp312-cp312-manylinux_2_28_x86_64.whl (53.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 53.9/53.9 MB 98.6 MB/s  0:00:00
+Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+Downloading scikit_learn-1.9.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (9.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.2/9.2 MB 86.2 MB/s  0:00:00
+Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 96.3 MB/s  0:00:00
+Downloading setuptools-84.0.0-py3-none-any.whl (818 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 818.2/818.2 kB 27.6 MB/s  0:00:00
+Downloading sqlalchemy-2.1.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (4.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.7/4.7 MB 75.0 MB/s  0:00:00
+Downloading threadpoolctl-3.7.0-py3-none-any.whl (26 kB)
+Downloading torch-2.14.0%2Bcu130-cp312-cp312-manylinux_2_28_x86_64.whl (554.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 554.6/554.6 MB 88.1 MB/s  0:00:05
+Downloading torchvision-0.29.0%2Bcu130-cp312-cp312-manylinux_2_28_x86_64.whl (7.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.4/7.4 MB 82.7 MB/s  0:00:00
+Downloading tornado-6.5.8-cp39-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (450 kB)
+Downloading tqdm-4.70.0-py3-none-any.whl (80 kB)
+Downloading wcwidth-0.8.3-py3-none-any.whl (331 kB)
+Installing collected packages: pure_eval, flatbuffers, wcwidth, tqdm, tornado, threadpoolctl, SQLAlchemy, setuptools, pyparsing, pyarrow, protobuf, platformdirs, pillow, nvidia-nvjitlink, numpy, networkx, nest-asyncio2, narwhals, MarkupSafe, kiwisolver, jedi, idna, hf-xet, fsspec, fonttools, filelock, executing, debugpy, cycler, cuda-pathfinder, colorlog, cloudpickle, certifi, scipy, pandas, onnxruntime, ml_dtypes, Mako, joblib, httpcore, cuda-bindings, contourpy, scikit-learn, onnx, matplotlib, lightgbm, httpx, alembic, optuna, ipykernel, huggingface_hub, torch, torchvision
+  Attempting uninstall: pure_eval
+    Found existing installation: pure_eval 0.2.4
+    Uninstalling pure_eval-0.2.4:
+      Successfully uninstalled pure_eval-0.2.4
+  Attempting uninstall: wcwidth
+    Found existing installation: wcwidth 0.9.3
+    Uninstalling wcwidth-0.9.3:
+      Successfully uninstalled wcwidth-0.9.3
+  Attempting uninstall: tqdm
+    Found existing installation: tqdm 4.70.1
+    Uninstalling tqdm-4.70.1:
+      Successfully uninstalled tqdm-4.70.1
+  Attempting uninstall: tornado
+    Found existing installation: tornado 6.6
+    Uninstalling tornado-6.6:
+      Successfully uninstalled tornado-6.6
+  Attempting uninstall: setuptools
+    Found existing installation: setuptools 84.2.1
+    Uninstalling setuptools-84.2.1:
+      Successfully uninstalled setuptools-84.2.1
+  Attempting uninstall: platformdirs
+    Found existing installation: platformdirs 4.13.5
+    Uninstalling platformdirs-4.13.5:
+      Successfully uninstalled platformdirs-4.13.5
+  Attempting uninstall: pillow
+    Found existing installation: pillow 13.0.0
+    Uninstalling pillow-13.0.0:
+      Successfully uninstalled pillow-13.0.0
+  Attempting uninstall: nvidia-nvjitlink
+    Found existing installation: nvidia-nvjitlink 13.4.92
+    Uninstalling nvidia-nvjitlink-13.4.92:
+      Successfully uninstalled nvidia-nvjitlink-13.4.92
+  Attempting uninstall: numpy
+    Found existing installation: numpy 2.5.4
+    Uninstalling numpy-2.5.4:
+      Successfully uninstalled numpy-2.5.4
+  Attempting uninstall: networkx
+    Found existing installation: networkx 3.7
+    Uninstalling networkx-3.7:
+      Successfully uninstalled networkx-3.7
+  Attempting uninstall: nest-asyncio2
+    Found existing installation: nest-asyncio2 1.7.4
+    Uninstalling nest-asyncio2-1.7.4:
+      Successfully uninstalled nest-asyncio2-1.7.4
+  Attempting uninstall: MarkupSafe
+    Found existing installation: MarkupSafe 3.0.4
+    Uninstalling MarkupSafe-3.0.4:
+      Successfully uninstalled MarkupSafe-3.0.4
+  Attempting uninstall: jedi
+    Found existing installation: jedi 0.20.1
+    Uninstalling jedi-0.20.1:
+      Successfully uninstalled jedi-0.20.1
+  Attempting uninstall: idna
+    Found existing installation: idna 3.20
+    Uninstalling idna-3.20:
+      Successfully uninstalled idna-3.20
+  Attempting uninstall: hf-xet
+    Found existing installation: hf-xet 1.7.0
+    Uninstalling hf-xet-1.7.0:
+      Successfully uninstalled hf-xet-1.7.0
+  Attempting uninstall: fsspec
+    Found existing installation: fsspec 2026.9.0
+    Uninstalling fsspec-2026.9.0:
+      Successfully uninstalled fsspec-2026.9.0
+  Attempting uninstall: filelock
+    Found existing installation: filelock 4.2.4
+    Uninstalling filelock-4.2.4:
+      Successfully uninstalled filelock-4.2.4
+  Attempting uninstall: executing
+    Found existing installation: executing 2.3.0
+    Uninstalling executing-2.3.0:
+      Successfully uninstalled executing-2.3.0
+  Attempting uninstall: debugpy
+    Found existing installation: debugpy 1.8.22
+    Uninstalling debugpy-1.8.22:
+      Successfully uninstalled debugpy-1.8.22
+  Attempting uninstall: cuda-pathfinder
+    Found existing installation: cuda-pathfinder 1.8.3
+    Uninstalling cuda-pathfinder-1.8.3:
+      Successfully uninstalled cuda-pathfinder-1.8.3
+  Attempting uninstall: cuda-bindings
+    Found existing installation: cuda-bindings 13.4.4
+    Uninstalling cuda-bindings-13.4.4:
+      Successfully uninstalled cuda-bindings-13.4.4
+  Attempting uninstall: ipykernel
+    Found existing installation: ipykernel 7.4.0
+    Uninstalling ipykernel-7.4.0:
+      Successfully uninstalled ipykernel-7.4.0
+  Attempting uninstall: huggingface_hub
+    Found existing installation: huggingface_hub 2.2.0
+    Uninstalling huggingface_hub-2.2.0:
+      Successfully uninstalled huggingface_hub-2.2.0
+  Attempting uninstall: torch
+    Found existing installation: torch 2.14.1+cu130
+    Uninstalling torch-2.14.1+cu130:
+      Successfully uninstalled torch-2.14.1+cu130
+  Attempting uninstall: torchvision
+    Found existing installation: torchvision 0.29.1+cu130
+    Uninstalling torchvision-0.29.1+cu130:
+      Successfully uninstalled torchvision-0.29.1+cu130
+
+Successfully installed Mako-1.4.3 MarkupSafe-3.0.3 SQLAlchemy-2.1.4 alembic-1.20.0 certifi-2026.7.22 cloudpickle-3.1.2 colorlog-6.12.0 contourpy-1.4.0 cuda-bindings-13.3.1 cuda-pathfinder-1.8.1 cycler-0.12.1 debugpy-1.8.21 executing-2.2.1 filelock-3.32.5 flatbuffers-25.12.19 fonttools-4.66.1 fsspec-2026.7.0 hf-xet-1.6.0 httpcore-1.0.9 httpx-0.28.1 huggingface_hub-1.30.0 idna-3.19 ipykernel-7.3.0 jedi-0.20.0 joblib-1.6.0 kiwisolver-1.5.1 lightgbm-4.7.0 matplotlib-3.11.2 ml_dtypes-0.6.0 narwhals-2.27.1 nest-asyncio2-1.7.2 networkx-3.6.1 numpy-2.5.3 nvidia-nvjitlink-13.3.33 onnx-1.23.2 onnxruntime-1.31.0 optuna-5.0.0 pandas-3.0.6 pillow-12.3.0 platformdirs-4.11.7 protobuf-7.36.2 pure_eval-0.2.3 pyarrow-26.0.0 pyparsing-3.3.3 scikit-learn-1.9.1 scipy-1.18.1 setuptools-84.0.0 threadpoolctl-3.7.0 torch-2.14.0+cu130 torchvision-0.29.0+cu130 tornado-6.5.8 tqdm-4.70.0 wcwidth-0.8.3
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+PIP_OK

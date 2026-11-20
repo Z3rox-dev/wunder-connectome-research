@@ -1,3 +1,13 @@
+# WNN Alfa Connectome — final submission (for the organizers)
+
+- **Technical report:** [`REPORT.md`](REPORT.md)
+- **Submitted package:** [`packages/submission_RT125v6_ct7xf_r13tworoutes_soup3_fastkv6_int8.zip`](packages/) (`solution.py` + `weights.npz` with all model weights + C kernels)
+- **Reproduction from raw data (single command, Dockerfile, pinned requirements, results of a full run):** [`repro/README.md`](repro/README.md) — `bash repro/train.sh`
+
+The rest of this repository is the research archive of the competition (code of all training machines, original logs, lab notebook in Italian), described below.
+
+---
+
 # Connectome research recovery backup
 
 > **Aggiornamento finale 2026-11-15:** stato a fine gara (record pubblico 0,67421, `RT174f`), note complete, pacchetti inviati e script di tutte le macchine: vedi [`FINALE_2026-11-15.md`](FINALE_2026-11-15.md). Il resto di questo file descrive il backup del 2026-10-15.

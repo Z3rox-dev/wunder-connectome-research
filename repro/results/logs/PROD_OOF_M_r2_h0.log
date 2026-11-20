@@ -1,0 +1,17 @@
+subset /dev/shm/repro_tch/all_r2_h0.npy 1744
+spec: set model.w15 = [0.55, 0.0, 0.15, 0.85]
+Namespace(name='PROD_OOF_M_r2_h0', outdir='/workspace/cx/runs_repro', hid=192, layers=3, cell='rglru-H192-k4-c1536-g80', s_hid=48, rk_hid=8, inst_hid=128, um_var=3, odrop=0.03, hz=5, hzt='4,16,64,256', hzg=1.0, hzm=0.5, tdb=1.0, ema=0.98, epochs=2.5, bs=16, chunk=1000, lr=0.0003, wd=0.01, mse=0.1, wcw=1.0, dist=1.0, maskw='data/train_pm.npy', maskfloor=0.1, addvalid='', vrep=0, validonly='', subset='/dev/shm/repro_tch/all_r2_h0.npy', nseq=0, teacher='/dev/shm/repro_tch/train_tchCT6.npy', kd=30.0, kdreg='1.0,0.75,0.75,2.0', mirror='exact', pmirror=0.5, mirreg='1,2,3', init='/workspace/cx/runs_repro/PW5CT4MF_s96.pt', seed=96, evals=1, save_all_evals=0, amp=1, fast=1, graph=1, max_batches=0, w15='0.55,0.00,0.15,0.85', aux_kd=0.0, eval_reg=2, vrep_scale=0) params: 1628051 (decay=1607872, nodecay=20179) nb_steps: 272
+graph: captured first-chunk and continuing-chunk steps
+b 0/272 loss 6.3321 lr 1.59e-05 vram 2.77G t 2.4s
+b 25/272 loss 6.2395 lr 2.98e-04 vram 4.40G t 23.6s
+b 50/272 loss 6.2933 lr 2.85e-04 vram 4.40G t 44.8s
+b 75/272 loss 6.2574 lr 2.59e-04 vram 4.40G t 75.5s
+b 100/272 loss 6.3895 lr 2.23e-04 vram 4.40G t 107.6s
+b 125/272 loss 6.5030 lr 1.80e-04 vram 4.40G t 139.3s
+b 150/272 loss 6.3723 lr 1.35e-04 vram 4.40G t 163.6s
+b 175/272 loss 6.1433 lr 9.12e-05 vram 4.40G t 184.8s
+b 200/272 loss 6.1925 lr 5.26e-05 vram 4.40G t 206.1s
+b 225/272 loss 6.3600 lr 2.30e-05 vram 4.40G t 227.2s
+b 250/272 loss 6.2416 lr 5.08e-06 vram 4.40G t 248.4s
+EVAL {"v1": 0.7677, "v1_t": [0.766, 0.7694], "v1_all": 0.45481, "v2": 0.75532, "v2_t": [0.7519, 0.7587], "v2_all": 0.45068, "v2_r": [0.0, 0.0, 0.75532, 0.0], "oop_all": 0.76085, "oop_r": [0.0, 0.0, 0.76085, 0.0], "b": 271, "t": 281.0}
+DONE best v1 0.7677

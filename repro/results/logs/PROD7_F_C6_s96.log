@@ -1,0 +1,16 @@
+Namespace(name='PROD7_F_C6_s96', outdir='/workspace/cx/runs_repro', hid=192, layers=3, cell='rglru-H192-k4-c1536-g80', s_hid=48, rk_hid=8, inst_hid=128, um_var=3, odrop=0.03, hz=5, hzt='4,16,64,256', hzg=1.0, hzm=0.5, tdb=1.0, ema=0.985, epochs=2.5, bs=16, chunk=1000, lr=0.0003, wd=0.01, mse=0.1, wcw=1.0, dist=1.0, maskw='data/train_pm.npy', maskfloor=0.1, addvalid='all', vrep=1, validonly='all', subset='', nseq=0, teacher='/dev/shm/repro_tch/train_tchCT7XF.npy', kd=60.0, kdreg='0.5,0.75,0.75,1.5', mirror='', pmirror=0.5, mirreg='', init='/workspace/cx/runs_repro/PW5CT6_s96.pt', seed=96, evals=1, save_all_evals=0, amp=1, fast=1, graph=1, max_batches=0, w15='', aux_kd=0.0, eval_reg=-1, vrep_scale=1) params: 1628051 (decay=1607872, nodecay=20179) nb_steps: 292
+graph: captured first-chunk and continuing-chunk steps
+b 0/292 loss 5.2828 lr 1.53e-05 vram 2.15G t 2.1s
+b 25/292 loss 6.1986 lr 2.99e-04 vram 2.40G t 11.6s
+b 50/292 loss 5.9463 lr 2.87e-04 vram 2.40G t 21.1s
+b 75/292 loss 5.3627 lr 2.65e-04 vram 2.40G t 30.6s
+b 100/292 loss 5.6612 lr 2.34e-04 vram 2.40G t 40.1s
+b 125/292 loss 5.1227 lr 1.96e-04 vram 2.40G t 49.6s
+b 150/292 loss 5.6712 lr 1.54e-04 vram 2.40G t 59.2s
+b 175/292 loss 5.5619 lr 1.12e-04 vram 2.40G t 75.4s
+b 200/292 loss 6.0440 lr 7.30e-05 vram 2.40G t 94.3s
+b 225/292 loss 5.3871 lr 4.01e-05 vram 2.40G t 113.2s
+b 250/292 loss 5.9696 lr 1.61e-05 vram 2.40G t 132.2s
+b 275/292 loss 5.6862 lr 2.68e-06 vram 2.40G t 151.2s
+EVAL {"v1": 0.73402, "v1_t": [0.7329, 0.7351], "v1_all": 0.58297, "v2": 0.72843, "v2_t": [0.727, 0.7299], "v2_all": 0.57843, "v2_r": [0.85022, 0.80071, 0.76123, 0.51192], "b": 291, "t": 228.0}
+DONE best v1 0.73402

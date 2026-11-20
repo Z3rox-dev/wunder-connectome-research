@@ -1,0 +1,3 @@
+Evaluating 2 package(s) on V2 (937 seqs, nproc=44)
+RT125v6_repro.zip | finite=True max|p|=1.9821 | V2=0.71914 (t0=0.71585, t1=0.72243) V2_all=0.57055 | r=[0.84341, 0.79463, 0.75800, 0.49092] | 104.7s
+RT125v6_ct7xf_r13tworoutes_s | finite=True max|p|=1.9828 | V2=0.72016 (t0=0.71816, t1=0.72216) V2_all=0.57059 | r=[0.84558, 0.79412, 0.75848, 0.49209] | 106.3s

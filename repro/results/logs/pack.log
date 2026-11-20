@@ -1,0 +1,79 @@
+BASE /workspace/repro/pkg/base_rt174r.zip minGRU qtd [0, 1]
+
+=== Building RT122v6 -> /workspace/repro/pkg/submission_RT122v6_repro.zip (root free=315375.0 MB) ===
+--- Dumping baseline predictions from /dev/shm/agy_day/tmp/raw_RT122v6_29771.zip ---
+K2_PACK: zeroed_nonzero=57600 raw_wh=18.13MB -> packed_wh=9.35MB
+--- Verifying parity & batch equivalence ---
+PARITY a_r0: vs_orig=1.080273e-02 batch300_vs_step=0.000000e+00 batch99_noop_cont=0.000000e+00
+PARITY a_r1: vs_orig=3.515824e-02 batch300_vs_step=0.000000e+00 batch99_noop_cont=0.000000e+00
+PARITY a_r2: vs_orig=1.484460e-02 batch300_vs_step=0.000000e+00 batch99_noop_cont=0.000000e+00
+PARITY b_r3: vs_orig=8.907318e-03 batch300_vs_step=0.000000e+00 batch99_noop_cont=0.000000e+00
+--- Self-testing native & WLOB_NO_VNNI=1 ---
+SELFTEST env_no_vnni=0 has_vnni=0 ok=True errs={'a': 0.0, 'b': 0.0}
+SELFTEST env_no_vnni=1 has_vnni=0 ok=True errs={'a': 0.0, 'b': 0.0}
+--- Testing PredictionModel & gcc fallback ---
+PM_E2E_OK len=201 y_last=[-0.820910632610321, -0.7229844927787781] py_diff=0.0 nc_diff=0.0 f64_diff=0.0
+PM_E2E_OK len=201 y_last=[-0.820910632610321, -0.7229844927787781] py_diff=0.0 nc_diff=0.0 f64_diff=0.0
+BUILT /workspace/repro/pkg/submission_RT122v6_repro.zip (9.05 MB)
+FINAL_ZIP_OK submission_RT122v6_repro.zip bytes=9491586 (9.05 MiB) md5=db36edfd4dcd7b435c80a0d15056c3d5 a=(4, 16) b=(2, 16) files=['mgu16x.c', 'mgu16x_avx2.so', 'solution.py', 'weights.npz', 'wlob5_c.c'] root_free_mb=315364.7
+Initial root_free=315364.6 MB
+
+=== Step 1a: Build /dev/shm/agy_day/tmp/tr_pair_v6_repro.zip ===
+Packed PROD_SPC6_hz_r3_soup3.pt: mw=[0.0, 0.0, 0.0, 0.44999998807907104] w15=[0.3499999940395355, 0.0, 0.18000000715255737, 0.6800000071525574] dscale_diff=0.0
+Packed PROD_SPG6_hz_r3_soup3.pt: mw=[0.0, 0.0, 0.0, 0.550000011920929] w15=[0.3199999928474426, 0.0, 0.18000000715255737, 0.7200000286102295] dscale_diff=0.0
+--- Dumping baseline predictions from /dev/shm/agy_day/tmp/raw_trpair.zip ---
+K2_PACK: zeroed_nonzero=57600 raw_wh=18.13MB -> packed_wh=9.35MB
+--- Verifying parity & batch equivalence ---
+PARITY a_r0: vs_orig=1.869068e-02 batch300_vs_step=0.000000e+00 batch99_noop_cont=0.000000e+00
+PARITY a_r1: vs_orig=3.101959e-02 batch300_vs_step=0.000000e+00 batch99_noop_cont=0.000000e+00
+PARITY a_r2: vs_orig=8.581787e-03 batch300_vs_step=0.000000e+00 batch99_noop_cont=0.000000e+00
+PARITY b_r3: vs_orig=8.118868e-03 batch300_vs_step=0.000000e+00 batch99_noop_cont=0.000000e+00
+--- Self-testing native & WLOB_NO_VNNI=1 ---
+SELFTEST env_no_vnni=0 has_vnni=0 ok=True errs={'a': 0.0, 'b': 0.0}
+SELFTEST env_no_vnni=1 has_vnni=0 ok=True errs={'a': 0.0, 'b': 0.0}
+--- Testing PredictionModel & gcc fallback ---
+PM_E2E_OK len=201 y_last=[-0.8388135433197021, -0.7280703783035278] py_diff=0.0 nc_diff=0.0 f64_diff=0.0
+PM_E2E_OK len=201 y_last=[-0.8388135433197021, -0.7280703783035278] py_diff=0.0 nc_diff=0.0 f64_diff=0.0
+BUILT /dev/shm/agy_day/tmp/tr_pair_v6_repro.zip (9.05 MB)
+Built /dev/shm/agy_day/tmp/tr_pair_v6_repro.zip (9,493,879 B)
+
+=== Step 1b: Fit all-data balanced C=0.02 pr rule ===
+rule_all CV (n=4557 vs 697): [(99, 0.9061, 0.3881), (400, 0.9355, 0.3261), (1000, 0.9557, 0.2742), (3000, 0.9696, 0.2258)]
+rule_all b: [-1.821609, -2.246559, -2.612457, -3.114246]
+  t=  99: hold_r3 sel=1 0.1675 | V2_r3 sel=1 0.8902
+  t= 400: hold_r3 sel=1 0.1099 | V2_r3 sel=1 0.9191
+  t=1000: hold_r3 sel=1 0.1047 | V2_r3 sel=1 0.9364
+  t=3000: hold_r3 sel=1 0.0681 | V2_r3 sel=1 0.9653
+
+=== Step 1c: Splice into /dev/shm/agy_day/tmp/stage_125_repro & audit ===
+Recomputed ref_b (shape=(300, 2)), ref_a diff=0.0e+00
+--- Audit selftest (native VNNI) ---
+SELFTEST env_no_vnni=0 has_vnni=0 ok=True errs={'a': 0.0, 'b': 0.0}
+--- Audit selftest (WLOB_NO_VNNI=1 AVX2) ---
+SELFTEST env_no_vnni=1 has_vnni=0 ok=True errs={'a': 0.0, 'b': 0.0}
+--- Audit pm_e2e (with .so) ---
+PM_E2E_OK len=201 y_last=[-0.8209123611450195, -0.7229859828948975] py_diff=0.0 nc_diff=0.0 f64_diff=0.0
+--- Audit pm_e2e (gcc fallback without .so) ---
+PM_E2E_OK len=201 y_last=[-0.8209123611450195, -0.7229859828948975] py_diff=0.0 nc_diff=0.0 f64_diff=0.0
+
+BUILT /workspace/repro/pkg/submission_RT125v6_repro.zip
+size=12,031,067 B (11.474 MiB) < 15,728,640 B
+md5=bd05a4461e3a12ebb3c5847438090243 | root_free=315350.8 MB
+clf_b      identical=True max|diff|=0
+clf_coef   identical=True max|diff|=0
+clf_mu     identical=True max|diff|=0
+clf_sd     identical=True max|diff|=0
+pr_b       identical=False max|diff|=2.08e-10
+pr_eps     identical=True max|diff|=0
+pr_mu      identical=True max|diff|=0
+pr_mw      identical=True max|diff|=0
+pr_n       identical=True max|diff|=0
+pr_nk      identical=True max|diff|=0
+pr_ro      identical=True max|diff|=0
+pr_sd      identical=True max|diff|=0
+pr_thr     identical=True max|diff|=0
+pr_w       identical=False max|diff|=1.23e-09
+rt_VA      identical=True max|diff|=0
+rt_wq      identical=True max|diff|=0
+sw         identical=True max|diff|=0
+PACK_DONE /workspace/repro/pkg/submission_RT125v6_repro.zip

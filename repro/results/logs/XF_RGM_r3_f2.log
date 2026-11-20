@@ -1,0 +1,39 @@
+subset data/all_r3.npy 4557
+spec: valid restricted to regime 3 346
+Namespace(name='XF_RGM_r3_f2', outdir='/workspace/cx/runs_repro', hid=192, layers=3, cell='rglru-H192-k4-c1536-g80', s_hid=48, rk_hid=8, inst_hid=128, um_var=3, odrop=0.03, hz=5, hzt='4,16,64,256', hzg=1.0, hzm=0.5, tdb=1.0, ema=0.98, epochs=2.5, bs=16, chunk=1000, lr=0.0003, wd=0.01, mse=0.1, wcw=1.0, dist=1.0, maskw='data/train_pm.npy', maskfloor=0.1, addvalid='v2', vrep=2, validonly='', subset='data/all_r3.npy', nseq=0, teacher='/dev/shm/repro_tch/train_tchSOLO7.npy', kd=35.0, kdreg='1.0,0.75,0.75,2.0', mirror='exact', pmirror=0.5, mirreg='1,2,3', init='/workspace/cx/runs_repro/PW5CT4_s300.pt', seed=96, evals=1, save_all_evals=0, amp=1, fast=1, graph=1, max_batches=0, w15='', aux_kd=0.0, eval_reg=3, vrep_scale=1) params: 1628051 (decay=1607872, nodecay=20179) nb_steps: 820
+graph: captured first-chunk and continuing-chunk steps
+b 0/820 loss 5.1157 lr 1.24e-05 vram 2.77G t 2.5s
+b 25/820 loss 5.2312 lr 2.15e-04 vram 4.40G t 24.8s
+b 50/820 loss 5.4334 lr 3.00e-04 vram 4.40G t 47.0s
+b 75/820 loss 5.4812 lr 2.99e-04 vram 4.40G t 69.3s
+b 100/820 loss 5.5358 lr 2.96e-04 vram 4.40G t 91.6s
+b 125/820 loss 5.6766 lr 2.91e-04 vram 4.40G t 114.0s
+b 150/820 loss 5.2485 lr 2.85e-04 vram 4.40G t 136.4s
+b 175/820 loss 5.5614 lr 2.78e-04 vram 4.40G t 158.8s
+b 200/820 loss 5.2119 lr 2.70e-04 vram 4.40G t 181.2s
+b 225/820 loss 5.2424 lr 2.60e-04 vram 4.40G t 203.5s
+b 250/820 loss 5.0095 lr 2.49e-04 vram 4.40G t 225.7s
+b 275/820 loss 5.5715 lr 2.38e-04 vram 4.40G t 248.1s
+b 300/820 loss 5.8665 lr 2.25e-04 vram 4.40G t 270.5s
+b 325/820 loss 4.9584 lr 2.11e-04 vram 4.40G t 292.9s
+b 350/820 loss 5.5702 lr 1.97e-04 vram 4.75G t 315.2s
+b 375/820 loss 4.8556 lr 1.83e-04 vram 4.75G t 337.5s
+b 400/820 loss 5.8538 lr 1.68e-04 vram 4.75G t 360.0s
+b 425/820 loss 4.9355 lr 1.53e-04 vram 4.75G t 382.3s
+b 450/820 loss 5.3386 lr 1.38e-04 vram 4.75G t 404.7s
+b 475/820 loss 5.2415 lr 1.23e-04 vram 4.75G t 427.1s
+b 500/820 loss 5.2320 lr 1.08e-04 vram 4.75G t 449.5s
+b 525/820 loss 5.1919 lr 9.38e-05 vram 4.75G t 472.0s
+b 550/820 loss 5.4942 lr 8.01e-05 vram 4.75G t 494.4s
+b 575/820 loss 5.2685 lr 6.71e-05 vram 4.75G t 516.8s
+b 600/820 loss 5.9763 lr 5.50e-05 vram 4.75G t 535.0s
+b 625/820 loss 4.9821 lr 4.38e-05 vram 4.75G t 548.8s
+b 650/820 loss 5.3242 lr 3.37e-05 vram 4.75G t 558.9s
+b 675/820 loss 5.0834 lr 2.48e-05 vram 4.75G t 569.0s
+b 700/820 loss 5.6316 lr 1.72e-05 vram 4.75G t 579.1s
+b 725/820 loss 5.0549 lr 1.09e-05 vram 4.75G t 589.2s
+b 750/820 loss 4.9408 lr 6.00e-06 vram 4.75G t 599.4s
+b 775/820 loss 5.2857 lr 2.59e-06 vram 4.75G t 609.5s
+b 800/820 loss 5.7720 lr 6.77e-07 vram 4.75G t 619.6s
+EVAL {"v1": 0.49309, "v1_t": [0.5048, 0.4814], "v1_all": 0.32343, "v2": 0.48777, "v2_t": [0.4927, 0.4829], "v2_all": 0.34775, "v2_r": [0.0, 0.0, 0.0, 0.48777], "b": 819, "t": 647.2}
+DONE best v1 0.49309

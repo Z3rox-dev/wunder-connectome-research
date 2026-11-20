@@ -1,0 +1,2 @@
+train large-tick per cluster [2540, 1072, 945] | valid [234, 122, 341] | c1 fit seqs 1022
+data/lt_cluster_valid.npy: OK

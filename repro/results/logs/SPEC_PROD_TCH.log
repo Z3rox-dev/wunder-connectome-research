@@ -1,0 +1,6 @@
+build_spec_prod: running /workspace/repo/other_session_shm/agy_v5/make_prod_tch.py with redirected paths; args ['build_tch', '--use_r2', '1', '--w15_r2', '0.15']
+Inferring PROD OOF r3 folds (w15=0.68, w_rg=0.50, w_gla=0.50)...
+Inferring PROD OOF r2 folds (w15=0.15, 2-view mirror)...
+[all_r3] n=4557 alpha=0.55 | CT6=0.34786 OOF=0.35654 SPEC_OOS=0.35351 | scales={'lt100': [1.00093, 1.00105], '100_299': [1.00036, 0.9999], 'ge300': [1.00101, 0.99644]}
+[all_r2] n=3488 alpha=0.50 | CT6=0.45985 OOF=0.45904 SPEC_OOS=0.46018 | scales={'lt100': [1.001, 1.00158], '100_299': [1.00115, 0.99941], 'ge300': [1.00052, 1.00074]}
+Successfully built /dev/shm/repro_tch/train_tchSPEC_PROD.npy
