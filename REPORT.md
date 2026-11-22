@@ -13,7 +13,7 @@ The solution is a **CPU-optimised ensemble of small recurrent networks, distille
 2. **Tick-regime routing.** Each sequence belongs to one of four tick regimes (tick units ≈ .125 / .241 / .469 / .657). The regime is identified from the first 99 rows, without labels, by testing which regime's decoder yields integers. A logistic classifier is the fallback. Each regime gets its own specialised networks.
 3. **Students distilled from an ensemble teacher.** We trained large ensembles of label-trained models (minGRU, TCN, LRU, RG-LRU and GLA "WorldLOB" nets), blended them out-of-fold per regime × quote-age bin into a teacher, and distilled them into compact students. Across the competition the teacher was the single biggest lever.
 4. **WorldLOB5 student network.** A row-wise order-book front-end (per-side encoders, cross-level convolution, instrument pair features, hazard cues) feeds a 3-block recurrent backbone (RG-LRU or gated linear attention) and a mixture-of-hazards categorical head with two readouts.
-5. **Per-regime specialisation, 3-seed weight soups, int8 C kernels.** Students are fine-tuned per regime and averaged across seeds. They are quantised to int8 and executed by an AVX2 / AVX-512-VNNI C kernel. This lets 2–4 networks plus a minGRU pair run in about 48 minutes on the 1-vCPU budget.
+5. **Per-regime specialisation, 2–3-seed weight soups, int8 C kernels.** Students are fine-tuned per regime and averaged across seeds. They are quantised to int8 and executed by an AVX2 / AVX-512-VNNI C kernel. This lets 2–4 networks plus a minGRU pair run in about 48 minutes on the 1-vCPU budget.
 6. **Two-route r3 readout.** For the large-tick regime (≈45–48 % of the metric), a logistic rule on the sequence's own statistics, evaluated at rows 99/400/1000/3000, selects between a "recent-period" network pair and a "train-period" network pair.
 
 No state is carried across sequences and nothing is learned at test time. Every decision uses only rows of the current sequence (§7).
@@ -26,7 +26,7 @@ No state is carried across sequences and nothing is learned at test time. Every 
 - Key data facts that shaped the design:
   - Labels change only when the i0 quote changes, so they are piecewise constant in event time.
   - There are 4 tick regimes. The large-tick regime (r3, .657) carries ≈45–48 % of the metric weight but is the hardest (Pearson ≈ .43–.49 vs .73–.84 for the other regimes).
-  - The validation set is a later time block than train. A train-vs-valid classifier reaches AUC ≈ .98, and the public test behaves like validation. Training on validation data therefore matters (§5.4).
+  - The validation set is a later time block than train. A train-vs-valid classifier reaches AUC ≈ .98, and the public test behaves like validation. Training on validation data therefore matters (§3.4).
   - Model families have highly correlated residuals (.987–.998), so gains come from better teachers and inputs, not from stacking different families.
 
 ---
@@ -94,18 +94,18 @@ L = (1 − weighted Pearson) + 0.1 · weighted MSE + [hzm · CE_marginal + Σ (C
 - The KD term distils the teacher prediction with per-regime weights `kdreg`.
 
 **Optimiser and schedule**
-- AdamW (β = 0.9, 0.999). Weight decay 0.01 applies only to linear weights and the per-regime head.
+- AdamW (β = 0.9, 0.999). Weight decay (0.015 for the WorldLOB5 base students, 0.01 for the fine-tuning stages) applies only to linear weights and the per-regime head.
 - OneCycle schedule with 5 % warm-up, cosine decay and final divisor 50.
 - bf16 autocast. Truncated BPTT over 1000-row chunks of 16 sequences. Gradient clipping at 1.0.
-- CUDA graphs capture the full forward and backward pass. The EMA weights (0.98–0.985) are what gets saved.
+- CUDA graphs capture the full forward and backward pass. For the WorldLOB5 nets the EMA weights are what gets saved (decay 0.995 for base students, 0.98–0.985 for the fine-tuning stages).
 
 **Regularisation**
-- Output dropout 0.03, weight decay, EMA, early stopping of the teacher members, and multi-seed weight soups.
+- Output dropout (0.04 for the WorldLOB5 base students, 0.03 for the fine-tuning stages), weight decay, EMA, early stopping of the teacher members, and multi-seed weight soups.
 
 **Stages for the final networks**
-1. **Base students:** WorldLOB5 trained on train + validation (validation repeated), distilled from the teacher. Several seeds were trained.
+1. **Base students:** WorldLOB5 trained on train + validation (validation repeated 3× for the mirror-augmented nets and the minGRU pair), distilled from the teacher. Several seeds were trained.
 2. **F step:** fine-tuning on validation sequences only, for 1.5–2.5 epochs at lr 2–3e-4, with KD weight 60.
-3. **Regime specialists:** fine-tuning on one regime's sequences (train + 2× validation), KD weight 500. There are two stages: lr 4e-4, then lr 3.5e-4. After each stage, the seed runs (96 / 197 / 300) are averaged into a uniform weight soup.
+3. **Regime specialists:** fine-tuning on one regime's sequences (train + 2× validation). For r0, r1 and r3: KD weight 500 in two stages, lr 4e-4, then lr 3.5e-4. For r2: KD weight 60 in a single stage at lr 3.5e-4. After each stage, two or three seed runs (from 96 / 197 / 300) are averaged into a uniform weight soup. The final soups have 3 seeds for r2 and the r3 RG-LRU, and 2 seeds for r0, both r1 nets and the r3 GLA.
 4. **r3 "train-like" route:** specialists trained on train-period r3 sequences only (KD 12–22, 4 epochs). Each is a 3-seed soup.
 5. **Quantisation:** in the package, large matrices are stored as int8 in blocks of 64 with an fp16 scale per block. This only reduces the package size; for computation the kernel re-quantises each matrix per output row (§3.7). Small tensors stay fp32. Against the fp16 weights, the maximum deviation is 0.009–0.031 on 300 reference rows.
 
@@ -151,9 +151,9 @@ Impacts are public-leaderboard (PUB) deltas between consecutive packages unless 
 | 2 | **Exact decoding of the anonymised order book** (integer ticks / lots, quote age) as network input and as regime detector | Learned volume un-mixing +0.0012 PUB, then the exact decode +0.0008 PUB (RT85). Members +0.0017 LOC (r0 +0.0036). |
 | 3 | **WorldLOB student architecture** (order-book front-end + RG-LRU / GLA backbone + hazard-mixture head) | RT93a +0.0005, RT98 +0.0014 (with teacher), RT102 +0.0011 PUB. RG+GLA pair +0.0026 ± 0.0006 LOC over the previous generation. |
 | 4 | **int8 C kernels**, which fit larger and more numerous networks in the 60-minute budget, plus the gate-parity fix | Same score at −30 % time (RT80). Gate-parity fix +0.0026 PUB. Earlier, moving from ONNX to a C kernel enabled the jump to the minGRU pair. |
-| 5 | **Training on validation data + valid-only F step + per-regime specialists** | Valid ×3 + F step: +0.0025 PUB. Regime specialists: +0.0004 PUB (RT174f), +15–18 bps on clean judges. |
+| 5 | **Training on validation data + valid-only F step + per-regime specialists** | Valid ×3 + F step: +0.0020 PUB. Regime specialists: +0.0004 PUB (RT174f), +15–18 bps on clean judges. |
 
-Overall progression on the public leaderboard: organiser baseline 0.5935 → first distilled GRU 0.6563 → minGRU 0.6616 → C kernel 0.6628 → training on validation 0.6662 → early-stopped teacher 0.6680 → exact decode 0.6694 → WorldLOB nets 0.6727 → new teachers + specialists 0.6742.
+Overall progression on the public leaderboard: organiser baseline 0.5935 → first distilled GRU 0.6563 → minGRU 0.6616 → C kernel + learned volume un-mixing 0.6628 → training on validation + recency-aware teachers 0.6662 → early-stopped teacher 0.6680 → exact decode 0.6694 → WorldLOB nets 0.6727 → new teachers + specialists 0.6742.
 
 ---
 
@@ -181,7 +181,7 @@ Overall progression on the public leaderboard: organiser baseline 0.5935 → fir
 
 ## 6. Reproducibility
 
-`bash repro/train.sh` runs the full pipeline from the raw parquet files to the submission zip. The README in `repro/` has the stage table, the environment (Dockerfile, pinned requirements) and every script. The pipeline was run end to end on 1 machine with 4× RTX 4090 in about 11 hours.
+`bash repro/train.sh` runs the full pipeline from the raw parquet files to the submission zip. The README in `repro/` has the stage table, the environment (Dockerfile, pinned requirements) and every script. The pipeline was run on 1 machine with 4× RTX 4090 in about 11 hours. In that run two jobs (the final fine-tuning of the two minGRU nets, `MA15CT4F_s96` and `MA25CT4F_s197`) failed and were rerun separately; all other jobs completed in the main run.
 
 **Pipeline stages**
 1. Data conversion, mask model and decode tables.
@@ -196,7 +196,7 @@ Overall progression on the public leaderboard: organiser baseline 0.5935 → fir
 
 **Determinism checks**
 - The data arrays regenerated from the raw parquet files have the same SHA256 as the files used during the competition. So do the per-sequence tick units, the r3 cluster labels and the GPU-trained mask model output.
-- The retrained label-only members reproduce the original validation scores to every printed digit.
+- Of the 17 retrained label-only members, 16 have an archived log: 14 reproduce the original validation scores to every printed digit and the other two (`WL4P_s197`, `WL5GV1_s96`) differ by at most 1e-5.
 - Two of the retrained members were compared with the archived checkpoints: their weights are bit-identical (RTX 4090, torch 2.14.0+cu130).
 
 **Result.** Both packages were evaluated with the official metric on V2, which is in-sample for both because the production nets train on all of valid:
@@ -214,7 +214,7 @@ Overall progression on the public leaderboard: organiser baseline 0.5935 → fir
    - seven train-only soup families.
 4. The train side of the CT7XF teacher is taken to be CT6, because no builder for that file was archived.
 
-These account for the −0.0010 gap in V2.
+These likely account for the −0.0010 gap in V2.
 
 ---
 

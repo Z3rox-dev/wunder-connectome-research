@@ -65,13 +65,13 @@ Key hyper-parameters are command-line arguments of the trainers (`--lr --bs --ch
 |---|---|
 | Data arrays from raw parquet (`train_x`, `valid_x`, targets, mask, tick units, r3 cluster labels) | SHA256 identical to the competition files |
 | Mask-model output `train_pm` (GPU training) | SHA256 identical |
-| Label-only teacher members (stage 1) | same validation scores as the original logs to every printed digit; WL5GP_s96 / WL5GP_s197 weights **bit-identical** to the archived checkpoints (104/104 tensors) |
+| Label-only teacher members (stage 1) | 16 of 17 have an archived log: 14 give the same validation scores to every printed digit, the other two (`WL4P_s197`, `WL5GV1_s96`) differ by at most 1e-5; WL5GP_s96 / WL5GP_s197 weights **bit-identical** to the archived checkpoints (104/104 tensors) |
 | Spread-estimate weights, regime classifier, per-state rule | identical / identical / equal up to 1e-9 |
 | Gen-7 teacher CT7XF, V2 (honest, cross-fitted) | 0.71778 (original 0.71656) |
 | **Rebuilt package `repro/results/submission_RT125v6_repro.zip`, V2 official metric** | **0.71914** (r0 .84341, r1 .79463, r2 .75800, r3 .49092) |
 | Shipped package, same evaluation | 0.72016 (r0 .84558, r1 .79412, r2 .75848, r3 .49209) |
 
-V2 is in-sample for the production networks (they train on all of valid, as in the competition): it is a like-for-like comparison of the two packages, not an estimate of the test score. The −0.0010 gap comes from the differences below.
+V2 is in-sample for the production networks (they train on all of valid, as in the competition): it is a like-for-like comparison of the two packages, not an estimate of the test score. The −0.0010 gap likely comes from the differences below.
 
 ## 7. Differences between the reproduction and the original chain (honest list)
 
